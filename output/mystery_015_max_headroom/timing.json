@@ -1,0 +1,337 @@
+[
+  {
+    "word": "On",
+    "start": 0,
+    "end": 0.124
+  },
+  {
+    "word": "November",
+    "start": 0.124,
+    "end": 0.618
+  },
+  {
+    "word": "22,",
+    "start": 0.618,
+    "end": 0.865
+  },
+  {
+    "word": "1987,",
+    "start": 0.865,
+    "end": 1.235
+  },
+  {
+    "word": "Chicago",
+    "start": 1.235,
+    "end": 1.668
+  },
+  {
+    "word": "television",
+    "start": 1.668,
+    "end": 2.286
+  },
+  {
+    "word": "viewers",
+    "start": 2.286,
+    "end": 2.718
+  },
+  {
+    "word": "saw",
+    "start": 2.718,
+    "end": 2.903
+  },
+  {
+    "word": "something",
+    "start": 2.903,
+    "end": 3.459
+  },
+  {
+    "word": "they",
+    "start": 3.459,
+    "end": 3.706
+  },
+  {
+    "word": "were",
+    "start": 3.706,
+    "end": 3.953
+  },
+  {
+    "word": "never",
+    "start": 3.953,
+    "end": 4.262
+  },
+  {
+    "word": "supposed",
+    "start": 4.262,
+    "end": 4.756
+  },
+  {
+    "word": "to",
+    "start": 4.756,
+    "end": 4.88
+  },
+  {
+    "word": "see.",
+    "start": 4.88,
+    "end": 5.374
+  },
+  {
+    "word": "A",
+    "start": 5.374,
+    "end": 5.498
+  },
+  {
+    "word": "masked",
+    "start": 5.498,
+    "end": 5.868
+  },
+  {
+    "word": "figure",
+    "start": 5.868,
+    "end": 6.239
+  },
+  {
+    "word": "appeared",
+    "start": 6.239,
+    "end": 6.733
+  },
+  {
+    "word": "during",
+    "start": 6.733,
+    "end": 7.104
+  },
+  {
+    "word": "an",
+    "start": 7.104,
+    "end": 7.227
+  },
+  {
+    "word": "interruption",
+    "start": 7.227,
+    "end": 7.969
+  },
+  {
+    "word": "of",
+    "start": 7.969,
+    "end": 8.092
+  },
+  {
+    "word": "a",
+    "start": 8.092,
+    "end": 8.216
+  },
+  {
+    "word": "local",
+    "start": 8.216,
+    "end": 8.524
+  },
+  {
+    "word": "news",
+    "start": 8.524,
+    "end": 8.772
+  },
+  {
+    "word": "broadcast.",
+    "start": 8.772,
+    "end": 9.636
+  },
+  {
+    "word": "The",
+    "start": 9.636,
+    "end": 9.822
+  },
+  {
+    "word": "intruder",
+    "start": 9.822,
+    "end": 10.316
+  },
+  {
+    "word": "delivered",
+    "start": 10.316,
+    "end": 10.872
+  },
+  {
+    "word": "a",
+    "start": 10.872,
+    "end": 10.995
+  },
+  {
+    "word": "strange",
+    "start": 10.995,
+    "end": 11.428
+  },
+  {
+    "word": "series",
+    "start": 11.428,
+    "end": 11.798
+  },
+  {
+    "word": "of",
+    "start": 11.798,
+    "end": 11.922
+  },
+  {
+    "word": "comments",
+    "start": 11.922,
+    "end": 12.416
+  },
+  {
+    "word": "and",
+    "start": 12.416,
+    "end": 12.601
+  },
+  {
+    "word": "bizarre",
+    "start": 12.601,
+    "end": 13.034
+  },
+  {
+    "word": "gestures",
+    "start": 13.034,
+    "end": 13.528
+  },
+  {
+    "word": "before",
+    "start": 13.528,
+    "end": 13.899
+  },
+  {
+    "word": "the",
+    "start": 13.899,
+    "end": 14.084
+  },
+  {
+    "word": "signal",
+    "start": 14.084,
+    "end": 14.455
+  },
+  {
+    "word": "returned.",
+    "start": 14.455,
+    "end": 15.258
+  },
+  {
+    "word": "Later",
+    "start": 15.258,
+    "end": 15.566
+  },
+  {
+    "word": "that",
+    "start": 15.566,
+    "end": 15.813
+  },
+  {
+    "word": "night,",
+    "start": 15.813,
+    "end": 16.246
+  },
+  {
+    "word": "the",
+    "start": 16.246,
+    "end": 16.431
+  },
+  {
+    "word": "signal",
+    "start": 16.431,
+    "end": 16.802
+  },
+  {
+    "word": "hijacking",
+    "start": 16.802,
+    "end": 17.358
+  },
+  {
+    "word": "happened",
+    "start": 17.358,
+    "end": 17.852
+  },
+  {
+    "word": "again",
+    "start": 17.852,
+    "end": 18.161
+  },
+  {
+    "word": "during",
+    "start": 18.161,
+    "end": 18.531
+  },
+  {
+    "word": "another",
+    "start": 18.531,
+    "end": 18.964
+  },
+  {
+    "word": "Chicago",
+    "start": 18.964,
+    "end": 19.396
+  },
+  {
+    "word": "broadcast.",
+    "start": 19.396,
+    "end": 20.261
+  },
+  {
+    "word": "Authorities",
+    "start": 20.261,
+    "end": 20.941
+  },
+  {
+    "word": "investigated,",
+    "start": 20.941,
+    "end": 21.805
+  },
+  {
+    "word": "but",
+    "start": 21.805,
+    "end": 21.991
+  },
+  {
+    "word": "the",
+    "start": 21.991,
+    "end": 22.176
+  },
+  {
+    "word": "identity",
+    "start": 22.176,
+    "end": 22.67
+  },
+  {
+    "word": "of",
+    "start": 22.67,
+    "end": 22.794
+  },
+  {
+    "word": "the",
+    "start": 22.794,
+    "end": 22.979
+  },
+  {
+    "word": "broadcaster",
+    "start": 22.979,
+    "end": 23.658
+  },
+  {
+    "word": "has",
+    "start": 23.658,
+    "end": 23.844
+  },
+  {
+    "word": "never",
+    "start": 23.844,
+    "end": 24.153
+  },
+  {
+    "word": "been",
+    "start": 24.153,
+    "end": 24.4
+  },
+  {
+    "word": "conclusively",
+    "start": 24.4,
+    "end": 25.141
+  },
+  {
+    "word": "revealed.",
+    "start": 25.141,
+    "end": 25.944
+  }
+]
