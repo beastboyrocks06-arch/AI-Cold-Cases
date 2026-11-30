@@ -14,8 +14,15 @@ OUTPUT_DIR = BASE_DIR / "output"
 MUSIC_DIR = BASE_DIR / "assets" / "music"
 FONTS_DIR = BASE_DIR / "fonts"
 
-WIDTH = 1080
-HEIGHT = 1920
+SHORTS_WIDTH = 1080
+SHORTS_HEIGHT = 1920
+
+DOCUMENTARY_WIDTH = 1920
+DOCUMENTARY_HEIGHT = 1080
+
+WIDTH = SHORTS_WIDTH
+HEIGHT = SHORTS_HEIGHT
+
 FPS = 30
 
 TRANSITION = 0.6
@@ -32,6 +39,13 @@ MUSIC_EXTENSIONS = {
     ".mp3", ".wav", ".m4a", ".aac", ".ogg", ".flac"
 }
 
+def get_video_dimensions(data):
+    aspect_ratio = str(data.get("aspect_ratio", "9:16")).strip()
+
+    if aspect_ratio == "16:9":
+        return DOCUMENTARY_WIDTH, DOCUMENTARY_HEIGHT
+
+    return SHORTS_WIDTH, SHORTS_HEIGHT
 
 def load_json(path):
     with open(path, "r", encoding="utf-8") as f:
@@ -376,6 +390,13 @@ def generate_ass_file(caption_data, ass_path):
     margin_l = 80
     margin_r = 80
 
+    if WIDTH > HEIGHT:
+        alignment = 2
+        margin_v = 260
+    else:
+        alignment = 5
+        margin_v = 0
+
     white = ass_color("#FFFFFF")
     yellow = ass_color("#FFD21F")
     outline = ass_color("#000000")
@@ -400,8 +421,8 @@ def generate_ass_file(caption_data, ass_path):
             f"Style: Caption,{font_name},{font_size},"
             f"{white},{white},{outline},&H00000000,"
             f"-1,-1,0,0,100,100,0,0,"
-            f"1,{outline_width},{shadow},5,"
-            f"{margin_l},{margin_r},0,1"
+            f"1,{outline_width},{shadow},{alignment},"
+            f"{margin_l},{margin_r},{margin_v},1"
         ),
         "",
         "[Events]",
@@ -719,6 +740,8 @@ def prepare_captions(data, video_id, story_output):
 
 def process_story(json_path):
     data = load_json(json_path)
+    WIDTH, HEIGHT = get_video_dimensions(data)
+    print(f"[VIDEO SIZE] {WIDTH}x{HEIGHT}")
 
     video_id = data.get("video_id", json_path.stem)
     title = data.get("title", video_id)

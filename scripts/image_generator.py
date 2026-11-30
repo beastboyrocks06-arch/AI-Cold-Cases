@@ -149,10 +149,7 @@ def main():
     for json_path in json_files:
         try:
             data = load_json(json_path)
-
-            if(data.get("video_id") != "mystery_004_hinterkaifeck_farm_murders_documentory"):
-                continue
-
+            
             if data.get("slides_generated"):
                 continue
 
