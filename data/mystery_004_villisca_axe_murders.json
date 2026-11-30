@@ -1,0 +1,260 @@
+{
+  "video_id": "documentary_004_villisca_axe_murders",
+  "title": "The Villisca Axe Murders: Eight Victims and a Killer Who Vanished",
+  "description": "In June 1912, eight people were murdered inside a quiet family home in Villisca, Iowa. The victims included six members of one family and two young overnight guests. A sprawling investigation, competing suspects, and a failed prosecution never produced a conviction.",
+  "category": "documentary",
+  "aspect_ratio": "16:9",
+  "target_duration_minutes": 10,
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "On the night of June 9, 1912, a quiet Iowa town went to sleep. By morning, eight people inside one home had been murdered.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Villisca, Iowa, 1912; small-town streets, Moore family home, church and period police offices. Visual scene 1: On the night of June 9, 1912, a quiet Iowa town went to sleep. By morning, eight people inside one home had been murdered. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "The town was Villisca, a small community where neighbors knew one another and daily life followed familiar routines.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Villisca, Iowa, 1912; small-town streets, Moore family home, church and period police offices. Visual scene 2: The town was Villisca, a small community where neighbors knew one another and daily life followed familiar routines. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "The home belonged to Josiah and Sarah Moore. They lived there with their four children in a house that appeared ordinary from the street.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Villisca, Iowa, 1912; small-town streets, Moore family home, church and period police offices. Visual scene 3: The home belonged to Josiah and Sarah Moore. They lived there with their four children in a house that appeared ordinary from the street. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "That Sunday evening, the family attended a children's program at their Presbyterian church. Two young sisters, Ina and Lena Stillinger, joined them afterward.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Villisca, Iowa, 1912; small-town streets, Moore family home, church and period police offices. Visual scene 4: That Sunday evening, the family attended a children's program at their Presbyterian church. Two young sisters, Ina and Lena Stillinger, joined them afterward. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "The girls were invited to stay overnight. It was a simple childhood arrangement, the kind that would have seemed unremarkable to the families involved.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Villisca, Iowa, 1912; small-town streets, Moore family home, church and period police offices. Visual scene 5: The girls were invited to stay overnight. It was a simple childhood arrangement, the kind that would have seemed unremarkable to the families involved. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "narration": "The group returned home late in the evening. Neighbors had no reason to believe that the house would become the scene of a major crime.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Villisca, Iowa, 1912; small-town streets, Moore family home, church and period police offices. Visual scene 6: The group returned home late in the evening. Neighbors had no reason to believe that the house would become the scene of a major crime. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "narration": "At some point during the night, an intruder entered the home. The exact route and timing were never established with certainty.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Villisca, Iowa, 1912; small-town streets, Moore family home, church and period police offices. Visual scene 7: At some point during the night, an intruder entered the home. The exact route and timing were never established with certainty. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "narration": "By morning, the house was silent. The family did not appear, and ordinary signs of activity were missing.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Villisca, Iowa, 1912; small-town streets, Moore family home, church and period police offices. Visual scene 8: By morning, the house was silent. The family did not appear, and ordinary signs of activity were missing. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "narration": "A concerned neighbor eventually entered the property and discovered the terrible scene. Authorities were called, and news spread through Villisca.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Villisca, Iowa, 1912; small-town streets, Moore family home, church and period police offices. Visual scene 9: A concerned neighbor eventually entered the property and discovered the terrible scene. Authorities were called, and news spread through Villisca. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 10,
+      "narration": "All eight occupants had been killed. The victims were the Moore family of six and the two visiting Stillinger sisters.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Villisca, Iowa, 1912; small-town streets, Moore family home, church and period police offices. Visual scene 10: All eight occupants had been killed. The victims were the Moore family of six and the two visiting Stillinger sisters. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 11,
+      "narration": "The crime shocked the town and drew attention from newspapers across the country. A quiet residential street had become the center of a national investigation.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Villisca, Iowa, 1912; small-town streets, Moore family home, church and period police offices. Visual scene 11: The crime shocked the town and drew attention from newspapers across the country. A quiet residential street had become the center of a national investigation. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 12,
+      "narration": "Police examined the house and surrounding neighborhood. In 1912, forensic methods were limited, and preserving a crime scene was not always understood as it is today.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Villisca, Iowa, 1912; small-town streets, Moore family home, church and period police offices. Visual scene 12: Police examined the house and surrounding neighborhood. In 1912, forensic methods were limited, and preserving a crime scene was not always understood as it is today. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 13,
+      "narration": "An axe associated with the household became a central piece of evidence. Investigators tried to determine whether it had been used by the killer.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Villisca, Iowa, 1912; small-town streets, Moore family home, church and period police offices. Visual scene 13: An axe associated with the household became a central piece of evidence. Investigators tried to determine whether it had been used by the killer. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 14,
+      "narration": "The house contained details that investigators interpreted in different ways. Some observations became important leads; others were difficult to verify later.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Villisca, Iowa, 1912; small-town streets, Moore family home, church and period police offices. Visual scene 14: The house contained details that investigators interpreted in different ways. Some observations became important leads; others were difficult to verify later. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 15,
+      "narration": "Searchers and officers looked for a suspect who might have had a reason to target the Moore family. The investigation quickly expanded beyond Villisca.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Villisca, Iowa, 1912; small-town streets, Moore family home, church and period police offices. Visual scene 15: Searchers and officers looked for a suspect who might have had a reason to target the Moore family. The investigation quickly expanded beyond Villisca. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 16,
+      "narration": "Rumors spread through the community. People speculated about personal grudges, traveling strangers, and possible links to other crimes.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Villisca, Iowa, 1912; small-town streets, Moore family home, church and period police offices. Visual scene 16: Rumors spread through the community. People speculated about personal grudges, traveling strangers, and possible links to other crimes. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 17,
+      "narration": "One theory focused on a possible serial offender. Investigators considered whether similar attacks elsewhere could be connected to Villisca.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Villisca, Iowa, 1912; small-town streets, Moore family home, church and period police offices. Visual scene 17: One theory focused on a possible serial offender. Investigators considered whether similar attacks elsewhere could be connected to Villisca. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 18,
+      "narration": "Another line of suspicion involved people who had known the family. Yet familiarity with the victims did not establish guilt.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Villisca, Iowa, 1912; small-town streets, Moore family home, church and period police offices. Visual scene 18: Another line of suspicion involved people who had known the family. Yet familiarity with the victims did not establish guilt. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 19,
+      "narration": "Several suspects came under scrutiny as the case developed. The evidence against them varied, and no single explanation satisfied investigators.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Villisca, Iowa, 1912; small-town streets, Moore family home, church and period police offices. Visual scene 19: Several suspects came under scrutiny as the case developed. The evidence against them varied, and no single explanation satisfied investigators. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 20,
+      "narration": "Reverend George Kelly became one of the most widely discussed suspects. His movements and statements attracted attention during the investigation.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Villisca, Iowa, 1912; small-town streets, Moore family home, church and period police offices. Visual scene 20: Reverend George Kelly became one of the most widely discussed suspects. His movements and statements attracted attention during the investigation. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 21,
+      "narration": "Kelly was eventually tried in connection with the murders. The proceedings exposed how difficult it was to turn suspicion into reliable proof.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Villisca, Iowa, 1912; small-town streets, Moore family home, church and period police offices. Visual scene 21: Kelly was eventually tried in connection with the murders. The proceedings exposed how difficult it was to turn suspicion into reliable proof. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 22,
+      "narration": "The first trial ended without a conviction. A second trial also failed to establish guilt, and Kelly was acquitted.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Villisca, Iowa, 1912; small-town streets, Moore family home, church and period police offices. Visual scene 22: The first trial ended without a conviction. A second trial also failed to establish guilt, and Kelly was acquitted. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 23,
+      "narration": "The acquittal did not solve the case. It left investigators and the public with the same basic question: who entered the house that night?",
+      "image_prompt": "Cinematic historical documentary reconstruction, Villisca, Iowa, 1912; small-town streets, Moore family home, church and period police offices. Visual scene 23: The acquittal did not solve the case. It left investigators and the public with the same basic question: who entered the house that night? Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 24,
+      "narration": "Other possible suspects were discussed over the years. Some theories depended on disputed testimony, unreliable recollections, or claims that could not be independently confirmed.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Villisca, Iowa, 1912; small-town streets, Moore family home, church and period police offices. Visual scene 24: Other possible suspects were discussed over the years. Some theories depended on disputed testimony, unreliable recollections, or claims that could not be independently confirmed. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 25,
+      "narration": "The investigation was complicated by the passage of time. Witnesses moved away, memories changed, and physical evidence was not preserved to modern standards.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Villisca, Iowa, 1912; small-town streets, Moore family home, church and period police offices. Visual scene 25: The investigation was complicated by the passage of time. Witnesses moved away, memories changed, and physical evidence was not preserved to modern standards. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 26,
+      "narration": "Newspaper coverage helped keep the story alive but also spread speculation. Dramatic claims sometimes became repeated as though they were established facts.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Villisca, Iowa, 1912; small-town streets, Moore family home, church and period police offices. Visual scene 26: Newspaper coverage helped keep the story alive but also spread speculation. Dramatic claims sometimes became repeated as though they were established facts. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 27,
+      "narration": "The Moore family home itself became a lasting symbol of the crime. Its rooms and ordinary household objects were forever associated with the events of that night.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Villisca, Iowa, 1912; small-town streets, Moore family home, church and period police offices. Visual scene 27: The Moore family home itself became a lasting symbol of the crime. Its rooms and ordinary household objects were forever associated with the events of that night. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 28,
+      "narration": "Over time, the case attracted renewed attention from historians and true-crime researchers. They revisited court records, contemporary reporting, and surviving accounts.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Villisca, Iowa, 1912; small-town streets, Moore family home, church and period police offices. Visual scene 28: Over time, the case attracted renewed attention from historians and true-crime researchers. They revisited court records, contemporary reporting, and surviving accounts. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 29,
+      "narration": "Each review returned to the same difficulty: there was no definitive forensic link between a named suspect and all eight killings.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Villisca, Iowa, 1912; small-town streets, Moore family home, church and period police offices. Visual scene 29: Each review returned to the same difficulty: there was no definitive forensic link between a named suspect and all eight killings. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 30,
+      "narration": "The possibility of an outsider remained. A person passing through town could have entered and left without being recognized, but this too remains a theory.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Villisca, Iowa, 1912; small-town streets, Moore family home, church and period police offices. Visual scene 30: The possibility of an outsider remained. A person passing through town could have entered and left without being recognized, but this too remains a theory. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 31,
+      "narration": "The possibility of someone known to the family also remained. Investigators never produced evidence strong enough to prove that explanation.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Villisca, Iowa, 1912; small-town streets, Moore family home, church and period police offices. Visual scene 31: The possibility of someone known to the family also remained. Investigators never produced evidence strong enough to prove that explanation. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 32,
+      "narration": "The victims were more than names in a case file. They were parents, children, and guests whose lives ended during an ordinary family evening.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Villisca, Iowa, 1912; small-town streets, Moore family home, church and period police offices. Visual scene 32: The victims were more than names in a case file. They were parents, children, and guests whose lives ended during an ordinary family evening. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 33,
+      "narration": "The two visiting sisters had been welcomed into the home for a sleepover. Their presence made the crime especially devastating for the families and community.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Villisca, Iowa, 1912; small-town streets, Moore family home, church and period police offices. Visual scene 33: The two visiting sisters had been welcomed into the home for a sleepover. Their presence made the crime especially devastating for the families and community. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 34,
+      "narration": "Villisca struggled to recover from the murders. The crime changed how residents viewed safety, trust, and the privacy of their homes.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Villisca, Iowa, 1912; small-town streets, Moore family home, church and period police offices. Visual scene 34: Villisca struggled to recover from the murders. The crime changed how residents viewed safety, trust, and the privacy of their homes. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 35,
+      "narration": "Decades later, the case continues to draw visitors and researchers. The restored house preserves a physical setting, but it cannot reveal the killer's identity.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Villisca, Iowa, 1912; small-town streets, Moore family home, church and period police offices. Visual scene 35: Decades later, the case continues to draw visitors and researchers. The restored house preserves a physical setting, but it cannot reveal the killer's identity. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 36,
+      "narration": "Modern retellings must separate documented events from later folklore. Claims about hauntings or supernatural activity are not evidence about who committed the murders.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Villisca, Iowa, 1912; small-town streets, Moore family home, church and period police offices. Visual scene 36: Modern retellings must separate documented events from later folklore. Claims about hauntings or supernatural activity are not evidence about who committed the murders. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 37,
+      "narration": "The central historical record is clear about the victims and the date, but the identity and motive of the killer remain unresolved.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Villisca, Iowa, 1912; small-town streets, Moore family home, church and period police offices. Visual scene 37: The central historical record is clear about the victims and the date, but the identity and motive of the killer remain unresolved. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 38,
+      "narration": "More than a century later, the case still has no accepted solution. The investigation produced suspects, trials, and theories, but no conviction.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Villisca, Iowa, 1912; small-town streets, Moore family home, church and period police offices. Visual scene 38: More than a century later, the case still has no accepted solution. The investigation produced suspects, trials, and theories, but no conviction. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 39,
+      "narration": "Eight people went to bed in a small Iowa home. By morning, a community had lost its sense of security and a killer had disappeared.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Villisca, Iowa, 1912; small-town streets, Moore family home, church and period police offices. Visual scene 39: Eight people went to bed in a small Iowa home. By morning, a community had lost its sense of security and a killer had disappeared. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 40,
+      "narration": "The Villisca murders remain one of America's most disturbing unsolved crimes: eight victims, a long investigation, and a house that still holds unanswered questions.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Villisca, Iowa, 1912; small-town streets, Moore family home, church and period police offices. Visual scene 40: The Villisca murders remain one of America's most disturbing unsolved crimes: eight victims, a long investigation, and a house that still holds unanswered questions. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false
+}

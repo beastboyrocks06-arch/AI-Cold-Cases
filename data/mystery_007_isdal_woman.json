@@ -1,0 +1,260 @@
+{
+  "video_id": "documentary_002_isdal_woman",
+  "title": "The Isdal Woman: The Mystery of the Woman With Eight Identities",
+  "description": "In 1970, a woman was found dead in a remote valley near Bergen, Norway. Her labels had been removed, her suitcases contained disguises and foreign currency, and hotel records connected her to multiple identities. Decades of investigation have still not revealed who she was or exactly how she died.",
+  "category": "documentary",
+  "aspect_ratio": "16:9",
+  "target_duration_minutes": 10,
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "On November 29, 1970, a family walking through a remote valley near Bergen made a discovery that would become one of Norway's strangest mysteries.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bergen, Norway, 1970; Isdalen valley, railway station, period hotels and police offices. Visual scene 1: On November 29, 1970, a family walking through a remote valley near Bergen made a discovery that would become one of Norway's strangest mysteries. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "The place was Isdalen, a steep and rocky valley surrounded by mountains. Locals would later remember it by a name that sounded almost like a warning: Ice Valley.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bergen, Norway, 1970; Isdalen valley, railway station, period hotels and police offices. Visual scene 2: The place was Isdalen, a steep and rocky valley surrounded by mountains. Locals would later remember it by a name that sounded almost like a warning: Ice Valley. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "The hikers found the burned body of a woman on a rocky slope. Nearby objects suggested that she had not simply been passing through the wilderness.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bergen, Norway, 1970; Isdalen valley, railway station, period hotels and police offices. Visual scene 3: The hikers found the burned body of a woman on a rocky slope. Nearby objects suggested that she had not simply been passing through the wilderness. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "Police arrived and began documenting the scene. The woman's identity was unknown, and the condition of the remains made identification difficult.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bergen, Norway, 1970; Isdalen valley, railway station, period hotels and police offices. Visual scene 4: Police arrived and began documenting the scene. The woman's identity was unknown, and the condition of the remains made identification difficult. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "Investigators found bottles, a small amount of personal property, and clothing whose identifying labels had been removed or cut away.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bergen, Norway, 1970; Isdalen valley, railway station, period hotels and police offices. Visual scene 5: Investigators found bottles, a small amount of personal property, and clothing whose identifying labels had been removed or cut away. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "narration": "The missing labels raised an immediate question. Was someone deliberately trying to make sure the woman could not be identified?",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bergen, Norway, 1970; Isdalen valley, railway station, period hotels and police offices. Visual scene 6: The missing labels raised an immediate question. Was someone deliberately trying to make sure the woman could not be identified? Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "narration": "An autopsy revealed important clues. Soot in her airways and carbon monoxide in her blood indicated that she had been alive while the fire was burning.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bergen, Norway, 1970; Isdalen valley, railway station, period hotels and police offices. Visual scene 7: An autopsy revealed important clues. Soot in her airways and carbon monoxide in her blood indicated that she had been alive while the fire was burning. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "narration": "Barbiturates were also detected. The findings established physical facts, but they did not settle whether her death was suicide, accident, or homicide.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bergen, Norway, 1970; Isdalen valley, railway station, period hotels and police offices. Visual scene 8: Barbiturates were also detected. The findings established physical facts, but they did not settle whether her death was suicide, accident, or homicide. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "narration": "Police searched the area and questioned people who might have seen the woman. Yet the valley offered few answers and no confirmed name.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bergen, Norway, 1970; Isdalen valley, railway station, period hotels and police offices. Visual scene 9: Police searched the area and questioned people who might have seen the woman. Yet the valley offered few answers and no confirmed name. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 10,
+      "narration": "Then investigators received a lead from Bergen railway station. Two suitcases left in storage appeared to be connected to the unidentified woman.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bergen, Norway, 1970; Isdalen valley, railway station, period hotels and police offices. Visual scene 10: Then investigators received a lead from Bergen railway station. Two suitcases left in storage appeared to be connected to the unidentified woman. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 11,
+      "narration": "The luggage contained clothing, cosmetics, wigs, spectacles, and money from several countries. It looked less like the belongings of an ordinary local traveler.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bergen, Norway, 1970; Isdalen valley, railway station, period hotels and police offices. Visual scene 11: The luggage contained clothing, cosmetics, wigs, spectacles, and money from several countries. It looked less like the belongings of an ordinary local traveler. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 12,
+      "narration": "Fingerprints helped connect the suitcases to the woman. The discovery transformed the investigation from a local death inquiry into a puzzle about a traveler.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bergen, Norway, 1970; Isdalen valley, railway station, period hotels and police offices. Visual scene 12: Fingerprints helped connect the suitcases to the woman. The discovery transformed the investigation from a local death inquiry into a puzzle about a traveler. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 13,
+      "narration": "Inside the luggage, investigators found objects that suggested careful preparation. Some items could change her appearance; others pointed to frequent movement between countries.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bergen, Norway, 1970; Isdalen valley, railway station, period hotels and police offices. Visual scene 13: Inside the luggage, investigators found objects that suggested careful preparation. Some items could change her appearance; others pointed to frequent movement between countries. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 14,
+      "narration": "Hotel records began to reveal a pattern. The woman had checked into accommodations under different names, often giving details that could not be verified.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bergen, Norway, 1970; Isdalen valley, railway station, period hotels and police offices. Visual scene 14: Hotel records began to reveal a pattern. The woman had checked into accommodations under different names, often giving details that could not be verified. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 15,
+      "narration": "At least eight aliases became associated with her movements. Names, birth dates, and addresses changed, while the woman herself remained unidentified.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bergen, Norway, 1970; Isdalen valley, railway station, period hotels and police offices. Visual scene 15: At least eight aliases became associated with her movements. Names, birth dates, and addresses changed, while the woman herself remained unidentified. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 16,
+      "narration": "She was described by witnesses as reserved and capable of communicating in several languages. Accounts varied, and investigators had to assess each recollection carefully.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bergen, Norway, 1970; Isdalen valley, railway station, period hotels and police offices. Visual scene 16: She was described by witnesses as reserved and capable of communicating in several languages. Accounts varied, and investigators had to assess each recollection carefully. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 17,
+      "narration": "Some hotel registration cards were completed in French or German. These details offered clues about her background but did not establish her nationality.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bergen, Norway, 1970; Isdalen valley, railway station, period hotels and police offices. Visual scene 17: Some hotel registration cards were completed in French or German. These details offered clues about her background but did not establish her nationality. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 18,
+      "narration": "Travel notes found among her belongings contained combinations of letters and numbers. Investigators interpreted them as a record of dates and destinations.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bergen, Norway, 1970; Isdalen valley, railway station, period hotels and police offices. Visual scene 18: Travel notes found among her belongings contained combinations of letters and numbers. Investigators interpreted them as a record of dates and destinations. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 19,
+      "narration": "What looked at first like a secret code may have been a practical travel log. The entries helped reconstruct parts of her journey through Norway.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bergen, Norway, 1970; Isdalen valley, railway station, period hotels and police offices. Visual scene 19: What looked at first like a secret code may have been a practical travel log. The entries helped reconstruct parts of her journey through Norway. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 20,
+      "narration": "The records placed her in several Norwegian cities during 1970. But the gaps between documented stays left large portions of her movements unknown.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bergen, Norway, 1970; Isdalen valley, railway station, period hotels and police offices. Visual scene 20: The records placed her in several Norwegian cities during 1970. But the gaps between documented stays left large portions of her movements unknown. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 21,
+      "narration": "One of the last confirmed sightings placed her at a Bergen hotel in late November. She checked out, paid in cash, and asked for a taxi.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bergen, Norway, 1970; Isdalen valley, railway station, period hotels and police offices. Visual scene 21: One of the last confirmed sightings placed her at a Bergen hotel in late November. She checked out, paid in cash, and asked for a taxi. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 22,
+      "narration": "Six days later, her body was discovered in Isdalen. The short gap between the hotel and the valley became a central part of the timeline.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bergen, Norway, 1970; Isdalen valley, railway station, period hotels and police offices. Visual scene 22: Six days later, her body was discovered in Isdalen. The short gap between the hotel and the valley became a central part of the timeline. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 23,
+      "narration": "Police examined whether the woman had been involved in espionage. The Cold War atmosphere, false identities, and international travel made the theory tempting.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bergen, Norway, 1970; Isdalen valley, railway station, period hotels and police offices. Visual scene 23: Police examined whether the woman had been involved in espionage. The Cold War atmosphere, false identities, and international travel made the theory tempting. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 24,
+      "narration": "Norway was strategically important during the Cold War, and intelligence activity existed across Europe. But atmosphere is not evidence, and no public proof established that she was a spy.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bergen, Norway, 1970; Isdalen valley, railway station, period hotels and police offices. Visual scene 24: Norway was strategically important during the Cold War, and intelligence activity existed across Europe. But atmosphere is not evidence, and no public proof established that she was a spy. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 25,
+      "narration": "Other explanations were considered, including private reasons for hiding her identity. A person might travel under aliases for many reasons, none of which could be confirmed here.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bergen, Norway, 1970; Isdalen valley, railway station, period hotels and police offices. Visual scene 25: Other explanations were considered, including private reasons for hiding her identity. A person might travel under aliases for many reasons, none of which could be confirmed here. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 26,
+      "narration": "Investigators also had to confront the possibility that some details had been misunderstood. Witness memories, hotel records, and translated notes were not equally reliable.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bergen, Norway, 1970; Isdalen valley, railway station, period hotels and police offices. Visual scene 26: Investigators also had to confront the possibility that some details had been misunderstood. Witness memories, hotel records, and translated notes were not equally reliable. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 27,
+      "narration": "The woman's body was buried in Bergen in February 1971. She entered the cemetery without a confirmed name, while the investigation remained unresolved.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bergen, Norway, 1970; Isdalen valley, railway station, period hotels and police offices. Visual scene 27: The woman's body was buried in Bergen in February 1971. She entered the cemetery without a confirmed name, while the investigation remained unresolved. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 28,
+      "narration": "Decades later, the case attracted renewed attention from journalists and researchers. Surviving records offered a chance to revisit evidence with modern methods.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bergen, Norway, 1970; Isdalen valley, railway station, period hotels and police offices. Visual scene 28: Decades later, the case attracted renewed attention from journalists and researchers. Surviving records offered a chance to revisit evidence with modern methods. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 29,
+      "narration": "New DNA analysis and examination of dental material helped researchers estimate aspects of her ancestry and geographic background. These findings narrowed possibilities but did not identify her.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bergen, Norway, 1970; Isdalen valley, railway station, period hotels and police offices. Visual scene 29: New DNA analysis and examination of dental material helped researchers estimate aspects of her ancestry and geographic background. These findings narrowed possibilities but did not identify her. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 30,
+      "narration": "Isotope analysis suggested connections to parts of Europe. Such scientific clues can indicate where a person may have lived, but they cannot provide a name on their own.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bergen, Norway, 1970; Isdalen valley, railway station, period hotels and police offices. Visual scene 30: Isotope analysis suggested connections to parts of Europe. Such scientific clues can indicate where a person may have lived, but they cannot provide a name on their own. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 31,
+      "narration": "Investigators and journalists appealed for information from people who might recognize the woman or remember her travels. The case crossed borders once again.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bergen, Norway, 1970; Isdalen valley, railway station, period hotels and police offices. Visual scene 31: Investigators and journalists appealed for information from people who might recognize the woman or remember her travels. The case crossed borders once again. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 32,
+      "narration": "Her aliases were re-examined alongside hotel cards, photographs, and descriptions. Each record supplied a fragment, but no fragment completed the picture.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bergen, Norway, 1970; Isdalen valley, railway station, period hotels and police offices. Visual scene 32: Her aliases were re-examined alongside hotel cards, photographs, and descriptions. Each record supplied a fragment, but no fragment completed the picture. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 33,
+      "narration": "Was she hiding from someone? Was she protecting a secret? Or were the false identities part of a private life that investigators never understood?",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bergen, Norway, 1970; Isdalen valley, railway station, period hotels and police offices. Visual scene 33: Was she hiding from someone? Was she protecting a secret? Or were the false identities part of a private life that investigators never understood? Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 34,
+      "narration": "The cause and circumstances of her death also remained disputed in public discussion. The medical findings were significant, but they did not answer every question.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bergen, Norway, 1970; Isdalen valley, railway station, period hotels and police offices. Visual scene 34: The cause and circumstances of her death also remained disputed in public discussion. The medical findings were significant, but they did not answer every question. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 35,
+      "narration": "The strongest evidence is often less dramatic than the theories: the removed labels, the suitcases, the hotel registrations, and the physical findings from the autopsy.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bergen, Norway, 1970; Isdalen valley, railway station, period hotels and police offices. Visual scene 35: The strongest evidence is often less dramatic than the theories: the removed labels, the suitcases, the hotel registrations, and the physical findings from the autopsy. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 36,
+      "narration": "Those clues show a woman who traveled extensively and took steps that made tracing her identity difficult. They do not prove why she did so.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bergen, Norway, 1970; Isdalen valley, railway station, period hotels and police offices. Visual scene 36: Those clues show a woman who traveled extensively and took steps that made tracing her identity difficult. They do not prove why she did so. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 37,
+      "narration": "More than half a century after her death, no publicly confirmed identification has resolved the mystery. Her real name remains unknown.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bergen, Norway, 1970; Isdalen valley, railway station, period hotels and police offices. Visual scene 37: More than half a century after her death, no publicly confirmed identification has resolved the mystery. Her real name remains unknown. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 38,
+      "narration": "The valley has changed with time, but the central questions have not. Who was the woman, and what brought her to that mountainside?",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bergen, Norway, 1970; Isdalen valley, railway station, period hotels and police offices. Visual scene 38: The valley has changed with time, but the central questions have not. Who was the woman, and what brought her to that mountainside? Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 39,
+      "narration": "Perhaps somewhere in an old family photograph or forgotten document is the clue that could finally identify her. Until then, her story remains unfinished.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bergen, Norway, 1970; Isdalen valley, railway station, period hotels and police offices. Visual scene 39: Perhaps somewhere in an old family photograph or forgotten document is the clue that could finally identify her. Until then, her story remains unfinished. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 40,
+      "narration": "The Isdal Woman left behind a trail of evidence, but not a name. In one of Europe's most haunting identity mysteries, the person at the center is still missing.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bergen, Norway, 1970; Isdalen valley, railway station, period hotels and police offices. Visual scene 40: The Isdal Woman left behind a trail of evidence, but not a name. In one of Europe's most haunting identity mysteries, the person at the center is still missing. Historically appropriate clothing, architecture, vehicles and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic film still, wide 16:9 composition, no text, no readable writing, no logos, no watermark. For crime scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false
+}
