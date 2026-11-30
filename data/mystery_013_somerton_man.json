@@ -44,6 +44,9 @@
   "voiceover_generated": true,
   "slides_generated": true,
   "video_generated": true,
-  "uploaded": false,
-  "captions_generated": true
+  "uploaded": true,
+  "captions_generated": true,
+  "youtube_id": "XyMpeNCOL9I",
+  "video_url": "https://www.youtube.com/watch?v=XyMpeNCOL9I",
+  "uploaded_at": "2026-11-30T14:17:32.493066+00:00"
 }
