@@ -28,7 +28,7 @@ MUSIC_VOLUME = 0.12
 VIDEO_CRF = 23
 VIDEO_PRESET = "medium"
 
-MAX_VIDEOS_PER_RUN = 1
+MAX_VIDEOS_PER_RUN = 3
 
 CAPTION_FORMAT_MARKER = "; AIPhilosopherCaptionFormat: per-word-highlight-v2"
 

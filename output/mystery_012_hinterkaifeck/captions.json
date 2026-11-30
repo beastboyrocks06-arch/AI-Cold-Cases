@@ -1,0 +1,567 @@
+{
+  "video_id": "mystery_012_hinterkaifeck",
+  "width": 1080,
+  "height": 1920,
+  "style_name": "yellow_bold_compact",
+  "font": {
+    "filename": "dejavu-sans-bold.ttf",
+    "path": "/home/runner/work/AI-Cold-Cases/AI-Cold-Cases/fonts/dejavu-sans-bold.ttf"
+  },
+  "style": {
+    "font_size": 78,
+    "font_color": "#FFD21F",
+    "outline_color": "#000000",
+    "outline_width": 6,
+    "shadow": 2,
+    "bold": true,
+    "italic": true,
+    "position": "center"
+  },
+  "caption_count": 22,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 0.985,
+      "text": "IN 1922, A REMOTE",
+      "words": [
+        {
+          "text": "In",
+          "start": 0.0,
+          "end": 0.123
+        },
+        {
+          "text": "1922,",
+          "start": 0.123,
+          "end": 0.493
+        },
+        {
+          "text": "a",
+          "start": 0.493,
+          "end": 0.616
+        },
+        {
+          "text": "remote",
+          "start": 0.616,
+          "end": 0.985
+        }
+      ]
+    },
+    {
+      "start": 0.985,
+      "end": 2.155,
+      "text": "FARM IN BAVARIA BECAME",
+      "words": [
+        {
+          "text": "farm",
+          "start": 0.985,
+          "end": 1.232
+        },
+        {
+          "text": "in",
+          "start": 1.232,
+          "end": 1.355
+        },
+        {
+          "text": "Bavaria",
+          "start": 1.355,
+          "end": 1.786
+        },
+        {
+          "text": "became",
+          "start": 1.786,
+          "end": 2.155
+        }
+      ]
+    },
+    {
+      "start": 2.155,
+      "end": 2.956,
+      "text": "THE SCENE OF ONE",
+      "words": [
+        {
+          "text": "the",
+          "start": 2.155,
+          "end": 2.34
+        },
+        {
+          "text": "scene",
+          "start": 2.34,
+          "end": 2.648
+        },
+        {
+          "text": "of",
+          "start": 2.648,
+          "end": 2.771
+        },
+        {
+          "text": "one",
+          "start": 2.771,
+          "end": 2.956
+        }
+      ]
+    },
+    {
+      "start": 2.956,
+      "end": 4.434,
+      "text": "OF GERMANY'S MOST DISTURBING",
+      "words": [
+        {
+          "text": "of",
+          "start": 2.956,
+          "end": 3.079
+        },
+        {
+          "text": "Germany's",
+          "start": 3.079,
+          "end": 3.572
+        },
+        {
+          "text": "most",
+          "start": 3.572,
+          "end": 3.818
+        },
+        {
+          "text": "disturbing",
+          "start": 3.818,
+          "end": 4.434
+        }
+      ]
+    },
+    {
+      "start": 4.434,
+      "end": 5.604,
+      "text": "UNSOLVED CRIMES.",
+      "words": [
+        {
+          "text": "unsolved",
+          "start": 4.434,
+          "end": 4.926
+        },
+        {
+          "text": "crimes.",
+          "start": 4.926,
+          "end": 5.604
+        }
+      ]
+    },
+    {
+      "start": 5.604,
+      "end": 6.897,
+      "text": "BEFORE THE MURDERS, THE",
+      "words": [
+        {
+          "text": "Before",
+          "start": 5.604,
+          "end": 5.973
+        },
+        {
+          "text": "the",
+          "start": 5.973,
+          "end": 6.158
+        },
+        {
+          "text": "murders,",
+          "start": 6.158,
+          "end": 6.712
+        },
+        {
+          "text": "the",
+          "start": 6.712,
+          "end": 6.897
+        }
+      ]
+    },
+    {
+      "start": 6.897,
+      "end": 8.744,
+      "text": "FAMILY REPORTEDLY NOTICED STRANGE",
+      "words": [
+        {
+          "text": "family",
+          "start": 6.897,
+          "end": 7.266
+        },
+        {
+          "text": "reportedly",
+          "start": 7.266,
+          "end": 7.882
+        },
+        {
+          "text": "noticed",
+          "start": 7.882,
+          "end": 8.313
+        },
+        {
+          "text": "strange",
+          "start": 8.313,
+          "end": 8.744
+        }
+      ]
+    },
+    {
+      "start": 8.744,
+      "end": 10.345,
+      "text": "FOOTPRINTS LEADING TOWARD THE",
+      "words": [
+        {
+          "text": "footprints",
+          "start": 8.744,
+          "end": 9.36
+        },
+        {
+          "text": "leading",
+          "start": 9.36,
+          "end": 9.791
+        },
+        {
+          "text": "toward",
+          "start": 9.791,
+          "end": 10.161
+        },
+        {
+          "text": "the",
+          "start": 10.161,
+          "end": 10.345
+        }
+      ]
+    },
+    {
+      "start": 10.345,
+      "end": 11.515,
+      "text": "HOUSE BUT NONE LEADING",
+      "words": [
+        {
+          "text": "house",
+          "start": 10.345,
+          "end": 10.653
+        },
+        {
+          "text": "but",
+          "start": 10.653,
+          "end": 10.838
+        },
+        {
+          "text": "none",
+          "start": 10.838,
+          "end": 11.084
+        },
+        {
+          "text": "leading",
+          "start": 11.084,
+          "end": 11.515
+        }
+      ]
+    },
+    {
+      "start": 11.515,
+      "end": 12.07,
+      "text": "AWAY.",
+      "words": [
+        {
+          "text": "away.",
+          "start": 11.515,
+          "end": 12.07
+        }
+      ]
+    },
+    {
+      "start": 12.07,
+      "end": 13.732,
+      "text": "THEY ALSO REPORTED UNEXPLAINED",
+      "words": [
+        {
+          "text": "They",
+          "start": 12.07,
+          "end": 12.316
+        },
+        {
+          "text": "also",
+          "start": 12.316,
+          "end": 12.562
+        },
+        {
+          "text": "reported",
+          "start": 12.562,
+          "end": 13.055
+        },
+        {
+          "text": "unexplained",
+          "start": 13.055,
+          "end": 13.732
+        }
+      ]
+    },
+    {
+      "start": 13.732,
+      "end": 14.718,
+      "text": "NOISES IN THE ATTIC",
+      "words": [
+        {
+          "text": "noises",
+          "start": 13.732,
+          "end": 14.102
+        },
+        {
+          "text": "in",
+          "start": 14.102,
+          "end": 14.225
+        },
+        {
+          "text": "the",
+          "start": 14.225,
+          "end": 14.41
+        },
+        {
+          "text": "attic",
+          "start": 14.41,
+          "end": 14.718
+        }
+      ]
+    },
+    {
+      "start": 14.718,
+      "end": 15.641,
+      "text": "AND A MISSING SET",
+      "words": [
+        {
+          "text": "and",
+          "start": 14.718,
+          "end": 14.902
+        },
+        {
+          "text": "a",
+          "start": 14.902,
+          "end": 15.025
+        },
+        {
+          "text": "missing",
+          "start": 15.025,
+          "end": 15.456
+        },
+        {
+          "text": "set",
+          "start": 15.456,
+          "end": 15.641
+        }
+      ]
+    },
+    {
+      "start": 15.641,
+      "end": 16.319,
+      "text": "OF KEYS.",
+      "words": [
+        {
+          "text": "of",
+          "start": 15.641,
+          "end": 15.764
+        },
+        {
+          "text": "keys.",
+          "start": 15.764,
+          "end": 16.319
+        }
+      ]
+    },
+    {
+      "start": 16.319,
+      "end": 17.612,
+      "text": "SIX PEOPLE WERE KILLED,",
+      "words": [
+        {
+          "text": "Six",
+          "start": 16.319,
+          "end": 16.503
+        },
+        {
+          "text": "people",
+          "start": 16.503,
+          "end": 16.873
+        },
+        {
+          "text": "were",
+          "start": 16.873,
+          "end": 17.119
+        },
+        {
+          "text": "killed,",
+          "start": 17.119,
+          "end": 17.612
+        }
+      ]
+    },
+    {
+      "start": 17.612,
+      "end": 18.905,
+      "text": "INCLUDING MEMBERS OF THE",
+      "words": [
+        {
+          "text": "including",
+          "start": 17.612,
+          "end": 18.166
+        },
+        {
+          "text": "members",
+          "start": 18.166,
+          "end": 18.597
+        },
+        {
+          "text": "of",
+          "start": 18.597,
+          "end": 18.72
+        },
+        {
+          "text": "the",
+          "start": 18.72,
+          "end": 18.905
+        }
+      ]
+    },
+    {
+      "start": 18.905,
+      "end": 20.075,
+      "text": "FAMILY AND THEIR YOUNG",
+      "words": [
+        {
+          "text": "family",
+          "start": 18.905,
+          "end": 19.274
+        },
+        {
+          "text": "and",
+          "start": 19.274,
+          "end": 19.459
+        },
+        {
+          "text": "their",
+          "start": 19.459,
+          "end": 19.767
+        },
+        {
+          "text": "young",
+          "start": 19.767,
+          "end": 20.075
+        }
+      ]
+    },
+    {
+      "start": 20.075,
+      "end": 20.629,
+      "text": "MAID.",
+      "words": [
+        {
+          "text": "maid.",
+          "start": 20.075,
+          "end": 20.629
+        }
+      ]
+    },
+    {
+      "start": 20.629,
+      "end": 22.538,
+      "text": "INVESTIGATORS NEVER IDENTIFIED THE",
+      "words": [
+        {
+          "text": "Investigators",
+          "start": 20.629,
+          "end": 21.43
+        },
+        {
+          "text": "never",
+          "start": 21.43,
+          "end": 21.738
+        },
+        {
+          "text": "identified",
+          "start": 21.738,
+          "end": 22.353
+        },
+        {
+          "text": "the",
+          "start": 22.353,
+          "end": 22.538
+        }
+      ]
+    },
+    {
+      "start": 22.538,
+      "end": 23.708,
+      "text": "KILLER, AND THE FARM'S",
+      "words": [
+        {
+          "text": "killer,",
+          "start": 22.538,
+          "end": 23.031
+        },
+        {
+          "text": "and",
+          "start": 23.031,
+          "end": 23.216
+        },
+        {
+          "text": "the",
+          "start": 23.216,
+          "end": 23.4
+        },
+        {
+          "text": "farm's",
+          "start": 23.4,
+          "end": 23.708
+        }
+      ]
+    },
+    {
+      "start": 23.708,
+      "end": 25.309,
+      "text": "ISOLATION LEFT QUESTIONS THAT",
+      "words": [
+        {
+          "text": "isolation",
+          "start": 23.708,
+          "end": 24.262
+        },
+        {
+          "text": "left",
+          "start": 24.262,
+          "end": 24.509
+        },
+        {
+          "text": "questions",
+          "start": 24.509,
+          "end": 25.063
+        },
+        {
+          "text": "that",
+          "start": 25.063,
+          "end": 25.309
+        }
+      ]
+    },
+    {
+      "start": 25.309,
+      "end": 26.664,
+      "text": "STILL HAUNT THE CASE.",
+      "words": [
+        {
+          "text": "still",
+          "start": 25.309,
+          "end": 25.617
+        },
+        {
+          "text": "haunt",
+          "start": 25.617,
+          "end": 25.925
+        },
+        {
+          "text": "the",
+          "start": 25.925,
+          "end": 26.11
+        },
+        {
+          "text": "case.",
+          "start": 26.11,
+          "end": 26.664
+        }
+      ]
+    }
+  ]
+}

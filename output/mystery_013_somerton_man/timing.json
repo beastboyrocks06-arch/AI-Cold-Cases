@@ -1,0 +1,372 @@
+[
+  {
+    "word": "In",
+    "start": 0,
+    "end": 0.124
+  },
+  {
+    "word": "December",
+    "start": 0.124,
+    "end": 0.622
+  },
+  {
+    "word": "1948,",
+    "start": 0.622,
+    "end": 0.995
+  },
+  {
+    "word": "a",
+    "start": 0.995,
+    "end": 1.119
+  },
+  {
+    "word": "neatly",
+    "start": 1.119,
+    "end": 1.492
+  },
+  {
+    "word": "dressed",
+    "start": 1.492,
+    "end": 1.927
+  },
+  {
+    "word": "man",
+    "start": 1.927,
+    "end": 2.114
+  },
+  {
+    "word": "was",
+    "start": 2.114,
+    "end": 2.3
+  },
+  {
+    "word": "found",
+    "start": 2.3,
+    "end": 2.611
+  },
+  {
+    "word": "dead",
+    "start": 2.611,
+    "end": 2.86
+  },
+  {
+    "word": "on",
+    "start": 2.86,
+    "end": 2.984
+  },
+  {
+    "word": "Somerton",
+    "start": 2.984,
+    "end": 3.481
+  },
+  {
+    "word": "Beach",
+    "start": 3.481,
+    "end": 3.792
+  },
+  {
+    "word": "in",
+    "start": 3.792,
+    "end": 3.916
+  },
+  {
+    "word": "Australia.",
+    "start": 3.916,
+    "end": 4.787
+  },
+  {
+    "word": "He",
+    "start": 4.787,
+    "end": 4.911
+  },
+  {
+    "word": "carried",
+    "start": 4.911,
+    "end": 5.346
+  },
+  {
+    "word": "no",
+    "start": 5.346,
+    "end": 5.471
+  },
+  {
+    "word": "identification,",
+    "start": 5.471,
+    "end": 6.465
+  },
+  {
+    "word": "and",
+    "start": 6.465,
+    "end": 6.652
+  },
+  {
+    "word": "the",
+    "start": 6.652,
+    "end": 6.838
+  },
+  {
+    "word": "labels",
+    "start": 6.838,
+    "end": 7.211
+  },
+  {
+    "word": "had",
+    "start": 7.211,
+    "end": 7.398
+  },
+  {
+    "word": "been",
+    "start": 7.398,
+    "end": 7.646
+  },
+  {
+    "word": "removed",
+    "start": 7.646,
+    "end": 8.081
+  },
+  {
+    "word": "from",
+    "start": 8.081,
+    "end": 8.33
+  },
+  {
+    "word": "much",
+    "start": 8.33,
+    "end": 8.579
+  },
+  {
+    "word": "of",
+    "start": 8.579,
+    "end": 8.703
+  },
+  {
+    "word": "his",
+    "start": 8.703,
+    "end": 8.89
+  },
+  {
+    "word": "clothing.",
+    "start": 8.89,
+    "end": 9.698
+  },
+  {
+    "word": "A",
+    "start": 9.698,
+    "end": 9.822
+  },
+  {
+    "word": "tiny",
+    "start": 9.822,
+    "end": 10.071
+  },
+  {
+    "word": "scrap",
+    "start": 10.071,
+    "end": 10.382
+  },
+  {
+    "word": "of",
+    "start": 10.382,
+    "end": 10.506
+  },
+  {
+    "word": "paper",
+    "start": 10.506,
+    "end": 10.817
+  },
+  {
+    "word": "reading",
+    "start": 10.817,
+    "end": 11.252
+  },
+  {
+    "word": "Tamam",
+    "start": 11.252,
+    "end": 11.563
+  },
+  {
+    "word": "Shud",
+    "start": 11.563,
+    "end": 11.811
+  },
+  {
+    "word": "was",
+    "start": 11.811,
+    "end": 11.998
+  },
+  {
+    "word": "discovered",
+    "start": 11.998,
+    "end": 12.619
+  },
+  {
+    "word": "hidden",
+    "start": 12.619,
+    "end": 12.992
+  },
+  {
+    "word": "in",
+    "start": 12.992,
+    "end": 13.117
+  },
+  {
+    "word": "a",
+    "start": 13.117,
+    "end": 13.241
+  },
+  {
+    "word": "pocket.",
+    "start": 13.241,
+    "end": 13.925
+  },
+  {
+    "word": "A",
+    "start": 13.925,
+    "end": 14.049
+  },
+  {
+    "word": "telephone",
+    "start": 14.049,
+    "end": 14.609
+  },
+  {
+    "word": "number",
+    "start": 14.609,
+    "end": 14.982
+  },
+  {
+    "word": "and",
+    "start": 14.982,
+    "end": 15.168
+  },
+  {
+    "word": "an",
+    "start": 15.168,
+    "end": 15.293
+  },
+  {
+    "word": "apparently",
+    "start": 15.293,
+    "end": 15.914
+  },
+  {
+    "word": "encrypted",
+    "start": 15.914,
+    "end": 16.474
+  },
+  {
+    "word": "set",
+    "start": 16.474,
+    "end": 16.66
+  },
+  {
+    "word": "of",
+    "start": 16.66,
+    "end": 16.785
+  },
+  {
+    "word": "letters",
+    "start": 16.785,
+    "end": 17.22
+  },
+  {
+    "word": "added",
+    "start": 17.22,
+    "end": 17.531
+  },
+  {
+    "word": "to",
+    "start": 17.531,
+    "end": 17.655
+  },
+  {
+    "word": "the",
+    "start": 17.655,
+    "end": 17.841
+  },
+  {
+    "word": "mystery.",
+    "start": 17.841,
+    "end": 18.587
+  },
+  {
+    "word": "Modern",
+    "start": 18.587,
+    "end": 18.96
+  },
+  {
+    "word": "DNA",
+    "start": 18.96,
+    "end": 19.147
+  },
+  {
+    "word": "research",
+    "start": 19.147,
+    "end": 19.644
+  },
+  {
+    "word": "identified",
+    "start": 19.644,
+    "end": 20.266
+  },
+  {
+    "word": "the",
+    "start": 20.266,
+    "end": 20.452
+  },
+  {
+    "word": "man",
+    "start": 20.452,
+    "end": 20.639
+  },
+  {
+    "word": "as",
+    "start": 20.639,
+    "end": 20.763
+  },
+  {
+    "word": "Carl",
+    "start": 20.763,
+    "end": 21.012
+  },
+  {
+    "word": "Webb,",
+    "start": 21.012,
+    "end": 21.385
+  },
+  {
+    "word": "though",
+    "start": 21.385,
+    "end": 21.758
+  },
+  {
+    "word": "questions",
+    "start": 21.758,
+    "end": 22.317
+  },
+  {
+    "word": "about",
+    "start": 22.317,
+    "end": 22.628
+  },
+  {
+    "word": "his",
+    "start": 22.628,
+    "end": 22.815
+  },
+  {
+    "word": "final",
+    "start": 22.815,
+    "end": 23.125
+  },
+  {
+    "word": "hours",
+    "start": 23.125,
+    "end": 23.436
+  },
+  {
+    "word": "remain.",
+    "start": 23.436,
+    "end": 24.12
+  }
+]

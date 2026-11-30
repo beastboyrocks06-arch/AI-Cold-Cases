@@ -1,0 +1,545 @@
+{
+  "video_id": "mystery_014_sodder_children",
+  "width": 1080,
+  "height": 1920,
+  "style_name": "yellow_bold_compact",
+  "font": {
+    "filename": "dejavu-sans-bold.ttf",
+    "path": "/home/runner/work/AI-Cold-Cases/AI-Cold-Cases/fonts/dejavu-sans-bold.ttf"
+  },
+  "style": {
+    "font_size": 78,
+    "font_color": "#FFD21F",
+    "outline_color": "#000000",
+    "outline_width": 6,
+    "shadow": 2,
+    "bold": true,
+    "italic": true,
+    "position": "center"
+  },
+  "caption_count": 21,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 1.204,
+      "text": "ON CHRISTMAS EVE 1945,",
+      "words": [
+        {
+          "text": "On",
+          "start": 0.0,
+          "end": 0.12
+        },
+        {
+          "text": "Christmas",
+          "start": 0.12,
+          "end": 0.662
+        },
+        {
+          "text": "Eve",
+          "start": 0.662,
+          "end": 0.843
+        },
+        {
+          "text": "1945,",
+          "start": 0.843,
+          "end": 1.204
+        }
+      ]
+    },
+    {
+      "start": 1.204,
+      "end": 2.287,
+      "text": "A FIRE DESTROYED THE",
+      "words": [
+        {
+          "text": "a",
+          "start": 1.204,
+          "end": 1.324
+        },
+        {
+          "text": "fire",
+          "start": 1.324,
+          "end": 1.565
+        },
+        {
+          "text": "destroyed",
+          "start": 1.565,
+          "end": 2.107
+        },
+        {
+          "text": "the",
+          "start": 2.107,
+          "end": 2.287
+        }
+      ]
+    },
+    {
+      "start": 2.287,
+      "end": 3.371,
+      "text": "SODDER FAMILY HOME IN",
+      "words": [
+        {
+          "text": "Sodder",
+          "start": 2.287,
+          "end": 2.648
+        },
+        {
+          "text": "family",
+          "start": 2.648,
+          "end": 3.01
+        },
+        {
+          "text": "home",
+          "start": 3.01,
+          "end": 3.25
+        },
+        {
+          "text": "in",
+          "start": 3.25,
+          "end": 3.371
+        }
+      ]
+    },
+    {
+      "start": 3.371,
+      "end": 4.394,
+      "text": "WEST VIRGINIA.",
+      "words": [
+        {
+          "text": "West",
+          "start": 3.371,
+          "end": 3.612
+        },
+        {
+          "text": "Virginia.",
+          "start": 3.612,
+          "end": 4.394
+        }
+      ]
+    },
+    {
+      "start": 4.394,
+      "end": 5.237,
+      "text": "WHEN THE FIRE WAS",
+      "words": [
+        {
+          "text": "When",
+          "start": 4.394,
+          "end": 4.635
+        },
+        {
+          "text": "the",
+          "start": 4.635,
+          "end": 4.815
+        },
+        {
+          "text": "fire",
+          "start": 4.815,
+          "end": 5.056
+        },
+        {
+          "text": "was",
+          "start": 5.056,
+          "end": 5.237
+        }
+      ]
+    },
+    {
+      "start": 5.237,
+      "end": 6.14,
+      "text": "OVER, FIVE OF THE",
+      "words": [
+        {
+          "text": "over,",
+          "start": 5.237,
+          "end": 5.598
+        },
+        {
+          "text": "five",
+          "start": 5.598,
+          "end": 5.839
+        },
+        {
+          "text": "of",
+          "start": 5.839,
+          "end": 5.959
+        },
+        {
+          "text": "the",
+          "start": 5.959,
+          "end": 6.14
+        }
+      ]
+    },
+    {
+      "start": 6.14,
+      "end": 7.524,
+      "text": "FAMILY'S CHILDREN COULD NOT",
+      "words": [
+        {
+          "text": "family's",
+          "start": 6.14,
+          "end": 6.561
+        },
+        {
+          "text": "children",
+          "start": 6.561,
+          "end": 7.042
+        },
+        {
+          "text": "could",
+          "start": 7.042,
+          "end": 7.343
+        },
+        {
+          "text": "not",
+          "start": 7.343,
+          "end": 7.524
+        }
+      ]
+    },
+    {
+      "start": 7.524,
+      "end": 8.246,
+      "text": "BE FOUND.",
+      "words": [
+        {
+          "text": "be",
+          "start": 7.524,
+          "end": 7.644
+        },
+        {
+          "text": "found.",
+          "start": 7.644,
+          "end": 8.246
+        }
+      ]
+    },
+    {
+      "start": 8.246,
+      "end": 9.571,
+      "text": "THE FAMILY QUESTIONED HOW",
+      "words": [
+        {
+          "text": "The",
+          "start": 8.246,
+          "end": 8.427
+        },
+        {
+          "text": "family",
+          "start": 8.427,
+          "end": 8.788
+        },
+        {
+          "text": "questioned",
+          "start": 8.788,
+          "end": 9.39
+        },
+        {
+          "text": "how",
+          "start": 9.39,
+          "end": 9.571
+        }
+      ]
+    },
+    {
+      "start": 9.571,
+      "end": 10.534,
+      "text": "THE FIRE COULD HAVE",
+      "words": [
+        {
+          "text": "the",
+          "start": 9.571,
+          "end": 9.751
+        },
+        {
+          "text": "fire",
+          "start": 9.751,
+          "end": 9.992
+        },
+        {
+          "text": "could",
+          "start": 9.992,
+          "end": 10.293
+        },
+        {
+          "text": "have",
+          "start": 10.293,
+          "end": 10.534
+        }
+      ]
+    },
+    {
+      "start": 10.534,
+      "end": 11.617,
+      "text": "CONSUMED THE HOUSE SO",
+      "words": [
+        {
+          "text": "consumed",
+          "start": 10.534,
+          "end": 11.015
+        },
+        {
+          "text": "the",
+          "start": 11.015,
+          "end": 11.196
+        },
+        {
+          "text": "house",
+          "start": 11.196,
+          "end": 11.497
+        },
+        {
+          "text": "so",
+          "start": 11.497,
+          "end": 11.617
+        }
+      ]
+    },
+    {
+      "start": 11.617,
+      "end": 13.363,
+      "text": "COMPLETELY WITHOUT CLEAR REMAINS",
+      "words": [
+        {
+          "text": "completely",
+          "start": 11.617,
+          "end": 12.219
+        },
+        {
+          "text": "without",
+          "start": 12.219,
+          "end": 12.64
+        },
+        {
+          "text": "clear",
+          "start": 12.64,
+          "end": 12.941
+        },
+        {
+          "text": "remains",
+          "start": 12.941,
+          "end": 13.363
+        }
+      ]
+    },
+    {
+      "start": 13.363,
+      "end": 14.506,
+      "text": "BEING RECOVERED.",
+      "words": [
+        {
+          "text": "being",
+          "start": 13.363,
+          "end": 13.664
+        },
+        {
+          "text": "recovered.",
+          "start": 13.664,
+          "end": 14.506
+        }
+      ]
+    },
+    {
+      "start": 14.506,
+      "end": 15.951,
+      "text": "REPORTS ABOUT SIGHTINGS AND",
+      "words": [
+        {
+          "text": "Reports",
+          "start": 14.506,
+          "end": 14.928
+        },
+        {
+          "text": "about",
+          "start": 14.928,
+          "end": 15.229
+        },
+        {
+          "text": "sightings",
+          "start": 15.229,
+          "end": 15.77
+        },
+        {
+          "text": "and",
+          "start": 15.77,
+          "end": 15.951
+        }
+      ]
+    },
+    {
+      "start": 15.951,
+      "end": 17.697,
+      "text": "A POSSIBLE KIDNAPPING EMERGED,",
+      "words": [
+        {
+          "text": "a",
+          "start": 15.951,
+          "end": 16.071
+        },
+        {
+          "text": "possible",
+          "start": 16.071,
+          "end": 16.553
+        },
+        {
+          "text": "kidnapping",
+          "start": 16.553,
+          "end": 17.155
+        },
+        {
+          "text": "emerged,",
+          "start": 17.155,
+          "end": 17.697
+        }
+      ]
+    },
+    {
+      "start": 17.697,
+      "end": 19.502,
+      "text": "BUT NONE CONCLUSIVELY ESTABLISHED",
+      "words": [
+        {
+          "text": "but",
+          "start": 17.697,
+          "end": 17.877
+        },
+        {
+          "text": "none",
+          "start": 17.877,
+          "end": 18.118
+        },
+        {
+          "text": "conclusively",
+          "start": 18.118,
+          "end": 18.84
+        },
+        {
+          "text": "established",
+          "start": 18.84,
+          "end": 19.502
+        }
+      ]
+    },
+    {
+      "start": 19.502,
+      "end": 20.526,
+      "text": "WHAT HAPPENED.",
+      "words": [
+        {
+          "text": "what",
+          "start": 19.502,
+          "end": 19.743
+        },
+        {
+          "text": "happened.",
+          "start": 19.743,
+          "end": 20.526
+        }
+      ]
+    },
+    {
+      "start": 20.526,
+      "end": 21.729,
+      "text": "THE SODDERS SPENT YEARS",
+      "words": [
+        {
+          "text": "The",
+          "start": 20.526,
+          "end": 20.706
+        },
+        {
+          "text": "Sodders",
+          "start": 20.706,
+          "end": 21.127
+        },
+        {
+          "text": "spent",
+          "start": 21.127,
+          "end": 21.428
+        },
+        {
+          "text": "years",
+          "start": 21.428,
+          "end": 21.729
+        }
+      ]
+    },
+    {
+      "start": 21.729,
+      "end": 23.174,
+      "text": "SEARCHING FOR ANSWERS, BUT",
+      "words": [
+        {
+          "text": "searching",
+          "start": 21.729,
+          "end": 22.271
+        },
+        {
+          "text": "for",
+          "start": 22.271,
+          "end": 22.452
+        },
+        {
+          "text": "answers,",
+          "start": 22.452,
+          "end": 22.993
+        },
+        {
+          "text": "but",
+          "start": 22.993,
+          "end": 23.174
+        }
+      ]
+    },
+    {
+      "start": 23.174,
+      "end": 24.318,
+      "text": "THE CHILDREN'S FATE WAS",
+      "words": [
+        {
+          "text": "the",
+          "start": 23.174,
+          "end": 23.355
+        },
+        {
+          "text": "children's",
+          "start": 23.355,
+          "end": 23.896
+        },
+        {
+          "text": "fate",
+          "start": 23.896,
+          "end": 24.137
+        },
+        {
+          "text": "was",
+          "start": 24.137,
+          "end": 24.318
+        }
+      ]
+    },
+    {
+      "start": 24.318,
+      "end": 26.304,
+      "text": "NEVER DEFINITIVELY ESTABLISHED.",
+      "words": [
+        {
+          "text": "never",
+          "start": 24.318,
+          "end": 24.619
+        },
+        {
+          "text": "definitively",
+          "start": 24.619,
+          "end": 25.341
+        },
+        {
+          "text": "established.",
+          "start": 25.341,
+          "end": 26.304
+        }
+      ]
+    }
+  ]
+}
