@@ -1,4 +1,3 @@
-
 import json
 import math
 import random
@@ -26,6 +25,8 @@ VIDEO_CRF = 23
 VIDEO_PRESET = "medium"
 
 MAX_VIDEOS_PER_RUN = 1
+
+CAPTION_FORMAT_MARKER = "; AIPhilosopherCaptionFormat: per-word-highlight-v2"
 
 MUSIC_EXTENSIONS = {
     ".mp3", ".wav", ".m4a", ".aac", ".ogg", ".flac"
@@ -213,7 +214,6 @@ def get_scene_durations(scenes, timing_path, audio_duration):
     if any(duration <= 0 for duration in durations):
         raise RuntimeError("Invalid scene durations calculated.")
 
-    # Make the complete sequence exactly match the narration duration.
     duration_sum = sum(durations)
 
     return [
@@ -320,6 +320,40 @@ def build_karaoke_text(words):
     return "".join(result)
 
 
+def split_words_into_lines(clean_words, font_size, margin_l=80, margin_r=80, max_lines=4):
+    # Estimate available width in ASS PlayResX coordinates and wrap into new lines
+    # whenever adding another word would risk overflowing the horizontal safe area.
+    safe_width = max(300, WIDTH - margin_l - margin_r)
+    effective_font_size = max(36, int(font_size))
+    max_chars_per_line = max(10, int(safe_width / (effective_font_size * 0.58)))
+
+    lines = []
+    current_line = []
+    current_len = 0
+
+    for word in clean_words:
+        token = word["text"]
+        added_len = len(token) if not current_line else len(token) + 1
+
+        if current_line and (current_len + added_len > max_chars_per_line):
+            lines.append(current_line)
+            current_line = [word]
+            current_len = len(token)
+        else:
+            current_line.append(word)
+            current_len += added_len
+
+    if current_line:
+        lines.append(current_line)
+
+    # Keep lines within max_lines by merging any extra tail words into the last line.
+    if len(lines) > max_lines:
+        overflow_words = [w for group in lines[max_lines - 1 :] for w in group]
+        lines = lines[: max_lines - 1] + [overflow_words]
+
+    return lines
+
+
 def generate_ass_file(caption_data, ass_path):
     style = caption_data.get("style", {})
     captions = caption_data.get("captions", [])
@@ -339,6 +373,9 @@ def generate_ass_file(caption_data, ass_path):
     outline_width = int(style.get("outline_width", 6))
     shadow = int(style.get("shadow", 3))
 
+    margin_l = 80
+    margin_r = 80
+
     white = ass_color("#FFFFFF")
     yellow = ass_color("#FFD21F")
     outline = ass_color("#000000")
@@ -346,7 +383,7 @@ def generate_ass_file(caption_data, ass_path):
     script = [
         "[Script Info]",
         "Title: AI Philosopher Captions",
-        "; AIPhilosopherCaptionFormat: per-word-highlight-v1",
+        CAPTION_FORMAT_MARKER,
         "ScriptType: v4.00+",
         f"PlayResX: {WIDTH}",
         f"PlayResY: {HEIGHT}",
@@ -364,7 +401,7 @@ def generate_ass_file(caption_data, ass_path):
             f"{white},{white},{outline},&H00000000,"
             f"-1,-1,0,0,100,100,0,0,"
             f"1,{outline_width},{shadow},5,"
-            f"70,70,0,1"
+            f"{margin_l},{margin_r},0,1"
         ),
         "",
         "[Events]",
@@ -403,31 +440,14 @@ def generate_ass_file(caption_data, ass_path):
         if not clean_words:
             continue
 
-        # Divide long phrases into two balanced lines.
-        midpoint = (len(clean_words) + 1) // 2
-
-        line_groups = [
-            clean_words[:midpoint],
-            clean_words[midpoint:]
-        ]
-
-        # Build the phrase with ASS line breaks.
-        # Important: insert \N AFTER escaping individual words.
-        phrase_parts = []
-
-        for line_index, line_words in enumerate(line_groups):
-            if not line_words:
-                continue
-
-            if phrase_parts:
-                phrase_parts.append(r"\N")
-
-            phrase_parts.append(" ".join(
-                escape_ass_text(word["text"])
-                for word in line_words
-            ))
-
-        plain_phrase = "".join(phrase_parts)
+        # Move words onto a new line whenever they would go past the horizontal safe area.
+        line_groups = split_words_into_lines(
+            clean_words,
+            font_size=font_size,
+            margin_l=margin_l,
+            margin_r=margin_r,
+            max_lines=4
+        )
 
         # Keep the complete phrase visible and change only
         # the currently spoken word to yellow.
@@ -435,6 +455,7 @@ def generate_ass_file(caption_data, ass_path):
             start = active_word["start"]
 
             if active_index + 1 < len(clean_words):
+                end = active_word["end"] if active_word["end"] > start else clean_words[active_index + 1]["start"]
                 end = clean_words[active_index + 1]["start"]
             else:
                 end = caption_end
@@ -447,7 +468,7 @@ def generate_ass_file(caption_data, ass_path):
             highlighted_parts = []
             word_index = 0
 
-            for line_index, line_words in enumerate(line_groups):
+            for line_words in line_groups:
                 if not line_words:
                     continue
 
@@ -493,7 +514,7 @@ def has_current_caption_format(ass_path):
         return False
 
     with open(ass_path, "r", encoding="utf-8-sig") as f:
-        return "; AIPhilosopherCaptionFormat: per-word-highlight-v1" in f.read()
+        return CAPTION_FORMAT_MARKER in f.read()
 
 
 def escape_filter_path(path):
@@ -525,7 +546,6 @@ def build_video(
 
     command = ["ffmpeg", "-y", "-hide_banner"]
 
-    # Add image inputs.
     for index, (image_path, duration) in enumerate(
         zip(images, durations)
     ):
@@ -541,14 +561,12 @@ def build_video(
             "-i", str(image_path)
         ])
 
-    # Narration input.
     audio_index = count
 
     command.extend([
         "-i", str(audio_path)
     ])
 
-    # Optional looping background music.
     music_index = None
 
     if music_path:
@@ -561,7 +579,6 @@ def build_video(
 
     filters = []
 
-    # Prepare each scene with slow zoom.
     for index, duration in enumerate(durations):
         segment_duration = duration
 
@@ -588,7 +605,6 @@ def build_video(
             f"[v{index}]"
         )
 
-    # Crossfade the scenes.
     if count == 1:
         video_label = "[v0]"
 
@@ -613,7 +629,6 @@ def build_video(
 
         video_label = previous_label
 
-    # Apply designed, timed captions after scene transitions.
     ass_filter_path = escape_filter_path(ass_path)
     font_directory = escape_filter_path(FONTS_DIR)
 
@@ -628,7 +643,6 @@ def build_video(
         f"[vout]"
     )
 
-    # Narration and background music.
     if music_path:
         filters.append(
             f"[{music_index}:a]"
@@ -657,7 +671,7 @@ def build_video(
             f"[{audio_index}:a]"
             f"aresample=44100,"
             f"atrim=duration={audio_duration:.3f},"
-            f"asetpts=PTS-STARTPTS[aout]"
+            "asetpts=PTS-STARTPTS[aout]"
         )
 
     command.extend([

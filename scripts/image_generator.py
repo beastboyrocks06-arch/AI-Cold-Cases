@@ -19,13 +19,20 @@ load_dotenv(Path(__file__).resolve().parent.parent / ".env")
 ACCOUNT_ID = os.getenv("CLOUDFLARE_ACCOUNT_ID")
 API_TOKEN = os.getenv("CLOUDFLARE_API_TOKEN")
 
-IMAGE_SIZE = (1080, 1920)
+SHORTS_IMAGE_SIZE = (1080, 1920)
+DOCUMENTARY_IMAGE_SIZE = (1920, 1080)
 IMAGE_QUALITY = 90
 
 API_URL = (
     f"https://api.cloudflare.com/client/v4/accounts/{ACCOUNT_ID}"
     "/ai/run/@cf/black-forest-labs/flux-1-schnell"
 )
+
+def get_image_size(data):
+    if data.get("aspect_ratio") == "16:9":
+        return DOCUMENTARY_IMAGE_SIZE
+
+    return SHORTS_IMAGE_SIZE
 
 def load_json(path):
     with open(path, "r", encoding="utf-8") as f:
@@ -69,6 +76,8 @@ def generate_image(prompt):
 
 def process_story(json_path):
     data = load_json(json_path)
+    IMAGE_SIZE = get_image_size(data)
+    print(f"[IMAGE SIZE] {IMAGE_SIZE[0]}x{IMAGE_SIZE[1]}")
 
     video_id = data["video_id"]
     video_output = OUTPUT_DIR / video_id
@@ -140,6 +149,9 @@ def main():
     for json_path in json_files:
         try:
             data = load_json(json_path)
+
+            if(data.get("video_id") != "mystery_004_hinterkaifeck_farm_murders_documentory"):
+                continue
 
             if data.get("slides_generated"):
                 continue
