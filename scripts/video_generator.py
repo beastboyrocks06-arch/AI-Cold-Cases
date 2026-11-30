@@ -20,9 +20,6 @@ SHORTS_HEIGHT = 1920
 DOCUMENTARY_WIDTH = 1920
 DOCUMENTARY_HEIGHT = 1080
 
-WIDTH = SHORTS_WIDTH
-HEIGHT = SHORTS_HEIGHT
-
 FPS = 30
 
 TRANSITION = 0.6
@@ -39,6 +36,7 @@ MUSIC_EXTENSIONS = {
     ".mp3", ".wav", ".m4a", ".aac", ".ogg", ".flac"
 }
 
+
 def get_video_dimensions(data):
     aspect_ratio = str(data.get("aspect_ratio", "9:16")).strip()
 
@@ -46,6 +44,7 @@ def get_video_dimensions(data):
         return DOCUMENTARY_WIDTH, DOCUMENTARY_HEIGHT
 
     return SHORTS_WIDTH, SHORTS_HEIGHT
+
 
 def load_json(path):
     with open(path, "r", encoding="utf-8") as f:
@@ -334,10 +333,15 @@ def build_karaoke_text(words):
     return "".join(result)
 
 
-def split_words_into_lines(clean_words, font_size, margin_l=80, margin_r=80, max_lines=4):
-    # Estimate available width in ASS PlayResX coordinates and wrap into new lines
-    # whenever adding another word would risk overflowing the horizontal safe area.
-    safe_width = max(300, WIDTH - margin_l - margin_r)
+def split_words_into_lines(
+    clean_words,
+    font_size,
+    width,
+    margin_l=80,
+    margin_r=80,
+    max_lines=4
+):
+    safe_width = max(300, width - margin_l - margin_r)
     effective_font_size = max(36, int(font_size))
     max_chars_per_line = max(10, int(safe_width / (effective_font_size * 0.58)))
 
@@ -360,7 +364,6 @@ def split_words_into_lines(clean_words, font_size, margin_l=80, margin_r=80, max
     if current_line:
         lines.append(current_line)
 
-    # Keep lines within max_lines by merging any extra tail words into the last line.
     if len(lines) > max_lines:
         overflow_words = [w for group in lines[max_lines - 1 :] for w in group]
         lines = lines[: max_lines - 1] + [overflow_words]
@@ -368,7 +371,7 @@ def split_words_into_lines(clean_words, font_size, margin_l=80, margin_r=80, max
     return lines
 
 
-def generate_ass_file(caption_data, ass_path):
+def generate_ass_file(caption_data, ass_path, width, height):
     style = caption_data.get("style", {})
     captions = caption_data.get("captions", [])
 
@@ -390,9 +393,9 @@ def generate_ass_file(caption_data, ass_path):
     margin_l = 80
     margin_r = 80
 
-    if WIDTH > HEIGHT:
+    if width > height:
         alignment = 2
-        margin_v = 260
+        margin_v = 120
     else:
         alignment = 5
         margin_v = 0
@@ -406,8 +409,8 @@ def generate_ass_file(caption_data, ass_path):
         "Title: AI Philosopher Captions",
         CAPTION_FORMAT_MARKER,
         "ScriptType: v4.00+",
-        f"PlayResX: {WIDTH}",
-        f"PlayResY: {HEIGHT}",
+        f"PlayResX: {width}",
+        f"PlayResY: {height}",
         "WrapStyle: 2",
         "ScaledBorderAndShadow: yes",
         "",
@@ -461,22 +464,19 @@ def generate_ass_file(caption_data, ass_path):
         if not clean_words:
             continue
 
-        # Move words onto a new line whenever they would go past the horizontal safe area.
         line_groups = split_words_into_lines(
             clean_words,
             font_size=font_size,
+            width=width,
             margin_l=margin_l,
             margin_r=margin_r,
             max_lines=4
         )
 
-        # Keep the complete phrase visible and change only
-        # the currently spoken word to yellow.
         for active_index, active_word in enumerate(clean_words):
             start = active_word["start"]
 
             if active_index + 1 < len(clean_words):
-                end = active_word["end"] if active_word["end"] > start else clean_words[active_index + 1]["start"]
                 end = clean_words[active_index + 1]["start"]
             else:
                 end = caption_end
@@ -555,6 +555,8 @@ def build_video(
     output_path,
     audio_duration,
     ass_path,
+    width,
+    height,
     music_path=None
 ):
     count = len(images)
@@ -610,15 +612,15 @@ def build_video(
 
         filters.append(
             f"[{index}:v]"
-            f"scale={WIDTH}:{HEIGHT}:"
+            f"scale={width}:{height}:"
             f"force_original_aspect_ratio=increase,"
-            f"crop={WIDTH}:{HEIGHT},"
+            f"crop={width}:{height},"
             f"zoompan="
             f"z='min(zoom+0.0005,1.08)':"
             f"x='iw/2-(iw/zoom/2)':"
             f"y='ih/2-(ih/zoom/2)':"
             f"d={frames}:"
-            f"s={WIDTH}x{HEIGHT}:"
+            f"s={width}x{height}:"
             f"fps={FPS},"
             f"setsar=1,"
             f"settb=AVTB,"
@@ -740,8 +742,8 @@ def prepare_captions(data, video_id, story_output):
 
 def process_story(json_path):
     data = load_json(json_path)
-    WIDTH, HEIGHT = get_video_dimensions(data)
-    print(f"[VIDEO SIZE] {WIDTH}x{HEIGHT}")
+    width, height = get_video_dimensions(data)
+    print(f"[VIDEO SIZE] {width}x{height}")
 
     video_id = data.get("video_id", json_path.stem)
     title = data.get("title", video_id)
@@ -809,7 +811,7 @@ def process_story(json_path):
         story_output
     )
 
-    generate_ass_file(caption_data, ass_path)
+    generate_ass_file(caption_data, ass_path, width=width, height=height)
 
     print(f"[CAPTIONS] Style: {caption_data.get('style_name', 'custom')}")
     print(f"[CAPTIONS] Font: {caption_data.get('font', {}).get('filename', 'Arial')}")
@@ -837,6 +839,8 @@ def process_story(json_path):
             output_path=temp_path,
             audio_duration=audio_duration,
             ass_path=ass_path,
+            width=width,
+            height=height,
             music_path=music_path
         )
 
