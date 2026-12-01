@@ -255,6 +255,9 @@
   "voiceover_generated": true,
   "slides_generated": true,
   "video_generated": true,
-  "uploaded": false,
-  "captions_generated": true
+  "uploaded": true,
+  "captions_generated": true,
+  "youtube_id": "yVstLawxbiM",
+  "video_url": "https://www.youtube.com/watch?v=yVstLawxbiM",
+  "uploaded_at": "2026-12-01T21:53:05.856286+00:00"
 }
