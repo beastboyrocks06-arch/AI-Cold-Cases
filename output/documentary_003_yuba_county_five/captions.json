@@ -1,0 +1,6625 @@
+{
+  "video_id": "documentary_003_yuba_county_five",
+  "width": 1080,
+  "height": 1920,
+  "style_name": "yellow_bold_large",
+  "font": {
+    "filename": "dejavu-sans-bold.ttf",
+    "path": "/home/runner/work/AI-Cold-Cases/AI-Cold-Cases/fonts/dejavu-sans-bold.ttf"
+  },
+  "style": {
+    "font_size": 94,
+    "font_color": "#FFD21F",
+    "outline_color": "#000000",
+    "outline_width": 7,
+    "shadow": 3,
+    "bold": true,
+    "italic": true,
+    "position": "center"
+  },
+  "caption_count": 266,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 1.171,
+      "text": "ON FEBRUARY 24, 1978,",
+      "words": [
+        {
+          "text": "On",
+          "start": 0.0,
+          "end": 0.117
+        },
+        {
+          "text": "February",
+          "start": 0.117,
+          "end": 0.585
+        },
+        {
+          "text": "24,",
+          "start": 0.585,
+          "end": 0.82
+        },
+        {
+          "text": "1978,",
+          "start": 0.82,
+          "end": 1.171
+        }
+      ]
+    },
+    {
+      "start": 1.171,
+      "end": 2.166,
+      "text": "FIVE FRIENDS LEFT A",
+      "words": [
+        {
+          "text": "five",
+          "start": 1.171,
+          "end": 1.405
+        },
+        {
+          "text": "friends",
+          "start": 1.405,
+          "end": 1.815
+        },
+        {
+          "text": "left",
+          "start": 1.815,
+          "end": 2.049
+        },
+        {
+          "text": "a",
+          "start": 2.049,
+          "end": 2.166
+        }
+      ]
+    },
+    {
+      "start": 2.166,
+      "end": 3.981,
+      "text": "BASKETBALL GAME IN CALIFORNIA.",
+      "words": [
+        {
+          "text": "basketball",
+          "start": 2.166,
+          "end": 2.752
+        },
+        {
+          "text": "game",
+          "start": 2.752,
+          "end": 2.986
+        },
+        {
+          "text": "in",
+          "start": 2.986,
+          "end": 3.103
+        },
+        {
+          "text": "California.",
+          "start": 3.103,
+          "end": 3.981
+        }
+      ]
+    },
+    {
+      "start": 3.981,
+      "end": 5.152,
+      "text": "THEY WERE EXPECTED HOME",
+      "words": [
+        {
+          "text": "They",
+          "start": 3.981,
+          "end": 4.215
+        },
+        {
+          "text": "were",
+          "start": 4.215,
+          "end": 4.449
+        },
+        {
+          "text": "expected",
+          "start": 4.449,
+          "end": 4.918
+        },
+        {
+          "text": "home",
+          "start": 4.918,
+          "end": 5.152
+        }
+      ]
+    },
+    {
+      "start": 5.152,
+      "end": 5.971,
+      "text": "THAT NIGHT.",
+      "words": [
+        {
+          "text": "that",
+          "start": 5.152,
+          "end": 5.386
+        },
+        {
+          "text": "night.",
+          "start": 5.386,
+          "end": 5.971
+        }
+      ]
+    },
+    {
+      "start": 5.971,
+      "end": 7.259,
+      "text": "NONE OF THEM ARRIVED.",
+      "words": [
+        {
+          "text": "None",
+          "start": 5.971,
+          "end": 6.206
+        },
+        {
+          "text": "of",
+          "start": 6.206,
+          "end": 6.323
+        },
+        {
+          "text": "them",
+          "start": 6.323,
+          "end": 6.557
+        },
+        {
+          "text": "arrived.",
+          "start": 6.557,
+          "end": 7.259
+        }
+      ]
+    },
+    {
+      "start": 7.259,
+      "end": 8.138,
+      "text": "THE MEN WERE CLOSE",
+      "words": [
+        {
+          "text": "The",
+          "start": 7.259,
+          "end": 7.435
+        },
+        {
+          "text": "men",
+          "start": 7.435,
+          "end": 7.611
+        },
+        {
+          "text": "were",
+          "start": 7.611,
+          "end": 7.845
+        },
+        {
+          "text": "close",
+          "start": 7.845,
+          "end": 8.138
+        }
+      ]
+    },
+    {
+      "start": 8.138,
+      "end": 9.601,
+      "text": "FRIENDS WHO ENJOYED SPORTS,",
+      "words": [
+        {
+          "text": "friends",
+          "start": 8.138,
+          "end": 8.547
+        },
+        {
+          "text": "who",
+          "start": 8.547,
+          "end": 8.723
+        },
+        {
+          "text": "enjoyed",
+          "start": 8.723,
+          "end": 9.133
+        },
+        {
+          "text": "sports,",
+          "start": 9.133,
+          "end": 9.601
+        }
+      ]
+    },
+    {
+      "start": 9.601,
+      "end": 11.006,
+      "text": "BOWLING, AND SPENDING TIME",
+      "words": [
+        {
+          "text": "bowling,",
+          "start": 9.601,
+          "end": 10.128
+        },
+        {
+          "text": "and",
+          "start": 10.128,
+          "end": 10.304
+        },
+        {
+          "text": "spending",
+          "start": 10.304,
+          "end": 10.772
+        },
+        {
+          "text": "time",
+          "start": 10.772,
+          "end": 11.006
+        }
+      ]
+    },
+    {
+      "start": 11.006,
+      "end": 11.767,
+      "text": "TOGETHER.",
+      "words": [
+        {
+          "text": "together.",
+          "start": 11.006,
+          "end": 11.767
+        }
+      ]
+    },
+    {
+      "start": 11.767,
+      "end": 13.055,
+      "text": "THEIR FAMILIES KNEW THEIR",
+      "words": [
+        {
+          "text": "Their",
+          "start": 11.767,
+          "end": 12.06
+        },
+        {
+          "text": "families",
+          "start": 12.06,
+          "end": 12.528
+        },
+        {
+          "text": "knew",
+          "start": 12.528,
+          "end": 12.762
+        },
+        {
+          "text": "their",
+          "start": 12.762,
+          "end": 13.055
+        }
+      ]
+    },
+    {
+      "start": 13.055,
+      "end": 14.402,
+      "text": "ROUTINES AND EXPECTED THEM",
+      "words": [
+        {
+          "text": "routines",
+          "start": 13.055,
+          "end": 13.524
+        },
+        {
+          "text": "and",
+          "start": 13.524,
+          "end": 13.699
+        },
+        {
+          "text": "expected",
+          "start": 13.699,
+          "end": 14.168
+        },
+        {
+          "text": "them",
+          "start": 14.168,
+          "end": 14.402
+        }
+      ]
+    },
+    {
+      "start": 14.402,
+      "end": 15.163,
+      "text": "TO RETURN.",
+      "words": [
+        {
+          "text": "to",
+          "start": 14.402,
+          "end": 14.519
+        },
+        {
+          "text": "return.",
+          "start": 14.519,
+          "end": 15.163
+        }
+      ]
+    },
+    {
+      "start": 15.163,
+      "end": 16.158,
+      "text": "THEY HAD TRAVELED TO",
+      "words": [
+        {
+          "text": "They",
+          "start": 15.163,
+          "end": 15.397
+        },
+        {
+          "text": "had",
+          "start": 15.397,
+          "end": 15.573
+        },
+        {
+          "text": "traveled",
+          "start": 15.573,
+          "end": 16.041
+        },
+        {
+          "text": "to",
+          "start": 16.041,
+          "end": 16.158
+        }
+      ]
+    },
+    {
+      "start": 16.158,
+      "end": 17.563,
+      "text": "WATCH A COLLEGE BASKETBALL",
+      "words": [
+        {
+          "text": "watch",
+          "start": 16.158,
+          "end": 16.451
+        },
+        {
+          "text": "a",
+          "start": 16.451,
+          "end": 16.568
+        },
+        {
+          "text": "college",
+          "start": 16.568,
+          "end": 16.978
+        },
+        {
+          "text": "basketball",
+          "start": 16.978,
+          "end": 17.563
+        }
+      ]
+    },
+    {
+      "start": 17.563,
+      "end": 18.5,
+      "text": "GAME IN CHICO.",
+      "words": [
+        {
+          "text": "game",
+          "start": 17.563,
+          "end": 17.797
+        },
+        {
+          "text": "in",
+          "start": 17.797,
+          "end": 17.914
+        },
+        {
+          "text": "Chico.",
+          "start": 17.914,
+          "end": 18.5
+        }
+      ]
+    },
+    {
+      "start": 18.5,
+      "end": 20.022,
+      "text": "THE EVENING SEEMED ORDINARY,",
+      "words": [
+        {
+          "text": "The",
+          "start": 18.5,
+          "end": 18.675
+        },
+        {
+          "text": "evening",
+          "start": 18.675,
+          "end": 19.085
+        },
+        {
+          "text": "seemed",
+          "start": 19.085,
+          "end": 19.436
+        },
+        {
+          "text": "ordinary,",
+          "start": 19.436,
+          "end": 20.022
+        }
+      ]
+    },
+    {
+      "start": 20.022,
+      "end": 20.783,
+      "text": "AND THERE WAS NO",
+      "words": [
+        {
+          "text": "and",
+          "start": 20.022,
+          "end": 20.197
+        },
+        {
+          "text": "there",
+          "start": 20.197,
+          "end": 20.49
+        },
+        {
+          "text": "was",
+          "start": 20.49,
+          "end": 20.666
+        },
+        {
+          "text": "no",
+          "start": 20.666,
+          "end": 20.783
+        }
+      ]
+    },
+    {
+      "start": 20.783,
+      "end": 21.895,
+      "text": "CLEAR REASON TO EXPECT",
+      "words": [
+        {
+          "text": "clear",
+          "start": 20.783,
+          "end": 21.076
+        },
+        {
+          "text": "reason",
+          "start": 21.076,
+          "end": 21.427
+        },
+        {
+          "text": "to",
+          "start": 21.427,
+          "end": 21.544
+        },
+        {
+          "text": "expect",
+          "start": 21.544,
+          "end": 21.895
+        }
+      ]
+    },
+    {
+      "start": 21.895,
+      "end": 22.539,
+      "text": "DANGER.",
+      "words": [
+        {
+          "text": "danger.",
+          "start": 21.895,
+          "end": 22.539
+        }
+      ]
+    },
+    {
+      "start": 22.539,
+      "end": 23.593,
+      "text": "INSTEAD OF TAKING THE",
+      "words": [
+        {
+          "text": "Instead",
+          "start": 22.539,
+          "end": 22.949
+        },
+        {
+          "text": "of",
+          "start": 22.949,
+          "end": 23.066
+        },
+        {
+          "text": "taking",
+          "start": 23.066,
+          "end": 23.417
+        },
+        {
+          "text": "the",
+          "start": 23.417,
+          "end": 23.593
+        }
+      ]
+    },
+    {
+      "start": 23.593,
+      "end": 24.881,
+      "text": "EXPECTED ROUTE HOME, THE",
+      "words": [
+        {
+          "text": "expected",
+          "start": 23.593,
+          "end": 24.061
+        },
+        {
+          "text": "route",
+          "start": 24.061,
+          "end": 24.354
+        },
+        {
+          "text": "home,",
+          "start": 24.354,
+          "end": 24.705
+        },
+        {
+          "text": "the",
+          "start": 24.705,
+          "end": 24.881
+        }
+      ]
+    },
+    {
+      "start": 24.881,
+      "end": 25.759,
+      "text": "GROUP ENDED UP FAR",
+      "words": [
+        {
+          "text": "group",
+          "start": 24.881,
+          "end": 25.174
+        },
+        {
+          "text": "ended",
+          "start": 25.174,
+          "end": 25.466
+        },
+        {
+          "text": "up",
+          "start": 25.466,
+          "end": 25.583
+        },
+        {
+          "text": "far",
+          "start": 25.583,
+          "end": 25.759
+        }
+      ]
+    },
+    {
+      "start": 25.759,
+      "end": 26.637,
+      "text": "AWAY IN THE SIERRA",
+      "words": [
+        {
+          "text": "away",
+          "start": 25.759,
+          "end": 25.993
+        },
+        {
+          "text": "in",
+          "start": 25.993,
+          "end": 26.11
+        },
+        {
+          "text": "the",
+          "start": 26.11,
+          "end": 26.286
+        },
+        {
+          "text": "Sierra",
+          "start": 26.286,
+          "end": 26.637
+        }
+      ]
+    },
+    {
+      "start": 26.637,
+      "end": 27.808,
+      "text": "NEVADA MOUNTAINS.",
+      "words": [
+        {
+          "text": "Nevada",
+          "start": 26.637,
+          "end": 26.989
+        },
+        {
+          "text": "mountains.",
+          "start": 26.989,
+          "end": 27.808
+        }
+      ]
+    },
+    {
+      "start": 27.808,
+      "end": 28.745,
+      "text": "WHY THEY WENT THERE",
+      "words": [
+        {
+          "text": "Why",
+          "start": 27.808,
+          "end": 27.984
+        },
+        {
+          "text": "they",
+          "start": 27.984,
+          "end": 28.218
+        },
+        {
+          "text": "went",
+          "start": 28.218,
+          "end": 28.452
+        },
+        {
+          "text": "there",
+          "start": 28.452,
+          "end": 28.745
+        }
+      ]
+    },
+    {
+      "start": 28.745,
+      "end": 29.623,
+      "text": "REMAINS ONE OF THE",
+      "words": [
+        {
+          "text": "remains",
+          "start": 28.745,
+          "end": 29.155
+        },
+        {
+          "text": "one",
+          "start": 29.155,
+          "end": 29.33
+        },
+        {
+          "text": "of",
+          "start": 29.33,
+          "end": 29.447
+        },
+        {
+          "text": "the",
+          "start": 29.447,
+          "end": 29.623
+        }
+      ]
+    },
+    {
+      "start": 29.623,
+      "end": 31.145,
+      "text": "CASE'S CENTRAL QUESTIONS.",
+      "words": [
+        {
+          "text": "case's",
+          "start": 29.623,
+          "end": 29.916
+        },
+        {
+          "text": "central",
+          "start": 29.916,
+          "end": 30.326
+        },
+        {
+          "text": "questions.",
+          "start": 30.326,
+          "end": 31.145
+        }
+      ]
+    },
+    {
+      "start": 31.145,
+      "end": 32.375,
+      "text": "THEIR CAR WAS DISCOVERED",
+      "words": [
+        {
+          "text": "Their",
+          "start": 31.145,
+          "end": 31.438
+        },
+        {
+          "text": "car",
+          "start": 31.438,
+          "end": 31.613
+        },
+        {
+          "text": "was",
+          "start": 31.613,
+          "end": 31.789
+        },
+        {
+          "text": "discovered",
+          "start": 31.789,
+          "end": 32.375
+        }
+      ]
+    },
+    {
+      "start": 32.375,
+      "end": 33.136,
+      "text": "DAYS LATER ON A",
+      "words": [
+        {
+          "text": "days",
+          "start": 32.375,
+          "end": 32.609
+        },
+        {
+          "text": "later",
+          "start": 32.609,
+          "end": 32.901
+        },
+        {
+          "text": "on",
+          "start": 32.901,
+          "end": 33.019
+        },
+        {
+          "text": "a",
+          "start": 33.019,
+          "end": 33.136
+        }
+      ]
+    },
+    {
+      "start": 33.136,
+      "end": 34.482,
+      "text": "REMOTE MOUNTAIN ROAD.",
+      "words": [
+        {
+          "text": "remote",
+          "start": 33.136,
+          "end": 33.487
+        },
+        {
+          "text": "mountain",
+          "start": 33.487,
+          "end": 33.955
+        },
+        {
+          "text": "road.",
+          "start": 33.955,
+          "end": 34.482
+        }
+      ]
+    },
+    {
+      "start": 34.482,
+      "end": 35.477,
+      "text": "IT WAS NOT WRECKED,",
+      "words": [
+        {
+          "text": "It",
+          "start": 34.482,
+          "end": 34.599
+        },
+        {
+          "text": "was",
+          "start": 34.599,
+          "end": 34.775
+        },
+        {
+          "text": "not",
+          "start": 34.775,
+          "end": 34.95
+        },
+        {
+          "text": "wrecked,",
+          "start": 34.95,
+          "end": 35.477
+        }
+      ]
+    },
+    {
+      "start": 35.477,
+      "end": 36.824,
+      "text": "AND THE VEHICLE'S CONDITION",
+      "words": [
+        {
+          "text": "and",
+          "start": 35.477,
+          "end": 35.653
+        },
+        {
+          "text": "the",
+          "start": 35.653,
+          "end": 35.829
+        },
+        {
+          "text": "vehicle's",
+          "start": 35.829,
+          "end": 36.297
+        },
+        {
+          "text": "condition",
+          "start": 36.297,
+          "end": 36.824
+        }
+      ]
+    },
+    {
+      "start": 36.824,
+      "end": 37.819,
+      "text": "MADE THE DECISION TO",
+      "words": [
+        {
+          "text": "made",
+          "start": 36.824,
+          "end": 37.058
+        },
+        {
+          "text": "the",
+          "start": 37.058,
+          "end": 37.234
+        },
+        {
+          "text": "decision",
+          "start": 37.234,
+          "end": 37.702
+        },
+        {
+          "text": "to",
+          "start": 37.702,
+          "end": 37.819
+        }
+      ]
+    },
+    {
+      "start": 37.819,
+      "end": 38.99,
+      "text": "ABANDON IT DIFFICULT TO",
+      "words": [
+        {
+          "text": "abandon",
+          "start": 37.819,
+          "end": 38.229
+        },
+        {
+          "text": "it",
+          "start": 38.229,
+          "end": 38.346
+        },
+        {
+          "text": "difficult",
+          "start": 38.346,
+          "end": 38.873
+        },
+        {
+          "text": "to",
+          "start": 38.873,
+          "end": 38.99
+        }
+      ]
+    },
+    {
+      "start": 38.99,
+      "end": 39.868,
+      "text": "UNDERSTAND.",
+      "words": [
+        {
+          "text": "understand.",
+          "start": 38.99,
+          "end": 39.868
+        }
+      ]
+    },
+    {
+      "start": 39.868,
+      "end": 41.098,
+      "text": "THE ROAD WAS SNOW-COVERED",
+      "words": [
+        {
+          "text": "The",
+          "start": 39.868,
+          "end": 40.044
+        },
+        {
+          "text": "road",
+          "start": 40.044,
+          "end": 40.278
+        },
+        {
+          "text": "was",
+          "start": 40.278,
+          "end": 40.454
+        },
+        {
+          "text": "snow-covered",
+          "start": 40.454,
+          "end": 41.098
+        }
+      ]
+    },
+    {
+      "start": 41.098,
+      "end": 42.151,
+      "text": "AND UNFAMILIAR.",
+      "words": [
+        {
+          "text": "and",
+          "start": 41.098,
+          "end": 41.273
+        },
+        {
+          "text": "unfamiliar.",
+          "start": 41.273,
+          "end": 42.151
+        }
+      ]
+    },
+    {
+      "start": 42.151,
+      "end": 43.147,
+      "text": "THE MEN WERE DRESSED",
+      "words": [
+        {
+          "text": "The",
+          "start": 42.151,
+          "end": 42.327
+        },
+        {
+          "text": "men",
+          "start": 42.327,
+          "end": 42.503
+        },
+        {
+          "text": "were",
+          "start": 42.503,
+          "end": 42.737
+        },
+        {
+          "text": "dressed",
+          "start": 42.737,
+          "end": 43.147
+        }
+      ]
+    },
+    {
+      "start": 43.147,
+      "end": 44.025,
+      "text": "FOR A NIGHT OUT,",
+      "words": [
+        {
+          "text": "for",
+          "start": 43.147,
+          "end": 43.322
+        },
+        {
+          "text": "a",
+          "start": 43.322,
+          "end": 43.439
+        },
+        {
+          "text": "night",
+          "start": 43.439,
+          "end": 43.732
+        },
+        {
+          "text": "out,",
+          "start": 43.732,
+          "end": 44.025
+        }
+      ]
+    },
+    {
+      "start": 44.025,
+      "end": 44.727,
+      "text": "NOT FOR A LONG",
+      "words": [
+        {
+          "text": "not",
+          "start": 44.025,
+          "end": 44.2
+        },
+        {
+          "text": "for",
+          "start": 44.2,
+          "end": 44.376
+        },
+        {
+          "text": "a",
+          "start": 44.376,
+          "end": 44.493
+        },
+        {
+          "text": "long",
+          "start": 44.493,
+          "end": 44.727
+        }
+      ]
+    },
+    {
+      "start": 44.727,
+      "end": 46.776,
+      "text": "JOURNEY THROUGH WINTER WILDERNESS.",
+      "words": [
+        {
+          "text": "journey",
+          "start": 44.727,
+          "end": 45.137
+        },
+        {
+          "text": "through",
+          "start": 45.137,
+          "end": 45.547
+        },
+        {
+          "text": "winter",
+          "start": 45.547,
+          "end": 45.898
+        },
+        {
+          "text": "wilderness.",
+          "start": 45.898,
+          "end": 46.776
+        }
+      ]
+    },
+    {
+      "start": 46.776,
+      "end": 48.591,
+      "text": "INVESTIGATORS EXAMINED THE VEHICLE",
+      "words": [
+        {
+          "text": "Investigators",
+          "start": 46.776,
+          "end": 47.537
+        },
+        {
+          "text": "examined",
+          "start": 47.537,
+          "end": 48.006
+        },
+        {
+          "text": "the",
+          "start": 48.006,
+          "end": 48.181
+        },
+        {
+          "text": "vehicle",
+          "start": 48.181,
+          "end": 48.591
+        }
+      ]
+    },
+    {
+      "start": 48.591,
+      "end": 49.938,
+      "text": "AND SURROUNDING AREA.",
+      "words": [
+        {
+          "text": "and",
+          "start": 48.591,
+          "end": 48.767
+        },
+        {
+          "text": "surrounding",
+          "start": 48.767,
+          "end": 49.411
+        },
+        {
+          "text": "area.",
+          "start": 49.411,
+          "end": 49.938
+        }
+      ]
+    },
+    {
+      "start": 49.938,
+      "end": 51.343,
+      "text": "THE CAR'S LOCATION SUGGESTED",
+      "words": [
+        {
+          "text": "The",
+          "start": 49.938,
+          "end": 50.113
+        },
+        {
+          "text": "car's",
+          "start": 50.113,
+          "end": 50.347
+        },
+        {
+          "text": "location",
+          "start": 50.347,
+          "end": 50.816
+        },
+        {
+          "text": "suggested",
+          "start": 50.816,
+          "end": 51.343
+        }
+      ]
+    },
+    {
+      "start": 51.343,
+      "end": 52.221,
+      "text": "THAT THE GROUP HAD",
+      "words": [
+        {
+          "text": "that",
+          "start": 51.343,
+          "end": 51.577
+        },
+        {
+          "text": "the",
+          "start": 51.577,
+          "end": 51.752
+        },
+        {
+          "text": "group",
+          "start": 51.752,
+          "end": 52.045
+        },
+        {
+          "text": "had",
+          "start": 52.045,
+          "end": 52.221
+        }
+      ]
+    },
+    {
+      "start": 52.221,
+      "end": 53.216,
+      "text": "DRIVEN DEEP INTO THE",
+      "words": [
+        {
+          "text": "driven",
+          "start": 52.221,
+          "end": 52.572
+        },
+        {
+          "text": "deep",
+          "start": 52.572,
+          "end": 52.806
+        },
+        {
+          "text": "into",
+          "start": 52.806,
+          "end": 53.04
+        },
+        {
+          "text": "the",
+          "start": 53.04,
+          "end": 53.216
+        }
+      ]
+    },
+    {
+      "start": 53.216,
+      "end": 54.855,
+      "text": "MOUNTAINS BEFORE STOPPING.",
+      "words": [
+        {
+          "text": "mountains",
+          "start": 53.216,
+          "end": 53.743
+        },
+        {
+          "text": "before",
+          "start": 53.743,
+          "end": 54.094
+        },
+        {
+          "text": "stopping.",
+          "start": 54.094,
+          "end": 54.855
+        }
+      ]
+    },
+    {
+      "start": 54.855,
+      "end": 55.85,
+      "text": "THE VEHICLE COULD BE",
+      "words": [
+        {
+          "text": "The",
+          "start": 54.855,
+          "end": 55.031
+        },
+        {
+          "text": "vehicle",
+          "start": 55.031,
+          "end": 55.441
+        },
+        {
+          "text": "could",
+          "start": 55.441,
+          "end": 55.733
+        },
+        {
+          "text": "be",
+          "start": 55.733,
+          "end": 55.85
+        }
+      ]
+    },
+    {
+      "start": 55.85,
+      "end": 56.846,
+      "text": "STARTED, AND IT HAD",
+      "words": [
+        {
+          "text": "started,",
+          "start": 55.85,
+          "end": 56.377
+        },
+        {
+          "text": "and",
+          "start": 56.377,
+          "end": 56.553
+        },
+        {
+          "text": "it",
+          "start": 56.553,
+          "end": 56.67
+        },
+        {
+          "text": "had",
+          "start": 56.67,
+          "end": 56.846
+        }
+      ]
+    },
+    {
+      "start": 56.846,
+      "end": 58.134,
+      "text": "NOT SIMPLY BEEN DESTROYED",
+      "words": [
+        {
+          "text": "not",
+          "start": 56.846,
+          "end": 57.021
+        },
+        {
+          "text": "simply",
+          "start": 57.021,
+          "end": 57.373
+        },
+        {
+          "text": "been",
+          "start": 57.373,
+          "end": 57.607
+        },
+        {
+          "text": "destroyed",
+          "start": 57.607,
+          "end": 58.134
+        }
+      ]
+    },
+    {
+      "start": 58.134,
+      "end": 58.953,
+      "text": "IN A CRASH.",
+      "words": [
+        {
+          "text": "in",
+          "start": 58.134,
+          "end": 58.251
+        },
+        {
+          "text": "a",
+          "start": 58.251,
+          "end": 58.368
+        },
+        {
+          "text": "crash.",
+          "start": 58.368,
+          "end": 58.953
+        }
+      ]
+    },
+    {
+      "start": 58.953,
+      "end": 59.89,
+      "text": "THAT FACT RAISED A",
+      "words": [
+        {
+          "text": "That",
+          "start": 58.953,
+          "end": 59.187
+        },
+        {
+          "text": "fact",
+          "start": 59.187,
+          "end": 59.422
+        },
+        {
+          "text": "raised",
+          "start": 59.422,
+          "end": 59.773
+        },
+        {
+          "text": "a",
+          "start": 59.773,
+          "end": 59.89
+        }
+      ]
+    },
+    {
+      "start": 59.89,
+      "end": 61.002,
+      "text": "TROUBLING QUESTION:",
+      "words": [
+        {
+          "text": "troubling",
+          "start": 59.89,
+          "end": 60.417
+        },
+        {
+          "text": "question:",
+          "start": 60.417,
+          "end": 61.002
+        }
+      ]
+    },
+    {
+      "start": 61.002,
+      "end": 62.056,
+      "text": "WHY HAD NOBODY DRIVEN",
+      "words": [
+        {
+          "text": "why",
+          "start": 61.002,
+          "end": 61.178
+        },
+        {
+          "text": "had",
+          "start": 61.178,
+          "end": 61.354
+        },
+        {
+          "text": "nobody",
+          "start": 61.354,
+          "end": 61.705
+        },
+        {
+          "text": "driven",
+          "start": 61.705,
+          "end": 62.056
+        }
+      ]
+    },
+    {
+      "start": 62.056,
+      "end": 62.7,
+      "text": "IT BACK?",
+      "words": [
+        {
+          "text": "it",
+          "start": 62.056,
+          "end": 62.173
+        },
+        {
+          "text": "back?",
+          "start": 62.173,
+          "end": 62.7
+        }
+      ]
+    },
+    {
+      "start": 62.7,
+      "end": 64.047,
+      "text": "SEARCH TEAMS BEGAN LOOKING",
+      "words": [
+        {
+          "text": "Search",
+          "start": 62.7,
+          "end": 63.051
+        },
+        {
+          "text": "teams",
+          "start": 63.051,
+          "end": 63.344
+        },
+        {
+          "text": "began",
+          "start": 63.344,
+          "end": 63.637
+        },
+        {
+          "text": "looking",
+          "start": 63.637,
+          "end": 64.047
+        }
+      ]
+    },
+    {
+      "start": 64.047,
+      "end": 65.92,
+      "text": "THROUGH THE SURROUNDING FOREST.",
+      "words": [
+        {
+          "text": "through",
+          "start": 64.047,
+          "end": 64.456
+        },
+        {
+          "text": "the",
+          "start": 64.456,
+          "end": 64.632
+        },
+        {
+          "text": "surrounding",
+          "start": 64.632,
+          "end": 65.276
+        },
+        {
+          "text": "forest.",
+          "start": 65.276,
+          "end": 65.92
+        }
+      ]
+    },
+    {
+      "start": 65.92,
+      "end": 67.325,
+      "text": "SNOW, RUGGED TERRAIN, AND",
+      "words": [
+        {
+          "text": "Snow,",
+          "start": 65.92,
+          "end": 66.271
+        },
+        {
+          "text": "rugged",
+          "start": 66.271,
+          "end": 66.622
+        },
+        {
+          "text": "terrain,",
+          "start": 66.622,
+          "end": 67.149
+        },
+        {
+          "text": "and",
+          "start": 67.149,
+          "end": 67.325
+        }
+      ]
+    },
+    {
+      "start": 67.325,
+      "end": 68.262,
+      "text": "THE PASSAGE OF TIME",
+      "words": [
+        {
+          "text": "the",
+          "start": 67.325,
+          "end": 67.501
+        },
+        {
+          "text": "passage",
+          "start": 67.501,
+          "end": 67.91
+        },
+        {
+          "text": "of",
+          "start": 67.91,
+          "end": 68.027
+        },
+        {
+          "text": "time",
+          "start": 68.027,
+          "end": 68.262
+        }
+      ]
+    },
+    {
+      "start": 68.262,
+      "end": 69.842,
+      "text": "MADE THE SEARCH DIFFICULT.",
+      "words": [
+        {
+          "text": "made",
+          "start": 68.262,
+          "end": 68.496
+        },
+        {
+          "text": "the",
+          "start": 68.496,
+          "end": 68.671
+        },
+        {
+          "text": "search",
+          "start": 68.671,
+          "end": 69.023
+        },
+        {
+          "text": "difficult.",
+          "start": 69.023,
+          "end": 69.842
+        }
+      ]
+    },
+    {
+      "start": 69.842,
+      "end": 71.364,
+      "text": "FAMILIES WAITED FOR NEWS.",
+      "words": [
+        {
+          "text": "Families",
+          "start": 69.842,
+          "end": 70.311
+        },
+        {
+          "text": "waited",
+          "start": 70.311,
+          "end": 70.662
+        },
+        {
+          "text": "for",
+          "start": 70.662,
+          "end": 70.838
+        },
+        {
+          "text": "news.",
+          "start": 70.838,
+          "end": 71.364
+        }
+      ]
+    },
+    {
+      "start": 71.364,
+      "end": 72.594,
+      "text": "EACH DAY WITHOUT CONTACT",
+      "words": [
+        {
+          "text": "Each",
+          "start": 71.364,
+          "end": 71.599
+        },
+        {
+          "text": "day",
+          "start": 71.599,
+          "end": 71.774
+        },
+        {
+          "text": "without",
+          "start": 71.774,
+          "end": 72.184
+        },
+        {
+          "text": "contact",
+          "start": 72.184,
+          "end": 72.594
+        }
+      ]
+    },
+    {
+      "start": 72.594,
+      "end": 73.765,
+      "text": "INCREASED THE FEAR THAT",
+      "words": [
+        {
+          "text": "increased",
+          "start": 72.594,
+          "end": 73.121
+        },
+        {
+          "text": "the",
+          "start": 73.121,
+          "end": 73.296
+        },
+        {
+          "text": "fear",
+          "start": 73.296,
+          "end": 73.531
+        },
+        {
+          "text": "that",
+          "start": 73.531,
+          "end": 73.765
+        }
+      ]
+    },
+    {
+      "start": 73.765,
+      "end": 74.643,
+      "text": "THE MEN HAD BECOME",
+      "words": [
+        {
+          "text": "the",
+          "start": 73.765,
+          "end": 73.94
+        },
+        {
+          "text": "men",
+          "start": 73.94,
+          "end": 74.116
+        },
+        {
+          "text": "had",
+          "start": 74.116,
+          "end": 74.292
+        },
+        {
+          "text": "become",
+          "start": 74.292,
+          "end": 74.643
+        }
+      ]
+    },
+    {
+      "start": 74.643,
+      "end": 75.989,
+      "text": "LOST OR STRANDED SOMEWHERE",
+      "words": [
+        {
+          "text": "lost",
+          "start": 74.643,
+          "end": 74.877
+        },
+        {
+          "text": "or",
+          "start": 74.877,
+          "end": 74.994
+        },
+        {
+          "text": "stranded",
+          "start": 74.994,
+          "end": 75.463
+        },
+        {
+          "text": "somewhere",
+          "start": 75.463,
+          "end": 75.989
+        }
+      ]
+    },
+    {
+      "start": 75.989,
+      "end": 77.102,
+      "text": "IN THE MOUNTAINS.",
+      "words": [
+        {
+          "text": "in",
+          "start": 75.989,
+          "end": 76.106
+        },
+        {
+          "text": "the",
+          "start": 76.106,
+          "end": 76.282
+        },
+        {
+          "text": "mountains.",
+          "start": 76.282,
+          "end": 77.102
+        }
+      ]
+    },
+    {
+      "start": 77.102,
+      "end": 77.921,
+      "text": "THE FIVE MEN WERE",
+      "words": [
+        {
+          "text": "The",
+          "start": 77.102,
+          "end": 77.277
+        },
+        {
+          "text": "five",
+          "start": 77.277,
+          "end": 77.512
+        },
+        {
+          "text": "men",
+          "start": 77.512,
+          "end": 77.687
+        },
+        {
+          "text": "were",
+          "start": 77.687,
+          "end": 77.921
+        }
+      ]
+    },
+    {
+      "start": 77.921,
+      "end": 79.502,
+      "text": "JACK MADRUGA, BILL STERLING,",
+      "words": [
+        {
+          "text": "Jack",
+          "start": 77.921,
+          "end": 78.156
+        },
+        {
+          "text": "Madruga,",
+          "start": 78.156,
+          "end": 78.682
+        },
+        {
+          "text": "Bill",
+          "start": 78.682,
+          "end": 78.917
+        },
+        {
+          "text": "Sterling,",
+          "start": 78.917,
+          "end": 79.502
+        }
+      ]
+    },
+    {
+      "start": 79.502,
+      "end": 80.79,
+      "text": "TED WEIHER, JACK HUETT,",
+      "words": [
+        {
+          "text": "Ted",
+          "start": 79.502,
+          "end": 79.678
+        },
+        {
+          "text": "Weiher,",
+          "start": 79.678,
+          "end": 80.146
+        },
+        {
+          "text": "Jack",
+          "start": 80.146,
+          "end": 80.38
+        },
+        {
+          "text": "Huett,",
+          "start": 80.38,
+          "end": 80.79
+        }
+      ]
+    },
+    {
+      "start": 80.79,
+      "end": 81.902,
+      "text": "AND GARY MATHIAS.",
+      "words": [
+        {
+          "text": "and",
+          "start": 80.79,
+          "end": 80.966
+        },
+        {
+          "text": "Gary",
+          "start": 80.966,
+          "end": 81.2
+        },
+        {
+          "text": "Mathias.",
+          "start": 81.2,
+          "end": 81.902
+        }
+      ]
+    },
+    {
+      "start": 81.902,
+      "end": 83.249,
+      "text": "THEIR FAMILIES AND FRIENDS",
+      "words": [
+        {
+          "text": "Their",
+          "start": 81.902,
+          "end": 82.195
+        },
+        {
+          "text": "families",
+          "start": 82.195,
+          "end": 82.663
+        },
+        {
+          "text": "and",
+          "start": 82.663,
+          "end": 82.839
+        },
+        {
+          "text": "friends",
+          "start": 82.839,
+          "end": 83.249
+        }
+      ]
+    },
+    {
+      "start": 83.249,
+      "end": 84.537,
+      "text": "WOULD SPEND YEARS SEEKING",
+      "words": [
+        {
+          "text": "would",
+          "start": 83.249,
+          "end": 83.542
+        },
+        {
+          "text": "spend",
+          "start": 83.542,
+          "end": 83.834
+        },
+        {
+          "text": "years",
+          "start": 83.834,
+          "end": 84.127
+        },
+        {
+          "text": "seeking",
+          "start": 84.127,
+          "end": 84.537
+        }
+      ]
+    },
+    {
+      "start": 84.537,
+      "end": 85.239,
+      "text": "ANSWERS.",
+      "words": [
+        {
+          "text": "answers.",
+          "start": 84.537,
+          "end": 85.239
+        }
+      ]
+    },
+    {
+      "start": 85.239,
+      "end": 85.942,
+      "text": "FOUR OF THE MEN",
+      "words": [
+        {
+          "text": "Four",
+          "start": 85.239,
+          "end": 85.473
+        },
+        {
+          "text": "of",
+          "start": 85.473,
+          "end": 85.591
+        },
+        {
+          "text": "the",
+          "start": 85.591,
+          "end": 85.766
+        },
+        {
+          "text": "men",
+          "start": 85.766,
+          "end": 85.942
+        }
+      ]
+    },
+    {
+      "start": 85.942,
+      "end": 87.932,
+      "text": "HAD INTELLECTUAL DISABILITIES, WHILE",
+      "words": [
+        {
+          "text": "had",
+          "start": 85.942,
+          "end": 86.117
+        },
+        {
+          "text": "intellectual",
+          "start": 86.117,
+          "end": 86.82
+        },
+        {
+          "text": "disabilities,",
+          "start": 86.82,
+          "end": 87.64
+        },
+        {
+          "text": "while",
+          "start": 87.64,
+          "end": 87.932
+        }
+      ]
+    },
+    {
+      "start": 87.932,
+      "end": 88.869,
+      "text": "GARY MATHIAS HAD A",
+      "words": [
+        {
+          "text": "Gary",
+          "start": 87.932,
+          "end": 88.166
+        },
+        {
+          "text": "Mathias",
+          "start": 88.166,
+          "end": 88.576
+        },
+        {
+          "text": "had",
+          "start": 88.576,
+          "end": 88.752
+        },
+        {
+          "text": "a",
+          "start": 88.752,
+          "end": 88.869
+        }
+      ]
+    },
+    {
+      "start": 88.869,
+      "end": 90.215,
+      "text": "PSYCHIATRIC HISTORY.",
+      "words": [
+        {
+          "text": "psychiatric",
+          "start": 88.869,
+          "end": 89.513
+        },
+        {
+          "text": "history.",
+          "start": 89.513,
+          "end": 90.215
+        }
+      ]
+    },
+    {
+      "start": 90.215,
+      "end": 91.855,
+      "text": "THEIR CIRCUMSTANCES MATTERED TO",
+      "words": [
+        {
+          "text": "Their",
+          "start": 90.215,
+          "end": 90.508
+        },
+        {
+          "text": "circumstances",
+          "start": 90.508,
+          "end": 91.269
+        },
+        {
+          "text": "mattered",
+          "start": 91.269,
+          "end": 91.738
+        },
+        {
+          "text": "to",
+          "start": 91.738,
+          "end": 91.855
+        }
+      ]
+    },
+    {
+      "start": 91.855,
+      "end": 93.552,
+      "text": "UNDERSTANDING THE DECISIONS THEY",
+      "words": [
+        {
+          "text": "understanding",
+          "start": 91.855,
+          "end": 92.616
+        },
+        {
+          "text": "the",
+          "start": 92.616,
+          "end": 92.791
+        },
+        {
+          "text": "decisions",
+          "start": 92.791,
+          "end": 93.318
+        },
+        {
+          "text": "they",
+          "start": 93.318,
+          "end": 93.552
+        }
+      ]
+    },
+    {
+      "start": 93.552,
+      "end": 94.606,
+      "text": "MIGHT HAVE MADE.",
+      "words": [
+        {
+          "text": "might",
+          "start": 93.552,
+          "end": 93.845
+        },
+        {
+          "text": "have",
+          "start": 93.845,
+          "end": 94.079
+        },
+        {
+          "text": "made.",
+          "start": 94.079,
+          "end": 94.606
+        }
+      ]
+    },
+    {
+      "start": 94.606,
+      "end": 96.187,
+      "text": "INVESTIGATORS COULD NOT ASSUME",
+      "words": [
+        {
+          "text": "Investigators",
+          "start": 94.606,
+          "end": 95.367
+        },
+        {
+          "text": "could",
+          "start": 95.367,
+          "end": 95.66
+        },
+        {
+          "text": "not",
+          "start": 95.66,
+          "end": 95.836
+        },
+        {
+          "text": "assume",
+          "start": 95.836,
+          "end": 96.187
+        }
+      ]
+    },
+    {
+      "start": 96.187,
+      "end": 96.948,
+      "text": "THAT THE MEN HAD",
+      "words": [
+        {
+          "text": "that",
+          "start": 96.187,
+          "end": 96.421
+        },
+        {
+          "text": "the",
+          "start": 96.421,
+          "end": 96.597
+        },
+        {
+          "text": "men",
+          "start": 96.597,
+          "end": 96.772
+        },
+        {
+          "text": "had",
+          "start": 96.772,
+          "end": 96.948
+        }
+      ]
+    },
+    {
+      "start": 96.948,
+      "end": 97.826,
+      "text": "ALL REACTED TO THE",
+      "words": [
+        {
+          "text": "all",
+          "start": 96.948,
+          "end": 97.124
+        },
+        {
+          "text": "reacted",
+          "start": 97.124,
+          "end": 97.533
+        },
+        {
+          "text": "to",
+          "start": 97.533,
+          "end": 97.65
+        },
+        {
+          "text": "the",
+          "start": 97.65,
+          "end": 97.826
+        }
+      ]
+    },
+    {
+      "start": 97.826,
+      "end": 98.88,
+      "text": "SITUATION IN THE SAME",
+      "words": [
+        {
+          "text": "situation",
+          "start": 97.826,
+          "end": 98.353
+        },
+        {
+          "text": "in",
+          "start": 98.353,
+          "end": 98.47
+        },
+        {
+          "text": "the",
+          "start": 98.47,
+          "end": 98.646
+        },
+        {
+          "text": "same",
+          "start": 98.646,
+          "end": 98.88
+        }
+      ]
+    },
+    {
+      "start": 98.88,
+      "end": 99.348,
+      "text": "WAY.",
+      "words": [
+        {
+          "text": "way.",
+          "start": 98.88,
+          "end": 99.348
+        }
+      ]
+    },
+    {
+      "start": 99.348,
+      "end": 100.343,
+      "text": "EACH PERSON MAY HAVE",
+      "words": [
+        {
+          "text": "Each",
+          "start": 99.348,
+          "end": 99.582
+        },
+        {
+          "text": "person",
+          "start": 99.582,
+          "end": 99.934
+        },
+        {
+          "text": "may",
+          "start": 99.934,
+          "end": 100.109
+        },
+        {
+          "text": "have",
+          "start": 100.109,
+          "end": 100.343
+        }
+      ]
+    },
+    {
+      "start": 100.343,
+      "end": 102.393,
+      "text": "UNDERSTOOD THE DANGER DIFFERENTLY.",
+      "words": [
+        {
+          "text": "understood",
+          "start": 100.343,
+          "end": 100.929
+        },
+        {
+          "text": "the",
+          "start": 100.929,
+          "end": 101.105
+        },
+        {
+          "text": "danger",
+          "start": 101.105,
+          "end": 101.456
+        },
+        {
+          "text": "differently.",
+          "start": 101.456,
+          "end": 102.393
+        }
+      ]
+    },
+    {
+      "start": 102.393,
+      "end": 103.622,
+      "text": "MONTHS PASSED BEFORE THE",
+      "words": [
+        {
+          "text": "Months",
+          "start": 102.393,
+          "end": 102.744
+        },
+        {
+          "text": "passed",
+          "start": 102.744,
+          "end": 103.095
+        },
+        {
+          "text": "before",
+          "start": 103.095,
+          "end": 103.446
+        },
+        {
+          "text": "the",
+          "start": 103.446,
+          "end": 103.622
+        }
+      ]
+    },
+    {
+      "start": 103.622,
+      "end": 104.91,
+      "text": "SNOW BEGAN TO RECEDE.",
+      "words": [
+        {
+          "text": "snow",
+          "start": 103.622,
+          "end": 103.856
+        },
+        {
+          "text": "began",
+          "start": 103.856,
+          "end": 104.149
+        },
+        {
+          "text": "to",
+          "start": 104.149,
+          "end": 104.266
+        },
+        {
+          "text": "recede.",
+          "start": 104.266,
+          "end": 104.91
+        }
+      ]
+    },
+    {
+      "start": 104.91,
+      "end": 105.964,
+      "text": "THE SEARCH SHIFTED AS",
+      "words": [
+        {
+          "text": "The",
+          "start": 104.91,
+          "end": 105.086
+        },
+        {
+          "text": "search",
+          "start": 105.086,
+          "end": 105.437
+        },
+        {
+          "text": "shifted",
+          "start": 105.437,
+          "end": 105.847
+        },
+        {
+          "text": "as",
+          "start": 105.847,
+          "end": 105.964
+        }
+      ]
+    },
+    {
+      "start": 105.964,
+      "end": 107.544,
+      "text": "CHANGING WEATHER EXPOSED AREAS",
+      "words": [
+        {
+          "text": "changing",
+          "start": 105.964,
+          "end": 106.432
+        },
+        {
+          "text": "weather",
+          "start": 106.432,
+          "end": 106.842
+        },
+        {
+          "text": "exposed",
+          "start": 106.842,
+          "end": 107.252
+        },
+        {
+          "text": "areas",
+          "start": 107.252,
+          "end": 107.544
+        }
+      ]
+    },
+    {
+      "start": 107.544,
+      "end": 108.891,
+      "text": "THAT HAD BEEN INACCESSIBLE",
+      "words": [
+        {
+          "text": "that",
+          "start": 107.544,
+          "end": 107.779
+        },
+        {
+          "text": "had",
+          "start": 107.779,
+          "end": 107.954
+        },
+        {
+          "text": "been",
+          "start": 107.954,
+          "end": 108.188
+        },
+        {
+          "text": "inaccessible",
+          "start": 108.188,
+          "end": 108.891
+        }
+      ]
+    },
+    {
+      "start": 108.891,
+      "end": 109.886,
+      "text": "DURING WINTER.",
+      "words": [
+        {
+          "text": "during",
+          "start": 108.891,
+          "end": 109.242
+        },
+        {
+          "text": "winter.",
+          "start": 109.242,
+          "end": 109.886
+        }
+      ]
+    },
+    {
+      "start": 109.886,
+      "end": 111.525,
+      "text": "EVENTUALLY, SEARCHERS FOUND A",
+      "words": [
+        {
+          "text": "Eventually,",
+          "start": 109.886,
+          "end": 110.589
+        },
+        {
+          "text": "searchers",
+          "start": 110.589,
+          "end": 111.115
+        },
+        {
+          "text": "found",
+          "start": 111.115,
+          "end": 111.408
+        },
+        {
+          "text": "a",
+          "start": 111.408,
+          "end": 111.525
+        }
+      ]
+    },
+    {
+      "start": 111.525,
+      "end": 113.34,
+      "text": "REMOTE FOREST SERVICE TRAILER.",
+      "words": [
+        {
+          "text": "remote",
+          "start": 111.525,
+          "end": 111.877
+        },
+        {
+          "text": "Forest",
+          "start": 111.877,
+          "end": 112.228
+        },
+        {
+          "text": "Service",
+          "start": 112.228,
+          "end": 112.638
+        },
+        {
+          "text": "trailer.",
+          "start": 112.638,
+          "end": 113.34
+        }
+      ]
+    },
+    {
+      "start": 113.34,
+      "end": 114.218,
+      "text": "IT WAS LOCATED FAR",
+      "words": [
+        {
+          "text": "It",
+          "start": 113.34,
+          "end": 113.457
+        },
+        {
+          "text": "was",
+          "start": 113.457,
+          "end": 113.633
+        },
+        {
+          "text": "located",
+          "start": 113.633,
+          "end": 114.043
+        },
+        {
+          "text": "far",
+          "start": 114.043,
+          "end": 114.218
+        }
+      ]
+    },
+    {
+      "start": 114.218,
+      "end": 115.331,
+      "text": "FROM THE ABANDONED CAR",
+      "words": [
+        {
+          "text": "from",
+          "start": 114.218,
+          "end": 114.452
+        },
+        {
+          "text": "the",
+          "start": 114.452,
+          "end": 114.628
+        },
+        {
+          "text": "abandoned",
+          "start": 114.628,
+          "end": 115.155
+        },
+        {
+          "text": "car",
+          "start": 115.155,
+          "end": 115.331
+        }
+      ]
+    },
+    {
+      "start": 115.331,
+      "end": 116.267,
+      "text": "AND BECAME THE MOST",
+      "words": [
+        {
+          "text": "and",
+          "start": 115.331,
+          "end": 115.506
+        },
+        {
+          "text": "became",
+          "start": 115.506,
+          "end": 115.858
+        },
+        {
+          "text": "the",
+          "start": 115.858,
+          "end": 116.033
+        },
+        {
+          "text": "most",
+          "start": 116.033,
+          "end": 116.267
+        }
+      ]
+    },
+    {
+      "start": 116.267,
+      "end": 117.672,
+      "text": "DISTURBING DISCOVERY IN THE",
+      "words": [
+        {
+          "text": "disturbing",
+          "start": 116.267,
+          "end": 116.853
+        },
+        {
+          "text": "discovery",
+          "start": 116.853,
+          "end": 117.38
+        },
+        {
+          "text": "in",
+          "start": 117.38,
+          "end": 117.497
+        },
+        {
+          "text": "the",
+          "start": 117.497,
+          "end": 117.672
+        }
+      ]
+    },
+    {
+      "start": 117.672,
+      "end": 118.199,
+      "text": "CASE.",
+      "words": [
+        {
+          "text": "case.",
+          "start": 117.672,
+          "end": 118.199
+        }
+      ]
+    },
+    {
+      "start": 118.199,
+      "end": 119.897,
+      "text": "INSIDE, INVESTIGATORS FOUND THE",
+      "words": [
+        {
+          "text": "Inside,",
+          "start": 118.199,
+          "end": 118.668
+        },
+        {
+          "text": "investigators",
+          "start": 118.668,
+          "end": 119.429
+        },
+        {
+          "text": "found",
+          "start": 119.429,
+          "end": 119.721
+        },
+        {
+          "text": "the",
+          "start": 119.721,
+          "end": 119.897
+        }
+      ]
+    },
+    {
+      "start": 119.897,
+      "end": 121.244,
+      "text": "REMAINS OF TED WEIHER.",
+      "words": [
+        {
+          "text": "remains",
+          "start": 119.897,
+          "end": 120.307
+        },
+        {
+          "text": "of",
+          "start": 120.307,
+          "end": 120.424
+        },
+        {
+          "text": "Ted",
+          "start": 120.424,
+          "end": 120.6
+        },
+        {
+          "text": "Weiher.",
+          "start": 120.6,
+          "end": 121.244
+        }
+      ]
+    },
+    {
+      "start": 121.244,
+      "end": 122.531,
+      "text": "EVIDENCE SUGGESTED HE HAD",
+      "words": [
+        {
+          "text": "Evidence",
+          "start": 121.244,
+          "end": 121.712
+        },
+        {
+          "text": "suggested",
+          "start": 121.712,
+          "end": 122.239
+        },
+        {
+          "text": "he",
+          "start": 122.239,
+          "end": 122.356
+        },
+        {
+          "text": "had",
+          "start": 122.356,
+          "end": 122.531
+        }
+      ]
+    },
+    {
+      "start": 122.531,
+      "end": 123.644,
+      "text": "SURVIVED FOR A PERIOD",
+      "words": [
+        {
+          "text": "survived",
+          "start": 122.531,
+          "end": 123.0
+        },
+        {
+          "text": "for",
+          "start": 123.0,
+          "end": 123.175
+        },
+        {
+          "text": "a",
+          "start": 123.175,
+          "end": 123.293
+        },
+        {
+          "text": "period",
+          "start": 123.293,
+          "end": 123.644
+        }
+      ]
+    },
+    {
+      "start": 123.644,
+      "end": 125.283,
+      "text": "AFTER REACHING THE TRAILER.",
+      "words": [
+        {
+          "text": "after",
+          "start": 123.644,
+          "end": 123.936
+        },
+        {
+          "text": "reaching",
+          "start": 123.936,
+          "end": 124.405
+        },
+        {
+          "text": "the",
+          "start": 124.405,
+          "end": 124.58
+        },
+        {
+          "text": "trailer.",
+          "start": 124.58,
+          "end": 125.283
+        }
+      ]
+    },
+    {
+      "start": 125.283,
+      "end": 126.981,
+      "text": "THE TRAILER CONTAINED SUPPLIES,",
+      "words": [
+        {
+          "text": "The",
+          "start": 125.283,
+          "end": 125.459
+        },
+        {
+          "text": "trailer",
+          "start": 125.459,
+          "end": 125.868
+        },
+        {
+          "text": "contained",
+          "start": 125.868,
+          "end": 126.395
+        },
+        {
+          "text": "supplies,",
+          "start": 126.395,
+          "end": 126.981
+        }
+      ]
+    },
+    {
+      "start": 126.981,
+      "end": 128.327,
+      "text": "INCLUDING FOOD AND HEATING",
+      "words": [
+        {
+          "text": "including",
+          "start": 126.981,
+          "end": 127.508
+        },
+        {
+          "text": "food",
+          "start": 127.508,
+          "end": 127.742
+        },
+        {
+          "text": "and",
+          "start": 127.742,
+          "end": 127.917
+        },
+        {
+          "text": "heating",
+          "start": 127.917,
+          "end": 128.327
+        }
+      ]
+    },
+    {
+      "start": 128.327,
+      "end": 129.147,
+      "text": "EQUIPMENT.",
+      "words": [
+        {
+          "text": "equipment.",
+          "start": 128.327,
+          "end": 129.147
+        }
+      ]
+    },
+    {
+      "start": 129.147,
+      "end": 130.259,
+      "text": "YET THE RESOURCES THAT",
+      "words": [
+        {
+          "text": "Yet",
+          "start": 129.147,
+          "end": 129.322
+        },
+        {
+          "text": "the",
+          "start": 129.322,
+          "end": 129.498
+        },
+        {
+          "text": "resources",
+          "start": 129.498,
+          "end": 130.025
+        },
+        {
+          "text": "that",
+          "start": 130.025,
+          "end": 130.259
+        }
+      ]
+    },
+    {
+      "start": 130.259,
+      "end": 131.547,
+      "text": "MIGHT HAVE HELPED SOMEONE",
+      "words": [
+        {
+          "text": "might",
+          "start": 130.259,
+          "end": 130.552
+        },
+        {
+          "text": "have",
+          "start": 130.552,
+          "end": 130.786
+        },
+        {
+          "text": "helped",
+          "start": 130.786,
+          "end": 131.137
+        },
+        {
+          "text": "someone",
+          "start": 131.137,
+          "end": 131.547
+        }
+      ]
+    },
+    {
+      "start": 131.547,
+      "end": 132.542,
+      "text": "SURVIVE HAD NOT BEEN",
+      "words": [
+        {
+          "text": "survive",
+          "start": 131.547,
+          "end": 131.957
+        },
+        {
+          "text": "had",
+          "start": 131.957,
+          "end": 132.133
+        },
+        {
+          "text": "not",
+          "start": 132.133,
+          "end": 132.308
+        },
+        {
+          "text": "been",
+          "start": 132.308,
+          "end": 132.542
+        }
+      ]
+    },
+    {
+      "start": 132.542,
+      "end": 133.655,
+      "text": "USED AS EXPECTED.",
+      "words": [
+        {
+          "text": "used",
+          "start": 132.542,
+          "end": 132.777
+        },
+        {
+          "text": "as",
+          "start": 132.777,
+          "end": 132.894
+        },
+        {
+          "text": "expected.",
+          "start": 132.894,
+          "end": 133.655
+        }
+      ]
+    },
+    {
+      "start": 133.655,
+      "end": 134.767,
+      "text": "FOOD WAS PRESENT, AND",
+      "words": [
+        {
+          "text": "Food",
+          "start": 133.655,
+          "end": 133.889
+        },
+        {
+          "text": "was",
+          "start": 133.889,
+          "end": 134.065
+        },
+        {
+          "text": "present,",
+          "start": 134.065,
+          "end": 134.591
+        },
+        {
+          "text": "and",
+          "start": 134.591,
+          "end": 134.767
+        }
+      ]
+    },
+    {
+      "start": 134.767,
+      "end": 136.114,
+      "text": "THERE WERE FACILITIES THAT",
+      "words": [
+        {
+          "text": "there",
+          "start": 134.767,
+          "end": 135.06
+        },
+        {
+          "text": "were",
+          "start": 135.06,
+          "end": 135.294
+        },
+        {
+          "text": "facilities",
+          "start": 135.294,
+          "end": 135.879
+        },
+        {
+          "text": "that",
+          "start": 135.879,
+          "end": 136.114
+        }
+      ]
+    },
+    {
+      "start": 136.114,
+      "end": 137.753,
+      "text": "COULD HAVE PROVIDED WARMTH.",
+      "words": [
+        {
+          "text": "could",
+          "start": 136.114,
+          "end": 136.406
+        },
+        {
+          "text": "have",
+          "start": 136.406,
+          "end": 136.64
+        },
+        {
+          "text": "provided",
+          "start": 136.64,
+          "end": 137.109
+        },
+        {
+          "text": "warmth.",
+          "start": 137.109,
+          "end": 137.753
+        }
+      ]
+    },
+    {
+      "start": 137.753,
+      "end": 138.455,
+      "text": "WHY DID THE MEN",
+      "words": [
+        {
+          "text": "Why",
+          "start": 137.753,
+          "end": 137.928
+        },
+        {
+          "text": "did",
+          "start": 137.928,
+          "end": 138.104
+        },
+        {
+          "text": "the",
+          "start": 138.104,
+          "end": 138.28
+        },
+        {
+          "text": "men",
+          "start": 138.28,
+          "end": 138.455
+        }
+      ]
+    },
+    {
+      "start": 138.455,
+      "end": 139.275,
+      "text": "NOT MAKE FULL USE",
+      "words": [
+        {
+          "text": "not",
+          "start": 138.455,
+          "end": 138.631
+        },
+        {
+          "text": "make",
+          "start": 138.631,
+          "end": 138.865
+        },
+        {
+          "text": "full",
+          "start": 138.865,
+          "end": 139.099
+        },
+        {
+          "text": "use",
+          "start": 139.099,
+          "end": 139.275
+        }
+      ]
+    },
+    {
+      "start": 139.275,
+      "end": 139.919,
+      "text": "OF THEM?",
+      "words": [
+        {
+          "text": "of",
+          "start": 139.275,
+          "end": 139.392
+        },
+        {
+          "text": "them?",
+          "start": 139.392,
+          "end": 139.919
+        }
+      ]
+    },
+    {
+      "start": 139.919,
+      "end": 141.675,
+      "text": "INVESTIGATORS FOUND EVIDENCE THAT",
+      "words": [
+        {
+          "text": "Investigators",
+          "start": 139.919,
+          "end": 140.68
+        },
+        {
+          "text": "found",
+          "start": 140.68,
+          "end": 140.973
+        },
+        {
+          "text": "evidence",
+          "start": 140.973,
+          "end": 141.441
+        },
+        {
+          "text": "that",
+          "start": 141.441,
+          "end": 141.675
+        }
+      ]
+    },
+    {
+      "start": 141.675,
+      "end": 142.553,
+      "text": "SOME FOOD HAD BEEN",
+      "words": [
+        {
+          "text": "some",
+          "start": 141.675,
+          "end": 141.909
+        },
+        {
+          "text": "food",
+          "start": 141.909,
+          "end": 142.144
+        },
+        {
+          "text": "had",
+          "start": 142.144,
+          "end": 142.319
+        },
+        {
+          "text": "been",
+          "start": 142.319,
+          "end": 142.553
+        }
+      ]
+    },
+    {
+      "start": 142.553,
+      "end": 143.139,
+      "text": "EATEN.",
+      "words": [
+        {
+          "text": "eaten.",
+          "start": 142.553,
+          "end": 143.139
+        }
+      ]
+    },
+    {
+      "start": 143.139,
+      "end": 144.485,
+      "text": "THE DETAILS SUGGESTED THAT",
+      "words": [
+        {
+          "text": "The",
+          "start": 143.139,
+          "end": 143.314
+        },
+        {
+          "text": "details",
+          "start": 143.314,
+          "end": 143.724
+        },
+        {
+          "text": "suggested",
+          "start": 143.724,
+          "end": 144.251
+        },
+        {
+          "text": "that",
+          "start": 144.251,
+          "end": 144.485
+        }
+      ]
+    },
+    {
+      "start": 144.485,
+      "end": 145.422,
+      "text": "AT LEAST ONE PERSON",
+      "words": [
+        {
+          "text": "at",
+          "start": 144.485,
+          "end": 144.602
+        },
+        {
+          "text": "least",
+          "start": 144.602,
+          "end": 144.895
+        },
+        {
+          "text": "one",
+          "start": 144.895,
+          "end": 145.071
+        },
+        {
+          "text": "person",
+          "start": 145.071,
+          "end": 145.422
+        }
+      ]
+    },
+    {
+      "start": 145.422,
+      "end": 146.651,
+      "text": "HAD REMAINED ALIVE THERE",
+      "words": [
+        {
+          "text": "had",
+          "start": 145.422,
+          "end": 145.598
+        },
+        {
+          "text": "remained",
+          "start": 145.598,
+          "end": 146.066
+        },
+        {
+          "text": "alive",
+          "start": 146.066,
+          "end": 146.359
+        },
+        {
+          "text": "there",
+          "start": 146.359,
+          "end": 146.651
+        }
+      ]
+    },
+    {
+      "start": 146.651,
+      "end": 147.588,
+      "text": "FOR SOME TIME.",
+      "words": [
+        {
+          "text": "for",
+          "start": 146.651,
+          "end": 146.827
+        },
+        {
+          "text": "some",
+          "start": 146.827,
+          "end": 147.061
+        },
+        {
+          "text": "time.",
+          "start": 147.061,
+          "end": 147.588
+        }
+      ]
+    },
+    {
+      "start": 147.588,
+      "end": 148.583,
+      "text": "THE CONDITION OF THE",
+      "words": [
+        {
+          "text": "The",
+          "start": 147.588,
+          "end": 147.764
+        },
+        {
+          "text": "condition",
+          "start": 147.764,
+          "end": 148.291
+        },
+        {
+          "text": "of",
+          "start": 148.291,
+          "end": 148.408
+        },
+        {
+          "text": "the",
+          "start": 148.408,
+          "end": 148.583
+        }
+      ]
+    },
+    {
+      "start": 148.583,
+      "end": 149.988,
+      "text": "TRAILER AND THE SURROUNDING",
+      "words": [
+        {
+          "text": "trailer",
+          "start": 148.583,
+          "end": 148.993
+        },
+        {
+          "text": "and",
+          "start": 148.993,
+          "end": 149.169
+        },
+        {
+          "text": "the",
+          "start": 149.169,
+          "end": 149.344
+        },
+        {
+          "text": "surrounding",
+          "start": 149.344,
+          "end": 149.988
+        }
+      ]
+    },
+    {
+      "start": 149.988,
+      "end": 151.393,
+      "text": "AREA RAISED QUESTIONS ABOUT",
+      "words": [
+        {
+          "text": "area",
+          "start": 149.988,
+          "end": 150.223
+        },
+        {
+          "text": "raised",
+          "start": 150.223,
+          "end": 150.574
+        },
+        {
+          "text": "questions",
+          "start": 150.574,
+          "end": 151.101
+        },
+        {
+          "text": "about",
+          "start": 151.101,
+          "end": 151.393
+        }
+      ]
+    },
+    {
+      "start": 151.393,
+      "end": 152.33,
+      "text": "WHAT THE MEN KNEW,",
+      "words": [
+        {
+          "text": "what",
+          "start": 151.393,
+          "end": 151.628
+        },
+        {
+          "text": "the",
+          "start": 151.628,
+          "end": 151.803
+        },
+        {
+          "text": "men",
+          "start": 151.803,
+          "end": 151.979
+        },
+        {
+          "text": "knew,",
+          "start": 151.979,
+          "end": 152.33
+        }
+      ]
+    },
+    {
+      "start": 152.33,
+      "end": 153.442,
+      "text": "WHAT THEY FEARED, AND",
+      "words": [
+        {
+          "text": "what",
+          "start": 152.33,
+          "end": 152.564
+        },
+        {
+          "text": "they",
+          "start": 152.564,
+          "end": 152.798
+        },
+        {
+          "text": "feared,",
+          "start": 152.798,
+          "end": 153.267
+        },
+        {
+          "text": "and",
+          "start": 153.267,
+          "end": 153.442
+        }
+      ]
+    },
+    {
+      "start": 153.442,
+      "end": 154.965,
+      "text": "WHETHER THEY UNDERSTOOD WHERE",
+      "words": [
+        {
+          "text": "whether",
+          "start": 153.442,
+          "end": 153.852
+        },
+        {
+          "text": "they",
+          "start": 153.852,
+          "end": 154.086
+        },
+        {
+          "text": "understood",
+          "start": 154.086,
+          "end": 154.672
+        },
+        {
+          "text": "where",
+          "start": 154.672,
+          "end": 154.965
+        }
+      ]
+    },
+    {
+      "start": 154.965,
+      "end": 155.726,
+      "text": "THEY WERE.",
+      "words": [
+        {
+          "text": "they",
+          "start": 154.965,
+          "end": 155.199
+        },
+        {
+          "text": "were.",
+          "start": 155.199,
+          "end": 155.726
+        }
+      ]
+    },
+    {
+      "start": 155.726,
+      "end": 156.955,
+      "text": "OTHER REMAINS WERE FOUND",
+      "words": [
+        {
+          "text": "Other",
+          "start": 155.726,
+          "end": 156.018
+        },
+        {
+          "text": "remains",
+          "start": 156.018,
+          "end": 156.428
+        },
+        {
+          "text": "were",
+          "start": 156.428,
+          "end": 156.662
+        },
+        {
+          "text": "found",
+          "start": 156.662,
+          "end": 156.955
+        }
+      ]
+    },
+    {
+      "start": 156.955,
+      "end": 158.536,
+      "text": "IN THE SURROUNDING REGION.",
+      "words": [
+        {
+          "text": "in",
+          "start": 156.955,
+          "end": 157.072
+        },
+        {
+          "text": "the",
+          "start": 157.072,
+          "end": 157.248
+        },
+        {
+          "text": "surrounding",
+          "start": 157.248,
+          "end": 157.892
+        },
+        {
+          "text": "region.",
+          "start": 157.892,
+          "end": 158.536
+        }
+      ]
+    },
+    {
+      "start": 158.536,
+      "end": 159.297,
+      "text": "FOUR OF THE FIVE",
+      "words": [
+        {
+          "text": "Four",
+          "start": 158.536,
+          "end": 158.77
+        },
+        {
+          "text": "of",
+          "start": 158.77,
+          "end": 158.887
+        },
+        {
+          "text": "the",
+          "start": 158.887,
+          "end": 159.063
+        },
+        {
+          "text": "five",
+          "start": 159.063,
+          "end": 159.297
+        }
+      ]
+    },
+    {
+      "start": 159.297,
+      "end": 160.819,
+      "text": "MEN WERE EVENTUALLY ACCOUNTED",
+      "words": [
+        {
+          "text": "men",
+          "start": 159.297,
+          "end": 159.472
+        },
+        {
+          "text": "were",
+          "start": 159.472,
+          "end": 159.707
+        },
+        {
+          "text": "eventually",
+          "start": 159.707,
+          "end": 160.292
+        },
+        {
+          "text": "accounted",
+          "start": 160.292,
+          "end": 160.819
+        }
+      ]
+    },
+    {
+      "start": 160.819,
+      "end": 161.931,
+      "text": "FOR, BUT GARY MATHIAS",
+      "words": [
+        {
+          "text": "for,",
+          "start": 160.819,
+          "end": 161.112
+        },
+        {
+          "text": "but",
+          "start": 161.112,
+          "end": 161.287
+        },
+        {
+          "text": "Gary",
+          "start": 161.287,
+          "end": 161.521
+        },
+        {
+          "text": "Mathias",
+          "start": 161.521,
+          "end": 161.931
+        }
+      ]
+    },
+    {
+      "start": 161.931,
+      "end": 162.985,
+      "text": "WAS NEVER FOUND.",
+      "words": [
+        {
+          "text": "was",
+          "start": 161.931,
+          "end": 162.107
+        },
+        {
+          "text": "never",
+          "start": 162.107,
+          "end": 162.4
+        },
+        {
+          "text": "found.",
+          "start": 162.4,
+          "end": 162.985
+        }
+      ]
+    },
+    {
+      "start": 162.985,
+      "end": 163.922,
+      "text": "THE LOCATION OF THE",
+      "words": [
+        {
+          "text": "The",
+          "start": 162.985,
+          "end": 163.161
+        },
+        {
+          "text": "location",
+          "start": 163.161,
+          "end": 163.629
+        },
+        {
+          "text": "of",
+          "start": 163.629,
+          "end": 163.746
+        },
+        {
+          "text": "the",
+          "start": 163.746,
+          "end": 163.922
+        }
+      ]
+    },
+    {
+      "start": 163.922,
+      "end": 165.327,
+      "text": "DISCOVERIES SHOWED THAT THE",
+      "words": [
+        {
+          "text": "discoveries",
+          "start": 163.922,
+          "end": 164.566
+        },
+        {
+          "text": "showed",
+          "start": 164.566,
+          "end": 164.917
+        },
+        {
+          "text": "that",
+          "start": 164.917,
+          "end": 165.151
+        },
+        {
+          "text": "the",
+          "start": 165.151,
+          "end": 165.327
+        }
+      ]
+    },
+    {
+      "start": 165.327,
+      "end": 166.673,
+      "text": "GROUP HAD BECOME SEPARATED",
+      "words": [
+        {
+          "text": "group",
+          "start": 165.327,
+          "end": 165.619
+        },
+        {
+          "text": "had",
+          "start": 165.619,
+          "end": 165.795
+        },
+        {
+          "text": "become",
+          "start": 165.795,
+          "end": 166.146
+        },
+        {
+          "text": "separated",
+          "start": 166.146,
+          "end": 166.673
+        }
+      ]
+    },
+    {
+      "start": 166.673,
+      "end": 167.844,
+      "text": "OR HAD TRAVELED THROUGH",
+      "words": [
+        {
+          "text": "or",
+          "start": 166.673,
+          "end": 166.79
+        },
+        {
+          "text": "had",
+          "start": 166.79,
+          "end": 166.966
+        },
+        {
+          "text": "traveled",
+          "start": 166.966,
+          "end": 167.434
+        },
+        {
+          "text": "through",
+          "start": 167.434,
+          "end": 167.844
+        }
+      ]
+    },
+    {
+      "start": 167.844,
+      "end": 168.956,
+      "text": "THE WILDERNESS IN WAYS",
+      "words": [
+        {
+          "text": "the",
+          "start": 167.844,
+          "end": 168.02
+        },
+        {
+          "text": "wilderness",
+          "start": 168.02,
+          "end": 168.605
+        },
+        {
+          "text": "in",
+          "start": 168.605,
+          "end": 168.722
+        },
+        {
+          "text": "ways",
+          "start": 168.722,
+          "end": 168.956
+        }
+      ]
+    },
+    {
+      "start": 168.956,
+      "end": 169.776,
+      "text": "THAT COULD NOT BE",
+      "words": [
+        {
+          "text": "that",
+          "start": 168.956,
+          "end": 169.191
+        },
+        {
+          "text": "could",
+          "start": 169.191,
+          "end": 169.483
+        },
+        {
+          "text": "not",
+          "start": 169.483,
+          "end": 169.659
+        },
+        {
+          "text": "be",
+          "start": 169.659,
+          "end": 169.776
+        }
+      ]
+    },
+    {
+      "start": 169.776,
+      "end": 171.123,
+      "text": "FULLY RECONSTRUCTED.",
+      "words": [
+        {
+          "text": "fully",
+          "start": 169.776,
+          "end": 170.069
+        },
+        {
+          "text": "reconstructed.",
+          "start": 170.069,
+          "end": 171.123
+        }
+      ]
+    },
+    {
+      "start": 171.123,
+      "end": 172.352,
+      "text": "ONE POSSIBILITY WAS THAT",
+      "words": [
+        {
+          "text": "One",
+          "start": 171.123,
+          "end": 171.298
+        },
+        {
+          "text": "possibility",
+          "start": 171.298,
+          "end": 171.942
+        },
+        {
+          "text": "was",
+          "start": 171.942,
+          "end": 172.118
+        },
+        {
+          "text": "that",
+          "start": 172.118,
+          "end": 172.352
+        }
+      ]
+    },
+    {
+      "start": 172.352,
+      "end": 173.23,
+      "text": "THE MEN HAD BECOME",
+      "words": [
+        {
+          "text": "the",
+          "start": 172.352,
+          "end": 172.528
+        },
+        {
+          "text": "men",
+          "start": 172.528,
+          "end": 172.703
+        },
+        {
+          "text": "had",
+          "start": 172.703,
+          "end": 172.879
+        },
+        {
+          "text": "become",
+          "start": 172.879,
+          "end": 173.23
+        }
+      ]
+    },
+    {
+      "start": 173.23,
+      "end": 174.225,
+      "text": "LOST AFTER TAKING A",
+      "words": [
+        {
+          "text": "lost",
+          "start": 173.23,
+          "end": 173.464
+        },
+        {
+          "text": "after",
+          "start": 173.464,
+          "end": 173.757
+        },
+        {
+          "text": "taking",
+          "start": 173.757,
+          "end": 174.108
+        },
+        {
+          "text": "a",
+          "start": 174.108,
+          "end": 174.225
+        }
+      ]
+    },
+    {
+      "start": 174.225,
+      "end": 175.045,
+      "text": "WRONG TURN.",
+      "words": [
+        {
+          "text": "wrong",
+          "start": 174.225,
+          "end": 174.518
+        },
+        {
+          "text": "turn.",
+          "start": 174.518,
+          "end": 175.045
+        }
+      ]
+    },
+    {
+      "start": 175.045,
+      "end": 176.274,
+      "text": "BUT THAT EXPLANATION DID",
+      "words": [
+        {
+          "text": "But",
+          "start": 175.045,
+          "end": 175.221
+        },
+        {
+          "text": "that",
+          "start": 175.221,
+          "end": 175.455
+        },
+        {
+          "text": "explanation",
+          "start": 175.455,
+          "end": 176.099
+        },
+        {
+          "text": "did",
+          "start": 176.099,
+          "end": 176.274
+        }
+      ]
+    },
+    {
+      "start": 176.274,
+      "end": 177.621,
+      "text": "NOT COMFORTABLY ANSWER WHY",
+      "words": [
+        {
+          "text": "not",
+          "start": 176.274,
+          "end": 176.45
+        },
+        {
+          "text": "comfortably",
+          "start": 176.45,
+          "end": 177.094
+        },
+        {
+          "text": "answer",
+          "start": 177.094,
+          "end": 177.445
+        },
+        {
+          "text": "why",
+          "start": 177.445,
+          "end": 177.621
+        }
+      ]
+    },
+    {
+      "start": 177.621,
+      "end": 178.616,
+      "text": "THEY LEFT A WORKING",
+      "words": [
+        {
+          "text": "they",
+          "start": 177.621,
+          "end": 177.855
+        },
+        {
+          "text": "left",
+          "start": 177.855,
+          "end": 178.089
+        },
+        {
+          "text": "a",
+          "start": 178.089,
+          "end": 178.206
+        },
+        {
+          "text": "working",
+          "start": 178.206,
+          "end": 178.616
+        }
+      ]
+    },
+    {
+      "start": 178.616,
+      "end": 179.084,
+      "text": "CAR.",
+      "words": [
+        {
+          "text": "car.",
+          "start": 178.616,
+          "end": 179.084
+        }
+      ]
+    },
+    {
+      "start": 179.084,
+      "end": 180.841,
+      "text": "ANOTHER POSSIBILITY INVOLVED FEAR",
+      "words": [
+        {
+          "text": "Another",
+          "start": 179.084,
+          "end": 179.494
+        },
+        {
+          "text": "possibility",
+          "start": 179.494,
+          "end": 180.138
+        },
+        {
+          "text": "involved",
+          "start": 180.138,
+          "end": 180.607
+        },
+        {
+          "text": "fear",
+          "start": 180.607,
+          "end": 180.841
+        }
+      ]
+    },
+    {
+      "start": 180.841,
+      "end": 181.777,
+      "text": "OR CONFUSION.",
+      "words": [
+        {
+          "text": "or",
+          "start": 180.841,
+          "end": 180.958
+        },
+        {
+          "text": "confusion.",
+          "start": 180.958,
+          "end": 181.777
+        }
+      ]
+    },
+    {
+      "start": 181.777,
+      "end": 182.89,
+      "text": "A SOUND, A PERSON,",
+      "words": [
+        {
+          "text": "A",
+          "start": 181.777,
+          "end": 181.895
+        },
+        {
+          "text": "sound,",
+          "start": 181.895,
+          "end": 182.304
+        },
+        {
+          "text": "a",
+          "start": 182.304,
+          "end": 182.421
+        },
+        {
+          "text": "person,",
+          "start": 182.421,
+          "end": 182.89
+        }
+      ]
+    },
+    {
+      "start": 182.89,
+      "end": 183.534,
+      "text": "OR AN EVENT ON",
+      "words": [
+        {
+          "text": "or",
+          "start": 182.89,
+          "end": 183.007
+        },
+        {
+          "text": "an",
+          "start": 183.007,
+          "end": 183.124
+        },
+        {
+          "text": "event",
+          "start": 183.124,
+          "end": 183.417
+        },
+        {
+          "text": "on",
+          "start": 183.417,
+          "end": 183.534
+        }
+      ]
+    },
+    {
+      "start": 183.534,
+      "end": 184.47,
+      "text": "THE ROAD MIGHT HAVE",
+      "words": [
+        {
+          "text": "the",
+          "start": 183.534,
+          "end": 183.709
+        },
+        {
+          "text": "road",
+          "start": 183.709,
+          "end": 183.944
+        },
+        {
+          "text": "might",
+          "start": 183.944,
+          "end": 184.236
+        },
+        {
+          "text": "have",
+          "start": 184.236,
+          "end": 184.47
+        }
+      ]
+    },
+    {
+      "start": 184.47,
+      "end": 185.641,
+      "text": "CAUSED THEM TO CONTINUE",
+      "words": [
+        {
+          "text": "caused",
+          "start": 184.47,
+          "end": 184.822
+        },
+        {
+          "text": "them",
+          "start": 184.822,
+          "end": 185.056
+        },
+        {
+          "text": "to",
+          "start": 185.056,
+          "end": 185.173
+        },
+        {
+          "text": "continue",
+          "start": 185.173,
+          "end": 185.641
+        }
+      ]
+    },
+    {
+      "start": 185.641,
+      "end": 186.402,
+      "text": "ON FOOT, BUT NO",
+      "words": [
+        {
+          "text": "on",
+          "start": 185.641,
+          "end": 185.758
+        },
+        {
+          "text": "foot,",
+          "start": 185.758,
+          "end": 186.11
+        },
+        {
+          "text": "but",
+          "start": 186.11,
+          "end": 186.285
+        },
+        {
+          "text": "no",
+          "start": 186.285,
+          "end": 186.402
+        }
+      ]
+    },
+    {
+      "start": 186.402,
+      "end": 187.807,
+      "text": "THEORY HAS BEEN PROVEN.",
+      "words": [
+        {
+          "text": "theory",
+          "start": 186.402,
+          "end": 186.754
+        },
+        {
+          "text": "has",
+          "start": 186.754,
+          "end": 186.929
+        },
+        {
+          "text": "been",
+          "start": 186.929,
+          "end": 187.163
+        },
+        {
+          "text": "proven.",
+          "start": 187.163,
+          "end": 187.807
+        }
+      ]
+    },
+    {
+      "start": 187.807,
+      "end": 189.037,
+      "text": "SOME ACCOUNTS FOCUSED ON",
+      "words": [
+        {
+          "text": "Some",
+          "start": 187.807,
+          "end": 188.042
+        },
+        {
+          "text": "accounts",
+          "start": 188.042,
+          "end": 188.51
+        },
+        {
+          "text": "focused",
+          "start": 188.51,
+          "end": 188.92
+        },
+        {
+          "text": "on",
+          "start": 188.92,
+          "end": 189.037
+        }
+      ]
+    },
+    {
+      "start": 189.037,
+      "end": 190.208,
+      "text": "THE GROUP'S BEHAVIOR AND",
+      "words": [
+        {
+          "text": "the",
+          "start": 189.037,
+          "end": 189.212
+        },
+        {
+          "text": "group's",
+          "start": 189.212,
+          "end": 189.564
+        },
+        {
+          "text": "behavior",
+          "start": 189.564,
+          "end": 190.032
+        },
+        {
+          "text": "and",
+          "start": 190.032,
+          "end": 190.208
+        }
+      ]
+    },
+    {
+      "start": 190.208,
+      "end": 191.379,
+      "text": "VULNERABILITIES.",
+      "words": [
+        {
+          "text": "vulnerabilities.",
+          "start": 190.208,
+          "end": 191.379
+        }
+      ]
+    },
+    {
+      "start": 191.379,
+      "end": 192.901,
+      "text": "THEIR DISABILITIES SHOULD NOT",
+      "words": [
+        {
+          "text": "Their",
+          "start": 191.379,
+          "end": 191.671
+        },
+        {
+          "text": "disabilities",
+          "start": 191.671,
+          "end": 192.374
+        },
+        {
+          "text": "should",
+          "start": 192.374,
+          "end": 192.725
+        },
+        {
+          "text": "not",
+          "start": 192.725,
+          "end": 192.901
+        }
+      ]
+    },
+    {
+      "start": 192.901,
+      "end": 193.662,
+      "text": "BE TREATED AS A",
+      "words": [
+        {
+          "text": "be",
+          "start": 192.901,
+          "end": 193.018
+        },
+        {
+          "text": "treated",
+          "start": 193.018,
+          "end": 193.428
+        },
+        {
+          "text": "as",
+          "start": 193.428,
+          "end": 193.545
+        },
+        {
+          "text": "a",
+          "start": 193.545,
+          "end": 193.662
+        }
+      ]
+    },
+    {
+      "start": 193.662,
+      "end": 195.125,
+      "text": "COMPLETE EXPLANATION FOR THE",
+      "words": [
+        {
+          "text": "complete",
+          "start": 193.662,
+          "end": 194.13
+        },
+        {
+          "text": "explanation",
+          "start": 194.13,
+          "end": 194.774
+        },
+        {
+          "text": "for",
+          "start": 194.774,
+          "end": 194.95
+        },
+        {
+          "text": "the",
+          "start": 194.95,
+          "end": 195.125
+        }
+      ]
+    },
+    {
+      "start": 195.125,
+      "end": 195.828,
+      "text": "MYSTERY.",
+      "words": [
+        {
+          "text": "mystery.",
+          "start": 195.125,
+          "end": 195.828
+        }
+      ]
+    },
+    {
+      "start": 195.828,
+      "end": 197.291,
+      "text": "FAMILIES CHALLENGED PARTS OF",
+      "words": [
+        {
+          "text": "Families",
+          "start": 195.828,
+          "end": 196.296
+        },
+        {
+          "text": "challenged",
+          "start": 196.296,
+          "end": 196.882
+        },
+        {
+          "text": "parts",
+          "start": 196.882,
+          "end": 197.174
+        },
+        {
+          "text": "of",
+          "start": 197.174,
+          "end": 197.291
+        }
+      ]
+    },
+    {
+      "start": 197.291,
+      "end": 198.638,
+      "text": "THE OFFICIAL NARRATIVE AND",
+      "words": [
+        {
+          "text": "the",
+          "start": 197.291,
+          "end": 197.467
+        },
+        {
+          "text": "official",
+          "start": 197.467,
+          "end": 197.935
+        },
+        {
+          "text": "narrative",
+          "start": 197.935,
+          "end": 198.462
+        },
+        {
+          "text": "and",
+          "start": 198.462,
+          "end": 198.638
+        }
+      ]
+    },
+    {
+      "start": 198.638,
+      "end": 199.633,
+      "text": "CONTINUED TO ASK WHY",
+      "words": [
+        {
+          "text": "continued",
+          "start": 198.638,
+          "end": 199.165
+        },
+        {
+          "text": "to",
+          "start": 199.165,
+          "end": 199.282
+        },
+        {
+          "text": "ask",
+          "start": 199.282,
+          "end": 199.458
+        },
+        {
+          "text": "why",
+          "start": 199.458,
+          "end": 199.633
+        }
+      ]
+    },
+    {
+      "start": 199.633,
+      "end": 200.628,
+      "text": "THE MEN HAD TRAVELED",
+      "words": [
+        {
+          "text": "the",
+          "start": 199.633,
+          "end": 199.809
+        },
+        {
+          "text": "men",
+          "start": 199.809,
+          "end": 199.984
+        },
+        {
+          "text": "had",
+          "start": 199.984,
+          "end": 200.16
+        },
+        {
+          "text": "traveled",
+          "start": 200.16,
+          "end": 200.628
+        }
+      ]
+    },
+    {
+      "start": 200.628,
+      "end": 201.682,
+      "text": "SO FAR FROM HOME.",
+      "words": [
+        {
+          "text": "so",
+          "start": 200.628,
+          "end": 200.746
+        },
+        {
+          "text": "far",
+          "start": 200.746,
+          "end": 200.921
+        },
+        {
+          "text": "from",
+          "start": 200.921,
+          "end": 201.155
+        },
+        {
+          "text": "home.",
+          "start": 201.155,
+          "end": 201.682
+        }
+      ]
+    },
+    {
+      "start": 201.682,
+      "end": 203.029,
+      "text": "THE BASKETBALL GAME BECAME",
+      "words": [
+        {
+          "text": "The",
+          "start": 201.682,
+          "end": 201.858
+        },
+        {
+          "text": "basketball",
+          "start": 201.858,
+          "end": 202.443
+        },
+        {
+          "text": "game",
+          "start": 202.443,
+          "end": 202.677
+        },
+        {
+          "text": "became",
+          "start": 202.677,
+          "end": 203.029
+        }
+      ]
+    },
+    {
+      "start": 203.029,
+      "end": 204.141,
+      "text": "AN IMPORTANT ANCHOR IN",
+      "words": [
+        {
+          "text": "an",
+          "start": 203.029,
+          "end": 203.146
+        },
+        {
+          "text": "important",
+          "start": 203.146,
+          "end": 203.673
+        },
+        {
+          "text": "anchor",
+          "start": 203.673,
+          "end": 204.024
+        },
+        {
+          "text": "in",
+          "start": 204.024,
+          "end": 204.141
+        }
+      ]
+    },
+    {
+      "start": 204.141,
+      "end": 205.078,
+      "text": "THE TIMELINE.",
+      "words": [
+        {
+          "text": "the",
+          "start": 204.141,
+          "end": 204.317
+        },
+        {
+          "text": "timeline.",
+          "start": 204.317,
+          "end": 205.078
+        }
+      ]
+    },
+    {
+      "start": 205.078,
+      "end": 206.307,
+      "text": "IT ESTABLISHED WHERE THE",
+      "words": [
+        {
+          "text": "It",
+          "start": 205.078,
+          "end": 205.195
+        },
+        {
+          "text": "established",
+          "start": 205.195,
+          "end": 205.839
+        },
+        {
+          "text": "where",
+          "start": 205.839,
+          "end": 206.132
+        },
+        {
+          "text": "the",
+          "start": 206.132,
+          "end": 206.307
+        }
+      ]
+    },
+    {
+      "start": 206.307,
+      "end": 207.244,
+      "text": "MEN HAD BEEN BEFORE",
+      "words": [
+        {
+          "text": "men",
+          "start": 206.307,
+          "end": 206.483
+        },
+        {
+          "text": "had",
+          "start": 206.483,
+          "end": 206.658
+        },
+        {
+          "text": "been",
+          "start": 206.658,
+          "end": 206.893
+        },
+        {
+          "text": "before",
+          "start": 206.893,
+          "end": 207.244
+        }
+      ]
+    },
+    {
+      "start": 207.244,
+      "end": 208.825,
+      "text": "THEIR UNEXPLAINED JOURNEY INTO",
+      "words": [
+        {
+          "text": "their",
+          "start": 207.244,
+          "end": 207.537
+        },
+        {
+          "text": "unexplained",
+          "start": 207.537,
+          "end": 208.181
+        },
+        {
+          "text": "journey",
+          "start": 208.181,
+          "end": 208.59
+        },
+        {
+          "text": "into",
+          "start": 208.59,
+          "end": 208.825
+        }
+      ]
+    },
+    {
+      "start": 208.825,
+      "end": 209.82,
+      "text": "THE MOUNTAINS.",
+      "words": [
+        {
+          "text": "the",
+          "start": 208.825,
+          "end": 209.0
+        },
+        {
+          "text": "mountains.",
+          "start": 209.0,
+          "end": 209.82
+        }
+      ]
+    },
+    {
+      "start": 209.82,
+      "end": 211.635,
+      "text": "INVESTIGATORS REVIEWED THE ROUTE,",
+      "words": [
+        {
+          "text": "Investigators",
+          "start": 209.82,
+          "end": 210.581
+        },
+        {
+          "text": "reviewed",
+          "start": 210.581,
+          "end": 211.049
+        },
+        {
+          "text": "the",
+          "start": 211.049,
+          "end": 211.225
+        },
+        {
+          "text": "route,",
+          "start": 211.225,
+          "end": 211.635
+        }
+      ]
+    },
+    {
+      "start": 211.635,
+      "end": 213.04,
+      "text": "THE WEATHER, THE VEHICLE,",
+      "words": [
+        {
+          "text": "the",
+          "start": 211.635,
+          "end": 211.81
+        },
+        {
+          "text": "weather,",
+          "start": 211.81,
+          "end": 212.337
+        },
+        {
+          "text": "the",
+          "start": 212.337,
+          "end": 212.513
+        },
+        {
+          "text": "vehicle,",
+          "start": 212.513,
+          "end": 213.04
+        }
+      ]
+    },
+    {
+      "start": 213.04,
+      "end": 214.211,
+      "text": "AND THE LOCATIONS WHERE",
+      "words": [
+        {
+          "text": "and",
+          "start": 213.04,
+          "end": 213.215
+        },
+        {
+          "text": "the",
+          "start": 213.215,
+          "end": 213.391
+        },
+        {
+          "text": "locations",
+          "start": 213.391,
+          "end": 213.918
+        },
+        {
+          "text": "where",
+          "start": 213.918,
+          "end": 214.211
+        }
+      ]
+    },
+    {
+      "start": 214.211,
+      "end": 215.44,
+      "text": "REMAINS WERE FOUND.",
+      "words": [
+        {
+          "text": "remains",
+          "start": 214.211,
+          "end": 214.62
+        },
+        {
+          "text": "were",
+          "start": 214.62,
+          "end": 214.854
+        },
+        {
+          "text": "found.",
+          "start": 214.854,
+          "end": 215.44
+        }
+      ]
+    },
+    {
+      "start": 215.44,
+      "end": 216.611,
+      "text": "EACH PIECE NARROWED THE",
+      "words": [
+        {
+          "text": "Each",
+          "start": 215.44,
+          "end": 215.674
+        },
+        {
+          "text": "piece",
+          "start": 215.674,
+          "end": 215.967
+        },
+        {
+          "text": "narrowed",
+          "start": 215.967,
+          "end": 216.435
+        },
+        {
+          "text": "the",
+          "start": 216.435,
+          "end": 216.611
+        }
+      ]
+    },
+    {
+      "start": 216.611,
+      "end": 218.426,
+      "text": "POSSIBILITIES WITHOUT PRODUCING A",
+      "words": [
+        {
+          "text": "possibilities",
+          "start": 216.611,
+          "end": 217.372
+        },
+        {
+          "text": "without",
+          "start": 217.372,
+          "end": 217.782
+        },
+        {
+          "text": "producing",
+          "start": 217.782,
+          "end": 218.309
+        },
+        {
+          "text": "a",
+          "start": 218.309,
+          "end": 218.426
+        }
+      ]
+    },
+    {
+      "start": 218.426,
+      "end": 219.655,
+      "text": "DEFINITIVE ANSWER.",
+      "words": [
+        {
+          "text": "definitive",
+          "start": 218.426,
+          "end": 219.011
+        },
+        {
+          "text": "answer.",
+          "start": 219.011,
+          "end": 219.655
+        }
+      ]
+    },
+    {
+      "start": 219.655,
+      "end": 220.826,
+      "text": "THE TRAILER SHOULD HAVE",
+      "words": [
+        {
+          "text": "The",
+          "start": 219.655,
+          "end": 219.831
+        },
+        {
+          "text": "trailer",
+          "start": 219.831,
+          "end": 220.24
+        },
+        {
+          "text": "should",
+          "start": 220.24,
+          "end": 220.592
+        },
+        {
+          "text": "have",
+          "start": 220.592,
+          "end": 220.826
+        }
+      ]
+    },
+    {
+      "start": 220.826,
+      "end": 221.821,
+      "text": "OFFERED A CHANCE OF",
+      "words": [
+        {
+          "text": "offered",
+          "start": 220.826,
+          "end": 221.236
+        },
+        {
+          "text": "a",
+          "start": 221.236,
+          "end": 221.353
+        },
+        {
+          "text": "chance",
+          "start": 221.353,
+          "end": 221.704
+        },
+        {
+          "text": "of",
+          "start": 221.704,
+          "end": 221.821
+        }
+      ]
+    },
+    {
+      "start": 221.821,
+      "end": 222.582,
+      "text": "SURVIVAL.",
+      "words": [
+        {
+          "text": "survival.",
+          "start": 221.821,
+          "end": 222.582
+        }
+      ]
+    },
+    {
+      "start": 222.582,
+      "end": 223.929,
+      "text": "ITS UNUSED SUPPLIES BECAME",
+      "words": [
+        {
+          "text": "Its",
+          "start": 222.582,
+          "end": 222.758
+        },
+        {
+          "text": "unused",
+          "start": 222.758,
+          "end": 223.109
+        },
+        {
+          "text": "supplies",
+          "start": 223.109,
+          "end": 223.577
+        },
+        {
+          "text": "became",
+          "start": 223.577,
+          "end": 223.929
+        }
+      ]
+    },
+    {
+      "start": 223.929,
+      "end": 224.631,
+      "text": "ONE OF THE MOST",
+      "words": [
+        {
+          "text": "one",
+          "start": 223.929,
+          "end": 224.104
+        },
+        {
+          "text": "of",
+          "start": 224.104,
+          "end": 224.221
+        },
+        {
+          "text": "the",
+          "start": 224.221,
+          "end": 224.397
+        },
+        {
+          "text": "most",
+          "start": 224.397,
+          "end": 224.631
+        }
+      ]
+    },
+    {
+      "start": 224.631,
+      "end": 225.802,
+      "text": "HAUNTING DETAILS OF THE",
+      "words": [
+        {
+          "text": "haunting",
+          "start": 224.631,
+          "end": 225.1
+        },
+        {
+          "text": "details",
+          "start": 225.1,
+          "end": 225.509
+        },
+        {
+          "text": "of",
+          "start": 225.509,
+          "end": 225.626
+        },
+        {
+          "text": "the",
+          "start": 225.626,
+          "end": 225.802
+        }
+      ]
+    },
+    {
+      "start": 225.802,
+      "end": 226.329,
+      "text": "CASE.",
+      "words": [
+        {
+          "text": "case.",
+          "start": 225.802,
+          "end": 226.329
+        }
+      ]
+    },
+    {
+      "start": 226.329,
+      "end": 227.207,
+      "text": "WHY DID TED WEIHER",
+      "words": [
+        {
+          "text": "Why",
+          "start": 226.329,
+          "end": 226.505
+        },
+        {
+          "text": "did",
+          "start": 226.505,
+          "end": 226.68
+        },
+        {
+          "text": "Ted",
+          "start": 226.68,
+          "end": 226.856
+        },
+        {
+          "text": "Weiher",
+          "start": 226.856,
+          "end": 227.207
+        }
+      ]
+    },
+    {
+      "start": 227.207,
+      "end": 228.144,
+      "text": "REMAIN THERE?",
+      "words": [
+        {
+          "text": "remain",
+          "start": 227.207,
+          "end": 227.558
+        },
+        {
+          "text": "there?",
+          "start": 227.558,
+          "end": 228.144
+        }
+      ]
+    },
+    {
+      "start": 228.144,
+      "end": 228.963,
+      "text": "DID HE EXPECT THE",
+      "words": [
+        {
+          "text": "Did",
+          "start": 228.144,
+          "end": 228.319
+        },
+        {
+          "text": "he",
+          "start": 228.319,
+          "end": 228.437
+        },
+        {
+          "text": "expect",
+          "start": 228.437,
+          "end": 228.788
+        },
+        {
+          "text": "the",
+          "start": 228.788,
+          "end": 228.963
+        }
+      ]
+    },
+    {
+      "start": 228.963,
+      "end": 230.076,
+      "text": "OTHERS TO RETURN?",
+      "words": [
+        {
+          "text": "others",
+          "start": 228.963,
+          "end": 229.315
+        },
+        {
+          "text": "to",
+          "start": 229.315,
+          "end": 229.432
+        },
+        {
+          "text": "return?",
+          "start": 229.432,
+          "end": 230.076
+        }
+      ]
+    },
+    {
+      "start": 230.076,
+      "end": 230.778,
+      "text": "WAS HE TOO WEAK",
+      "words": [
+        {
+          "text": "Was",
+          "start": 230.076,
+          "end": 230.251
+        },
+        {
+          "text": "he",
+          "start": 230.251,
+          "end": 230.369
+        },
+        {
+          "text": "too",
+          "start": 230.369,
+          "end": 230.544
+        },
+        {
+          "text": "weak",
+          "start": 230.544,
+          "end": 230.778
+        }
+      ]
+    },
+    {
+      "start": 230.778,
+      "end": 231.481,
+      "text": "TO LEAVE?",
+      "words": [
+        {
+          "text": "to",
+          "start": 230.778,
+          "end": 230.895
+        },
+        {
+          "text": "leave?",
+          "start": 230.895,
+          "end": 231.481
+        }
+      ]
+    },
+    {
+      "start": 231.481,
+      "end": 232.827,
+      "text": "THE EVIDENCE CANNOT ANSWER",
+      "words": [
+        {
+          "text": "The",
+          "start": 231.481,
+          "end": 231.656
+        },
+        {
+          "text": "evidence",
+          "start": 231.656,
+          "end": 232.125
+        },
+        {
+          "text": "cannot",
+          "start": 232.125,
+          "end": 232.476
+        },
+        {
+          "text": "answer",
+          "start": 232.476,
+          "end": 232.827
+        }
+      ]
+    },
+    {
+      "start": 232.827,
+      "end": 233.881,
+      "text": "EVERY QUESTION.",
+      "words": [
+        {
+          "text": "every",
+          "start": 232.827,
+          "end": 233.12
+        },
+        {
+          "text": "question.",
+          "start": 233.12,
+          "end": 233.881
+        }
+      ]
+    },
+    {
+      "start": 233.881,
+      "end": 235.755,
+      "text": "GARY MATHIAS'S DISAPPEARANCE CREATED",
+      "words": [
+        {
+          "text": "Gary",
+          "start": 233.881,
+          "end": 234.115
+        },
+        {
+          "text": "Mathias's",
+          "start": 234.115,
+          "end": 234.584
+        },
+        {
+          "text": "disappearance",
+          "start": 234.584,
+          "end": 235.345
+        },
+        {
+          "text": "created",
+          "start": 235.345,
+          "end": 235.755
+        }
+      ]
+    },
+    {
+      "start": 235.755,
+      "end": 237.101,
+      "text": "ANOTHER MYSTERY WITHIN THE",
+      "words": [
+        {
+          "text": "another",
+          "start": 235.755,
+          "end": 236.164
+        },
+        {
+          "text": "mystery",
+          "start": 236.164,
+          "end": 236.574
+        },
+        {
+          "text": "within",
+          "start": 236.574,
+          "end": 236.925
+        },
+        {
+          "text": "the",
+          "start": 236.925,
+          "end": 237.101
+        }
+      ]
+    },
+    {
+      "start": 237.101,
+      "end": 237.921,
+      "text": "LARGER ONE.",
+      "words": [
+        {
+          "text": "larger",
+          "start": 237.101,
+          "end": 237.452
+        },
+        {
+          "text": "one.",
+          "start": 237.452,
+          "end": 237.921
+        }
+      ]
+    },
+    {
+      "start": 237.921,
+      "end": 239.267,
+      "text": "NO CONFIRMED DISCOVERY HAS",
+      "words": [
+        {
+          "text": "No",
+          "start": 237.921,
+          "end": 238.038
+        },
+        {
+          "text": "confirmed",
+          "start": 238.038,
+          "end": 238.565
+        },
+        {
+          "text": "discovery",
+          "start": 238.565,
+          "end": 239.091
+        },
+        {
+          "text": "has",
+          "start": 239.091,
+          "end": 239.267
+        }
+      ]
+    },
+    {
+      "start": 239.267,
+      "end": 240.438,
+      "text": "EXPLAINED WHERE HE WENT",
+      "words": [
+        {
+          "text": "explained",
+          "start": 239.267,
+          "end": 239.794
+        },
+        {
+          "text": "where",
+          "start": 239.794,
+          "end": 240.087
+        },
+        {
+          "text": "he",
+          "start": 240.087,
+          "end": 240.204
+        },
+        {
+          "text": "went",
+          "start": 240.204,
+          "end": 240.438
+        }
+      ]
+    },
+    {
+      "start": 240.438,
+      "end": 242.019,
+      "text": "AFTER THE GROUP SEPARATED.",
+      "words": [
+        {
+          "text": "after",
+          "start": 240.438,
+          "end": 240.731
+        },
+        {
+          "text": "the",
+          "start": 240.731,
+          "end": 240.906
+        },
+        {
+          "text": "group",
+          "start": 240.906,
+          "end": 241.199
+        },
+        {
+          "text": "separated.",
+          "start": 241.199,
+          "end": 242.019
+        }
+      ]
+    },
+    {
+      "start": 242.019,
+      "end": 243.072,
+      "text": "THE CASE ALSO EXPOSED",
+      "words": [
+        {
+          "text": "The",
+          "start": 242.019,
+          "end": 242.194
+        },
+        {
+          "text": "case",
+          "start": 242.194,
+          "end": 242.428
+        },
+        {
+          "text": "also",
+          "start": 242.428,
+          "end": 242.663
+        },
+        {
+          "text": "exposed",
+          "start": 242.663,
+          "end": 243.072
+        }
+      ]
+    },
+    {
+      "start": 243.072,
+      "end": 244.068,
+      "text": "THE LIMITS OF SEARCH",
+      "words": [
+        {
+          "text": "the",
+          "start": 243.072,
+          "end": 243.248
+        },
+        {
+          "text": "limits",
+          "start": 243.248,
+          "end": 243.599
+        },
+        {
+          "text": "of",
+          "start": 243.599,
+          "end": 243.716
+        },
+        {
+          "text": "search",
+          "start": 243.716,
+          "end": 244.068
+        }
+      ]
+    },
+    {
+      "start": 244.068,
+      "end": 245.648,
+      "text": "EFFORTS IN REMOTE TERRAIN.",
+      "words": [
+        {
+          "text": "efforts",
+          "start": 244.068,
+          "end": 244.477
+        },
+        {
+          "text": "in",
+          "start": 244.477,
+          "end": 244.595
+        },
+        {
+          "text": "remote",
+          "start": 244.595,
+          "end": 244.946
+        },
+        {
+          "text": "terrain.",
+          "start": 244.946,
+          "end": 245.648
+        }
+      ]
+    },
+    {
+      "start": 245.648,
+      "end": 246.409,
+      "text": "A PERSON CAN BE",
+      "words": [
+        {
+          "text": "A",
+          "start": 245.648,
+          "end": 245.765
+        },
+        {
+          "text": "person",
+          "start": 245.765,
+          "end": 246.117
+        },
+        {
+          "text": "can",
+          "start": 246.117,
+          "end": 246.292
+        },
+        {
+          "text": "be",
+          "start": 246.292,
+          "end": 246.409
+        }
+      ]
+    },
+    {
+      "start": 246.409,
+      "end": 247.17,
+      "text": "CLOSE TO A ROAD",
+      "words": [
+        {
+          "text": "close",
+          "start": 246.409,
+          "end": 246.702
+        },
+        {
+          "text": "to",
+          "start": 246.702,
+          "end": 246.819
+        },
+        {
+          "text": "a",
+          "start": 246.819,
+          "end": 246.936
+        },
+        {
+          "text": "road",
+          "start": 246.936,
+          "end": 247.17
+        }
+      ]
+    },
+    {
+      "start": 247.17,
+      "end": 248.224,
+      "text": "OR BUILDING AND STILL",
+      "words": [
+        {
+          "text": "or",
+          "start": 247.17,
+          "end": 247.288
+        },
+        {
+          "text": "building",
+          "start": 247.288,
+          "end": 247.756
+        },
+        {
+          "text": "and",
+          "start": 247.756,
+          "end": 247.932
+        },
+        {
+          "text": "still",
+          "start": 247.932,
+          "end": 248.224
+        }
+      ]
+    },
+    {
+      "start": 248.224,
+      "end": 249.746,
+      "text": "REMAIN HIDDEN FOR MONTHS.",
+      "words": [
+        {
+          "text": "remain",
+          "start": 248.224,
+          "end": 248.576
+        },
+        {
+          "text": "hidden",
+          "start": 248.576,
+          "end": 248.927
+        },
+        {
+          "text": "for",
+          "start": 248.927,
+          "end": 249.102
+        },
+        {
+          "text": "months.",
+          "start": 249.102,
+          "end": 249.746
+        }
+      ]
+    },
+    {
+      "start": 249.746,
+      "end": 251.21,
+      "text": "OVER THE YEARS, JOURNALISTS",
+      "words": [
+        {
+          "text": "Over",
+          "start": 249.746,
+          "end": 249.981
+        },
+        {
+          "text": "the",
+          "start": 249.981,
+          "end": 250.156
+        },
+        {
+          "text": "years,",
+          "start": 250.156,
+          "end": 250.566
+        },
+        {
+          "text": "journalists",
+          "start": 250.566,
+          "end": 251.21
+        }
+      ]
+    },
+    {
+      "start": 251.21,
+      "end": 252.849,
+      "text": "AND INVESTIGATORS REVISITED THE",
+      "words": [
+        {
+          "text": "and",
+          "start": 251.21,
+          "end": 251.386
+        },
+        {
+          "text": "investigators",
+          "start": 251.386,
+          "end": 252.147
+        },
+        {
+          "text": "revisited",
+          "start": 252.147,
+          "end": 252.674
+        },
+        {
+          "text": "the",
+          "start": 252.674,
+          "end": 252.849
+        }
+      ]
+    },
+    {
+      "start": 252.849,
+      "end": 253.61,
+      "text": "EVIDENCE.",
+      "words": [
+        {
+          "text": "evidence.",
+          "start": 252.849,
+          "end": 253.61
+        }
+      ]
+    },
+    {
+      "start": 253.61,
+      "end": 255.308,
+      "text": "NEW RETELLINGS BROUGHT ATTENTION",
+      "words": [
+        {
+          "text": "New",
+          "start": 253.61,
+          "end": 253.786
+        },
+        {
+          "text": "retellings",
+          "start": 253.786,
+          "end": 254.371
+        },
+        {
+          "text": "brought",
+          "start": 254.371,
+          "end": 254.781
+        },
+        {
+          "text": "attention",
+          "start": 254.781,
+          "end": 255.308
+        }
+      ]
+    },
+    {
+      "start": 255.308,
+      "end": 256.537,
+      "text": "TO DETAILS THAT FAMILIES",
+      "words": [
+        {
+          "text": "to",
+          "start": 255.308,
+          "end": 255.425
+        },
+        {
+          "text": "details",
+          "start": 255.425,
+          "end": 255.835
+        },
+        {
+          "text": "that",
+          "start": 255.835,
+          "end": 256.069
+        },
+        {
+          "text": "families",
+          "start": 256.069,
+          "end": 256.537
+        }
+      ]
+    },
+    {
+      "start": 256.537,
+      "end": 258.352,
+      "text": "HAD NEVER STOPPED QUESTIONING.",
+      "words": [
+        {
+          "text": "had",
+          "start": 256.537,
+          "end": 256.713
+        },
+        {
+          "text": "never",
+          "start": 256.713,
+          "end": 257.006
+        },
+        {
+          "text": "stopped",
+          "start": 257.006,
+          "end": 257.416
+        },
+        {
+          "text": "questioning.",
+          "start": 257.416,
+          "end": 258.352
+        }
+      ]
+    },
+    {
+      "start": 258.352,
+      "end": 259.64,
+      "text": "SOME THEORIES SUGGEST THE",
+      "words": [
+        {
+          "text": "Some",
+          "start": 258.352,
+          "end": 258.586
+        },
+        {
+          "text": "theories",
+          "start": 258.586,
+          "end": 259.055
+        },
+        {
+          "text": "suggest",
+          "start": 259.055,
+          "end": 259.465
+        },
+        {
+          "text": "the",
+          "start": 259.465,
+          "end": 259.64
+        }
+      ]
+    },
+    {
+      "start": 259.64,
+      "end": 260.928,
+      "text": "GROUP WAS FRIGHTENED AWAY",
+      "words": [
+        {
+          "text": "group",
+          "start": 259.64,
+          "end": 259.933
+        },
+        {
+          "text": "was",
+          "start": 259.933,
+          "end": 260.109
+        },
+        {
+          "text": "frightened",
+          "start": 260.109,
+          "end": 260.694
+        },
+        {
+          "text": "away",
+          "start": 260.694,
+          "end": 260.928
+        }
+      ]
+    },
+    {
+      "start": 260.928,
+      "end": 261.806,
+      "text": "FROM THE CAR.",
+      "words": [
+        {
+          "text": "from",
+          "start": 260.928,
+          "end": 261.162
+        },
+        {
+          "text": "the",
+          "start": 261.162,
+          "end": 261.338
+        },
+        {
+          "text": "car.",
+          "start": 261.338,
+          "end": 261.806
+        }
+      ]
+    },
+    {
+      "start": 261.806,
+      "end": 263.504,
+      "text": "OTHERS FOCUS ON DISORIENTATION,",
+      "words": [
+        {
+          "text": "Others",
+          "start": 261.806,
+          "end": 262.158
+        },
+        {
+          "text": "focus",
+          "start": 262.158,
+          "end": 262.45
+        },
+        {
+          "text": "on",
+          "start": 262.45,
+          "end": 262.567
+        },
+        {
+          "text": "disorientation,",
+          "start": 262.567,
+          "end": 263.504
+        }
+      ]
+    },
+    {
+      "start": 263.504,
+      "end": 264.616,
+      "text": "POOR DECISIONS, OR AN",
+      "words": [
+        {
+          "text": "poor",
+          "start": 263.504,
+          "end": 263.738
+        },
+        {
+          "text": "decisions,",
+          "start": 263.738,
+          "end": 264.382
+        },
+        {
+          "text": "or",
+          "start": 264.382,
+          "end": 264.499
+        },
+        {
+          "text": "an",
+          "start": 264.499,
+          "end": 264.616
+        }
+      ]
+    },
+    {
+      "start": 264.616,
+      "end": 265.846,
+      "text": "UNKNOWN ENCOUNTER.",
+      "words": [
+        {
+          "text": "unknown",
+          "start": 264.616,
+          "end": 265.026
+        },
+        {
+          "text": "encounter.",
+          "start": 265.026,
+          "end": 265.846
+        }
+      ]
+    },
+    {
+      "start": 265.846,
+      "end": 267.192,
+      "text": "NONE HAS BEEN CONCLUSIVELY",
+      "words": [
+        {
+          "text": "None",
+          "start": 265.846,
+          "end": 266.08
+        },
+        {
+          "text": "has",
+          "start": 266.08,
+          "end": 266.256
+        },
+        {
+          "text": "been",
+          "start": 266.256,
+          "end": 266.49
+        },
+        {
+          "text": "conclusively",
+          "start": 266.49,
+          "end": 267.192
+        }
+      ]
+    },
+    {
+      "start": 267.192,
+      "end": 268.129,
+      "text": "ESTABLISHED.",
+      "words": [
+        {
+          "text": "established.",
+          "start": 267.192,
+          "end": 268.129
+        }
+      ]
+    },
+    {
+      "start": 268.129,
+      "end": 269.476,
+      "text": "THE STRONGEST FACTS REMAIN",
+      "words": [
+        {
+          "text": "The",
+          "start": 268.129,
+          "end": 268.305
+        },
+        {
+          "text": "strongest",
+          "start": 268.305,
+          "end": 268.832
+        },
+        {
+          "text": "facts",
+          "start": 268.832,
+          "end": 269.124
+        },
+        {
+          "text": "remain",
+          "start": 269.124,
+          "end": 269.476
+        }
+      ]
+    },
+    {
+      "start": 269.476,
+      "end": 269.885,
+      "text": "STARK:",
+      "words": [
+        {
+          "text": "stark:",
+          "start": 269.476,
+          "end": 269.885
+        }
+      ]
+    },
+    {
+      "start": 269.885,
+      "end": 271.583,
+      "text": "FIVE FRIENDS DISAPPEARED, THEIR",
+      "words": [
+        {
+          "text": "five",
+          "start": 269.885,
+          "end": 270.12
+        },
+        {
+          "text": "friends",
+          "start": 270.12,
+          "end": 270.529
+        },
+        {
+          "text": "disappeared,",
+          "start": 270.529,
+          "end": 271.29
+        },
+        {
+          "text": "their",
+          "start": 271.29,
+          "end": 271.583
+        }
+      ]
+    },
+    {
+      "start": 271.583,
+      "end": 272.578,
+      "text": "CAR WAS ABANDONED IN",
+      "words": [
+        {
+          "text": "car",
+          "start": 271.583,
+          "end": 271.759
+        },
+        {
+          "text": "was",
+          "start": 271.759,
+          "end": 271.934
+        },
+        {
+          "text": "abandoned",
+          "start": 271.934,
+          "end": 272.461
+        },
+        {
+          "text": "in",
+          "start": 272.461,
+          "end": 272.578
+        }
+      ]
+    },
+    {
+      "start": 272.578,
+      "end": 273.866,
+      "text": "THE MOUNTAINS, FOUR WERE",
+      "words": [
+        {
+          "text": "the",
+          "start": 272.578,
+          "end": 272.754
+        },
+        {
+          "text": "mountains,",
+          "start": 272.754,
+          "end": 273.398
+        },
+        {
+          "text": "four",
+          "start": 273.398,
+          "end": 273.632
+        },
+        {
+          "text": "were",
+          "start": 273.632,
+          "end": 273.866
+        }
+      ]
+    },
+    {
+      "start": 273.866,
+      "end": 274.862,
+      "text": "FOUND DEAD, AND ONE",
+      "words": [
+        {
+          "text": "found",
+          "start": 273.866,
+          "end": 274.159
+        },
+        {
+          "text": "dead,",
+          "start": 274.159,
+          "end": 274.51
+        },
+        {
+          "text": "and",
+          "start": 274.51,
+          "end": 274.686
+        },
+        {
+          "text": "one",
+          "start": 274.686,
+          "end": 274.862
+        }
+      ]
+    },
+    {
+      "start": 274.862,
+      "end": 276.032,
+      "text": "WAS NEVER LOCATED.",
+      "words": [
+        {
+          "text": "was",
+          "start": 274.862,
+          "end": 275.037
+        },
+        {
+          "text": "never",
+          "start": 275.037,
+          "end": 275.33
+        },
+        {
+          "text": "located.",
+          "start": 275.33,
+          "end": 276.032
+        }
+      ]
+    },
+    {
+      "start": 276.032,
+      "end": 277.262,
+      "text": "THEIR FAMILIES WERE LEFT",
+      "words": [
+        {
+          "text": "Their",
+          "start": 276.032,
+          "end": 276.325
+        },
+        {
+          "text": "families",
+          "start": 276.325,
+          "end": 276.793
+        },
+        {
+          "text": "were",
+          "start": 276.793,
+          "end": 277.028
+        },
+        {
+          "text": "left",
+          "start": 277.028,
+          "end": 277.262
+        }
+      ]
+    },
+    {
+      "start": 277.262,
+      "end": 278.784,
+      "text": "WITH AN INCOMPLETE STORY.",
+      "words": [
+        {
+          "text": "with",
+          "start": 277.262,
+          "end": 277.496
+        },
+        {
+          "text": "an",
+          "start": 277.496,
+          "end": 277.613
+        },
+        {
+          "text": "incomplete",
+          "start": 277.613,
+          "end": 278.199
+        },
+        {
+          "text": "story.",
+          "start": 278.199,
+          "end": 278.784
+        }
+      ]
+    },
+    {
+      "start": 278.784,
+      "end": 279.779,
+      "text": "THE ORDINARY PLAN TO",
+      "words": [
+        {
+          "text": "The",
+          "start": 278.784,
+          "end": 278.96
+        },
+        {
+          "text": "ordinary",
+          "start": 278.96,
+          "end": 279.428
+        },
+        {
+          "text": "plan",
+          "start": 279.428,
+          "end": 279.662
+        },
+        {
+          "text": "to",
+          "start": 279.662,
+          "end": 279.779
+        }
+      ]
+    },
+    {
+      "start": 279.779,
+      "end": 281.067,
+      "text": "ATTEND A BASKETBALL GAME",
+      "words": [
+        {
+          "text": "attend",
+          "start": 279.779,
+          "end": 280.13
+        },
+        {
+          "text": "a",
+          "start": 280.13,
+          "end": 280.248
+        },
+        {
+          "text": "basketball",
+          "start": 280.248,
+          "end": 280.833
+        },
+        {
+          "text": "game",
+          "start": 280.833,
+          "end": 281.067
+        }
+      ]
+    },
+    {
+      "start": 281.067,
+      "end": 282.004,
+      "text": "ENDED IN A TRAGEDY",
+      "words": [
+        {
+          "text": "ended",
+          "start": 281.067,
+          "end": 281.36
+        },
+        {
+          "text": "in",
+          "start": 281.36,
+          "end": 281.477
+        },
+        {
+          "text": "a",
+          "start": 281.477,
+          "end": 281.594
+        },
+        {
+          "text": "tragedy",
+          "start": 281.594,
+          "end": 282.004
+        }
+      ]
+    },
+    {
+      "start": 282.004,
+      "end": 282.823,
+      "text": "THAT NO ONE COULD",
+      "words": [
+        {
+          "text": "that",
+          "start": 282.004,
+          "end": 282.238
+        },
+        {
+          "text": "no",
+          "start": 282.238,
+          "end": 282.355
+        },
+        {
+          "text": "one",
+          "start": 282.355,
+          "end": 282.531
+        },
+        {
+          "text": "could",
+          "start": 282.531,
+          "end": 282.823
+        }
+      ]
+    },
+    {
+      "start": 282.823,
+      "end": 283.819,
+      "text": "FULLY EXPLAIN.",
+      "words": [
+        {
+          "text": "fully",
+          "start": 282.823,
+          "end": 283.116
+        },
+        {
+          "text": "explain.",
+          "start": 283.116,
+          "end": 283.819
+        }
+      ]
+    },
+    {
+      "start": 283.819,
+      "end": 285.224,
+      "text": "NEARLY FIVE DECADES LATER,",
+      "words": [
+        {
+          "text": "Nearly",
+          "start": 283.819,
+          "end": 284.17
+        },
+        {
+          "text": "five",
+          "start": 284.17,
+          "end": 284.404
+        },
+        {
+          "text": "decades",
+          "start": 284.404,
+          "end": 284.814
+        },
+        {
+          "text": "later,",
+          "start": 284.814,
+          "end": 285.224
+        }
+      ]
+    },
+    {
+      "start": 285.224,
+      "end": 286.102,
+      "text": "THE ROUTE INTO THE",
+      "words": [
+        {
+          "text": "the",
+          "start": 285.224,
+          "end": 285.399
+        },
+        {
+          "text": "route",
+          "start": 285.399,
+          "end": 285.692
+        },
+        {
+          "text": "into",
+          "start": 285.692,
+          "end": 285.926
+        },
+        {
+          "text": "the",
+          "start": 285.926,
+          "end": 286.102
+        }
+      ]
+    },
+    {
+      "start": 286.102,
+      "end": 287.565,
+      "text": "MOUNTAINS REMAINS THE PUZZLE",
+      "words": [
+        {
+          "text": "mountains",
+          "start": 286.102,
+          "end": 286.629
+        },
+        {
+          "text": "remains",
+          "start": 286.629,
+          "end": 287.039
+        },
+        {
+          "text": "the",
+          "start": 287.039,
+          "end": 287.214
+        },
+        {
+          "text": "puzzle",
+          "start": 287.214,
+          "end": 287.565
+        }
+      ]
+    },
+    {
+      "start": 287.565,
+      "end": 288.268,
+      "text": "AT THE HEART OF",
+      "words": [
+        {
+          "text": "at",
+          "start": 287.565,
+          "end": 287.683
+        },
+        {
+          "text": "the",
+          "start": 287.683,
+          "end": 287.858
+        },
+        {
+          "text": "heart",
+          "start": 287.858,
+          "end": 288.151
+        },
+        {
+          "text": "of",
+          "start": 288.151,
+          "end": 288.268
+        }
+      ]
+    },
+    {
+      "start": 288.268,
+      "end": 288.971,
+      "text": "THE CASE.",
+      "words": [
+        {
+          "text": "the",
+          "start": 288.268,
+          "end": 288.444
+        },
+        {
+          "text": "case.",
+          "start": 288.444,
+          "end": 288.971
+        }
+      ]
+    },
+    {
+      "start": 288.971,
+      "end": 289.849,
+      "text": "THE REASON FOR THE",
+      "words": [
+        {
+          "text": "The",
+          "start": 288.971,
+          "end": 289.146
+        },
+        {
+          "text": "reason",
+          "start": 289.146,
+          "end": 289.497
+        },
+        {
+          "text": "for",
+          "start": 289.497,
+          "end": 289.673
+        },
+        {
+          "text": "the",
+          "start": 289.673,
+          "end": 289.849
+        }
+      ]
+    },
+    {
+      "start": 289.849,
+      "end": 291.312,
+      "text": "DETOUR IS STILL UNKNOWN.",
+      "words": [
+        {
+          "text": "detour",
+          "start": 289.849,
+          "end": 290.2
+        },
+        {
+          "text": "is",
+          "start": 290.2,
+          "end": 290.317
+        },
+        {
+          "text": "still",
+          "start": 290.317,
+          "end": 290.61
+        },
+        {
+          "text": "unknown.",
+          "start": 290.61,
+          "end": 291.312
+        }
+      ]
+    },
+    {
+      "start": 291.312,
+      "end": 292.776,
+      "text": "PERHAPS A MISSING WITNESS,",
+      "words": [
+        {
+          "text": "Perhaps",
+          "start": 291.312,
+          "end": 291.722
+        },
+        {
+          "text": "a",
+          "start": 291.722,
+          "end": 291.839
+        },
+        {
+          "text": "missing",
+          "start": 291.839,
+          "end": 292.249
+        },
+        {
+          "text": "witness,",
+          "start": 292.249,
+          "end": 292.776
+        }
+      ]
+    },
+    {
+      "start": 292.776,
+      "end": 294.474,
+      "text": "OVERLOOKED RECORD, OR RECOVERED",
+      "words": [
+        {
+          "text": "overlooked",
+          "start": 292.776,
+          "end": 293.361
+        },
+        {
+          "text": "record,",
+          "start": 293.361,
+          "end": 293.83
+        },
+        {
+          "text": "or",
+          "start": 293.83,
+          "end": 293.947
+        },
+        {
+          "text": "recovered",
+          "start": 293.947,
+          "end": 294.474
+        }
+      ]
+    },
+    {
+      "start": 294.474,
+      "end": 295.644,
+      "text": "PIECE OF EVIDENCE COULD",
+      "words": [
+        {
+          "text": "piece",
+          "start": 294.474,
+          "end": 294.766
+        },
+        {
+          "text": "of",
+          "start": 294.766,
+          "end": 294.883
+        },
+        {
+          "text": "evidence",
+          "start": 294.883,
+          "end": 295.352
+        },
+        {
+          "text": "could",
+          "start": 295.352,
+          "end": 295.644
+        }
+      ]
+    },
+    {
+      "start": 295.644,
+      "end": 297.05,
+      "text": "CLARIFY WHAT HAPPENED.",
+      "words": [
+        {
+          "text": "clarify",
+          "start": 295.644,
+          "end": 296.054
+        },
+        {
+          "text": "what",
+          "start": 296.054,
+          "end": 296.288
+        },
+        {
+          "text": "happened.",
+          "start": 296.288,
+          "end": 297.05
+        }
+      ]
+    },
+    {
+      "start": 297.05,
+      "end": 298.162,
+      "text": "UNTIL THEN, THE FINAL",
+      "words": [
+        {
+          "text": "Until",
+          "start": 297.05,
+          "end": 297.342
+        },
+        {
+          "text": "then,",
+          "start": 297.342,
+          "end": 297.693
+        },
+        {
+          "text": "the",
+          "start": 297.693,
+          "end": 297.869
+        },
+        {
+          "text": "final",
+          "start": 297.869,
+          "end": 298.162
+        }
+      ]
+    },
+    {
+      "start": 298.162,
+      "end": 299.86,
+      "text": "JOURNEY REMAINS UNRESOLVED.",
+      "words": [
+        {
+          "text": "journey",
+          "start": 298.162,
+          "end": 298.572
+        },
+        {
+          "text": "remains",
+          "start": 298.572,
+          "end": 298.981
+        },
+        {
+          "text": "unresolved.",
+          "start": 298.981,
+          "end": 299.86
+        }
+      ]
+    },
+    {
+      "start": 299.86,
+      "end": 300.855,
+      "text": "THE YUBA COUNTY FIVE",
+      "words": [
+        {
+          "text": "The",
+          "start": 299.86,
+          "end": 300.035
+        },
+        {
+          "text": "Yuba",
+          "start": 300.035,
+          "end": 300.269
+        },
+        {
+          "text": "County",
+          "start": 300.269,
+          "end": 300.621
+        },
+        {
+          "text": "Five",
+          "start": 300.621,
+          "end": 300.855
+        }
+      ]
+    },
+    {
+      "start": 300.855,
+      "end": 301.733,
+      "text": "CASE IS NOT SIMPLY",
+      "words": [
+        {
+          "text": "case",
+          "start": 300.855,
+          "end": 301.089
+        },
+        {
+          "text": "is",
+          "start": 301.089,
+          "end": 301.206
+        },
+        {
+          "text": "not",
+          "start": 301.206,
+          "end": 301.382
+        },
+        {
+          "text": "simply",
+          "start": 301.382,
+          "end": 301.733
+        }
+      ]
+    },
+    {
+      "start": 301.733,
+      "end": 302.845,
+      "text": "A STORY ABOUT GETTING",
+      "words": [
+        {
+          "text": "a",
+          "start": 301.733,
+          "end": 301.85
+        },
+        {
+          "text": "story",
+          "start": 301.85,
+          "end": 302.143
+        },
+        {
+          "text": "about",
+          "start": 302.143,
+          "end": 302.436
+        },
+        {
+          "text": "getting",
+          "start": 302.436,
+          "end": 302.845
+        }
+      ]
+    },
+    {
+      "start": 302.845,
+      "end": 303.372,
+      "text": "LOST.",
+      "words": [
+        {
+          "text": "lost.",
+          "start": 302.845,
+          "end": 303.372
+        }
+      ]
+    },
+    {
+      "start": 303.372,
+      "end": 304.133,
+      "text": "IT IS A MYSTERY",
+      "words": [
+        {
+          "text": "It",
+          "start": 303.372,
+          "end": 303.489
+        },
+        {
+          "text": "is",
+          "start": 303.489,
+          "end": 303.606
+        },
+        {
+          "text": "a",
+          "start": 303.606,
+          "end": 303.723
+        },
+        {
+          "text": "mystery",
+          "start": 303.723,
+          "end": 304.133
+        }
+      ]
+    },
+    {
+      "start": 304.133,
+      "end": 305.304,
+      "text": "ABOUT FIVE FRIENDS, A",
+      "words": [
+        {
+          "text": "about",
+          "start": 304.133,
+          "end": 304.426
+        },
+        {
+          "text": "five",
+          "start": 304.426,
+          "end": 304.66
+        },
+        {
+          "text": "friends,",
+          "start": 304.66,
+          "end": 305.187
+        },
+        {
+          "text": "a",
+          "start": 305.187,
+          "end": 305.304
+        }
+      ]
+    },
+    {
+      "start": 305.304,
+      "end": 306.475,
+      "text": "WORKING CAR, A REMOTE",
+      "words": [
+        {
+          "text": "working",
+          "start": 305.304,
+          "end": 305.714
+        },
+        {
+          "text": "car,",
+          "start": 305.714,
+          "end": 306.007
+        },
+        {
+          "text": "a",
+          "start": 306.007,
+          "end": 306.124
+        },
+        {
+          "text": "remote",
+          "start": 306.124,
+          "end": 306.475
+        }
+      ]
+    },
+    {
+      "start": 306.475,
+      "end": 307.646,
+      "text": "CABIN, AND A DECISION",
+      "words": [
+        {
+          "text": "cabin,",
+          "start": 306.475,
+          "end": 306.885
+        },
+        {
+          "text": "and",
+          "start": 306.885,
+          "end": 307.06
+        },
+        {
+          "text": "a",
+          "start": 307.06,
+          "end": 307.178
+        },
+        {
+          "text": "decision",
+          "start": 307.178,
+          "end": 307.646
+        }
+      ]
+    },
+    {
+      "start": 307.646,
+      "end": 309.168,
+      "text": "THAT CHANGED EVERYTHING.",
+      "words": [
+        {
+          "text": "that",
+          "start": 307.646,
+          "end": 307.88
+        },
+        {
+          "text": "changed",
+          "start": 307.88,
+          "end": 308.29
+        },
+        {
+          "text": "everything.",
+          "start": 308.29,
+          "end": 309.168
+        }
+      ]
+    }
+  ]
+}

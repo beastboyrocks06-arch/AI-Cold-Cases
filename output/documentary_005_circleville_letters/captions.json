@@ -1,0 +1,6485 @@
+{
+  "video_id": "documentary_005_circleville_letters",
+  "width": 1080,
+  "height": 1920,
+  "style_name": "yellow_bold",
+  "font": {
+    "filename": "dejavu-sans-bold.ttf",
+    "path": "/home/runner/work/AI-Cold-Cases/AI-Cold-Cases/fonts/dejavu-sans-bold.ttf"
+  },
+  "style": {
+    "font_size": 86,
+    "font_color": "#FFD21F",
+    "outline_color": "#000000",
+    "outline_width": 6,
+    "shadow": 3,
+    "bold": true,
+    "italic": true,
+    "position": "center"
+  },
+  "caption_count": 261,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 1.451,
+      "text": "IMAGINE OPENING YOUR MAILBOX",
+      "words": [
+        {
+          "text": "Imagine",
+          "start": 0.0,
+          "end": 0.406
+        },
+        {
+          "text": "opening",
+          "start": 0.406,
+          "end": 0.812
+        },
+        {
+          "text": "your",
+          "start": 0.812,
+          "end": 1.044
+        },
+        {
+          "text": "mailbox",
+          "start": 1.044,
+          "end": 1.451
+        }
+      ]
+    },
+    {
+      "start": 1.451,
+      "end": 2.495,
+      "text": "AND FINDING A LETTER",
+      "words": [
+        {
+          "text": "and",
+          "start": 1.451,
+          "end": 1.625
+        },
+        {
+          "text": "finding",
+          "start": 1.625,
+          "end": 2.031
+        },
+        {
+          "text": "a",
+          "start": 2.031,
+          "end": 2.147
+        },
+        {
+          "text": "letter",
+          "start": 2.147,
+          "end": 2.495
+        }
+      ]
+    },
+    {
+      "start": 2.495,
+      "end": 3.597,
+      "text": "FROM SOMEONE WHO SEEMS",
+      "words": [
+        {
+          "text": "from",
+          "start": 2.495,
+          "end": 2.727
+        },
+        {
+          "text": "someone",
+          "start": 2.727,
+          "end": 3.133
+        },
+        {
+          "text": "who",
+          "start": 3.133,
+          "end": 3.307
+        },
+        {
+          "text": "seems",
+          "start": 3.307,
+          "end": 3.597
+        }
+      ]
+    },
+    {
+      "start": 3.597,
+      "end": 4.584,
+      "text": "TO KNOW YOUR PRIVATE",
+      "words": [
+        {
+          "text": "to",
+          "start": 3.597,
+          "end": 3.713
+        },
+        {
+          "text": "know",
+          "start": 3.713,
+          "end": 3.945
+        },
+        {
+          "text": "your",
+          "start": 3.945,
+          "end": 4.178
+        },
+        {
+          "text": "private",
+          "start": 4.178,
+          "end": 4.584
+        }
+      ]
+    },
+    {
+      "start": 4.584,
+      "end": 5.106,
+      "text": "LIFE.",
+      "words": [
+        {
+          "text": "life.",
+          "start": 4.584,
+          "end": 5.106
+        }
+      ]
+    },
+    {
+      "start": 5.106,
+      "end": 6.092,
+      "text": "NOW IMAGINE THAT THE",
+      "words": [
+        {
+          "text": "Now",
+          "start": 5.106,
+          "end": 5.28
+        },
+        {
+          "text": "imagine",
+          "start": 5.28,
+          "end": 5.686
+        },
+        {
+          "text": "that",
+          "start": 5.686,
+          "end": 5.918
+        },
+        {
+          "text": "the",
+          "start": 5.918,
+          "end": 6.092
+        }
+      ]
+    },
+    {
+      "start": 6.092,
+      "end": 7.253,
+      "text": "LETTERS KEEP COMING FOR",
+      "words": [
+        {
+          "text": "letters",
+          "start": 6.092,
+          "end": 6.498
+        },
+        {
+          "text": "keep",
+          "start": 6.498,
+          "end": 6.73
+        },
+        {
+          "text": "coming",
+          "start": 6.73,
+          "end": 7.079
+        },
+        {
+          "text": "for",
+          "start": 7.079,
+          "end": 7.253
+        }
+      ]
+    },
+    {
+      "start": 7.253,
+      "end": 7.833,
+      "text": "YEARS.",
+      "words": [
+        {
+          "text": "years.",
+          "start": 7.253,
+          "end": 7.833
+        }
+      ]
+    },
+    {
+      "start": 7.833,
+      "end": 8.877,
+      "text": "THAT IS WHAT HAPPENED",
+      "words": [
+        {
+          "text": "That",
+          "start": 7.833,
+          "end": 8.065
+        },
+        {
+          "text": "is",
+          "start": 8.065,
+          "end": 8.181
+        },
+        {
+          "text": "what",
+          "start": 8.181,
+          "end": 8.413
+        },
+        {
+          "text": "happened",
+          "start": 8.413,
+          "end": 8.877
+        }
+      ]
+    },
+    {
+      "start": 8.877,
+      "end": 10.386,
+      "text": "IN CIRCLEVILLE, OHIO, WHERE",
+      "words": [
+        {
+          "text": "in",
+          "start": 8.877,
+          "end": 8.993
+        },
+        {
+          "text": "Circleville,",
+          "start": 8.993,
+          "end": 9.748
+        },
+        {
+          "text": "Ohio,",
+          "start": 9.748,
+          "end": 10.096
+        },
+        {
+          "text": "where",
+          "start": 10.096,
+          "end": 10.386
+        }
+      ]
+    },
+    {
+      "start": 10.386,
+      "end": 12.242,
+      "text": "ANONYMOUS MESSAGES BEGAN UNSETTLING",
+      "words": [
+        {
+          "text": "anonymous",
+          "start": 10.386,
+          "end": 10.908
+        },
+        {
+          "text": "messages",
+          "start": 10.908,
+          "end": 11.372
+        },
+        {
+          "text": "began",
+          "start": 11.372,
+          "end": 11.662
+        },
+        {
+          "text": "unsettling",
+          "start": 11.662,
+          "end": 12.242
+        }
+      ]
+    },
+    {
+      "start": 12.242,
+      "end": 13.867,
+      "text": "RESIDENTS AND TURNING NEIGHBORS",
+      "words": [
+        {
+          "text": "residents",
+          "start": 12.242,
+          "end": 12.765
+        },
+        {
+          "text": "and",
+          "start": 12.765,
+          "end": 12.939
+        },
+        {
+          "text": "turning",
+          "start": 12.939,
+          "end": 13.345
+        },
+        {
+          "text": "neighbors",
+          "start": 13.345,
+          "end": 13.867
+        }
+      ]
+    },
+    {
+      "start": 13.867,
+      "end": 15.143,
+      "text": "AGAINST ONE ANOTHER.",
+      "words": [
+        {
+          "text": "against",
+          "start": 13.867,
+          "end": 14.273
+        },
+        {
+          "text": "one",
+          "start": 14.273,
+          "end": 14.447
+        },
+        {
+          "text": "another.",
+          "start": 14.447,
+          "end": 15.143
+        }
+      ]
+    },
+    {
+      "start": 15.143,
+      "end": 16.072,
+      "text": "THE LETTERS DID NOT",
+      "words": [
+        {
+          "text": "The",
+          "start": 15.143,
+          "end": 15.318
+        },
+        {
+          "text": "letters",
+          "start": 15.318,
+          "end": 15.724
+        },
+        {
+          "text": "did",
+          "start": 15.724,
+          "end": 15.898
+        },
+        {
+          "text": "not",
+          "start": 15.898,
+          "end": 16.072
+        }
+      ]
+    },
+    {
+      "start": 16.072,
+      "end": 17.522,
+      "text": "SIMPLY CONTAIN INSULTS.",
+      "words": [
+        {
+          "text": "simply",
+          "start": 16.072,
+          "end": 16.42
+        },
+        {
+          "text": "contain",
+          "start": 16.42,
+          "end": 16.826
+        },
+        {
+          "text": "insults.",
+          "start": 16.826,
+          "end": 17.522
+        }
+      ]
+    },
+    {
+      "start": 17.522,
+      "end": 19.205,
+      "text": "THEY MADE PERSONAL ACCUSATIONS,",
+      "words": [
+        {
+          "text": "They",
+          "start": 17.522,
+          "end": 17.754
+        },
+        {
+          "text": "made",
+          "start": 17.754,
+          "end": 17.986
+        },
+        {
+          "text": "personal",
+          "start": 17.986,
+          "end": 18.451
+        },
+        {
+          "text": "accusations,",
+          "start": 18.451,
+          "end": 19.205
+        }
+      ]
+    },
+    {
+      "start": 19.205,
+      "end": 20.713,
+      "text": "REFERRED TO PRIVATE DETAILS,",
+      "words": [
+        {
+          "text": "referred",
+          "start": 19.205,
+          "end": 19.669
+        },
+        {
+          "text": "to",
+          "start": 19.669,
+          "end": 19.785
+        },
+        {
+          "text": "private",
+          "start": 19.785,
+          "end": 20.191
+        },
+        {
+          "text": "details,",
+          "start": 20.191,
+          "end": 20.713
+        }
+      ]
+    },
+    {
+      "start": 20.713,
+      "end": 22.048,
+      "text": "AND WARNED RECIPIENTS THAT",
+      "words": [
+        {
+          "text": "and",
+          "start": 20.713,
+          "end": 20.888
+        },
+        {
+          "text": "warned",
+          "start": 20.888,
+          "end": 21.236
+        },
+        {
+          "text": "recipients",
+          "start": 21.236,
+          "end": 21.816
+        },
+        {
+          "text": "that",
+          "start": 21.816,
+          "end": 22.048
+        }
+      ]
+    },
+    {
+      "start": 22.048,
+      "end": 23.382,
+      "text": "SOMEONE WAS WATCHING.",
+      "words": [
+        {
+          "text": "someone",
+          "start": 22.048,
+          "end": 22.454
+        },
+        {
+          "text": "was",
+          "start": 22.454,
+          "end": 22.628
+        },
+        {
+          "text": "watching.",
+          "start": 22.628,
+          "end": 23.382
+        }
+      ]
+    },
+    {
+      "start": 23.382,
+      "end": 24.659,
+      "text": "AT FIRST, SOME RESIDENTS",
+      "words": [
+        {
+          "text": "At",
+          "start": 23.382,
+          "end": 23.498
+        },
+        {
+          "text": "first,",
+          "start": 23.498,
+          "end": 23.905
+        },
+        {
+          "text": "some",
+          "start": 23.905,
+          "end": 24.137
+        },
+        {
+          "text": "residents",
+          "start": 24.137,
+          "end": 24.659
+        }
+      ]
+    },
+    {
+      "start": 24.659,
+      "end": 25.761,
+      "text": "MAY HAVE DISMISSED THE",
+      "words": [
+        {
+          "text": "may",
+          "start": 24.659,
+          "end": 24.833
+        },
+        {
+          "text": "have",
+          "start": 24.833,
+          "end": 25.065
+        },
+        {
+          "text": "dismissed",
+          "start": 25.065,
+          "end": 25.587
+        },
+        {
+          "text": "the",
+          "start": 25.587,
+          "end": 25.761
+        }
+      ]
+    },
+    {
+      "start": 25.761,
+      "end": 26.748,
+      "text": "MESSAGES AS A CRUEL",
+      "words": [
+        {
+          "text": "messages",
+          "start": 25.761,
+          "end": 26.225
+        },
+        {
+          "text": "as",
+          "start": 26.225,
+          "end": 26.341
+        },
+        {
+          "text": "a",
+          "start": 26.341,
+          "end": 26.458
+        },
+        {
+          "text": "cruel",
+          "start": 26.458,
+          "end": 26.748
+        }
+      ]
+    },
+    {
+      "start": 26.748,
+      "end": 27.328,
+      "text": "PRANK.",
+      "words": [
+        {
+          "text": "prank.",
+          "start": 26.748,
+          "end": 27.328
+        }
+      ]
+    },
+    {
+      "start": 27.328,
+      "end": 28.43,
+      "text": "BUT THE GROWING NUMBER",
+      "words": [
+        {
+          "text": "But",
+          "start": 27.328,
+          "end": 27.502
+        },
+        {
+          "text": "the",
+          "start": 27.502,
+          "end": 27.676
+        },
+        {
+          "text": "growing",
+          "start": 27.676,
+          "end": 28.082
+        },
+        {
+          "text": "number",
+          "start": 28.082,
+          "end": 28.43
+        }
+      ]
+    },
+    {
+      "start": 28.43,
+      "end": 29.359,
+      "text": "OF LETTERS MADE THE",
+      "words": [
+        {
+          "text": "of",
+          "start": 28.43,
+          "end": 28.546
+        },
+        {
+          "text": "letters",
+          "start": 28.546,
+          "end": 28.952
+        },
+        {
+          "text": "made",
+          "start": 28.952,
+          "end": 29.185
+        },
+        {
+          "text": "the",
+          "start": 29.185,
+          "end": 29.359
+        }
+      ]
+    },
+    {
+      "start": 29.359,
+      "end": 30.983,
+      "text": "SITUATION HARDER TO IGNORE.",
+      "words": [
+        {
+          "text": "situation",
+          "start": 29.359,
+          "end": 29.881
+        },
+        {
+          "text": "harder",
+          "start": 29.881,
+          "end": 30.229
+        },
+        {
+          "text": "to",
+          "start": 30.229,
+          "end": 30.345
+        },
+        {
+          "text": "ignore.",
+          "start": 30.345,
+          "end": 30.983
+        }
+      ]
+    },
+    {
+      "start": 30.983,
+      "end": 32.086,
+      "text": "THE WRITER APPEARED TO",
+      "words": [
+        {
+          "text": "The",
+          "start": 30.983,
+          "end": 31.157
+        },
+        {
+          "text": "writer",
+          "start": 31.157,
+          "end": 31.505
+        },
+        {
+          "text": "appeared",
+          "start": 31.505,
+          "end": 31.97
+        },
+        {
+          "text": "to",
+          "start": 31.97,
+          "end": 32.086
+        }
+      ]
+    },
+    {
+      "start": 32.086,
+      "end": 33.884,
+      "text": "KNOW DETAILS ABOUT RELATIONSHIPS,",
+      "words": [
+        {
+          "text": "know",
+          "start": 32.086,
+          "end": 32.318
+        },
+        {
+          "text": "details",
+          "start": 32.318,
+          "end": 32.724
+        },
+        {
+          "text": "about",
+          "start": 32.724,
+          "end": 33.014
+        },
+        {
+          "text": "relationships,",
+          "start": 33.014,
+          "end": 33.884
+        }
+      ]
+    },
+    {
+      "start": 33.884,
+      "end": 35.277,
+      "text": "FAMILY DISPUTES, AND LOCAL",
+      "words": [
+        {
+          "text": "family",
+          "start": 33.884,
+          "end": 34.232
+        },
+        {
+          "text": "disputes,",
+          "start": 34.232,
+          "end": 34.813
+        },
+        {
+          "text": "and",
+          "start": 34.813,
+          "end": 34.987
+        },
+        {
+          "text": "local",
+          "start": 34.987,
+          "end": 35.277
+        }
+      ]
+    },
+    {
+      "start": 35.277,
+      "end": 36.031,
+      "text": "ROUTINES.",
+      "words": [
+        {
+          "text": "routines.",
+          "start": 35.277,
+          "end": 36.031
+        }
+      ]
+    },
+    {
+      "start": 36.031,
+      "end": 37.133,
+      "text": "THE KNOWLEDGE MADE THE",
+      "words": [
+        {
+          "text": "The",
+          "start": 36.031,
+          "end": 36.205
+        },
+        {
+          "text": "knowledge",
+          "start": 36.205,
+          "end": 36.727
+        },
+        {
+          "text": "made",
+          "start": 36.727,
+          "end": 36.959
+        },
+        {
+          "text": "the",
+          "start": 36.959,
+          "end": 37.133
+        }
+      ]
+    },
+    {
+      "start": 37.133,
+      "end": 38.352,
+      "text": "SENDER SEEM CLOSE, EVEN",
+      "words": [
+        {
+          "text": "sender",
+          "start": 37.133,
+          "end": 37.481
+        },
+        {
+          "text": "seem",
+          "start": 37.481,
+          "end": 37.714
+        },
+        {
+          "text": "close,",
+          "start": 37.714,
+          "end": 38.12
+        },
+        {
+          "text": "even",
+          "start": 38.12,
+          "end": 38.352
+        }
+      ]
+    },
+    {
+      "start": 38.352,
+      "end": 39.338,
+      "text": "WHEN NO IDENTITY WAS",
+      "words": [
+        {
+          "text": "when",
+          "start": 38.352,
+          "end": 38.584
+        },
+        {
+          "text": "no",
+          "start": 38.584,
+          "end": 38.7
+        },
+        {
+          "text": "identity",
+          "start": 38.7,
+          "end": 39.164
+        },
+        {
+          "text": "was",
+          "start": 39.164,
+          "end": 39.338
+        }
+      ]
+    },
+    {
+      "start": 39.338,
+      "end": 40.034,
+      "text": "VISIBLE.",
+      "words": [
+        {
+          "text": "visible.",
+          "start": 39.338,
+          "end": 40.034
+        }
+      ]
+    },
+    {
+      "start": 40.034,
+      "end": 41.021,
+      "text": "LETTERS WERE SENT TO",
+      "words": [
+        {
+          "text": "Letters",
+          "start": 40.034,
+          "end": 40.441
+        },
+        {
+          "text": "were",
+          "start": 40.441,
+          "end": 40.673
+        },
+        {
+          "text": "sent",
+          "start": 40.673,
+          "end": 40.905
+        },
+        {
+          "text": "to",
+          "start": 40.905,
+          "end": 41.021
+        }
+      ]
+    },
+    {
+      "start": 41.021,
+      "end": 42.761,
+      "text": "DIFFERENT PEOPLE AROUND TOWN.",
+      "words": [
+        {
+          "text": "different",
+          "start": 41.021,
+          "end": 41.543
+        },
+        {
+          "text": "people",
+          "start": 41.543,
+          "end": 41.891
+        },
+        {
+          "text": "around",
+          "start": 41.891,
+          "end": 42.239
+        },
+        {
+          "text": "town.",
+          "start": 42.239,
+          "end": 42.761
+        }
+      ]
+    },
+    {
+      "start": 42.761,
+      "end": 44.154,
+      "text": "THEIR CONTENTS VARIED, BUT",
+      "words": [
+        {
+          "text": "Their",
+          "start": 42.761,
+          "end": 43.051
+        },
+        {
+          "text": "contents",
+          "start": 43.051,
+          "end": 43.516
+        },
+        {
+          "text": "varied,",
+          "start": 43.516,
+          "end": 43.98
+        },
+        {
+          "text": "but",
+          "start": 43.98,
+          "end": 44.154
+        }
+      ]
+    },
+    {
+      "start": 44.154,
+      "end": 45.43,
+      "text": "THE SHARED TONE SUGGESTED",
+      "words": [
+        {
+          "text": "the",
+          "start": 44.154,
+          "end": 44.328
+        },
+        {
+          "text": "shared",
+          "start": 44.328,
+          "end": 44.676
+        },
+        {
+          "text": "tone",
+          "start": 44.676,
+          "end": 44.908
+        },
+        {
+          "text": "suggested",
+          "start": 44.908,
+          "end": 45.43
+        }
+      ]
+    },
+    {
+      "start": 45.43,
+      "end": 46.591,
+      "text": "A CAMPAIGN RATHER THAN",
+      "words": [
+        {
+          "text": "a",
+          "start": 45.43,
+          "end": 45.546
+        },
+        {
+          "text": "campaign",
+          "start": 45.546,
+          "end": 46.011
+        },
+        {
+          "text": "rather",
+          "start": 46.011,
+          "end": 46.359
+        },
+        {
+          "text": "than",
+          "start": 46.359,
+          "end": 46.591
+        }
+      ]
+    },
+    {
+      "start": 46.591,
+      "end": 48.041,
+      "text": "A SINGLE ANGRY MESSAGE.",
+      "words": [
+        {
+          "text": "a",
+          "start": 46.591,
+          "end": 46.707
+        },
+        {
+          "text": "single",
+          "start": 46.707,
+          "end": 47.055
+        },
+        {
+          "text": "angry",
+          "start": 47.055,
+          "end": 47.345
+        },
+        {
+          "text": "message.",
+          "start": 47.345,
+          "end": 48.041
+        }
+      ]
+    },
+    {
+      "start": 48.041,
+      "end": 49.724,
+      "text": "SOME RESIDENTS RECEIVED WARNINGS",
+      "words": [
+        {
+          "text": "Some",
+          "start": 48.041,
+          "end": 48.273
+        },
+        {
+          "text": "residents",
+          "start": 48.273,
+          "end": 48.796
+        },
+        {
+          "text": "received",
+          "start": 48.796,
+          "end": 49.26
+        },
+        {
+          "text": "warnings",
+          "start": 49.26,
+          "end": 49.724
+        }
+      ]
+    },
+    {
+      "start": 49.724,
+      "end": 51.174,
+      "text": "CONNECTED TO ALLEGED AFFAIRS",
+      "words": [
+        {
+          "text": "connected",
+          "start": 49.724,
+          "end": 50.246
+        },
+        {
+          "text": "to",
+          "start": 50.246,
+          "end": 50.362
+        },
+        {
+          "text": "alleged",
+          "start": 50.362,
+          "end": 50.768
+        },
+        {
+          "text": "affairs",
+          "start": 50.768,
+          "end": 51.174
+        }
+      ]
+    },
+    {
+      "start": 51.174,
+      "end": 51.987,
+      "text": "OR SECRETS.",
+      "words": [
+        {
+          "text": "or",
+          "start": 51.174,
+          "end": 51.29
+        },
+        {
+          "text": "secrets.",
+          "start": 51.29,
+          "end": 51.987
+        }
+      ]
+    },
+    {
+      "start": 51.987,
+      "end": 53.205,
+      "text": "THE ACCUSATIONS WERE NOT",
+      "words": [
+        {
+          "text": "The",
+          "start": 51.987,
+          "end": 52.161
+        },
+        {
+          "text": "accusations",
+          "start": 52.161,
+          "end": 52.799
+        },
+        {
+          "text": "were",
+          "start": 52.799,
+          "end": 53.031
+        },
+        {
+          "text": "not",
+          "start": 53.031,
+          "end": 53.205
+        }
+      ]
+    },
+    {
+      "start": 53.205,
+      "end": 54.714,
+      "text": "AUTOMATICALLY TRUE, BUT THEY",
+      "words": [
+        {
+          "text": "automatically",
+          "start": 53.205,
+          "end": 53.959
+        },
+        {
+          "text": "true,",
+          "start": 53.959,
+          "end": 54.308
+        },
+        {
+          "text": "but",
+          "start": 54.308,
+          "end": 54.482
+        },
+        {
+          "text": "they",
+          "start": 54.482,
+          "end": 54.714
+        }
+      ]
+    },
+    {
+      "start": 54.714,
+      "end": 55.874,
+      "text": "WERE POWERFUL ENOUGH TO",
+      "words": [
+        {
+          "text": "were",
+          "start": 54.714,
+          "end": 54.946
+        },
+        {
+          "text": "powerful",
+          "start": 54.946,
+          "end": 55.41
+        },
+        {
+          "text": "enough",
+          "start": 55.41,
+          "end": 55.758
+        },
+        {
+          "text": "to",
+          "start": 55.758,
+          "end": 55.874
+        }
+      ]
+    },
+    {
+      "start": 55.874,
+      "end": 57.325,
+      "text": "CAUSE FEAR AND CONFLICT.",
+      "words": [
+        {
+          "text": "cause",
+          "start": 55.874,
+          "end": 56.164
+        },
+        {
+          "text": "fear",
+          "start": 56.164,
+          "end": 56.396
+        },
+        {
+          "text": "and",
+          "start": 56.396,
+          "end": 56.57
+        },
+        {
+          "text": "conflict.",
+          "start": 56.57,
+          "end": 57.325
+        }
+      ]
+    },
+    {
+      "start": 57.325,
+      "end": 58.543,
+      "text": "CIRCLEVILLE WAS A SMALL",
+      "words": [
+        {
+          "text": "Circleville",
+          "start": 57.325,
+          "end": 57.963
+        },
+        {
+          "text": "was",
+          "start": 57.963,
+          "end": 58.137
+        },
+        {
+          "text": "a",
+          "start": 58.137,
+          "end": 58.253
+        },
+        {
+          "text": "small",
+          "start": 58.253,
+          "end": 58.543
+        }
+      ]
+    },
+    {
+      "start": 58.543,
+      "end": 59.355,
+      "text": "COMMUNITY.",
+      "words": [
+        {
+          "text": "community.",
+          "start": 58.543,
+          "end": 59.355
+        }
+      ]
+    },
+    {
+      "start": 59.355,
+      "end": 60.168,
+      "text": "IN A PLACE WHERE",
+      "words": [
+        {
+          "text": "In",
+          "start": 59.355,
+          "end": 59.471
+        },
+        {
+          "text": "a",
+          "start": 59.471,
+          "end": 59.587
+        },
+        {
+          "text": "place",
+          "start": 59.587,
+          "end": 59.878
+        },
+        {
+          "text": "where",
+          "start": 59.878,
+          "end": 60.168
+        }
+      ]
+    },
+    {
+      "start": 60.168,
+      "end": 61.792,
+      "text": "PEOPLE RECOGNIZED ONE ANOTHER,",
+      "words": [
+        {
+          "text": "people",
+          "start": 60.168,
+          "end": 60.516
+        },
+        {
+          "text": "recognized",
+          "start": 60.516,
+          "end": 61.096
+        },
+        {
+          "text": "one",
+          "start": 61.096,
+          "end": 61.27
+        },
+        {
+          "text": "another,",
+          "start": 61.27,
+          "end": 61.792
+        }
+      ]
+    },
+    {
+      "start": 61.792,
+      "end": 63.649,
+      "text": "ANONYMOUS THREATS CREATED SUSPICION",
+      "words": [
+        {
+          "text": "anonymous",
+          "start": 61.792,
+          "end": 62.314
+        },
+        {
+          "text": "threats",
+          "start": 62.314,
+          "end": 62.721
+        },
+        {
+          "text": "created",
+          "start": 62.721,
+          "end": 63.127
+        },
+        {
+          "text": "suspicion",
+          "start": 63.127,
+          "end": 63.649
+        }
+      ]
+    },
+    {
+      "start": 63.649,
+      "end": 64.693,
+      "text": "THAT COULD REACH INTO",
+      "words": [
+        {
+          "text": "that",
+          "start": 63.649,
+          "end": 63.881
+        },
+        {
+          "text": "could",
+          "start": 63.881,
+          "end": 64.171
+        },
+        {
+          "text": "reach",
+          "start": 64.171,
+          "end": 64.461
+        },
+        {
+          "text": "into",
+          "start": 64.461,
+          "end": 64.693
+        }
+      ]
+    },
+    {
+      "start": 64.693,
+      "end": 65.68,
+      "text": "EVERYDAY LIFE.",
+      "words": [
+        {
+          "text": "everyday",
+          "start": 64.693,
+          "end": 65.157
+        },
+        {
+          "text": "life.",
+          "start": 65.157,
+          "end": 65.68
+        }
+      ]
+    },
+    {
+      "start": 65.68,
+      "end": 66.492,
+      "text": "ONE OF THE PEOPLE",
+      "words": [
+        {
+          "text": "One",
+          "start": 65.68,
+          "end": 65.854
+        },
+        {
+          "text": "of",
+          "start": 65.854,
+          "end": 65.97
+        },
+        {
+          "text": "the",
+          "start": 65.97,
+          "end": 66.144
+        },
+        {
+          "text": "people",
+          "start": 66.144,
+          "end": 66.492
+        }
+      ]
+    },
+    {
+      "start": 66.492,
+      "end": 67.826,
+      "text": "DRAWN INTO THE CONTROVERSY",
+      "words": [
+        {
+          "text": "drawn",
+          "start": 66.492,
+          "end": 66.782
+        },
+        {
+          "text": "into",
+          "start": 66.782,
+          "end": 67.014
+        },
+        {
+          "text": "the",
+          "start": 67.014,
+          "end": 67.188
+        },
+        {
+          "text": "controversy",
+          "start": 67.188,
+          "end": 67.826
+        }
+      ]
+    },
+    {
+      "start": 67.826,
+      "end": 69.103,
+      "text": "WAS SCHOOL-BUS DRIVER MARY",
+      "words": [
+        {
+          "text": "was",
+          "start": 67.826,
+          "end": 68.0
+        },
+        {
+          "text": "school-bus",
+          "start": 68.0,
+          "end": 68.523
+        },
+        {
+          "text": "driver",
+          "start": 68.523,
+          "end": 68.871
+        },
+        {
+          "text": "Mary",
+          "start": 68.871,
+          "end": 69.103
+        }
+      ]
+    },
+    {
+      "start": 69.103,
+      "end": 69.915,
+      "text": "GILLISPIE.",
+      "words": [
+        {
+          "text": "Gillispie.",
+          "start": 69.103,
+          "end": 69.915
+        }
+      ]
+    },
+    {
+      "start": 69.915,
+      "end": 71.54,
+      "text": "LETTERS CONCERNING HER PERSONAL",
+      "words": [
+        {
+          "text": "Letters",
+          "start": 69.915,
+          "end": 70.321
+        },
+        {
+          "text": "concerning",
+          "start": 70.321,
+          "end": 70.902
+        },
+        {
+          "text": "her",
+          "start": 70.902,
+          "end": 71.076
+        },
+        {
+          "text": "personal",
+          "start": 71.076,
+          "end": 71.54
+        }
+      ]
+    },
+    {
+      "start": 71.54,
+      "end": 72.468,
+      "text": "LIFE BECAME PART OF",
+      "words": [
+        {
+          "text": "life",
+          "start": 71.54,
+          "end": 71.772
+        },
+        {
+          "text": "became",
+          "start": 71.772,
+          "end": 72.12
+        },
+        {
+          "text": "part",
+          "start": 72.12,
+          "end": 72.352
+        },
+        {
+          "text": "of",
+          "start": 72.352,
+          "end": 72.468
+        }
+      ]
+    },
+    {
+      "start": 72.468,
+      "end": 73.57,
+      "text": "THE PUBLIC STORY.",
+      "words": [
+        {
+          "text": "the",
+          "start": 72.468,
+          "end": 72.642
+        },
+        {
+          "text": "public",
+          "start": 72.642,
+          "end": 72.99
+        },
+        {
+          "text": "story.",
+          "start": 72.99,
+          "end": 73.57
+        }
+      ]
+    },
+    {
+      "start": 73.57,
+      "end": 75.021,
+      "text": "THE MESSAGES CONTINUED, AND",
+      "words": [
+        {
+          "text": "The",
+          "start": 73.57,
+          "end": 73.745
+        },
+        {
+          "text": "messages",
+          "start": 73.745,
+          "end": 74.209
+        },
+        {
+          "text": "continued,",
+          "start": 74.209,
+          "end": 74.847
+        },
+        {
+          "text": "and",
+          "start": 74.847,
+          "end": 75.021
+        }
+      ]
+    },
+    {
+      "start": 75.021,
+      "end": 76.588,
+      "text": "THE SITUATION ESCALATED BEYOND",
+      "words": [
+        {
+          "text": "the",
+          "start": 75.021,
+          "end": 75.195
+        },
+        {
+          "text": "situation",
+          "start": 75.195,
+          "end": 75.717
+        },
+        {
+          "text": "escalated",
+          "start": 75.717,
+          "end": 76.239
+        },
+        {
+          "text": "beyond",
+          "start": 76.239,
+          "end": 76.588
+        }
+      ]
+    },
+    {
+      "start": 76.588,
+      "end": 77.168,
+      "text": "PAPER.",
+      "words": [
+        {
+          "text": "paper.",
+          "start": 76.588,
+          "end": 77.168
+        }
+      ]
+    },
+    {
+      "start": 77.168,
+      "end": 78.154,
+      "text": "A SIGN PLACED ALONG",
+      "words": [
+        {
+          "text": "A",
+          "start": 77.168,
+          "end": 77.284
+        },
+        {
+          "text": "sign",
+          "start": 77.284,
+          "end": 77.516
+        },
+        {
+          "text": "placed",
+          "start": 77.516,
+          "end": 77.864
+        },
+        {
+          "text": "along",
+          "start": 77.864,
+          "end": 78.154
+        }
+      ]
+    },
+    {
+      "start": 78.154,
+      "end": 79.082,
+      "text": "A ROAD BECAME PART",
+      "words": [
+        {
+          "text": "a",
+          "start": 78.154,
+          "end": 78.27
+        },
+        {
+          "text": "road",
+          "start": 78.27,
+          "end": 78.502
+        },
+        {
+          "text": "became",
+          "start": 78.502,
+          "end": 78.85
+        },
+        {
+          "text": "part",
+          "start": 78.85,
+          "end": 79.082
+        }
+      ]
+    },
+    {
+      "start": 79.082,
+      "end": 80.417,
+      "text": "OF THE DISPUTE SURROUNDING",
+      "words": [
+        {
+          "text": "of",
+          "start": 79.082,
+          "end": 79.199
+        },
+        {
+          "text": "the",
+          "start": 79.199,
+          "end": 79.373
+        },
+        {
+          "text": "dispute",
+          "start": 79.373,
+          "end": 79.779
+        },
+        {
+          "text": "surrounding",
+          "start": 79.779,
+          "end": 80.417
+        }
+      ]
+    },
+    {
+      "start": 80.417,
+      "end": 81.287,
+      "text": "THE LETTERS.",
+      "words": [
+        {
+          "text": "the",
+          "start": 80.417,
+          "end": 80.591
+        },
+        {
+          "text": "letters.",
+          "start": 80.591,
+          "end": 81.287
+        }
+      ]
+    },
+    {
+      "start": 81.287,
+      "end": 82.854,
+      "text": "MARY'S FAMILY AND ACQUAINTANCES",
+      "words": [
+        {
+          "text": "Mary's",
+          "start": 81.287,
+          "end": 81.577
+        },
+        {
+          "text": "family",
+          "start": 81.577,
+          "end": 81.925
+        },
+        {
+          "text": "and",
+          "start": 81.925,
+          "end": 82.1
+        },
+        {
+          "text": "acquaintances",
+          "start": 82.1,
+          "end": 82.854
+        }
+      ]
+    },
+    {
+      "start": 82.854,
+      "end": 83.782,
+      "text": "WERE PULLED INTO A",
+      "words": [
+        {
+          "text": "were",
+          "start": 82.854,
+          "end": 83.086
+        },
+        {
+          "text": "pulled",
+          "start": 83.086,
+          "end": 83.434
+        },
+        {
+          "text": "into",
+          "start": 83.434,
+          "end": 83.666
+        },
+        {
+          "text": "a",
+          "start": 83.666,
+          "end": 83.782
+        }
+      ]
+    },
+    {
+      "start": 83.782,
+      "end": 85.407,
+      "text": "GROWING WEB OF ALLEGATIONS.",
+      "words": [
+        {
+          "text": "growing",
+          "start": 83.782,
+          "end": 84.188
+        },
+        {
+          "text": "web",
+          "start": 84.188,
+          "end": 84.362
+        },
+        {
+          "text": "of",
+          "start": 84.362,
+          "end": 84.478
+        },
+        {
+          "text": "allegations.",
+          "start": 84.478,
+          "end": 85.407
+        }
+      ]
+    },
+    {
+      "start": 85.407,
+      "end": 86.915,
+      "text": "THE WRITER'S IDENTITY REMAINED",
+      "words": [
+        {
+          "text": "The",
+          "start": 85.407,
+          "end": 85.581
+        },
+        {
+          "text": "writer's",
+          "start": 85.581,
+          "end": 85.987
+        },
+        {
+          "text": "identity",
+          "start": 85.987,
+          "end": 86.451
+        },
+        {
+          "text": "remained",
+          "start": 86.451,
+          "end": 86.915
+        }
+      ]
+    },
+    {
+      "start": 86.915,
+      "end": 88.366,
+      "text": "HIDDEN, AND THE ACCUSATIONS",
+      "words": [
+        {
+          "text": "hidden,",
+          "start": 86.915,
+          "end": 87.379
+        },
+        {
+          "text": "and",
+          "start": 87.379,
+          "end": 87.554
+        },
+        {
+          "text": "the",
+          "start": 87.554,
+          "end": 87.728
+        },
+        {
+          "text": "accusations",
+          "start": 87.728,
+          "end": 88.366
+        }
+      ]
+    },
+    {
+      "start": 88.366,
+      "end": 90.048,
+      "text": "BECAME INCREASINGLY DIFFICULT TO",
+      "words": [
+        {
+          "text": "became",
+          "start": 88.366,
+          "end": 88.714
+        },
+        {
+          "text": "increasingly",
+          "start": 88.714,
+          "end": 89.41
+        },
+        {
+          "text": "difficult",
+          "start": 89.41,
+          "end": 89.932
+        },
+        {
+          "text": "to",
+          "start": 89.932,
+          "end": 90.048
+        }
+      ]
+    },
+    {
+      "start": 90.048,
+      "end": 91.325,
+      "text": "SEPARATE FROM RUMOR.",
+      "words": [
+        {
+          "text": "separate",
+          "start": 90.048,
+          "end": 90.513
+        },
+        {
+          "text": "from",
+          "start": 90.513,
+          "end": 90.745
+        },
+        {
+          "text": "rumor.",
+          "start": 90.745,
+          "end": 91.325
+        }
+      ]
+    },
+    {
+      "start": 91.325,
+      "end": 92.427,
+      "text": "THEN CAME A DANGEROUS",
+      "words": [
+        {
+          "text": "Then",
+          "start": 91.325,
+          "end": 91.557
+        },
+        {
+          "text": "came",
+          "start": 91.557,
+          "end": 91.789
+        },
+        {
+          "text": "a",
+          "start": 91.789,
+          "end": 91.905
+        },
+        {
+          "text": "dangerous",
+          "start": 91.905,
+          "end": 92.427
+        }
+      ]
+    },
+    {
+      "start": 92.427,
+      "end": 94.226,
+      "text": "INCIDENT INVOLVING A BOOBY-TRAPPED",
+      "words": [
+        {
+          "text": "incident",
+          "start": 92.427,
+          "end": 92.891
+        },
+        {
+          "text": "involving",
+          "start": 92.891,
+          "end": 93.414
+        },
+        {
+          "text": "a",
+          "start": 93.414,
+          "end": 93.53
+        },
+        {
+          "text": "booby-trapped",
+          "start": 93.53,
+          "end": 94.226
+        }
+      ]
+    },
+    {
+      "start": 94.226,
+      "end": 95.328,
+      "text": "DEVICE CONNECTED TO A",
+      "words": [
+        {
+          "text": "device",
+          "start": 94.226,
+          "end": 94.574
+        },
+        {
+          "text": "connected",
+          "start": 94.574,
+          "end": 95.096
+        },
+        {
+          "text": "to",
+          "start": 95.096,
+          "end": 95.212
+        },
+        {
+          "text": "a",
+          "start": 95.212,
+          "end": 95.328
+        }
+      ]
+    },
+    {
+      "start": 95.328,
+      "end": 95.851,
+      "text": "SIGN.",
+      "words": [
+        {
+          "text": "sign.",
+          "start": 95.328,
+          "end": 95.851
+        }
+      ]
+    },
+    {
+      "start": 95.851,
+      "end": 96.779,
+      "text": "THE TRAP INJURED NO",
+      "words": [
+        {
+          "text": "The",
+          "start": 95.851,
+          "end": 96.025
+        },
+        {
+          "text": "trap",
+          "start": 96.025,
+          "end": 96.257
+        },
+        {
+          "text": "injured",
+          "start": 96.257,
+          "end": 96.663
+        },
+        {
+          "text": "no",
+          "start": 96.663,
+          "end": 96.779
+        }
+      ]
+    },
+    {
+      "start": 96.779,
+      "end": 97.417,
+      "text": "ONE IN THE WAY",
+      "words": [
+        {
+          "text": "one",
+          "start": 96.779,
+          "end": 96.953
+        },
+        {
+          "text": "in",
+          "start": 96.953,
+          "end": 97.069
+        },
+        {
+          "text": "the",
+          "start": 97.069,
+          "end": 97.243
+        },
+        {
+          "text": "way",
+          "start": 97.243,
+          "end": 97.417
+        }
+      ]
+    },
+    {
+      "start": 97.417,
+      "end": 98.345,
+      "text": "THE WRITER MAY HAVE",
+      "words": [
+        {
+          "text": "the",
+          "start": 97.417,
+          "end": 97.591
+        },
+        {
+          "text": "writer",
+          "start": 97.591,
+          "end": 97.939
+        },
+        {
+          "text": "may",
+          "start": 97.939,
+          "end": 98.113
+        },
+        {
+          "text": "have",
+          "start": 98.113,
+          "end": 98.345
+        }
+      ]
+    },
+    {
+      "start": 98.345,
+      "end": 99.854,
+      "text": "INTENDED, BUT IT TRANSFORMED",
+      "words": [
+        {
+          "text": "intended,",
+          "start": 98.345,
+          "end": 98.926
+        },
+        {
+          "text": "but",
+          "start": 98.926,
+          "end": 99.1
+        },
+        {
+          "text": "it",
+          "start": 99.1,
+          "end": 99.216
+        },
+        {
+          "text": "transformed",
+          "start": 99.216,
+          "end": 99.854
+        }
+      ]
+    },
+    {
+      "start": 99.854,
+      "end": 100.55,
+      "text": "THE CASE.",
+      "words": [
+        {
+          "text": "the",
+          "start": 99.854,
+          "end": 100.028
+        },
+        {
+          "text": "case.",
+          "start": 100.028,
+          "end": 100.55
+        }
+      ]
+    },
+    {
+      "start": 100.55,
+      "end": 102.291,
+      "text": "INVESTIGATORS EXAMINED THE DEVICE",
+      "words": [
+        {
+          "text": "Investigators",
+          "start": 100.55,
+          "end": 101.304
+        },
+        {
+          "text": "examined",
+          "start": 101.304,
+          "end": 101.769
+        },
+        {
+          "text": "the",
+          "start": 101.769,
+          "end": 101.943
+        },
+        {
+          "text": "device",
+          "start": 101.943,
+          "end": 102.291
+        }
+      ]
+    },
+    {
+      "start": 102.291,
+      "end": 104.031,
+      "text": "AND THE CIRCUMSTANCES SURROUNDING",
+      "words": [
+        {
+          "text": "and",
+          "start": 102.291,
+          "end": 102.465
+        },
+        {
+          "text": "the",
+          "start": 102.465,
+          "end": 102.639
+        },
+        {
+          "text": "circumstances",
+          "start": 102.639,
+          "end": 103.393
+        },
+        {
+          "text": "surrounding",
+          "start": 103.393,
+          "end": 104.031
+        }
+      ]
+    },
+    {
+      "start": 104.031,
+      "end": 104.438,
+      "text": "IT.",
+      "words": [
+        {
+          "text": "it.",
+          "start": 104.031,
+          "end": 104.438
+        }
+      ]
+    },
+    {
+      "start": 104.438,
+      "end": 105.598,
+      "text": "THE INCIDENT OFFERED A",
+      "words": [
+        {
+          "text": "The",
+          "start": 104.438,
+          "end": 104.612
+        },
+        {
+          "text": "incident",
+          "start": 104.612,
+          "end": 105.076
+        },
+        {
+          "text": "offered",
+          "start": 105.076,
+          "end": 105.482
+        },
+        {
+          "text": "a",
+          "start": 105.482,
+          "end": 105.598
+        }
+      ]
+    },
+    {
+      "start": 105.598,
+      "end": 107.223,
+      "text": "PHYSICAL CRIME TO INVESTIGATE,",
+      "words": [
+        {
+          "text": "physical",
+          "start": 105.598,
+          "end": 106.062
+        },
+        {
+          "text": "crime",
+          "start": 106.062,
+          "end": 106.352
+        },
+        {
+          "text": "to",
+          "start": 106.352,
+          "end": 106.468
+        },
+        {
+          "text": "investigate,",
+          "start": 106.468,
+          "end": 107.223
+        }
+      ]
+    },
+    {
+      "start": 107.223,
+      "end": 108.673,
+      "text": "UNLIKE THE ANONYMOUS LETTERS",
+      "words": [
+        {
+          "text": "unlike",
+          "start": 107.223,
+          "end": 107.571
+        },
+        {
+          "text": "the",
+          "start": 107.571,
+          "end": 107.745
+        },
+        {
+          "text": "anonymous",
+          "start": 107.745,
+          "end": 108.267
+        },
+        {
+          "text": "letters",
+          "start": 108.267,
+          "end": 108.673
+        }
+      ]
+    },
+    {
+      "start": 108.673,
+      "end": 109.543,
+      "text": "THEMSELVES.",
+      "words": [
+        {
+          "text": "themselves.",
+          "start": 108.673,
+          "end": 109.543
+        }
+      ]
+    },
+    {
+      "start": 109.543,
+      "end": 110.82,
+      "text": "AUTHORITIES FOCUSED ON A",
+      "words": [
+        {
+          "text": "Authorities",
+          "start": 109.543,
+          "end": 110.182
+        },
+        {
+          "text": "focused",
+          "start": 110.182,
+          "end": 110.588
+        },
+        {
+          "text": "on",
+          "start": 110.588,
+          "end": 110.704
+        },
+        {
+          "text": "a",
+          "start": 110.704,
+          "end": 110.82
+        }
+      ]
+    },
+    {
+      "start": 110.82,
+      "end": 112.038,
+      "text": "SUSPECT AND THE EVIDENCE",
+      "words": [
+        {
+          "text": "suspect",
+          "start": 110.82,
+          "end": 111.226
+        },
+        {
+          "text": "and",
+          "start": 111.226,
+          "end": 111.4
+        },
+        {
+          "text": "the",
+          "start": 111.4,
+          "end": 111.574
+        },
+        {
+          "text": "evidence",
+          "start": 111.574,
+          "end": 112.038
+        }
+      ]
+    },
+    {
+      "start": 112.038,
+      "end": 112.909,
+      "text": "LINKING HIM TO THE",
+      "words": [
+        {
+          "text": "linking",
+          "start": 112.038,
+          "end": 112.444
+        },
+        {
+          "text": "him",
+          "start": 112.444,
+          "end": 112.619
+        },
+        {
+          "text": "to",
+          "start": 112.619,
+          "end": 112.735
+        },
+        {
+          "text": "the",
+          "start": 112.735,
+          "end": 112.909
+        }
+      ]
+    },
+    {
+      "start": 112.909,
+      "end": 113.431,
+      "text": "TRAP.",
+      "words": [
+        {
+          "text": "trap.",
+          "start": 112.909,
+          "end": 113.431
+        }
+      ]
+    },
+    {
+      "start": 113.431,
+      "end": 114.359,
+      "text": "THE CASE MOVED FROM",
+      "words": [
+        {
+          "text": "The",
+          "start": 113.431,
+          "end": 113.605
+        },
+        {
+          "text": "case",
+          "start": 113.605,
+          "end": 113.837
+        },
+        {
+          "text": "moved",
+          "start": 113.837,
+          "end": 114.127
+        },
+        {
+          "text": "from",
+          "start": 114.127,
+          "end": 114.359
+        }
+      ]
+    },
+    {
+      "start": 114.359,
+      "end": 115.636,
+      "text": "A COMMUNITY MYSTERY INTO",
+      "words": [
+        {
+          "text": "a",
+          "start": 114.359,
+          "end": 114.475
+        },
+        {
+          "text": "community",
+          "start": 114.475,
+          "end": 114.997
+        },
+        {
+          "text": "mystery",
+          "start": 114.997,
+          "end": 115.404
+        },
+        {
+          "text": "into",
+          "start": 115.404,
+          "end": 115.636
+        }
+      ]
+    },
+    {
+      "start": 115.636,
+      "end": 117.144,
+      "text": "A CRIMINAL PROSECUTION.",
+      "words": [
+        {
+          "text": "a",
+          "start": 115.636,
+          "end": 115.752
+        },
+        {
+          "text": "criminal",
+          "start": 115.752,
+          "end": 116.216
+        },
+        {
+          "text": "prosecution.",
+          "start": 116.216,
+          "end": 117.144
+        }
+      ]
+    },
+    {
+      "start": 117.144,
+      "end": 118.537,
+      "text": "PAUL FRESHOUR WAS CONVICTED",
+      "words": [
+        {
+          "text": "Paul",
+          "start": 117.144,
+          "end": 117.376
+        },
+        {
+          "text": "Freshour",
+          "start": 117.376,
+          "end": 117.84
+        },
+        {
+          "text": "was",
+          "start": 117.84,
+          "end": 118.014
+        },
+        {
+          "text": "convicted",
+          "start": 118.014,
+          "end": 118.537
+        }
+      ]
+    },
+    {
+      "start": 118.537,
+      "end": 119.639,
+      "text": "IN CONNECTION WITH THE",
+      "words": [
+        {
+          "text": "in",
+          "start": 118.537,
+          "end": 118.653
+        },
+        {
+          "text": "connection",
+          "start": 118.653,
+          "end": 119.233
+        },
+        {
+          "text": "with",
+          "start": 119.233,
+          "end": 119.465
+        },
+        {
+          "text": "the",
+          "start": 119.465,
+          "end": 119.639
+        }
+      ]
+    },
+    {
+      "start": 119.639,
+      "end": 120.916,
+      "text": "BOOBY-TRAP INCIDENT.",
+      "words": [
+        {
+          "text": "booby-trap",
+          "start": 119.639,
+          "end": 120.161
+        },
+        {
+          "text": "incident.",
+          "start": 120.161,
+          "end": 120.916
+        }
+      ]
+    },
+    {
+      "start": 120.916,
+      "end": 122.424,
+      "text": "HE MAINTAINED HIS INNOCENCE,",
+      "words": [
+        {
+          "text": "He",
+          "start": 120.916,
+          "end": 121.032
+        },
+        {
+          "text": "maintained",
+          "start": 121.032,
+          "end": 121.612
+        },
+        {
+          "text": "his",
+          "start": 121.612,
+          "end": 121.786
+        },
+        {
+          "text": "innocence,",
+          "start": 121.786,
+          "end": 122.424
+        }
+      ]
+    },
+    {
+      "start": 122.424,
+      "end": 123.701,
+      "text": "AND THE CONVICTION BECAME",
+      "words": [
+        {
+          "text": "and",
+          "start": 122.424,
+          "end": 122.598
+        },
+        {
+          "text": "the",
+          "start": 122.598,
+          "end": 122.772
+        },
+        {
+          "text": "conviction",
+          "start": 122.772,
+          "end": 123.352
+        },
+        {
+          "text": "became",
+          "start": 123.352,
+          "end": 123.701
+        }
+      ]
+    },
+    {
+      "start": 123.701,
+      "end": 124.861,
+      "text": "CENTRAL TO LATER DEBATE",
+      "words": [
+        {
+          "text": "central",
+          "start": 123.701,
+          "end": 124.107
+        },
+        {
+          "text": "to",
+          "start": 124.107,
+          "end": 124.223
+        },
+        {
+          "text": "later",
+          "start": 124.223,
+          "end": 124.513
+        },
+        {
+          "text": "debate",
+          "start": 124.513,
+          "end": 124.861
+        }
+      ]
+    },
+    {
+      "start": 124.861,
+      "end": 126.021,
+      "text": "ABOUT THE LETTERS.",
+      "words": [
+        {
+          "text": "about",
+          "start": 124.861,
+          "end": 125.151
+        },
+        {
+          "text": "the",
+          "start": 125.151,
+          "end": 125.325
+        },
+        {
+          "text": "letters.",
+          "start": 125.325,
+          "end": 126.021
+        }
+      ]
+    },
+    {
+      "start": 126.021,
+      "end": 127.704,
+      "text": "THE LETTERS REPORTEDLY CONTINUED",
+      "words": [
+        {
+          "text": "The",
+          "start": 126.021,
+          "end": 126.195
+        },
+        {
+          "text": "letters",
+          "start": 126.195,
+          "end": 126.602
+        },
+        {
+          "text": "reportedly",
+          "start": 126.602,
+          "end": 127.182
+        },
+        {
+          "text": "continued",
+          "start": 127.182,
+          "end": 127.704
+        }
+      ]
+    },
+    {
+      "start": 127.704,
+      "end": 128.864,
+      "text": "EVEN AFTER FRESHOUR WAS",
+      "words": [
+        {
+          "text": "even",
+          "start": 127.704,
+          "end": 127.936
+        },
+        {
+          "text": "after",
+          "start": 127.936,
+          "end": 128.226
+        },
+        {
+          "text": "Freshour",
+          "start": 128.226,
+          "end": 128.69
+        },
+        {
+          "text": "was",
+          "start": 128.69,
+          "end": 128.864
+        }
+      ]
+    },
+    {
+      "start": 128.864,
+      "end": 129.735,
+      "text": "IMPRISONED.",
+      "words": [
+        {
+          "text": "imprisoned.",
+          "start": 128.864,
+          "end": 129.735
+        }
+      ]
+    },
+    {
+      "start": 129.735,
+      "end": 131.185,
+      "text": "THAT DETAIL FUELED QUESTIONS",
+      "words": [
+        {
+          "text": "That",
+          "start": 129.735,
+          "end": 129.967
+        },
+        {
+          "text": "detail",
+          "start": 129.967,
+          "end": 130.315
+        },
+        {
+          "text": "fueled",
+          "start": 130.315,
+          "end": 130.663
+        },
+        {
+          "text": "questions",
+          "start": 130.663,
+          "end": 131.185
+        }
+      ]
+    },
+    {
+      "start": 131.185,
+      "end": 132.578,
+      "text": "ABOUT WHETHER THE CONVICTED",
+      "words": [
+        {
+          "text": "about",
+          "start": 131.185,
+          "end": 131.475
+        },
+        {
+          "text": "whether",
+          "start": 131.475,
+          "end": 131.881
+        },
+        {
+          "text": "the",
+          "start": 131.881,
+          "end": 132.056
+        },
+        {
+          "text": "convicted",
+          "start": 132.056,
+          "end": 132.578
+        }
+      ]
+    },
+    {
+      "start": 132.578,
+      "end": 133.332,
+      "text": "MAN HAD BEEN THE",
+      "words": [
+        {
+          "text": "man",
+          "start": 132.578,
+          "end": 132.752
+        },
+        {
+          "text": "had",
+          "start": 132.752,
+          "end": 132.926
+        },
+        {
+          "text": "been",
+          "start": 132.926,
+          "end": 133.158
+        },
+        {
+          "text": "the",
+          "start": 133.158,
+          "end": 133.332
+        }
+      ]
+    },
+    {
+      "start": 133.332,
+      "end": 134.202,
+      "text": "SOLE WRITER.",
+      "words": [
+        {
+          "text": "sole",
+          "start": 133.332,
+          "end": 133.564
+        },
+        {
+          "text": "writer.",
+          "start": 133.564,
+          "end": 134.202
+        }
+      ]
+    },
+    {
+      "start": 134.202,
+      "end": 135.305,
+      "text": "COULD THE LETTERS HAVE",
+      "words": [
+        {
+          "text": "Could",
+          "start": 134.202,
+          "end": 134.492
+        },
+        {
+          "text": "the",
+          "start": 134.492,
+          "end": 134.666
+        },
+        {
+          "text": "letters",
+          "start": 134.666,
+          "end": 135.073
+        },
+        {
+          "text": "have",
+          "start": 135.073,
+          "end": 135.305
+        }
+      ]
+    },
+    {
+      "start": 135.305,
+      "end": 136.291,
+      "text": "BEEN SENT BY ANOTHER",
+      "words": [
+        {
+          "text": "been",
+          "start": 135.305,
+          "end": 135.537
+        },
+        {
+          "text": "sent",
+          "start": 135.537,
+          "end": 135.769
+        },
+        {
+          "text": "by",
+          "start": 135.769,
+          "end": 135.885
+        },
+        {
+          "text": "another",
+          "start": 135.885,
+          "end": 136.291
+        }
+      ]
+    },
+    {
+      "start": 136.291,
+      "end": 136.929,
+      "text": "PERSON?",
+      "words": [
+        {
+          "text": "person?",
+          "start": 136.291,
+          "end": 136.929
+        }
+      ]
+    },
+    {
+      "start": 136.929,
+      "end": 137.916,
+      "text": "COULD SOME HAVE BEEN",
+      "words": [
+        {
+          "text": "Could",
+          "start": 136.929,
+          "end": 137.219
+        },
+        {
+          "text": "some",
+          "start": 137.219,
+          "end": 137.451
+        },
+        {
+          "text": "have",
+          "start": 137.451,
+          "end": 137.684
+        },
+        {
+          "text": "been",
+          "start": 137.684,
+          "end": 137.916
+        }
+      ]
+    },
+    {
+      "start": 137.916,
+      "end": 138.96,
+      "text": "WRITTEN EARLIER OR BY",
+      "words": [
+        {
+          "text": "written",
+          "start": 137.916,
+          "end": 138.322
+        },
+        {
+          "text": "earlier",
+          "start": 138.322,
+          "end": 138.728
+        },
+        {
+          "text": "or",
+          "start": 138.728,
+          "end": 138.844
+        },
+        {
+          "text": "by",
+          "start": 138.844,
+          "end": 138.96
+        }
+      ]
+    },
+    {
+      "start": 138.96,
+      "end": 139.772,
+      "text": "A COPYCAT?",
+      "words": [
+        {
+          "text": "a",
+          "start": 138.96,
+          "end": 139.076
+        },
+        {
+          "text": "copycat?",
+          "start": 139.076,
+          "end": 139.772
+        }
+      ]
+    },
+    {
+      "start": 139.772,
+      "end": 141.281,
+      "text": "THE CHRONOLOGY BECAME CRUCIAL",
+      "words": [
+        {
+          "text": "The",
+          "start": 139.772,
+          "end": 139.946
+        },
+        {
+          "text": "chronology",
+          "start": 139.946,
+          "end": 140.527
+        },
+        {
+          "text": "became",
+          "start": 140.527,
+          "end": 140.875
+        },
+        {
+          "text": "crucial",
+          "start": 140.875,
+          "end": 141.281
+        }
+      ]
+    },
+    {
+      "start": 141.281,
+      "end": 142.383,
+      "text": "TO PUBLIC DEBATE.",
+      "words": [
+        {
+          "text": "to",
+          "start": 141.281,
+          "end": 141.397
+        },
+        {
+          "text": "public",
+          "start": 141.397,
+          "end": 141.745
+        },
+        {
+          "text": "debate.",
+          "start": 141.745,
+          "end": 142.383
+        }
+      ]
+    },
+    {
+      "start": 142.383,
+      "end": 144.414,
+      "text": "INVESTIGATORS AND JOURNALISTS EXAMINED",
+      "words": [
+        {
+          "text": "Investigators",
+          "start": 142.383,
+          "end": 143.138
+        },
+        {
+          "text": "and",
+          "start": 143.138,
+          "end": 143.312
+        },
+        {
+          "text": "journalists",
+          "start": 143.312,
+          "end": 143.95
+        },
+        {
+          "text": "examined",
+          "start": 143.95,
+          "end": 144.414
+        }
+      ]
+    },
+    {
+      "start": 144.414,
+      "end": 146.619,
+      "text": "HANDWRITING, ENVELOPES, POSTMARKS, AND",
+      "words": [
+        {
+          "text": "handwriting,",
+          "start": 144.414,
+          "end": 145.168
+        },
+        {
+          "text": "envelopes,",
+          "start": 145.168,
+          "end": 145.806
+        },
+        {
+          "text": "postmarks,",
+          "start": 145.806,
+          "end": 146.445
+        },
+        {
+          "text": "and",
+          "start": 146.445,
+          "end": 146.619
+        }
+      ]
+    },
+    {
+      "start": 146.619,
+      "end": 147.489,
+      "text": "THE WORDING OF THE",
+      "words": [
+        {
+          "text": "the",
+          "start": 146.619,
+          "end": 146.793
+        },
+        {
+          "text": "wording",
+          "start": 146.793,
+          "end": 147.199
+        },
+        {
+          "text": "of",
+          "start": 147.199,
+          "end": 147.315
+        },
+        {
+          "text": "the",
+          "start": 147.315,
+          "end": 147.489
+        }
+      ]
+    },
+    {
+      "start": 147.489,
+      "end": 148.243,
+      "text": "MESSAGES.",
+      "words": [
+        {
+          "text": "messages.",
+          "start": 147.489,
+          "end": 148.243
+        }
+      ]
+    },
+    {
+      "start": 148.243,
+      "end": 149.636,
+      "text": "DOCUMENT ANALYSIS CAN OFFER",
+      "words": [
+        {
+          "text": "Document",
+          "start": 148.243,
+          "end": 148.708
+        },
+        {
+          "text": "analysis",
+          "start": 148.708,
+          "end": 149.172
+        },
+        {
+          "text": "can",
+          "start": 149.172,
+          "end": 149.346
+        },
+        {
+          "text": "offer",
+          "start": 149.346,
+          "end": 149.636
+        }
+      ]
+    },
+    {
+      "start": 149.636,
+      "end": 150.564,
+      "text": "CLUES, BUT IT DOES",
+      "words": [
+        {
+          "text": "clues,",
+          "start": 149.636,
+          "end": 150.042
+        },
+        {
+          "text": "but",
+          "start": 150.042,
+          "end": 150.216
+        },
+        {
+          "text": "it",
+          "start": 150.216,
+          "end": 150.332
+        },
+        {
+          "text": "does",
+          "start": 150.332,
+          "end": 150.564
+        }
+      ]
+    },
+    {
+      "start": 150.564,
+      "end": 152.305,
+      "text": "NOT ALWAYS PRODUCE CERTAINTY.",
+      "words": [
+        {
+          "text": "not",
+          "start": 150.564,
+          "end": 150.738
+        },
+        {
+          "text": "always",
+          "start": 150.738,
+          "end": 151.086
+        },
+        {
+          "text": "produce",
+          "start": 151.086,
+          "end": 151.493
+        },
+        {
+          "text": "certainty.",
+          "start": 151.493,
+          "end": 152.305
+        }
+      ]
+    },
+    {
+      "start": 152.305,
+      "end": 153.581,
+      "text": "SOME EXPERTS LATER ARGUED",
+      "words": [
+        {
+          "text": "Some",
+          "start": 152.305,
+          "end": 152.537
+        },
+        {
+          "text": "experts",
+          "start": 152.537,
+          "end": 152.943
+        },
+        {
+          "text": "later",
+          "start": 152.943,
+          "end": 153.233
+        },
+        {
+          "text": "argued",
+          "start": 153.233,
+          "end": 153.581
+        }
+      ]
+    },
+    {
+      "start": 153.581,
+      "end": 155.322,
+      "text": "THAT HANDWRITING EVIDENCE POINTED",
+      "words": [
+        {
+          "text": "that",
+          "start": 153.581,
+          "end": 153.813
+        },
+        {
+          "text": "handwriting",
+          "start": 153.813,
+          "end": 154.452
+        },
+        {
+          "text": "evidence",
+          "start": 154.452,
+          "end": 154.916
+        },
+        {
+          "text": "pointed",
+          "start": 154.916,
+          "end": 155.322
+        }
+      ]
+    },
+    {
+      "start": 155.322,
+      "end": 157.005,
+      "text": "TOWARD A PARTICULAR AUTHOR.",
+      "words": [
+        {
+          "text": "toward",
+          "start": 155.322,
+          "end": 155.67
+        },
+        {
+          "text": "a",
+          "start": 155.67,
+          "end": 155.786
+        },
+        {
+          "text": "particular",
+          "start": 155.786,
+          "end": 156.366
+        },
+        {
+          "text": "author.",
+          "start": 156.366,
+          "end": 157.005
+        }
+      ]
+    },
+    {
+      "start": 157.005,
+      "end": 158.803,
+      "text": "OTHER OBSERVERS QUESTIONED WHETHER",
+      "words": [
+        {
+          "text": "Other",
+          "start": 157.005,
+          "end": 157.295
+        },
+        {
+          "text": "observers",
+          "start": 157.295,
+          "end": 157.817
+        },
+        {
+          "text": "questioned",
+          "start": 157.817,
+          "end": 158.397
+        },
+        {
+          "text": "whether",
+          "start": 158.397,
+          "end": 158.803
+        }
+      ]
+    },
+    {
+      "start": 158.803,
+      "end": 160.486,
+      "text": "THE EVIDENCE WAS CONCLUSIVE.",
+      "words": [
+        {
+          "text": "the",
+          "start": 158.803,
+          "end": 158.977
+        },
+        {
+          "text": "evidence",
+          "start": 158.977,
+          "end": 159.441
+        },
+        {
+          "text": "was",
+          "start": 159.441,
+          "end": 159.615
+        },
+        {
+          "text": "conclusive.",
+          "start": 159.615,
+          "end": 160.486
+        }
+      ]
+    },
+    {
+      "start": 160.486,
+      "end": 161.356,
+      "text": "THE CASE BECAME A",
+      "words": [
+        {
+          "text": "The",
+          "start": 160.486,
+          "end": 160.66
+        },
+        {
+          "text": "case",
+          "start": 160.66,
+          "end": 160.892
+        },
+        {
+          "text": "became",
+          "start": 160.892,
+          "end": 161.24
+        },
+        {
+          "text": "a",
+          "start": 161.24,
+          "end": 161.356
+        }
+      ]
+    },
+    {
+      "start": 161.356,
+      "end": 162.458,
+      "text": "STORY ABOUT THE LIMITS",
+      "words": [
+        {
+          "text": "story",
+          "start": 161.356,
+          "end": 161.646
+        },
+        {
+          "text": "about",
+          "start": 161.646,
+          "end": 161.936
+        },
+        {
+          "text": "the",
+          "start": 161.936,
+          "end": 162.11
+        },
+        {
+          "text": "limits",
+          "start": 162.11,
+          "end": 162.458
+        }
+      ]
+    },
+    {
+      "start": 162.458,
+      "end": 164.431,
+      "text": "OF FORENSIC DOCUMENT EXAMINATION.",
+      "words": [
+        {
+          "text": "of",
+          "start": 162.458,
+          "end": 162.575
+        },
+        {
+          "text": "forensic",
+          "start": 162.575,
+          "end": 163.039
+        },
+        {
+          "text": "document",
+          "start": 163.039,
+          "end": 163.503
+        },
+        {
+          "text": "examination.",
+          "start": 163.503,
+          "end": 164.431
+        }
+      ]
+    },
+    {
+      "start": 164.431,
+      "end": 165.94,
+      "text": "A HANDWRITING RESEMBLANCE IS",
+      "words": [
+        {
+          "text": "A",
+          "start": 164.431,
+          "end": 164.547
+        },
+        {
+          "text": "handwriting",
+          "start": 164.547,
+          "end": 165.185
+        },
+        {
+          "text": "resemblance",
+          "start": 165.185,
+          "end": 165.824
+        },
+        {
+          "text": "is",
+          "start": 165.824,
+          "end": 165.94
+        }
+      ]
+    },
+    {
+      "start": 165.94,
+      "end": 166.636,
+      "text": "NOT THE SAME AS",
+      "words": [
+        {
+          "text": "not",
+          "start": 165.94,
+          "end": 166.114
+        },
+        {
+          "text": "the",
+          "start": 166.114,
+          "end": 166.288
+        },
+        {
+          "text": "same",
+          "start": 166.288,
+          "end": 166.52
+        },
+        {
+          "text": "as",
+          "start": 166.52,
+          "end": 166.636
+        }
+      ]
+    },
+    {
+      "start": 166.636,
+      "end": 168.667,
+      "text": "AN UNQUESTIONABLE IDENTIFICATION.",
+      "words": [
+        {
+          "text": "an",
+          "start": 166.636,
+          "end": 166.752
+        },
+        {
+          "text": "unquestionable",
+          "start": 166.752,
+          "end": 167.564
+        },
+        {
+          "text": "identification.",
+          "start": 167.564,
+          "end": 168.667
+        }
+      ]
+    },
+    {
+      "start": 168.667,
+      "end": 169.711,
+      "text": "RESIDENTS HAD TO LIVE",
+      "words": [
+        {
+          "text": "Residents",
+          "start": 168.667,
+          "end": 169.189
+        },
+        {
+          "text": "had",
+          "start": 169.189,
+          "end": 169.363
+        },
+        {
+          "text": "to",
+          "start": 169.363,
+          "end": 169.479
+        },
+        {
+          "text": "live",
+          "start": 169.479,
+          "end": 169.711
+        }
+      ]
+    },
+    {
+      "start": 169.711,
+      "end": 171.104,
+      "text": "WITH THE CONSEQUENCES WHILE",
+      "words": [
+        {
+          "text": "with",
+          "start": 169.711,
+          "end": 169.943
+        },
+        {
+          "text": "the",
+          "start": 169.943,
+          "end": 170.117
+        },
+        {
+          "text": "consequences",
+          "start": 170.117,
+          "end": 170.813
+        },
+        {
+          "text": "while",
+          "start": 170.813,
+          "end": 171.104
+        }
+      ]
+    },
+    {
+      "start": 171.104,
+      "end": 172.554,
+      "text": "THE INVESTIGATION AND PUBLIC",
+      "words": [
+        {
+          "text": "the",
+          "start": 171.104,
+          "end": 171.278
+        },
+        {
+          "text": "investigation",
+          "start": 171.278,
+          "end": 172.032
+        },
+        {
+          "text": "and",
+          "start": 172.032,
+          "end": 172.206
+        },
+        {
+          "text": "public",
+          "start": 172.206,
+          "end": 172.554
+        }
+      ]
+    },
+    {
+      "start": 172.554,
+      "end": 173.889,
+      "text": "ARGUMENTS CONTINUED.",
+      "words": [
+        {
+          "text": "arguments",
+          "start": 172.554,
+          "end": 173.076
+        },
+        {
+          "text": "continued.",
+          "start": 173.076,
+          "end": 173.889
+        }
+      ]
+    },
+    {
+      "start": 173.889,
+      "end": 175.339,
+      "text": "SUSPICION ITSELF BECAME PART",
+      "words": [
+        {
+          "text": "Suspicion",
+          "start": 173.889,
+          "end": 174.411
+        },
+        {
+          "text": "itself",
+          "start": 174.411,
+          "end": 174.759
+        },
+        {
+          "text": "became",
+          "start": 174.759,
+          "end": 175.107
+        },
+        {
+          "text": "part",
+          "start": 175.107,
+          "end": 175.339
+        }
+      ]
+    },
+    {
+      "start": 175.339,
+      "end": 176.267,
+      "text": "OF THE DAMAGE.",
+      "words": [
+        {
+          "text": "of",
+          "start": 175.339,
+          "end": 175.455
+        },
+        {
+          "text": "the",
+          "start": 175.455,
+          "end": 175.629
+        },
+        {
+          "text": "damage.",
+          "start": 175.629,
+          "end": 176.267
+        }
+      ]
+    },
+    {
+      "start": 176.267,
+      "end": 178.066,
+      "text": "SOME LETTERS THREATENED EXPOSURE;",
+      "words": [
+        {
+          "text": "Some",
+          "start": 176.267,
+          "end": 176.5
+        },
+        {
+          "text": "letters",
+          "start": 176.5,
+          "end": 176.906
+        },
+        {
+          "text": "threatened",
+          "start": 176.906,
+          "end": 177.486
+        },
+        {
+          "text": "exposure;",
+          "start": 177.486,
+          "end": 178.066
+        }
+      ]
+    },
+    {
+      "start": 178.066,
+      "end": 179.343,
+      "text": "OTHERS SEEMED DESIGNED TO",
+      "words": [
+        {
+          "text": "others",
+          "start": 178.066,
+          "end": 178.414
+        },
+        {
+          "text": "seemed",
+          "start": 178.414,
+          "end": 178.762
+        },
+        {
+          "text": "designed",
+          "start": 178.762,
+          "end": 179.227
+        },
+        {
+          "text": "to",
+          "start": 179.227,
+          "end": 179.343
+        }
+      ]
+    },
+    {
+      "start": 179.343,
+      "end": 180.503,
+      "text": "PROVOKE CONFLICT.",
+      "words": [
+        {
+          "text": "provoke",
+          "start": 179.343,
+          "end": 179.749
+        },
+        {
+          "text": "conflict.",
+          "start": 179.749,
+          "end": 180.503
+        }
+      ]
+    },
+    {
+      "start": 180.503,
+      "end": 182.07,
+      "text": "THEIR PSYCHOLOGICAL EFFECT WAS",
+      "words": [
+        {
+          "text": "Their",
+          "start": 180.503,
+          "end": 180.793
+        },
+        {
+          "text": "psychological",
+          "start": 180.793,
+          "end": 181.547
+        },
+        {
+          "text": "effect",
+          "start": 181.547,
+          "end": 181.895
+        },
+        {
+          "text": "was",
+          "start": 181.895,
+          "end": 182.07
+        }
+      ]
+    },
+    {
+      "start": 182.07,
+      "end": 182.824,
+      "text": "A MAJOR PART OF",
+      "words": [
+        {
+          "text": "a",
+          "start": 182.07,
+          "end": 182.186
+        },
+        {
+          "text": "major",
+          "start": 182.186,
+          "end": 182.476
+        },
+        {
+          "text": "part",
+          "start": 182.476,
+          "end": 182.708
+        },
+        {
+          "text": "of",
+          "start": 182.708,
+          "end": 182.824
+        }
+      ]
+    },
+    {
+      "start": 182.824,
+      "end": 184.1,
+      "text": "WHY THE CASE ENDURED.",
+      "words": [
+        {
+          "text": "why",
+          "start": 182.824,
+          "end": 182.998
+        },
+        {
+          "text": "the",
+          "start": 182.998,
+          "end": 183.172
+        },
+        {
+          "text": "case",
+          "start": 183.172,
+          "end": 183.404
+        },
+        {
+          "text": "endured.",
+          "start": 183.404,
+          "end": 184.1
+        }
+      ]
+    },
+    {
+      "start": 184.1,
+      "end": 185.203,
+      "text": "THE WRITER APPEARED TO",
+      "words": [
+        {
+          "text": "The",
+          "start": 184.1,
+          "end": 184.274
+        },
+        {
+          "text": "writer",
+          "start": 184.274,
+          "end": 184.622
+        },
+        {
+          "text": "appeared",
+          "start": 184.622,
+          "end": 185.087
+        },
+        {
+          "text": "to",
+          "start": 185.087,
+          "end": 185.203
+        }
+      ]
+    },
+    {
+      "start": 185.203,
+      "end": 186.479,
+      "text": "UNDERSTAND HOW TO EXPLOIT",
+      "words": [
+        {
+          "text": "understand",
+          "start": 185.203,
+          "end": 185.783
+        },
+        {
+          "text": "how",
+          "start": 185.783,
+          "end": 185.957
+        },
+        {
+          "text": "to",
+          "start": 185.957,
+          "end": 186.073
+        },
+        {
+          "text": "exploit",
+          "start": 186.073,
+          "end": 186.479
+        }
+      ]
+    },
+    {
+      "start": 186.479,
+      "end": 188.046,
+      "text": "SMALL-TOWN RELATIONSHIPS.",
+      "words": [
+        {
+          "text": "small-town",
+          "start": 186.479,
+          "end": 187.001
+        },
+        {
+          "text": "relationships.",
+          "start": 187.001,
+          "end": 188.046
+        }
+      ]
+    },
+    {
+      "start": 188.046,
+      "end": 188.742,
+      "text": "A FEW LINES ON",
+      "words": [
+        {
+          "text": "A",
+          "start": 188.046,
+          "end": 188.162
+        },
+        {
+          "text": "few",
+          "start": 188.162,
+          "end": 188.336
+        },
+        {
+          "text": "lines",
+          "start": 188.336,
+          "end": 188.626
+        },
+        {
+          "text": "on",
+          "start": 188.626,
+          "end": 188.742
+        }
+      ]
+    },
+    {
+      "start": 188.742,
+      "end": 190.309,
+      "text": "PAPER COULD DAMAGE REPUTATIONS",
+      "words": [
+        {
+          "text": "paper",
+          "start": 188.742,
+          "end": 189.032
+        },
+        {
+          "text": "could",
+          "start": 189.032,
+          "end": 189.322
+        },
+        {
+          "text": "damage",
+          "start": 189.322,
+          "end": 189.67
+        },
+        {
+          "text": "reputations",
+          "start": 189.67,
+          "end": 190.309
+        }
+      ]
+    },
+    {
+      "start": 190.309,
+      "end": 191.759,
+      "text": "AND MAKE ORDINARY ENCOUNTERS",
+      "words": [
+        {
+          "text": "and",
+          "start": 190.309,
+          "end": 190.483
+        },
+        {
+          "text": "make",
+          "start": 190.483,
+          "end": 190.715
+        },
+        {
+          "text": "ordinary",
+          "start": 190.715,
+          "end": 191.179
+        },
+        {
+          "text": "encounters",
+          "start": 191.179,
+          "end": 191.759
+        }
+      ]
+    },
+    {
+      "start": 191.759,
+      "end": 192.919,
+      "text": "FEEL THREATENING.",
+      "words": [
+        {
+          "text": "feel",
+          "start": 191.759,
+          "end": 191.991
+        },
+        {
+          "text": "threatening.",
+          "start": 191.991,
+          "end": 192.919
+        }
+      ]
+    },
+    {
+      "start": 192.919,
+      "end": 193.964,
+      "text": "THE CRIMINAL CASE DID",
+      "words": [
+        {
+          "text": "The",
+          "start": 192.919,
+          "end": 193.094
+        },
+        {
+          "text": "criminal",
+          "start": 193.094,
+          "end": 193.558
+        },
+        {
+          "text": "case",
+          "start": 193.558,
+          "end": 193.79
+        },
+        {
+          "text": "did",
+          "start": 193.79,
+          "end": 193.964
+        }
+      ]
+    },
+    {
+      "start": 193.964,
+      "end": 195.24,
+      "text": "NOT ANSWER EVERY QUESTION",
+      "words": [
+        {
+          "text": "not",
+          "start": 193.964,
+          "end": 194.138
+        },
+        {
+          "text": "answer",
+          "start": 194.138,
+          "end": 194.486
+        },
+        {
+          "text": "every",
+          "start": 194.486,
+          "end": 194.776
+        },
+        {
+          "text": "question",
+          "start": 194.776,
+          "end": 195.24
+        }
+      ]
+    },
+    {
+      "start": 195.24,
+      "end": 196.807,
+      "text": "ABOUT THE ENTIRE CAMPAIGN.",
+      "words": [
+        {
+          "text": "about",
+          "start": 195.24,
+          "end": 195.53
+        },
+        {
+          "text": "the",
+          "start": 195.53,
+          "end": 195.704
+        },
+        {
+          "text": "entire",
+          "start": 195.704,
+          "end": 196.053
+        },
+        {
+          "text": "campaign.",
+          "start": 196.053,
+          "end": 196.807
+        }
+      ]
+    },
+    {
+      "start": 196.807,
+      "end": 198.025,
+      "text": "IT ADDRESSED A SPECIFIC",
+      "words": [
+        {
+          "text": "It",
+          "start": 196.807,
+          "end": 196.923
+        },
+        {
+          "text": "addressed",
+          "start": 196.923,
+          "end": 197.445
+        },
+        {
+          "text": "a",
+          "start": 197.445,
+          "end": 197.561
+        },
+        {
+          "text": "specific",
+          "start": 197.561,
+          "end": 198.025
+        }
+      ]
+    },
+    {
+      "start": 198.025,
+      "end": 199.418,
+      "text": "INCIDENT, WHILE THE LARGER",
+      "words": [
+        {
+          "text": "incident,",
+          "start": 198.025,
+          "end": 198.605
+        },
+        {
+          "text": "while",
+          "start": 198.605,
+          "end": 198.896
+        },
+        {
+          "text": "the",
+          "start": 198.896,
+          "end": 199.07
+        },
+        {
+          "text": "larger",
+          "start": 199.07,
+          "end": 199.418
+        }
+      ]
+    },
+    {
+      "start": 199.418,
+      "end": 201.565,
+      "text": "IDENTITY MYSTERY REMAINED CONTESTED.",
+      "words": [
+        {
+          "text": "identity",
+          "start": 199.418,
+          "end": 199.882
+        },
+        {
+          "text": "mystery",
+          "start": 199.882,
+          "end": 200.288
+        },
+        {
+          "text": "remained",
+          "start": 200.288,
+          "end": 200.752
+        },
+        {
+          "text": "contested.",
+          "start": 200.752,
+          "end": 201.565
+        }
+      ]
+    },
+    {
+      "start": 201.565,
+      "end": 202.667,
+      "text": "YEARS PASSED, AND THE",
+      "words": [
+        {
+          "text": "Years",
+          "start": 201.565,
+          "end": 201.855
+        },
+        {
+          "text": "passed,",
+          "start": 201.855,
+          "end": 202.319
+        },
+        {
+          "text": "and",
+          "start": 202.319,
+          "end": 202.493
+        },
+        {
+          "text": "the",
+          "start": 202.493,
+          "end": 202.667
+        }
+      ]
+    },
+    {
+      "start": 202.667,
+      "end": 203.769,
+      "text": "LETTERS BECAME PART OF",
+      "words": [
+        {
+          "text": "letters",
+          "start": 202.667,
+          "end": 203.073
+        },
+        {
+          "text": "became",
+          "start": 203.073,
+          "end": 203.421
+        },
+        {
+          "text": "part",
+          "start": 203.421,
+          "end": 203.653
+        },
+        {
+          "text": "of",
+          "start": 203.653,
+          "end": 203.769
+        }
+      ]
+    },
+    {
+      "start": 203.769,
+      "end": 205.452,
+      "text": "CIRCLEVILLE'S LOCAL HISTORY.",
+      "words": [
+        {
+          "text": "Circleville's",
+          "start": 203.769,
+          "end": 204.466
+        },
+        {
+          "text": "local",
+          "start": 204.466,
+          "end": 204.756
+        },
+        {
+          "text": "history.",
+          "start": 204.756,
+          "end": 205.452
+        }
+      ]
+    },
+    {
+      "start": 205.452,
+      "end": 207.019,
+      "text": "NEW GENERATIONS ENCOUNTERED A",
+      "words": [
+        {
+          "text": "New",
+          "start": 205.452,
+          "end": 205.626
+        },
+        {
+          "text": "generations",
+          "start": 205.626,
+          "end": 206.264
+        },
+        {
+          "text": "encountered",
+          "start": 206.264,
+          "end": 206.902
+        },
+        {
+          "text": "a",
+          "start": 206.902,
+          "end": 207.019
+        }
+      ]
+    },
+    {
+      "start": 207.019,
+      "end": 208.005,
+      "text": "STORY THAT WAS STILL",
+      "words": [
+        {
+          "text": "story",
+          "start": 207.019,
+          "end": 207.309
+        },
+        {
+          "text": "that",
+          "start": 207.309,
+          "end": 207.541
+        },
+        {
+          "text": "was",
+          "start": 207.541,
+          "end": 207.715
+        },
+        {
+          "text": "still",
+          "start": 207.715,
+          "end": 208.005
+        }
+      ]
+    },
+    {
+      "start": 208.005,
+      "end": 209.339,
+      "text": "DIFFICULT TO RESOLVE.",
+      "words": [
+        {
+          "text": "difficult",
+          "start": 208.005,
+          "end": 208.527
+        },
+        {
+          "text": "to",
+          "start": 208.527,
+          "end": 208.643
+        },
+        {
+          "text": "resolve.",
+          "start": 208.643,
+          "end": 209.339
+        }
+      ]
+    },
+    {
+      "start": 209.339,
+      "end": 210.906,
+      "text": "JOURNALISTS REVISITED THE CASE",
+      "words": [
+        {
+          "text": "Journalists",
+          "start": 209.339,
+          "end": 209.978
+        },
+        {
+          "text": "revisited",
+          "start": 209.978,
+          "end": 210.5
+        },
+        {
+          "text": "the",
+          "start": 210.5,
+          "end": 210.674
+        },
+        {
+          "text": "case",
+          "start": 210.674,
+          "end": 210.906
+        }
+      ]
+    },
+    {
+      "start": 210.906,
+      "end": 212.589,
+      "text": "AND INTERVIEWED PEOPLE CONNECTED",
+      "words": [
+        {
+          "text": "and",
+          "start": 210.906,
+          "end": 211.08
+        },
+        {
+          "text": "interviewed",
+          "start": 211.08,
+          "end": 211.718
+        },
+        {
+          "text": "people",
+          "start": 211.718,
+          "end": 212.066
+        },
+        {
+          "text": "connected",
+          "start": 212.066,
+          "end": 212.589
+        }
+      ]
+    },
+    {
+      "start": 212.589,
+      "end": 213.517,
+      "text": "TO THE EVENTS.",
+      "words": [
+        {
+          "text": "to",
+          "start": 212.589,
+          "end": 212.705
+        },
+        {
+          "text": "the",
+          "start": 212.705,
+          "end": 212.879
+        },
+        {
+          "text": "events.",
+          "start": 212.879,
+          "end": 213.517
+        }
+      ]
+    },
+    {
+      "start": 213.517,
+      "end": 215.199,
+      "text": "THEIR REPORTING INTRODUCED FRESH",
+      "words": [
+        {
+          "text": "Their",
+          "start": 213.517,
+          "end": 213.807
+        },
+        {
+          "text": "reporting",
+          "start": 213.807,
+          "end": 214.329
+        },
+        {
+          "text": "introduced",
+          "start": 214.329,
+          "end": 214.909
+        },
+        {
+          "text": "fresh",
+          "start": 214.909,
+          "end": 215.199
+        }
+      ]
+    },
+    {
+      "start": 215.199,
+      "end": 216.592,
+      "text": "INTERPRETATIONS BUT DID NOT",
+      "words": [
+        {
+          "text": "interpretations",
+          "start": 215.199,
+          "end": 216.07
+        },
+        {
+          "text": "but",
+          "start": 216.07,
+          "end": 216.244
+        },
+        {
+          "text": "did",
+          "start": 216.244,
+          "end": 216.418
+        },
+        {
+          "text": "not",
+          "start": 216.418,
+          "end": 216.592
+        }
+      ]
+    },
+    {
+      "start": 216.592,
+      "end": 218.101,
+      "text": "ERASE THE DISAGREEMENTS.",
+      "words": [
+        {
+          "text": "erase",
+          "start": 216.592,
+          "end": 216.882
+        },
+        {
+          "text": "the",
+          "start": 216.882,
+          "end": 217.056
+        },
+        {
+          "text": "disagreements.",
+          "start": 217.056,
+          "end": 218.101
+        }
+      ]
+    },
+    {
+      "start": 218.101,
+      "end": 219.899,
+      "text": "ONE QUESTION CONCERNED MOTIVE.",
+      "words": [
+        {
+          "text": "One",
+          "start": 218.101,
+          "end": 218.275
+        },
+        {
+          "text": "question",
+          "start": 218.275,
+          "end": 218.739
+        },
+        {
+          "text": "concerned",
+          "start": 218.739,
+          "end": 219.261
+        },
+        {
+          "text": "motive.",
+          "start": 219.261,
+          "end": 219.899
+        }
+      ]
+    },
+    {
+      "start": 219.899,
+      "end": 221.002,
+      "text": "WAS THE WRITER SEEKING",
+      "words": [
+        {
+          "text": "Was",
+          "start": 219.899,
+          "end": 220.073
+        },
+        {
+          "text": "the",
+          "start": 220.073,
+          "end": 220.247
+        },
+        {
+          "text": "writer",
+          "start": 220.247,
+          "end": 220.595
+        },
+        {
+          "text": "seeking",
+          "start": 220.595,
+          "end": 221.002
+        }
+      ]
+    },
+    {
+      "start": 221.002,
+      "end": 222.336,
+      "text": "REVENGE, TRYING TO EXPOSE",
+      "words": [
+        {
+          "text": "revenge,",
+          "start": 221.002,
+          "end": 221.524
+        },
+        {
+          "text": "trying",
+          "start": 221.524,
+          "end": 221.872
+        },
+        {
+          "text": "to",
+          "start": 221.872,
+          "end": 221.988
+        },
+        {
+          "text": "expose",
+          "start": 221.988,
+          "end": 222.336
+        }
+      ]
+    },
+    {
+      "start": 222.336,
+      "end": 223.961,
+      "text": "WRONGDOING, OR SIMPLY ENJOYING",
+      "words": [
+        {
+          "text": "wrongdoing,",
+          "start": 222.336,
+          "end": 223.032
+        },
+        {
+          "text": "or",
+          "start": 223.032,
+          "end": 223.148
+        },
+        {
+          "text": "simply",
+          "start": 223.148,
+          "end": 223.496
+        },
+        {
+          "text": "enjoying",
+          "start": 223.496,
+          "end": 223.961
+        }
+      ]
+    },
+    {
+      "start": 223.961,
+      "end": 225.005,
+      "text": "THE POWER TO FRIGHTEN",
+      "words": [
+        {
+          "text": "the",
+          "start": 223.961,
+          "end": 224.135
+        },
+        {
+          "text": "power",
+          "start": 224.135,
+          "end": 224.425
+        },
+        {
+          "text": "to",
+          "start": 224.425,
+          "end": 224.541
+        },
+        {
+          "text": "frighten",
+          "start": 224.541,
+          "end": 225.005
+        }
+      ]
+    },
+    {
+      "start": 225.005,
+      "end": 225.643,
+      "text": "PEOPLE?",
+      "words": [
+        {
+          "text": "people?",
+          "start": 225.005,
+          "end": 225.643
+        }
+      ]
+    },
+    {
+      "start": 225.643,
+      "end": 227.674,
+      "text": "ANOTHER QUESTION CONCERNED ACCESS.",
+      "words": [
+        {
+          "text": "Another",
+          "start": 225.643,
+          "end": 226.049
+        },
+        {
+          "text": "question",
+          "start": 226.049,
+          "end": 226.514
+        },
+        {
+          "text": "concerned",
+          "start": 226.514,
+          "end": 227.036
+        },
+        {
+          "text": "access.",
+          "start": 227.036,
+          "end": 227.674
+        }
+      ]
+    },
+    {
+      "start": 227.674,
+      "end": 228.544,
+      "text": "HOW DID THE SENDER",
+      "words": [
+        {
+          "text": "How",
+          "start": 227.674,
+          "end": 227.848
+        },
+        {
+          "text": "did",
+          "start": 227.848,
+          "end": 228.022
+        },
+        {
+          "text": "the",
+          "start": 228.022,
+          "end": 228.196
+        },
+        {
+          "text": "sender",
+          "start": 228.196,
+          "end": 228.544
+        }
+      ]
+    },
+    {
+      "start": 228.544,
+      "end": 230.227,
+      "text": "OBTAIN PRIVATE INFORMATION, AND",
+      "words": [
+        {
+          "text": "obtain",
+          "start": 228.544,
+          "end": 228.892
+        },
+        {
+          "text": "private",
+          "start": 228.892,
+          "end": 229.299
+        },
+        {
+          "text": "information,",
+          "start": 229.299,
+          "end": 230.053
+        },
+        {
+          "text": "and",
+          "start": 230.053,
+          "end": 230.227
+        }
+      ]
+    },
+    {
+      "start": 230.227,
+      "end": 230.981,
+      "text": "HOW MUCH OF THAT",
+      "words": [
+        {
+          "text": "how",
+          "start": 230.227,
+          "end": 230.401
+        },
+        {
+          "text": "much",
+          "start": 230.401,
+          "end": 230.633
+        },
+        {
+          "text": "of",
+          "start": 230.633,
+          "end": 230.749
+        },
+        {
+          "text": "that",
+          "start": 230.749,
+          "end": 230.981
+        }
+      ]
+    },
+    {
+      "start": 230.981,
+      "end": 232.548,
+      "text": "INFORMATION WAS ACCURATE?",
+      "words": [
+        {
+          "text": "information",
+          "start": 230.981,
+          "end": 231.619
+        },
+        {
+          "text": "was",
+          "start": 231.619,
+          "end": 231.793
+        },
+        {
+          "text": "accurate?",
+          "start": 231.793,
+          "end": 232.548
+        }
+      ]
+    },
+    {
+      "start": 232.548,
+      "end": 233.534,
+      "text": "THE CASE ALSO RAISES",
+      "words": [
+        {
+          "text": "The",
+          "start": 232.548,
+          "end": 232.722
+        },
+        {
+          "text": "case",
+          "start": 232.722,
+          "end": 232.954
+        },
+        {
+          "text": "also",
+          "start": 232.954,
+          "end": 233.186
+        },
+        {
+          "text": "raises",
+          "start": 233.186,
+          "end": 233.534
+        }
+      ]
+    },
+    {
+      "start": 233.534,
+      "end": 234.927,
+      "text": "A CAUTION ABOUT RUMOR.",
+      "words": [
+        {
+          "text": "a",
+          "start": 233.534,
+          "end": 233.65
+        },
+        {
+          "text": "caution",
+          "start": 233.65,
+          "end": 234.056
+        },
+        {
+          "text": "about",
+          "start": 234.056,
+          "end": 234.346
+        },
+        {
+          "text": "rumor.",
+          "start": 234.346,
+          "end": 234.927
+        }
+      ]
+    },
+    {
+      "start": 234.927,
+      "end": 236.493,
+      "text": "REPEATED ACCUSATIONS CAN BEGIN",
+      "words": [
+        {
+          "text": "Repeated",
+          "start": 234.927,
+          "end": 235.391
+        },
+        {
+          "text": "accusations",
+          "start": 235.391,
+          "end": 236.029
+        },
+        {
+          "text": "can",
+          "start": 236.029,
+          "end": 236.203
+        },
+        {
+          "text": "begin",
+          "start": 236.203,
+          "end": 236.493
+        }
+      ]
+    },
+    {
+      "start": 236.493,
+      "end": 237.538,
+      "text": "TO SOUND FACTUAL EVEN",
+      "words": [
+        {
+          "text": "to",
+          "start": 236.493,
+          "end": 236.609
+        },
+        {
+          "text": "sound",
+          "start": 236.609,
+          "end": 236.899
+        },
+        {
+          "text": "factual",
+          "start": 236.899,
+          "end": 237.305
+        },
+        {
+          "text": "even",
+          "start": 237.305,
+          "end": 237.538
+        }
+      ]
+    },
+    {
+      "start": 237.538,
+      "end": 238.524,
+      "text": "WHEN THEY HAVE NEVER",
+      "words": [
+        {
+          "text": "when",
+          "start": 237.538,
+          "end": 237.77
+        },
+        {
+          "text": "they",
+          "start": 237.77,
+          "end": 238.002
+        },
+        {
+          "text": "have",
+          "start": 238.002,
+          "end": 238.234
+        },
+        {
+          "text": "never",
+          "start": 238.234,
+          "end": 238.524
+        }
+      ]
+    },
+    {
+      "start": 238.524,
+      "end": 239.394,
+      "text": "BEEN PROVEN.",
+      "words": [
+        {
+          "text": "been",
+          "start": 238.524,
+          "end": 238.756
+        },
+        {
+          "text": "proven.",
+          "start": 238.756,
+          "end": 239.394
+        }
+      ]
+    },
+    {
+      "start": 239.394,
+      "end": 240.787,
+      "text": "SOME RESIDENTS BELIEVED THE",
+      "words": [
+        {
+          "text": "Some",
+          "start": 239.394,
+          "end": 239.626
+        },
+        {
+          "text": "residents",
+          "start": 239.626,
+          "end": 240.148
+        },
+        {
+          "text": "believed",
+          "start": 240.148,
+          "end": 240.613
+        },
+        {
+          "text": "the",
+          "start": 240.613,
+          "end": 240.787
+        }
+      ]
+    },
+    {
+      "start": 240.787,
+      "end": 241.831,
+      "text": "WRONG PERSON HAD BEEN",
+      "words": [
+        {
+          "text": "wrong",
+          "start": 240.787,
+          "end": 241.077
+        },
+        {
+          "text": "person",
+          "start": 241.077,
+          "end": 241.425
+        },
+        {
+          "text": "had",
+          "start": 241.425,
+          "end": 241.599
+        },
+        {
+          "text": "been",
+          "start": 241.599,
+          "end": 241.831
+        }
+      ]
+    },
+    {
+      "start": 241.831,
+      "end": 242.585,
+      "text": "PUNISHED.",
+      "words": [
+        {
+          "text": "punished.",
+          "start": 241.831,
+          "end": 242.585
+        }
+      ]
+    },
+    {
+      "start": 242.585,
+      "end": 244.036,
+      "text": "OTHERS VIEWED THE CONVICTION",
+      "words": [
+        {
+          "text": "Others",
+          "start": 242.585,
+          "end": 242.933
+        },
+        {
+          "text": "viewed",
+          "start": 242.933,
+          "end": 243.282
+        },
+        {
+          "text": "the",
+          "start": 243.282,
+          "end": 243.456
+        },
+        {
+          "text": "conviction",
+          "start": 243.456,
+          "end": 244.036
+        }
+      ]
+    },
+    {
+      "start": 244.036,
+      "end": 245.022,
+      "text": "AS AN IMPORTANT PART",
+      "words": [
+        {
+          "text": "as",
+          "start": 244.036,
+          "end": 244.152
+        },
+        {
+          "text": "an",
+          "start": 244.152,
+          "end": 244.268
+        },
+        {
+          "text": "important",
+          "start": 244.268,
+          "end": 244.79
+        },
+        {
+          "text": "part",
+          "start": 244.79,
+          "end": 245.022
+        }
+      ]
+    },
+    {
+      "start": 245.022,
+      "end": 245.893,
+      "text": "OF THE STORY.",
+      "words": [
+        {
+          "text": "of",
+          "start": 245.022,
+          "end": 245.138
+        },
+        {
+          "text": "the",
+          "start": 245.138,
+          "end": 245.312
+        },
+        {
+          "text": "story.",
+          "start": 245.312,
+          "end": 245.893
+        }
+      ]
+    },
+    {
+      "start": 245.893,
+      "end": 246.879,
+      "text": "THE DIVIDE HAS NEVER",
+      "words": [
+        {
+          "text": "The",
+          "start": 245.893,
+          "end": 246.067
+        },
+        {
+          "text": "divide",
+          "start": 246.067,
+          "end": 246.415
+        },
+        {
+          "text": "has",
+          "start": 246.415,
+          "end": 246.589
+        },
+        {
+          "text": "never",
+          "start": 246.589,
+          "end": 246.879
+        }
+      ]
+    },
+    {
+      "start": 246.879,
+      "end": 248.097,
+      "text": "FULLY DISAPPEARED.",
+      "words": [
+        {
+          "text": "fully",
+          "start": 246.879,
+          "end": 247.169
+        },
+        {
+          "text": "disappeared.",
+          "start": 247.169,
+          "end": 248.097
+        }
+      ]
+    },
+    {
+      "start": 248.097,
+      "end": 249.142,
+      "text": "EVEN THE TIMELINE CAN",
+      "words": [
+        {
+          "text": "Even",
+          "start": 248.097,
+          "end": 248.329
+        },
+        {
+          "text": "the",
+          "start": 248.329,
+          "end": 248.503
+        },
+        {
+          "text": "timeline",
+          "start": 248.503,
+          "end": 248.968
+        },
+        {
+          "text": "can",
+          "start": 248.968,
+          "end": 249.142
+        }
+      ]
+    },
+    {
+      "start": 249.142,
+      "end": 250.418,
+      "text": "BE DIFFICULT TO INTERPRET",
+      "words": [
+        {
+          "text": "be",
+          "start": 249.142,
+          "end": 249.258
+        },
+        {
+          "text": "difficult",
+          "start": 249.258,
+          "end": 249.78
+        },
+        {
+          "text": "to",
+          "start": 249.78,
+          "end": 249.896
+        },
+        {
+          "text": "interpret",
+          "start": 249.896,
+          "end": 250.418
+        }
+      ]
+    },
+    {
+      "start": 250.418,
+      "end": 251.637,
+      "text": "BECAUSE THE LETTERS WERE",
+      "words": [
+        {
+          "text": "because",
+          "start": 250.418,
+          "end": 250.824
+        },
+        {
+          "text": "the",
+          "start": 250.824,
+          "end": 250.998
+        },
+        {
+          "text": "letters",
+          "start": 250.998,
+          "end": 251.404
+        },
+        {
+          "text": "were",
+          "start": 251.404,
+          "end": 251.637
+        }
+      ]
+    },
+    {
+      "start": 251.637,
+      "end": 253.087,
+      "text": "NUMEROUS AND CIRCULATED OVER",
+      "words": [
+        {
+          "text": "numerous",
+          "start": 251.637,
+          "end": 252.101
+        },
+        {
+          "text": "and",
+          "start": 252.101,
+          "end": 252.275
+        },
+        {
+          "text": "circulated",
+          "start": 252.275,
+          "end": 252.855
+        },
+        {
+          "text": "over",
+          "start": 252.855,
+          "end": 253.087
+        }
+      ]
+    },
+    {
+      "start": 253.087,
+      "end": 253.899,
+      "text": "MANY YEARS.",
+      "words": [
+        {
+          "text": "many",
+          "start": 253.087,
+          "end": 253.319
+        },
+        {
+          "text": "years.",
+          "start": 253.319,
+          "end": 253.899
+        }
+      ]
+    },
+    {
+      "start": 253.899,
+      "end": 254.944,
+      "text": "NOT EVERY MESSAGE CAN",
+      "words": [
+        {
+          "text": "Not",
+          "start": 253.899,
+          "end": 254.073
+        },
+        {
+          "text": "every",
+          "start": 254.073,
+          "end": 254.364
+        },
+        {
+          "text": "message",
+          "start": 254.364,
+          "end": 254.77
+        },
+        {
+          "text": "can",
+          "start": 254.77,
+          "end": 254.944
+        }
+      ]
+    },
+    {
+      "start": 254.944,
+      "end": 256.278,
+      "text": "BE CONFIDENTLY ASSIGNED TO",
+      "words": [
+        {
+          "text": "be",
+          "start": 254.944,
+          "end": 255.06
+        },
+        {
+          "text": "confidently",
+          "start": 255.06,
+          "end": 255.698
+        },
+        {
+          "text": "assigned",
+          "start": 255.698,
+          "end": 256.162
+        },
+        {
+          "text": "to",
+          "start": 256.162,
+          "end": 256.278
+        }
+      ]
+    },
+    {
+      "start": 256.278,
+      "end": 257.091,
+      "text": "ONE AUTHOR.",
+      "words": [
+        {
+          "text": "one",
+          "start": 256.278,
+          "end": 256.452
+        },
+        {
+          "text": "author.",
+          "start": 256.452,
+          "end": 257.091
+        }
+      ]
+    },
+    {
+      "start": 257.091,
+      "end": 258.657,
+      "text": "THE BOOBY-TRAP INCIDENT REMAINS",
+      "words": [
+        {
+          "text": "The",
+          "start": 257.091,
+          "end": 257.265
+        },
+        {
+          "text": "booby-trap",
+          "start": 257.265,
+          "end": 257.787
+        },
+        {
+          "text": "incident",
+          "start": 257.787,
+          "end": 258.251
+        },
+        {
+          "text": "remains",
+          "start": 258.251,
+          "end": 258.657
+        }
+      ]
+    },
+    {
+      "start": 258.657,
+      "end": 260.34,
+      "text": "A DOCUMENTED TURNING POINT.",
+      "words": [
+        {
+          "text": "a",
+          "start": 258.657,
+          "end": 258.773
+        },
+        {
+          "text": "documented",
+          "start": 258.773,
+          "end": 259.353
+        },
+        {
+          "text": "turning",
+          "start": 259.353,
+          "end": 259.76
+        },
+        {
+          "text": "point.",
+          "start": 259.76,
+          "end": 260.34
+        }
+      ]
+    },
+    {
+      "start": 260.34,
+      "end": 261.558,
+      "text": "IT GAVE INVESTIGATORS A",
+      "words": [
+        {
+          "text": "It",
+          "start": 260.34,
+          "end": 260.456
+        },
+        {
+          "text": "gave",
+          "start": 260.456,
+          "end": 260.688
+        },
+        {
+          "text": "investigators",
+          "start": 260.688,
+          "end": 261.442
+        },
+        {
+          "text": "a",
+          "start": 261.442,
+          "end": 261.558
+        }
+      ]
+    },
+    {
+      "start": 261.558,
+      "end": 262.661,
+      "text": "TANGIBLE EVENT AMID A",
+      "words": [
+        {
+          "text": "tangible",
+          "start": 261.558,
+          "end": 262.022
+        },
+        {
+          "text": "event",
+          "start": 262.022,
+          "end": 262.312
+        },
+        {
+          "text": "amid",
+          "start": 262.312,
+          "end": 262.545
+        },
+        {
+          "text": "a",
+          "start": 262.545,
+          "end": 262.661
+        }
+      ]
+    },
+    {
+      "start": 262.661,
+      "end": 264.053,
+      "text": "CAMPAIGN BUILT LARGELY FROM",
+      "words": [
+        {
+          "text": "campaign",
+          "start": 262.661,
+          "end": 263.125
+        },
+        {
+          "text": "built",
+          "start": 263.125,
+          "end": 263.415
+        },
+        {
+          "text": "largely",
+          "start": 263.415,
+          "end": 263.821
+        },
+        {
+          "text": "from",
+          "start": 263.821,
+          "end": 264.053
+        }
+      ]
+    },
+    {
+      "start": 264.053,
+      "end": 265.62,
+      "text": "ANONYMOUS COMMUNICATION.",
+      "words": [
+        {
+          "text": "anonymous",
+          "start": 264.053,
+          "end": 264.575
+        },
+        {
+          "text": "communication.",
+          "start": 264.575,
+          "end": 265.62
+        }
+      ]
+    },
+    {
+      "start": 265.62,
+      "end": 267.012,
+      "text": "THE CONTINUED LETTERS AFTER",
+      "words": [
+        {
+          "text": "The",
+          "start": 265.62,
+          "end": 265.794
+        },
+        {
+          "text": "continued",
+          "start": 265.794,
+          "end": 266.316
+        },
+        {
+          "text": "letters",
+          "start": 266.316,
+          "end": 266.722
+        },
+        {
+          "text": "after",
+          "start": 266.722,
+          "end": 267.012
+        }
+      ]
+    },
+    {
+      "start": 267.012,
+      "end": 268.289,
+      "text": "THE CONVICTION BECAME THE",
+      "words": [
+        {
+          "text": "the",
+          "start": 267.012,
+          "end": 267.186
+        },
+        {
+          "text": "conviction",
+          "start": 267.186,
+          "end": 267.766
+        },
+        {
+          "text": "became",
+          "start": 267.766,
+          "end": 268.115
+        },
+        {
+          "text": "the",
+          "start": 268.115,
+          "end": 268.289
+        }
+      ]
+    },
+    {
+      "start": 268.289,
+      "end": 269.275,
+      "text": "DETAIL THAT KEPT THE",
+      "words": [
+        {
+          "text": "detail",
+          "start": 268.289,
+          "end": 268.637
+        },
+        {
+          "text": "that",
+          "start": 268.637,
+          "end": 268.869
+        },
+        {
+          "text": "kept",
+          "start": 268.869,
+          "end": 269.101
+        },
+        {
+          "text": "the",
+          "start": 269.101,
+          "end": 269.275
+        }
+      ]
+    },
+    {
+      "start": 269.275,
+      "end": 270.261,
+      "text": "MYSTERY ALIVE.",
+      "words": [
+        {
+          "text": "mystery",
+          "start": 269.275,
+          "end": 269.681
+        },
+        {
+          "text": "alive.",
+          "start": 269.681,
+          "end": 270.261
+        }
+      ]
+    },
+    {
+      "start": 270.261,
+      "end": 271.596,
+      "text": "THEY CHALLENGED THE SIMPLE",
+      "words": [
+        {
+          "text": "They",
+          "start": 270.261,
+          "end": 270.493
+        },
+        {
+          "text": "challenged",
+          "start": 270.493,
+          "end": 271.074
+        },
+        {
+          "text": "the",
+          "start": 271.074,
+          "end": 271.248
+        },
+        {
+          "text": "simple",
+          "start": 271.248,
+          "end": 271.596
+        }
+      ]
+    },
+    {
+      "start": 271.596,
+      "end": 272.582,
+      "text": "IDEA THAT ONE ARREST",
+      "words": [
+        {
+          "text": "idea",
+          "start": 271.596,
+          "end": 271.828
+        },
+        {
+          "text": "that",
+          "start": 271.828,
+          "end": 272.06
+        },
+        {
+          "text": "one",
+          "start": 272.06,
+          "end": 272.234
+        },
+        {
+          "text": "arrest",
+          "start": 272.234,
+          "end": 272.582
+        }
+      ]
+    },
+    {
+      "start": 272.582,
+      "end": 273.917,
+      "text": "HAD ENDED EVERYTHING.",
+      "words": [
+        {
+          "text": "had",
+          "start": 272.582,
+          "end": 272.756
+        },
+        {
+          "text": "ended",
+          "start": 272.756,
+          "end": 273.046
+        },
+        {
+          "text": "everything.",
+          "start": 273.046,
+          "end": 273.917
+        }
+      ]
+    },
+    {
+      "start": 273.917,
+      "end": 274.961,
+      "text": "COULD ONE PERSON HAVE",
+      "words": [
+        {
+          "text": "Could",
+          "start": 273.917,
+          "end": 274.207
+        },
+        {
+          "text": "one",
+          "start": 274.207,
+          "end": 274.381
+        },
+        {
+          "text": "person",
+          "start": 274.381,
+          "end": 274.729
+        },
+        {
+          "text": "have",
+          "start": 274.729,
+          "end": 274.961
+        }
+      ]
+    },
+    {
+      "start": 274.961,
+      "end": 276.412,
+      "text": "MAINTAINED THE CAMPAIGN FROM",
+      "words": [
+        {
+          "text": "maintained",
+          "start": 274.961,
+          "end": 275.541
+        },
+        {
+          "text": "the",
+          "start": 275.541,
+          "end": 275.715
+        },
+        {
+          "text": "campaign",
+          "start": 275.715,
+          "end": 276.179
+        },
+        {
+          "text": "from",
+          "start": 276.179,
+          "end": 276.412
+        }
+      ]
+    },
+    {
+      "start": 276.412,
+      "end": 277.572,
+      "text": "BEHIND THE SCENES?",
+      "words": [
+        {
+          "text": "behind",
+          "start": 276.412,
+          "end": 276.76
+        },
+        {
+          "text": "the",
+          "start": 276.76,
+          "end": 276.934
+        },
+        {
+          "text": "scenes?",
+          "start": 276.934,
+          "end": 277.572
+        }
+      ]
+    },
+    {
+      "start": 277.572,
+      "end": 278.326,
+      "text": "OR DID MORE THAN",
+      "words": [
+        {
+          "text": "Or",
+          "start": 277.572,
+          "end": 277.688
+        },
+        {
+          "text": "did",
+          "start": 277.688,
+          "end": 277.862
+        },
+        {
+          "text": "more",
+          "start": 277.862,
+          "end": 278.094
+        },
+        {
+          "text": "than",
+          "start": 278.094,
+          "end": 278.326
+        }
+      ]
+    },
+    {
+      "start": 278.326,
+      "end": 279.719,
+      "text": "ONE PERSON CONTRIBUTE?",
+      "words": [
+        {
+          "text": "one",
+          "start": 278.326,
+          "end": 278.5
+        },
+        {
+          "text": "person",
+          "start": 278.5,
+          "end": 278.848
+        },
+        {
+          "text": "contribute?",
+          "start": 278.848,
+          "end": 279.719
+        }
+      ]
+    },
+    {
+      "start": 279.719,
+      "end": 280.879,
+      "text": "PUBLIC EVIDENCE HAS NOT",
+      "words": [
+        {
+          "text": "Public",
+          "start": 279.719,
+          "end": 280.067
+        },
+        {
+          "text": "evidence",
+          "start": 280.067,
+          "end": 280.531
+        },
+        {
+          "text": "has",
+          "start": 280.531,
+          "end": 280.705
+        },
+        {
+          "text": "not",
+          "start": 280.705,
+          "end": 280.879
+        }
+      ]
+    },
+    {
+      "start": 280.879,
+      "end": 282.504,
+      "text": "SETTLED EVERY POSSIBILITY.",
+      "words": [
+        {
+          "text": "settled",
+          "start": 280.879,
+          "end": 281.285
+        },
+        {
+          "text": "every",
+          "start": 281.285,
+          "end": 281.575
+        },
+        {
+          "text": "possibility.",
+          "start": 281.575,
+          "end": 282.504
+        }
+      ]
+    },
+    {
+      "start": 282.504,
+      "end": 283.664,
+      "text": "THE PEOPLE WHO RECEIVED",
+      "words": [
+        {
+          "text": "The",
+          "start": 282.504,
+          "end": 282.678
+        },
+        {
+          "text": "people",
+          "start": 282.678,
+          "end": 283.026
+        },
+        {
+          "text": "who",
+          "start": 283.026,
+          "end": 283.2
+        },
+        {
+          "text": "received",
+          "start": 283.2,
+          "end": 283.664
+        }
+      ]
+    },
+    {
+      "start": 283.664,
+      "end": 284.65,
+      "text": "THE LETTERS WERE NOT",
+      "words": [
+        {
+          "text": "the",
+          "start": 283.664,
+          "end": 283.838
+        },
+        {
+          "text": "letters",
+          "start": 283.838,
+          "end": 284.244
+        },
+        {
+          "text": "were",
+          "start": 284.244,
+          "end": 284.476
+        },
+        {
+          "text": "not",
+          "start": 284.476,
+          "end": 284.65
+        }
+      ]
+    },
+    {
+      "start": 284.65,
+      "end": 286.101,
+      "text": "CHARACTERS IN A PUZZLE.",
+      "words": [
+        {
+          "text": "characters",
+          "start": 284.65,
+          "end": 285.231
+        },
+        {
+          "text": "in",
+          "start": 285.231,
+          "end": 285.347
+        },
+        {
+          "text": "a",
+          "start": 285.347,
+          "end": 285.463
+        },
+        {
+          "text": "puzzle.",
+          "start": 285.463,
+          "end": 286.101
+        }
+      ]
+    },
+    {
+      "start": 286.101,
+      "end": 287.377,
+      "text": "THEY WERE RESIDENTS WHOSE",
+      "words": [
+        {
+          "text": "They",
+          "start": 286.101,
+          "end": 286.333
+        },
+        {
+          "text": "were",
+          "start": 286.333,
+          "end": 286.565
+        },
+        {
+          "text": "residents",
+          "start": 286.565,
+          "end": 287.087
+        },
+        {
+          "text": "whose",
+          "start": 287.087,
+          "end": 287.377
+        }
+      ]
+    },
+    {
+      "start": 287.377,
+      "end": 288.364,
+      "text": "PRIVACY AND SENSE OF",
+      "words": [
+        {
+          "text": "privacy",
+          "start": 287.377,
+          "end": 287.784
+        },
+        {
+          "text": "and",
+          "start": 287.784,
+          "end": 287.958
+        },
+        {
+          "text": "sense",
+          "start": 287.958,
+          "end": 288.248
+        },
+        {
+          "text": "of",
+          "start": 288.248,
+          "end": 288.364
+        }
+      ]
+    },
+    {
+      "start": 288.364,
+      "end": 290.278,
+      "text": "SAFETY WERE REPEATEDLY VIOLATED.",
+      "words": [
+        {
+          "text": "safety",
+          "start": 288.364,
+          "end": 288.712
+        },
+        {
+          "text": "were",
+          "start": 288.712,
+          "end": 288.944
+        },
+        {
+          "text": "repeatedly",
+          "start": 288.944,
+          "end": 289.524
+        },
+        {
+          "text": "violated.",
+          "start": 289.524,
+          "end": 290.278
+        }
+      ]
+    },
+    {
+      "start": 290.278,
+      "end": 291.903,
+      "text": "TODAY, THE CIRCLEVILLE LETTERS",
+      "words": [
+        {
+          "text": "Today,",
+          "start": 290.278,
+          "end": 290.685
+        },
+        {
+          "text": "the",
+          "start": 290.685,
+          "end": 290.859
+        },
+        {
+          "text": "Circleville",
+          "start": 290.859,
+          "end": 291.497
+        },
+        {
+          "text": "letters",
+          "start": 291.497,
+          "end": 291.903
+        }
+      ]
+    },
+    {
+      "start": 291.903,
+      "end": 292.889,
+      "text": "ARE REMEMBERED AS A",
+      "words": [
+        {
+          "text": "are",
+          "start": 291.903,
+          "end": 292.077
+        },
+        {
+          "text": "remembered",
+          "start": 292.077,
+          "end": 292.657
+        },
+        {
+          "text": "as",
+          "start": 292.657,
+          "end": 292.773
+        },
+        {
+          "text": "a",
+          "start": 292.773,
+          "end": 292.889
+        }
+      ]
+    },
+    {
+      "start": 292.889,
+      "end": 294.63,
+      "text": "STRANGE INTERSECTION OF ANONYMOUS",
+      "words": [
+        {
+          "text": "strange",
+          "start": 292.889,
+          "end": 293.296
+        },
+        {
+          "text": "intersection",
+          "start": 293.296,
+          "end": 293.992
+        },
+        {
+          "text": "of",
+          "start": 293.992,
+          "end": 294.108
+        },
+        {
+          "text": "anonymous",
+          "start": 294.108,
+          "end": 294.63
+        }
+      ]
+    },
+    {
+      "start": 294.63,
+      "end": 296.487,
+      "text": "HARASSMENT, LOCAL RUMOR, FORENSIC",
+      "words": [
+        {
+          "text": "harassment,",
+          "start": 294.63,
+          "end": 295.326
+        },
+        {
+          "text": "local",
+          "start": 295.326,
+          "end": 295.616
+        },
+        {
+          "text": "rumor,",
+          "start": 295.616,
+          "end": 296.023
+        },
+        {
+          "text": "forensic",
+          "start": 296.023,
+          "end": 296.487
+        }
+      ]
+    },
+    {
+      "start": 296.487,
+      "end": 297.705,
+      "text": "DEBATE, AND A CRIMINAL",
+      "words": [
+        {
+          "text": "debate,",
+          "start": 296.487,
+          "end": 296.951
+        },
+        {
+          "text": "and",
+          "start": 296.951,
+          "end": 297.125
+        },
+        {
+          "text": "a",
+          "start": 297.125,
+          "end": 297.241
+        },
+        {
+          "text": "criminal",
+          "start": 297.241,
+          "end": 297.705
+        }
+      ]
+    },
+    {
+      "start": 297.705,
+      "end": 298.227,
+      "text": "CASE.",
+      "words": [
+        {
+          "text": "case.",
+          "start": 297.705,
+          "end": 298.227
+        }
+      ]
+    },
+    {
+      "start": 298.227,
+      "end": 298.982,
+      "text": "THE STORY IS NOT",
+      "words": [
+        {
+          "text": "The",
+          "start": 298.227,
+          "end": 298.401
+        },
+        {
+          "text": "story",
+          "start": 298.401,
+          "end": 298.692
+        },
+        {
+          "text": "is",
+          "start": 298.692,
+          "end": 298.808
+        },
+        {
+          "text": "not",
+          "start": 298.808,
+          "end": 298.982
+        }
+      ]
+    },
+    {
+      "start": 298.982,
+      "end": 300.374,
+      "text": "PROOF THAT EVERY ACCUSATION",
+      "words": [
+        {
+          "text": "proof",
+          "start": 298.982,
+          "end": 299.272
+        },
+        {
+          "text": "that",
+          "start": 299.272,
+          "end": 299.504
+        },
+        {
+          "text": "every",
+          "start": 299.504,
+          "end": 299.794
+        },
+        {
+          "text": "accusation",
+          "start": 299.794,
+          "end": 300.374
+        }
+      ]
+    },
+    {
+      "start": 300.374,
+      "end": 301.244,
+      "text": "IN THE LETTERS WAS",
+      "words": [
+        {
+          "text": "in",
+          "start": 300.374,
+          "end": 300.49
+        },
+        {
+          "text": "the",
+          "start": 300.49,
+          "end": 300.664
+        },
+        {
+          "text": "letters",
+          "start": 300.664,
+          "end": 301.07
+        },
+        {
+          "text": "was",
+          "start": 301.07,
+          "end": 301.244
+        }
+      ]
+    },
+    {
+      "start": 301.244,
+      "end": 301.767,
+      "text": "TRUE.",
+      "words": [
+        {
+          "text": "true.",
+          "start": 301.244,
+          "end": 301.767
+        }
+      ]
+    },
+    {
+      "start": 301.767,
+      "end": 302.579,
+      "text": "IT IS A REMINDER",
+      "words": [
+        {
+          "text": "It",
+          "start": 301.767,
+          "end": 301.883
+        },
+        {
+          "text": "is",
+          "start": 301.883,
+          "end": 301.999
+        },
+        {
+          "text": "a",
+          "start": 301.999,
+          "end": 302.115
+        },
+        {
+          "text": "reminder",
+          "start": 302.115,
+          "end": 302.579
+        }
+      ]
+    },
+    {
+      "start": 302.579,
+      "end": 303.449,
+      "text": "OF HOW EASILY FEAR",
+      "words": [
+        {
+          "text": "of",
+          "start": 302.579,
+          "end": 302.695
+        },
+        {
+          "text": "how",
+          "start": 302.695,
+          "end": 302.869
+        },
+        {
+          "text": "easily",
+          "start": 302.869,
+          "end": 303.217
+        },
+        {
+          "text": "fear",
+          "start": 303.217,
+          "end": 303.449
+        }
+      ]
+    },
+    {
+      "start": 303.449,
+      "end": 304.378,
+      "text": "CAN SPREAD WHEN THE",
+      "words": [
+        {
+          "text": "can",
+          "start": 303.449,
+          "end": 303.623
+        },
+        {
+          "text": "spread",
+          "start": 303.623,
+          "end": 303.971
+        },
+        {
+          "text": "when",
+          "start": 303.971,
+          "end": 304.204
+        },
+        {
+          "text": "the",
+          "start": 304.204,
+          "end": 304.378
+        }
+      ]
+    },
+    {
+      "start": 304.378,
+      "end": 305.77,
+      "text": "AUTHOR REMAINS UNSEEN.",
+      "words": [
+        {
+          "text": "author",
+          "start": 304.378,
+          "end": 304.726
+        },
+        {
+          "text": "remains",
+          "start": 304.726,
+          "end": 305.132
+        },
+        {
+          "text": "unseen.",
+          "start": 305.132,
+          "end": 305.77
+        }
+      ]
+    },
+    {
+      "start": 305.77,
+      "end": 306.93,
+      "text": "WHO WROTE THE LETTERS,",
+      "words": [
+        {
+          "text": "Who",
+          "start": 305.77,
+          "end": 305.944
+        },
+        {
+          "text": "wrote",
+          "start": 305.944,
+          "end": 306.234
+        },
+        {
+          "text": "the",
+          "start": 306.234,
+          "end": 306.408
+        },
+        {
+          "text": "letters,",
+          "start": 306.408,
+          "end": 306.93
+        }
+      ]
+    },
+    {
+      "start": 306.93,
+      "end": 307.859,
+      "text": "AND HOW MANY PEOPLE",
+      "words": [
+        {
+          "text": "and",
+          "start": 306.93,
+          "end": 307.105
+        },
+        {
+          "text": "how",
+          "start": 307.105,
+          "end": 307.279
+        },
+        {
+          "text": "many",
+          "start": 307.279,
+          "end": 307.511
+        },
+        {
+          "text": "people",
+          "start": 307.511,
+          "end": 307.859
+        }
+      ]
+    },
+    {
+      "start": 307.859,
+      "end": 308.845,
+      "text": "WERE INVOLVED?",
+      "words": [
+        {
+          "text": "were",
+          "start": 307.859,
+          "end": 308.091
+        },
+        {
+          "text": "involved?",
+          "start": 308.091,
+          "end": 308.845
+        }
+      ]
+    },
+    {
+      "start": 308.845,
+      "end": 310.354,
+      "text": "THE SURVIVING RECORD SUPPORTS",
+      "words": [
+        {
+          "text": "The",
+          "start": 308.845,
+          "end": 309.019
+        },
+        {
+          "text": "surviving",
+          "start": 309.019,
+          "end": 309.541
+        },
+        {
+          "text": "record",
+          "start": 309.541,
+          "end": 309.89
+        },
+        {
+          "text": "supports",
+          "start": 309.89,
+          "end": 310.354
+        }
+      ]
+    },
+    {
+      "start": 310.354,
+      "end": 312.152,
+      "text": "COMPETING INTERPRETATIONS, NOT A",
+      "words": [
+        {
+          "text": "competing",
+          "start": 310.354,
+          "end": 310.876
+        },
+        {
+          "text": "interpretations,",
+          "start": 310.876,
+          "end": 311.862
+        },
+        {
+          "text": "not",
+          "start": 311.862,
+          "end": 312.036
+        },
+        {
+          "text": "a",
+          "start": 312.036,
+          "end": 312.152
+        }
+      ]
+    },
+    {
+      "start": 312.152,
+      "end": 313.893,
+      "text": "UNIVERSALLY ACCEPTED ANSWER.",
+      "words": [
+        {
+          "text": "universally",
+          "start": 312.152,
+          "end": 312.791
+        },
+        {
+          "text": "accepted",
+          "start": 312.791,
+          "end": 313.255
+        },
+        {
+          "text": "answer.",
+          "start": 313.255,
+          "end": 313.893
+        }
+      ]
+    },
+    {
+      "start": 313.893,
+      "end": 315.111,
+      "text": "FOR NEARLY TWO DECADES,",
+      "words": [
+        {
+          "text": "For",
+          "start": 313.893,
+          "end": 314.067
+        },
+        {
+          "text": "nearly",
+          "start": 314.067,
+          "end": 314.415
+        },
+        {
+          "text": "two",
+          "start": 314.415,
+          "end": 314.589
+        },
+        {
+          "text": "decades,",
+          "start": 314.589,
+          "end": 315.111
+        }
+      ]
+    },
+    {
+      "start": 315.111,
+      "end": 316.272,
+      "text": "AN UNKNOWN VOICE SEEMED",
+      "words": [
+        {
+          "text": "an",
+          "start": 315.111,
+          "end": 315.227
+        },
+        {
+          "text": "unknown",
+          "start": 315.227,
+          "end": 315.634
+        },
+        {
+          "text": "voice",
+          "start": 315.634,
+          "end": 315.924
+        },
+        {
+          "text": "seemed",
+          "start": 315.924,
+          "end": 316.272
+        }
+      ]
+    },
+    {
+      "start": 316.272,
+      "end": 317.258,
+      "text": "TO SPEAK THROUGH THE",
+      "words": [
+        {
+          "text": "to",
+          "start": 316.272,
+          "end": 316.388
+        },
+        {
+          "text": "speak",
+          "start": 316.388,
+          "end": 316.678
+        },
+        {
+          "text": "through",
+          "start": 316.678,
+          "end": 317.084
+        },
+        {
+          "text": "the",
+          "start": 317.084,
+          "end": 317.258
+        }
+      ]
+    },
+    {
+      "start": 317.258,
+      "end": 318.825,
+      "text": "MAILBOXES OF CIRCLEVILLE.",
+      "words": [
+        {
+          "text": "mailboxes",
+          "start": 317.258,
+          "end": 317.78
+        },
+        {
+          "text": "of",
+          "start": 317.78,
+          "end": 317.896
+        },
+        {
+          "text": "Circleville.",
+          "start": 317.896,
+          "end": 318.825
+        }
+      ]
+    },
+    {
+      "start": 318.825,
+      "end": 320.101,
+      "text": "THE LETTERS STOPPED, BUT",
+      "words": [
+        {
+          "text": "The",
+          "start": 318.825,
+          "end": 318.999
+        },
+        {
+          "text": "letters",
+          "start": 318.999,
+          "end": 319.405
+        },
+        {
+          "text": "stopped,",
+          "start": 319.405,
+          "end": 319.927
+        },
+        {
+          "text": "but",
+          "start": 319.927,
+          "end": 320.101
+        }
+      ]
+    },
+    {
+      "start": 320.101,
+      "end": 321.262,
+      "text": "THE QUESTIONS THEY LEFT",
+      "words": [
+        {
+          "text": "the",
+          "start": 320.101,
+          "end": 320.275
+        },
+        {
+          "text": "questions",
+          "start": 320.275,
+          "end": 320.797
+        },
+        {
+          "text": "they",
+          "start": 320.797,
+          "end": 321.03
+        },
+        {
+          "text": "left",
+          "start": 321.03,
+          "end": 321.262
+        }
+      ]
+    },
+    {
+      "start": 321.262,
+      "end": 322.248,
+      "text": "BEHIND DID NOT.",
+      "words": [
+        {
+          "text": "behind",
+          "start": 321.262,
+          "end": 321.61
+        },
+        {
+          "text": "did",
+          "start": 321.61,
+          "end": 321.784
+        },
+        {
+          "text": "not.",
+          "start": 321.784,
+          "end": 322.248
+        }
+      ]
+    }
+  ]
+}

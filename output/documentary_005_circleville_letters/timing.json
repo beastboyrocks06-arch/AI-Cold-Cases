@@ -1,0 +1,4637 @@
+[
+  {
+    "word": "Imagine",
+    "start": 0,
+    "end": 0.406
+  },
+  {
+    "word": "opening",
+    "start": 0.406,
+    "end": 0.812
+  },
+  {
+    "word": "your",
+    "start": 0.812,
+    "end": 1.044
+  },
+  {
+    "word": "mailbox",
+    "start": 1.044,
+    "end": 1.451
+  },
+  {
+    "word": "and",
+    "start": 1.451,
+    "end": 1.625
+  },
+  {
+    "word": "finding",
+    "start": 1.625,
+    "end": 2.031
+  },
+  {
+    "word": "a",
+    "start": 2.031,
+    "end": 2.147
+  },
+  {
+    "word": "letter",
+    "start": 2.147,
+    "end": 2.495
+  },
+  {
+    "word": "from",
+    "start": 2.495,
+    "end": 2.727
+  },
+  {
+    "word": "someone",
+    "start": 2.727,
+    "end": 3.133
+  },
+  {
+    "word": "who",
+    "start": 3.133,
+    "end": 3.307
+  },
+  {
+    "word": "seems",
+    "start": 3.307,
+    "end": 3.597
+  },
+  {
+    "word": "to",
+    "start": 3.597,
+    "end": 3.713
+  },
+  {
+    "word": "know",
+    "start": 3.713,
+    "end": 3.945
+  },
+  {
+    "word": "your",
+    "start": 3.945,
+    "end": 4.178
+  },
+  {
+    "word": "private",
+    "start": 4.178,
+    "end": 4.584
+  },
+  {
+    "word": "life.",
+    "start": 4.584,
+    "end": 5.106
+  },
+  {
+    "word": "Now",
+    "start": 5.106,
+    "end": 5.28
+  },
+  {
+    "word": "imagine",
+    "start": 5.28,
+    "end": 5.686
+  },
+  {
+    "word": "that",
+    "start": 5.686,
+    "end": 5.918
+  },
+  {
+    "word": "the",
+    "start": 5.918,
+    "end": 6.092
+  },
+  {
+    "word": "letters",
+    "start": 6.092,
+    "end": 6.498
+  },
+  {
+    "word": "keep",
+    "start": 6.498,
+    "end": 6.73
+  },
+  {
+    "word": "coming",
+    "start": 6.73,
+    "end": 7.079
+  },
+  {
+    "word": "for",
+    "start": 7.079,
+    "end": 7.253
+  },
+  {
+    "word": "years.",
+    "start": 7.253,
+    "end": 7.833
+  },
+  {
+    "word": "That",
+    "start": 7.833,
+    "end": 8.065
+  },
+  {
+    "word": "is",
+    "start": 8.065,
+    "end": 8.181
+  },
+  {
+    "word": "what",
+    "start": 8.181,
+    "end": 8.413
+  },
+  {
+    "word": "happened",
+    "start": 8.413,
+    "end": 8.877
+  },
+  {
+    "word": "in",
+    "start": 8.877,
+    "end": 8.993
+  },
+  {
+    "word": "Circleville,",
+    "start": 8.993,
+    "end": 9.748
+  },
+  {
+    "word": "Ohio,",
+    "start": 9.748,
+    "end": 10.096
+  },
+  {
+    "word": "where",
+    "start": 10.096,
+    "end": 10.386
+  },
+  {
+    "word": "anonymous",
+    "start": 10.386,
+    "end": 10.908
+  },
+  {
+    "word": "messages",
+    "start": 10.908,
+    "end": 11.372
+  },
+  {
+    "word": "began",
+    "start": 11.372,
+    "end": 11.662
+  },
+  {
+    "word": "unsettling",
+    "start": 11.662,
+    "end": 12.242
+  },
+  {
+    "word": "residents",
+    "start": 12.242,
+    "end": 12.765
+  },
+  {
+    "word": "and",
+    "start": 12.765,
+    "end": 12.939
+  },
+  {
+    "word": "turning",
+    "start": 12.939,
+    "end": 13.345
+  },
+  {
+    "word": "neighbors",
+    "start": 13.345,
+    "end": 13.867
+  },
+  {
+    "word": "against",
+    "start": 13.867,
+    "end": 14.273
+  },
+  {
+    "word": "one",
+    "start": 14.273,
+    "end": 14.447
+  },
+  {
+    "word": "another.",
+    "start": 14.447,
+    "end": 15.143
+  },
+  {
+    "word": "The",
+    "start": 15.143,
+    "end": 15.318
+  },
+  {
+    "word": "letters",
+    "start": 15.318,
+    "end": 15.724
+  },
+  {
+    "word": "did",
+    "start": 15.724,
+    "end": 15.898
+  },
+  {
+    "word": "not",
+    "start": 15.898,
+    "end": 16.072
+  },
+  {
+    "word": "simply",
+    "start": 16.072,
+    "end": 16.42
+  },
+  {
+    "word": "contain",
+    "start": 16.42,
+    "end": 16.826
+  },
+  {
+    "word": "insults.",
+    "start": 16.826,
+    "end": 17.522
+  },
+  {
+    "word": "They",
+    "start": 17.522,
+    "end": 17.754
+  },
+  {
+    "word": "made",
+    "start": 17.754,
+    "end": 17.986
+  },
+  {
+    "word": "personal",
+    "start": 17.986,
+    "end": 18.451
+  },
+  {
+    "word": "accusations,",
+    "start": 18.451,
+    "end": 19.205
+  },
+  {
+    "word": "referred",
+    "start": 19.205,
+    "end": 19.669
+  },
+  {
+    "word": "to",
+    "start": 19.669,
+    "end": 19.785
+  },
+  {
+    "word": "private",
+    "start": 19.785,
+    "end": 20.191
+  },
+  {
+    "word": "details,",
+    "start": 20.191,
+    "end": 20.713
+  },
+  {
+    "word": "and",
+    "start": 20.713,
+    "end": 20.888
+  },
+  {
+    "word": "warned",
+    "start": 20.888,
+    "end": 21.236
+  },
+  {
+    "word": "recipients",
+    "start": 21.236,
+    "end": 21.816
+  },
+  {
+    "word": "that",
+    "start": 21.816,
+    "end": 22.048
+  },
+  {
+    "word": "someone",
+    "start": 22.048,
+    "end": 22.454
+  },
+  {
+    "word": "was",
+    "start": 22.454,
+    "end": 22.628
+  },
+  {
+    "word": "watching.",
+    "start": 22.628,
+    "end": 23.382
+  },
+  {
+    "word": "At",
+    "start": 23.382,
+    "end": 23.498
+  },
+  {
+    "word": "first,",
+    "start": 23.498,
+    "end": 23.905
+  },
+  {
+    "word": "some",
+    "start": 23.905,
+    "end": 24.137
+  },
+  {
+    "word": "residents",
+    "start": 24.137,
+    "end": 24.659
+  },
+  {
+    "word": "may",
+    "start": 24.659,
+    "end": 24.833
+  },
+  {
+    "word": "have",
+    "start": 24.833,
+    "end": 25.065
+  },
+  {
+    "word": "dismissed",
+    "start": 25.065,
+    "end": 25.587
+  },
+  {
+    "word": "the",
+    "start": 25.587,
+    "end": 25.761
+  },
+  {
+    "word": "messages",
+    "start": 25.761,
+    "end": 26.225
+  },
+  {
+    "word": "as",
+    "start": 26.225,
+    "end": 26.341
+  },
+  {
+    "word": "a",
+    "start": 26.341,
+    "end": 26.458
+  },
+  {
+    "word": "cruel",
+    "start": 26.458,
+    "end": 26.748
+  },
+  {
+    "word": "prank.",
+    "start": 26.748,
+    "end": 27.328
+  },
+  {
+    "word": "But",
+    "start": 27.328,
+    "end": 27.502
+  },
+  {
+    "word": "the",
+    "start": 27.502,
+    "end": 27.676
+  },
+  {
+    "word": "growing",
+    "start": 27.676,
+    "end": 28.082
+  },
+  {
+    "word": "number",
+    "start": 28.082,
+    "end": 28.43
+  },
+  {
+    "word": "of",
+    "start": 28.43,
+    "end": 28.546
+  },
+  {
+    "word": "letters",
+    "start": 28.546,
+    "end": 28.952
+  },
+  {
+    "word": "made",
+    "start": 28.952,
+    "end": 29.185
+  },
+  {
+    "word": "the",
+    "start": 29.185,
+    "end": 29.359
+  },
+  {
+    "word": "situation",
+    "start": 29.359,
+    "end": 29.881
+  },
+  {
+    "word": "harder",
+    "start": 29.881,
+    "end": 30.229
+  },
+  {
+    "word": "to",
+    "start": 30.229,
+    "end": 30.345
+  },
+  {
+    "word": "ignore.",
+    "start": 30.345,
+    "end": 30.983
+  },
+  {
+    "word": "The",
+    "start": 30.983,
+    "end": 31.157
+  },
+  {
+    "word": "writer",
+    "start": 31.157,
+    "end": 31.505
+  },
+  {
+    "word": "appeared",
+    "start": 31.505,
+    "end": 31.97
+  },
+  {
+    "word": "to",
+    "start": 31.97,
+    "end": 32.086
+  },
+  {
+    "word": "know",
+    "start": 32.086,
+    "end": 32.318
+  },
+  {
+    "word": "details",
+    "start": 32.318,
+    "end": 32.724
+  },
+  {
+    "word": "about",
+    "start": 32.724,
+    "end": 33.014
+  },
+  {
+    "word": "relationships,",
+    "start": 33.014,
+    "end": 33.884
+  },
+  {
+    "word": "family",
+    "start": 33.884,
+    "end": 34.232
+  },
+  {
+    "word": "disputes,",
+    "start": 34.232,
+    "end": 34.813
+  },
+  {
+    "word": "and",
+    "start": 34.813,
+    "end": 34.987
+  },
+  {
+    "word": "local",
+    "start": 34.987,
+    "end": 35.277
+  },
+  {
+    "word": "routines.",
+    "start": 35.277,
+    "end": 36.031
+  },
+  {
+    "word": "The",
+    "start": 36.031,
+    "end": 36.205
+  },
+  {
+    "word": "knowledge",
+    "start": 36.205,
+    "end": 36.727
+  },
+  {
+    "word": "made",
+    "start": 36.727,
+    "end": 36.959
+  },
+  {
+    "word": "the",
+    "start": 36.959,
+    "end": 37.133
+  },
+  {
+    "word": "sender",
+    "start": 37.133,
+    "end": 37.481
+  },
+  {
+    "word": "seem",
+    "start": 37.481,
+    "end": 37.714
+  },
+  {
+    "word": "close,",
+    "start": 37.714,
+    "end": 38.12
+  },
+  {
+    "word": "even",
+    "start": 38.12,
+    "end": 38.352
+  },
+  {
+    "word": "when",
+    "start": 38.352,
+    "end": 38.584
+  },
+  {
+    "word": "no",
+    "start": 38.584,
+    "end": 38.7
+  },
+  {
+    "word": "identity",
+    "start": 38.7,
+    "end": 39.164
+  },
+  {
+    "word": "was",
+    "start": 39.164,
+    "end": 39.338
+  },
+  {
+    "word": "visible.",
+    "start": 39.338,
+    "end": 40.034
+  },
+  {
+    "word": "Letters",
+    "start": 40.034,
+    "end": 40.441
+  },
+  {
+    "word": "were",
+    "start": 40.441,
+    "end": 40.673
+  },
+  {
+    "word": "sent",
+    "start": 40.673,
+    "end": 40.905
+  },
+  {
+    "word": "to",
+    "start": 40.905,
+    "end": 41.021
+  },
+  {
+    "word": "different",
+    "start": 41.021,
+    "end": 41.543
+  },
+  {
+    "word": "people",
+    "start": 41.543,
+    "end": 41.891
+  },
+  {
+    "word": "around",
+    "start": 41.891,
+    "end": 42.239
+  },
+  {
+    "word": "town.",
+    "start": 42.239,
+    "end": 42.761
+  },
+  {
+    "word": "Their",
+    "start": 42.761,
+    "end": 43.051
+  },
+  {
+    "word": "contents",
+    "start": 43.051,
+    "end": 43.516
+  },
+  {
+    "word": "varied,",
+    "start": 43.516,
+    "end": 43.98
+  },
+  {
+    "word": "but",
+    "start": 43.98,
+    "end": 44.154
+  },
+  {
+    "word": "the",
+    "start": 44.154,
+    "end": 44.328
+  },
+  {
+    "word": "shared",
+    "start": 44.328,
+    "end": 44.676
+  },
+  {
+    "word": "tone",
+    "start": 44.676,
+    "end": 44.908
+  },
+  {
+    "word": "suggested",
+    "start": 44.908,
+    "end": 45.43
+  },
+  {
+    "word": "a",
+    "start": 45.43,
+    "end": 45.546
+  },
+  {
+    "word": "campaign",
+    "start": 45.546,
+    "end": 46.011
+  },
+  {
+    "word": "rather",
+    "start": 46.011,
+    "end": 46.359
+  },
+  {
+    "word": "than",
+    "start": 46.359,
+    "end": 46.591
+  },
+  {
+    "word": "a",
+    "start": 46.591,
+    "end": 46.707
+  },
+  {
+    "word": "single",
+    "start": 46.707,
+    "end": 47.055
+  },
+  {
+    "word": "angry",
+    "start": 47.055,
+    "end": 47.345
+  },
+  {
+    "word": "message.",
+    "start": 47.345,
+    "end": 48.041
+  },
+  {
+    "word": "Some",
+    "start": 48.041,
+    "end": 48.273
+  },
+  {
+    "word": "residents",
+    "start": 48.273,
+    "end": 48.796
+  },
+  {
+    "word": "received",
+    "start": 48.796,
+    "end": 49.26
+  },
+  {
+    "word": "warnings",
+    "start": 49.26,
+    "end": 49.724
+  },
+  {
+    "word": "connected",
+    "start": 49.724,
+    "end": 50.246
+  },
+  {
+    "word": "to",
+    "start": 50.246,
+    "end": 50.362
+  },
+  {
+    "word": "alleged",
+    "start": 50.362,
+    "end": 50.768
+  },
+  {
+    "word": "affairs",
+    "start": 50.768,
+    "end": 51.174
+  },
+  {
+    "word": "or",
+    "start": 51.174,
+    "end": 51.29
+  },
+  {
+    "word": "secrets.",
+    "start": 51.29,
+    "end": 51.987
+  },
+  {
+    "word": "The",
+    "start": 51.987,
+    "end": 52.161
+  },
+  {
+    "word": "accusations",
+    "start": 52.161,
+    "end": 52.799
+  },
+  {
+    "word": "were",
+    "start": 52.799,
+    "end": 53.031
+  },
+  {
+    "word": "not",
+    "start": 53.031,
+    "end": 53.205
+  },
+  {
+    "word": "automatically",
+    "start": 53.205,
+    "end": 53.959
+  },
+  {
+    "word": "true,",
+    "start": 53.959,
+    "end": 54.308
+  },
+  {
+    "word": "but",
+    "start": 54.308,
+    "end": 54.482
+  },
+  {
+    "word": "they",
+    "start": 54.482,
+    "end": 54.714
+  },
+  {
+    "word": "were",
+    "start": 54.714,
+    "end": 54.946
+  },
+  {
+    "word": "powerful",
+    "start": 54.946,
+    "end": 55.41
+  },
+  {
+    "word": "enough",
+    "start": 55.41,
+    "end": 55.758
+  },
+  {
+    "word": "to",
+    "start": 55.758,
+    "end": 55.874
+  },
+  {
+    "word": "cause",
+    "start": 55.874,
+    "end": 56.164
+  },
+  {
+    "word": "fear",
+    "start": 56.164,
+    "end": 56.396
+  },
+  {
+    "word": "and",
+    "start": 56.396,
+    "end": 56.57
+  },
+  {
+    "word": "conflict.",
+    "start": 56.57,
+    "end": 57.325
+  },
+  {
+    "word": "Circleville",
+    "start": 57.325,
+    "end": 57.963
+  },
+  {
+    "word": "was",
+    "start": 57.963,
+    "end": 58.137
+  },
+  {
+    "word": "a",
+    "start": 58.137,
+    "end": 58.253
+  },
+  {
+    "word": "small",
+    "start": 58.253,
+    "end": 58.543
+  },
+  {
+    "word": "community.",
+    "start": 58.543,
+    "end": 59.355
+  },
+  {
+    "word": "In",
+    "start": 59.355,
+    "end": 59.471
+  },
+  {
+    "word": "a",
+    "start": 59.471,
+    "end": 59.587
+  },
+  {
+    "word": "place",
+    "start": 59.587,
+    "end": 59.878
+  },
+  {
+    "word": "where",
+    "start": 59.878,
+    "end": 60.168
+  },
+  {
+    "word": "people",
+    "start": 60.168,
+    "end": 60.516
+  },
+  {
+    "word": "recognized",
+    "start": 60.516,
+    "end": 61.096
+  },
+  {
+    "word": "one",
+    "start": 61.096,
+    "end": 61.27
+  },
+  {
+    "word": "another,",
+    "start": 61.27,
+    "end": 61.792
+  },
+  {
+    "word": "anonymous",
+    "start": 61.792,
+    "end": 62.314
+  },
+  {
+    "word": "threats",
+    "start": 62.314,
+    "end": 62.721
+  },
+  {
+    "word": "created",
+    "start": 62.721,
+    "end": 63.127
+  },
+  {
+    "word": "suspicion",
+    "start": 63.127,
+    "end": 63.649
+  },
+  {
+    "word": "that",
+    "start": 63.649,
+    "end": 63.881
+  },
+  {
+    "word": "could",
+    "start": 63.881,
+    "end": 64.171
+  },
+  {
+    "word": "reach",
+    "start": 64.171,
+    "end": 64.461
+  },
+  {
+    "word": "into",
+    "start": 64.461,
+    "end": 64.693
+  },
+  {
+    "word": "everyday",
+    "start": 64.693,
+    "end": 65.157
+  },
+  {
+    "word": "life.",
+    "start": 65.157,
+    "end": 65.68
+  },
+  {
+    "word": "One",
+    "start": 65.68,
+    "end": 65.854
+  },
+  {
+    "word": "of",
+    "start": 65.854,
+    "end": 65.97
+  },
+  {
+    "word": "the",
+    "start": 65.97,
+    "end": 66.144
+  },
+  {
+    "word": "people",
+    "start": 66.144,
+    "end": 66.492
+  },
+  {
+    "word": "drawn",
+    "start": 66.492,
+    "end": 66.782
+  },
+  {
+    "word": "into",
+    "start": 66.782,
+    "end": 67.014
+  },
+  {
+    "word": "the",
+    "start": 67.014,
+    "end": 67.188
+  },
+  {
+    "word": "controversy",
+    "start": 67.188,
+    "end": 67.826
+  },
+  {
+    "word": "was",
+    "start": 67.826,
+    "end": 68.0
+  },
+  {
+    "word": "school-bus",
+    "start": 68.0,
+    "end": 68.523
+  },
+  {
+    "word": "driver",
+    "start": 68.523,
+    "end": 68.871
+  },
+  {
+    "word": "Mary",
+    "start": 68.871,
+    "end": 69.103
+  },
+  {
+    "word": "Gillispie.",
+    "start": 69.103,
+    "end": 69.915
+  },
+  {
+    "word": "Letters",
+    "start": 69.915,
+    "end": 70.321
+  },
+  {
+    "word": "concerning",
+    "start": 70.321,
+    "end": 70.902
+  },
+  {
+    "word": "her",
+    "start": 70.902,
+    "end": 71.076
+  },
+  {
+    "word": "personal",
+    "start": 71.076,
+    "end": 71.54
+  },
+  {
+    "word": "life",
+    "start": 71.54,
+    "end": 71.772
+  },
+  {
+    "word": "became",
+    "start": 71.772,
+    "end": 72.12
+  },
+  {
+    "word": "part",
+    "start": 72.12,
+    "end": 72.352
+  },
+  {
+    "word": "of",
+    "start": 72.352,
+    "end": 72.468
+  },
+  {
+    "word": "the",
+    "start": 72.468,
+    "end": 72.642
+  },
+  {
+    "word": "public",
+    "start": 72.642,
+    "end": 72.99
+  },
+  {
+    "word": "story.",
+    "start": 72.99,
+    "end": 73.57
+  },
+  {
+    "word": "The",
+    "start": 73.57,
+    "end": 73.745
+  },
+  {
+    "word": "messages",
+    "start": 73.745,
+    "end": 74.209
+  },
+  {
+    "word": "continued,",
+    "start": 74.209,
+    "end": 74.847
+  },
+  {
+    "word": "and",
+    "start": 74.847,
+    "end": 75.021
+  },
+  {
+    "word": "the",
+    "start": 75.021,
+    "end": 75.195
+  },
+  {
+    "word": "situation",
+    "start": 75.195,
+    "end": 75.717
+  },
+  {
+    "word": "escalated",
+    "start": 75.717,
+    "end": 76.239
+  },
+  {
+    "word": "beyond",
+    "start": 76.239,
+    "end": 76.588
+  },
+  {
+    "word": "paper.",
+    "start": 76.588,
+    "end": 77.168
+  },
+  {
+    "word": "A",
+    "start": 77.168,
+    "end": 77.284
+  },
+  {
+    "word": "sign",
+    "start": 77.284,
+    "end": 77.516
+  },
+  {
+    "word": "placed",
+    "start": 77.516,
+    "end": 77.864
+  },
+  {
+    "word": "along",
+    "start": 77.864,
+    "end": 78.154
+  },
+  {
+    "word": "a",
+    "start": 78.154,
+    "end": 78.27
+  },
+  {
+    "word": "road",
+    "start": 78.27,
+    "end": 78.502
+  },
+  {
+    "word": "became",
+    "start": 78.502,
+    "end": 78.85
+  },
+  {
+    "word": "part",
+    "start": 78.85,
+    "end": 79.082
+  },
+  {
+    "word": "of",
+    "start": 79.082,
+    "end": 79.199
+  },
+  {
+    "word": "the",
+    "start": 79.199,
+    "end": 79.373
+  },
+  {
+    "word": "dispute",
+    "start": 79.373,
+    "end": 79.779
+  },
+  {
+    "word": "surrounding",
+    "start": 79.779,
+    "end": 80.417
+  },
+  {
+    "word": "the",
+    "start": 80.417,
+    "end": 80.591
+  },
+  {
+    "word": "letters.",
+    "start": 80.591,
+    "end": 81.287
+  },
+  {
+    "word": "Mary's",
+    "start": 81.287,
+    "end": 81.577
+  },
+  {
+    "word": "family",
+    "start": 81.577,
+    "end": 81.925
+  },
+  {
+    "word": "and",
+    "start": 81.925,
+    "end": 82.1
+  },
+  {
+    "word": "acquaintances",
+    "start": 82.1,
+    "end": 82.854
+  },
+  {
+    "word": "were",
+    "start": 82.854,
+    "end": 83.086
+  },
+  {
+    "word": "pulled",
+    "start": 83.086,
+    "end": 83.434
+  },
+  {
+    "word": "into",
+    "start": 83.434,
+    "end": 83.666
+  },
+  {
+    "word": "a",
+    "start": 83.666,
+    "end": 83.782
+  },
+  {
+    "word": "growing",
+    "start": 83.782,
+    "end": 84.188
+  },
+  {
+    "word": "web",
+    "start": 84.188,
+    "end": 84.362
+  },
+  {
+    "word": "of",
+    "start": 84.362,
+    "end": 84.478
+  },
+  {
+    "word": "allegations.",
+    "start": 84.478,
+    "end": 85.407
+  },
+  {
+    "word": "The",
+    "start": 85.407,
+    "end": 85.581
+  },
+  {
+    "word": "writer's",
+    "start": 85.581,
+    "end": 85.987
+  },
+  {
+    "word": "identity",
+    "start": 85.987,
+    "end": 86.451
+  },
+  {
+    "word": "remained",
+    "start": 86.451,
+    "end": 86.915
+  },
+  {
+    "word": "hidden,",
+    "start": 86.915,
+    "end": 87.379
+  },
+  {
+    "word": "and",
+    "start": 87.379,
+    "end": 87.554
+  },
+  {
+    "word": "the",
+    "start": 87.554,
+    "end": 87.728
+  },
+  {
+    "word": "accusations",
+    "start": 87.728,
+    "end": 88.366
+  },
+  {
+    "word": "became",
+    "start": 88.366,
+    "end": 88.714
+  },
+  {
+    "word": "increasingly",
+    "start": 88.714,
+    "end": 89.41
+  },
+  {
+    "word": "difficult",
+    "start": 89.41,
+    "end": 89.932
+  },
+  {
+    "word": "to",
+    "start": 89.932,
+    "end": 90.048
+  },
+  {
+    "word": "separate",
+    "start": 90.048,
+    "end": 90.513
+  },
+  {
+    "word": "from",
+    "start": 90.513,
+    "end": 90.745
+  },
+  {
+    "word": "rumor.",
+    "start": 90.745,
+    "end": 91.325
+  },
+  {
+    "word": "Then",
+    "start": 91.325,
+    "end": 91.557
+  },
+  {
+    "word": "came",
+    "start": 91.557,
+    "end": 91.789
+  },
+  {
+    "word": "a",
+    "start": 91.789,
+    "end": 91.905
+  },
+  {
+    "word": "dangerous",
+    "start": 91.905,
+    "end": 92.427
+  },
+  {
+    "word": "incident",
+    "start": 92.427,
+    "end": 92.891
+  },
+  {
+    "word": "involving",
+    "start": 92.891,
+    "end": 93.414
+  },
+  {
+    "word": "a",
+    "start": 93.414,
+    "end": 93.53
+  },
+  {
+    "word": "booby-trapped",
+    "start": 93.53,
+    "end": 94.226
+  },
+  {
+    "word": "device",
+    "start": 94.226,
+    "end": 94.574
+  },
+  {
+    "word": "connected",
+    "start": 94.574,
+    "end": 95.096
+  },
+  {
+    "word": "to",
+    "start": 95.096,
+    "end": 95.212
+  },
+  {
+    "word": "a",
+    "start": 95.212,
+    "end": 95.328
+  },
+  {
+    "word": "sign.",
+    "start": 95.328,
+    "end": 95.851
+  },
+  {
+    "word": "The",
+    "start": 95.851,
+    "end": 96.025
+  },
+  {
+    "word": "trap",
+    "start": 96.025,
+    "end": 96.257
+  },
+  {
+    "word": "injured",
+    "start": 96.257,
+    "end": 96.663
+  },
+  {
+    "word": "no",
+    "start": 96.663,
+    "end": 96.779
+  },
+  {
+    "word": "one",
+    "start": 96.779,
+    "end": 96.953
+  },
+  {
+    "word": "in",
+    "start": 96.953,
+    "end": 97.069
+  },
+  {
+    "word": "the",
+    "start": 97.069,
+    "end": 97.243
+  },
+  {
+    "word": "way",
+    "start": 97.243,
+    "end": 97.417
+  },
+  {
+    "word": "the",
+    "start": 97.417,
+    "end": 97.591
+  },
+  {
+    "word": "writer",
+    "start": 97.591,
+    "end": 97.939
+  },
+  {
+    "word": "may",
+    "start": 97.939,
+    "end": 98.113
+  },
+  {
+    "word": "have",
+    "start": 98.113,
+    "end": 98.345
+  },
+  {
+    "word": "intended,",
+    "start": 98.345,
+    "end": 98.926
+  },
+  {
+    "word": "but",
+    "start": 98.926,
+    "end": 99.1
+  },
+  {
+    "word": "it",
+    "start": 99.1,
+    "end": 99.216
+  },
+  {
+    "word": "transformed",
+    "start": 99.216,
+    "end": 99.854
+  },
+  {
+    "word": "the",
+    "start": 99.854,
+    "end": 100.028
+  },
+  {
+    "word": "case.",
+    "start": 100.028,
+    "end": 100.55
+  },
+  {
+    "word": "Investigators",
+    "start": 100.55,
+    "end": 101.304
+  },
+  {
+    "word": "examined",
+    "start": 101.304,
+    "end": 101.769
+  },
+  {
+    "word": "the",
+    "start": 101.769,
+    "end": 101.943
+  },
+  {
+    "word": "device",
+    "start": 101.943,
+    "end": 102.291
+  },
+  {
+    "word": "and",
+    "start": 102.291,
+    "end": 102.465
+  },
+  {
+    "word": "the",
+    "start": 102.465,
+    "end": 102.639
+  },
+  {
+    "word": "circumstances",
+    "start": 102.639,
+    "end": 103.393
+  },
+  {
+    "word": "surrounding",
+    "start": 103.393,
+    "end": 104.031
+  },
+  {
+    "word": "it.",
+    "start": 104.031,
+    "end": 104.438
+  },
+  {
+    "word": "The",
+    "start": 104.438,
+    "end": 104.612
+  },
+  {
+    "word": "incident",
+    "start": 104.612,
+    "end": 105.076
+  },
+  {
+    "word": "offered",
+    "start": 105.076,
+    "end": 105.482
+  },
+  {
+    "word": "a",
+    "start": 105.482,
+    "end": 105.598
+  },
+  {
+    "word": "physical",
+    "start": 105.598,
+    "end": 106.062
+  },
+  {
+    "word": "crime",
+    "start": 106.062,
+    "end": 106.352
+  },
+  {
+    "word": "to",
+    "start": 106.352,
+    "end": 106.468
+  },
+  {
+    "word": "investigate,",
+    "start": 106.468,
+    "end": 107.223
+  },
+  {
+    "word": "unlike",
+    "start": 107.223,
+    "end": 107.571
+  },
+  {
+    "word": "the",
+    "start": 107.571,
+    "end": 107.745
+  },
+  {
+    "word": "anonymous",
+    "start": 107.745,
+    "end": 108.267
+  },
+  {
+    "word": "letters",
+    "start": 108.267,
+    "end": 108.673
+  },
+  {
+    "word": "themselves.",
+    "start": 108.673,
+    "end": 109.543
+  },
+  {
+    "word": "Authorities",
+    "start": 109.543,
+    "end": 110.182
+  },
+  {
+    "word": "focused",
+    "start": 110.182,
+    "end": 110.588
+  },
+  {
+    "word": "on",
+    "start": 110.588,
+    "end": 110.704
+  },
+  {
+    "word": "a",
+    "start": 110.704,
+    "end": 110.82
+  },
+  {
+    "word": "suspect",
+    "start": 110.82,
+    "end": 111.226
+  },
+  {
+    "word": "and",
+    "start": 111.226,
+    "end": 111.4
+  },
+  {
+    "word": "the",
+    "start": 111.4,
+    "end": 111.574
+  },
+  {
+    "word": "evidence",
+    "start": 111.574,
+    "end": 112.038
+  },
+  {
+    "word": "linking",
+    "start": 112.038,
+    "end": 112.444
+  },
+  {
+    "word": "him",
+    "start": 112.444,
+    "end": 112.619
+  },
+  {
+    "word": "to",
+    "start": 112.619,
+    "end": 112.735
+  },
+  {
+    "word": "the",
+    "start": 112.735,
+    "end": 112.909
+  },
+  {
+    "word": "trap.",
+    "start": 112.909,
+    "end": 113.431
+  },
+  {
+    "word": "The",
+    "start": 113.431,
+    "end": 113.605
+  },
+  {
+    "word": "case",
+    "start": 113.605,
+    "end": 113.837
+  },
+  {
+    "word": "moved",
+    "start": 113.837,
+    "end": 114.127
+  },
+  {
+    "word": "from",
+    "start": 114.127,
+    "end": 114.359
+  },
+  {
+    "word": "a",
+    "start": 114.359,
+    "end": 114.475
+  },
+  {
+    "word": "community",
+    "start": 114.475,
+    "end": 114.997
+  },
+  {
+    "word": "mystery",
+    "start": 114.997,
+    "end": 115.404
+  },
+  {
+    "word": "into",
+    "start": 115.404,
+    "end": 115.636
+  },
+  {
+    "word": "a",
+    "start": 115.636,
+    "end": 115.752
+  },
+  {
+    "word": "criminal",
+    "start": 115.752,
+    "end": 116.216
+  },
+  {
+    "word": "prosecution.",
+    "start": 116.216,
+    "end": 117.144
+  },
+  {
+    "word": "Paul",
+    "start": 117.144,
+    "end": 117.376
+  },
+  {
+    "word": "Freshour",
+    "start": 117.376,
+    "end": 117.84
+  },
+  {
+    "word": "was",
+    "start": 117.84,
+    "end": 118.014
+  },
+  {
+    "word": "convicted",
+    "start": 118.014,
+    "end": 118.537
+  },
+  {
+    "word": "in",
+    "start": 118.537,
+    "end": 118.653
+  },
+  {
+    "word": "connection",
+    "start": 118.653,
+    "end": 119.233
+  },
+  {
+    "word": "with",
+    "start": 119.233,
+    "end": 119.465
+  },
+  {
+    "word": "the",
+    "start": 119.465,
+    "end": 119.639
+  },
+  {
+    "word": "booby-trap",
+    "start": 119.639,
+    "end": 120.161
+  },
+  {
+    "word": "incident.",
+    "start": 120.161,
+    "end": 120.916
+  },
+  {
+    "word": "He",
+    "start": 120.916,
+    "end": 121.032
+  },
+  {
+    "word": "maintained",
+    "start": 121.032,
+    "end": 121.612
+  },
+  {
+    "word": "his",
+    "start": 121.612,
+    "end": 121.786
+  },
+  {
+    "word": "innocence,",
+    "start": 121.786,
+    "end": 122.424
+  },
+  {
+    "word": "and",
+    "start": 122.424,
+    "end": 122.598
+  },
+  {
+    "word": "the",
+    "start": 122.598,
+    "end": 122.772
+  },
+  {
+    "word": "conviction",
+    "start": 122.772,
+    "end": 123.352
+  },
+  {
+    "word": "became",
+    "start": 123.352,
+    "end": 123.701
+  },
+  {
+    "word": "central",
+    "start": 123.701,
+    "end": 124.107
+  },
+  {
+    "word": "to",
+    "start": 124.107,
+    "end": 124.223
+  },
+  {
+    "word": "later",
+    "start": 124.223,
+    "end": 124.513
+  },
+  {
+    "word": "debate",
+    "start": 124.513,
+    "end": 124.861
+  },
+  {
+    "word": "about",
+    "start": 124.861,
+    "end": 125.151
+  },
+  {
+    "word": "the",
+    "start": 125.151,
+    "end": 125.325
+  },
+  {
+    "word": "letters.",
+    "start": 125.325,
+    "end": 126.021
+  },
+  {
+    "word": "The",
+    "start": 126.021,
+    "end": 126.195
+  },
+  {
+    "word": "letters",
+    "start": 126.195,
+    "end": 126.602
+  },
+  {
+    "word": "reportedly",
+    "start": 126.602,
+    "end": 127.182
+  },
+  {
+    "word": "continued",
+    "start": 127.182,
+    "end": 127.704
+  },
+  {
+    "word": "even",
+    "start": 127.704,
+    "end": 127.936
+  },
+  {
+    "word": "after",
+    "start": 127.936,
+    "end": 128.226
+  },
+  {
+    "word": "Freshour",
+    "start": 128.226,
+    "end": 128.69
+  },
+  {
+    "word": "was",
+    "start": 128.69,
+    "end": 128.864
+  },
+  {
+    "word": "imprisoned.",
+    "start": 128.864,
+    "end": 129.735
+  },
+  {
+    "word": "That",
+    "start": 129.735,
+    "end": 129.967
+  },
+  {
+    "word": "detail",
+    "start": 129.967,
+    "end": 130.315
+  },
+  {
+    "word": "fueled",
+    "start": 130.315,
+    "end": 130.663
+  },
+  {
+    "word": "questions",
+    "start": 130.663,
+    "end": 131.185
+  },
+  {
+    "word": "about",
+    "start": 131.185,
+    "end": 131.475
+  },
+  {
+    "word": "whether",
+    "start": 131.475,
+    "end": 131.881
+  },
+  {
+    "word": "the",
+    "start": 131.881,
+    "end": 132.056
+  },
+  {
+    "word": "convicted",
+    "start": 132.056,
+    "end": 132.578
+  },
+  {
+    "word": "man",
+    "start": 132.578,
+    "end": 132.752
+  },
+  {
+    "word": "had",
+    "start": 132.752,
+    "end": 132.926
+  },
+  {
+    "word": "been",
+    "start": 132.926,
+    "end": 133.158
+  },
+  {
+    "word": "the",
+    "start": 133.158,
+    "end": 133.332
+  },
+  {
+    "word": "sole",
+    "start": 133.332,
+    "end": 133.564
+  },
+  {
+    "word": "writer.",
+    "start": 133.564,
+    "end": 134.202
+  },
+  {
+    "word": "Could",
+    "start": 134.202,
+    "end": 134.492
+  },
+  {
+    "word": "the",
+    "start": 134.492,
+    "end": 134.666
+  },
+  {
+    "word": "letters",
+    "start": 134.666,
+    "end": 135.073
+  },
+  {
+    "word": "have",
+    "start": 135.073,
+    "end": 135.305
+  },
+  {
+    "word": "been",
+    "start": 135.305,
+    "end": 135.537
+  },
+  {
+    "word": "sent",
+    "start": 135.537,
+    "end": 135.769
+  },
+  {
+    "word": "by",
+    "start": 135.769,
+    "end": 135.885
+  },
+  {
+    "word": "another",
+    "start": 135.885,
+    "end": 136.291
+  },
+  {
+    "word": "person?",
+    "start": 136.291,
+    "end": 136.929
+  },
+  {
+    "word": "Could",
+    "start": 136.929,
+    "end": 137.219
+  },
+  {
+    "word": "some",
+    "start": 137.219,
+    "end": 137.451
+  },
+  {
+    "word": "have",
+    "start": 137.451,
+    "end": 137.684
+  },
+  {
+    "word": "been",
+    "start": 137.684,
+    "end": 137.916
+  },
+  {
+    "word": "written",
+    "start": 137.916,
+    "end": 138.322
+  },
+  {
+    "word": "earlier",
+    "start": 138.322,
+    "end": 138.728
+  },
+  {
+    "word": "or",
+    "start": 138.728,
+    "end": 138.844
+  },
+  {
+    "word": "by",
+    "start": 138.844,
+    "end": 138.96
+  },
+  {
+    "word": "a",
+    "start": 138.96,
+    "end": 139.076
+  },
+  {
+    "word": "copycat?",
+    "start": 139.076,
+    "end": 139.772
+  },
+  {
+    "word": "The",
+    "start": 139.772,
+    "end": 139.946
+  },
+  {
+    "word": "chronology",
+    "start": 139.946,
+    "end": 140.527
+  },
+  {
+    "word": "became",
+    "start": 140.527,
+    "end": 140.875
+  },
+  {
+    "word": "crucial",
+    "start": 140.875,
+    "end": 141.281
+  },
+  {
+    "word": "to",
+    "start": 141.281,
+    "end": 141.397
+  },
+  {
+    "word": "public",
+    "start": 141.397,
+    "end": 141.745
+  },
+  {
+    "word": "debate.",
+    "start": 141.745,
+    "end": 142.383
+  },
+  {
+    "word": "Investigators",
+    "start": 142.383,
+    "end": 143.138
+  },
+  {
+    "word": "and",
+    "start": 143.138,
+    "end": 143.312
+  },
+  {
+    "word": "journalists",
+    "start": 143.312,
+    "end": 143.95
+  },
+  {
+    "word": "examined",
+    "start": 143.95,
+    "end": 144.414
+  },
+  {
+    "word": "handwriting,",
+    "start": 144.414,
+    "end": 145.168
+  },
+  {
+    "word": "envelopes,",
+    "start": 145.168,
+    "end": 145.806
+  },
+  {
+    "word": "postmarks,",
+    "start": 145.806,
+    "end": 146.445
+  },
+  {
+    "word": "and",
+    "start": 146.445,
+    "end": 146.619
+  },
+  {
+    "word": "the",
+    "start": 146.619,
+    "end": 146.793
+  },
+  {
+    "word": "wording",
+    "start": 146.793,
+    "end": 147.199
+  },
+  {
+    "word": "of",
+    "start": 147.199,
+    "end": 147.315
+  },
+  {
+    "word": "the",
+    "start": 147.315,
+    "end": 147.489
+  },
+  {
+    "word": "messages.",
+    "start": 147.489,
+    "end": 148.243
+  },
+  {
+    "word": "Document",
+    "start": 148.243,
+    "end": 148.708
+  },
+  {
+    "word": "analysis",
+    "start": 148.708,
+    "end": 149.172
+  },
+  {
+    "word": "can",
+    "start": 149.172,
+    "end": 149.346
+  },
+  {
+    "word": "offer",
+    "start": 149.346,
+    "end": 149.636
+  },
+  {
+    "word": "clues,",
+    "start": 149.636,
+    "end": 150.042
+  },
+  {
+    "word": "but",
+    "start": 150.042,
+    "end": 150.216
+  },
+  {
+    "word": "it",
+    "start": 150.216,
+    "end": 150.332
+  },
+  {
+    "word": "does",
+    "start": 150.332,
+    "end": 150.564
+  },
+  {
+    "word": "not",
+    "start": 150.564,
+    "end": 150.738
+  },
+  {
+    "word": "always",
+    "start": 150.738,
+    "end": 151.086
+  },
+  {
+    "word": "produce",
+    "start": 151.086,
+    "end": 151.493
+  },
+  {
+    "word": "certainty.",
+    "start": 151.493,
+    "end": 152.305
+  },
+  {
+    "word": "Some",
+    "start": 152.305,
+    "end": 152.537
+  },
+  {
+    "word": "experts",
+    "start": 152.537,
+    "end": 152.943
+  },
+  {
+    "word": "later",
+    "start": 152.943,
+    "end": 153.233
+  },
+  {
+    "word": "argued",
+    "start": 153.233,
+    "end": 153.581
+  },
+  {
+    "word": "that",
+    "start": 153.581,
+    "end": 153.813
+  },
+  {
+    "word": "handwriting",
+    "start": 153.813,
+    "end": 154.452
+  },
+  {
+    "word": "evidence",
+    "start": 154.452,
+    "end": 154.916
+  },
+  {
+    "word": "pointed",
+    "start": 154.916,
+    "end": 155.322
+  },
+  {
+    "word": "toward",
+    "start": 155.322,
+    "end": 155.67
+  },
+  {
+    "word": "a",
+    "start": 155.67,
+    "end": 155.786
+  },
+  {
+    "word": "particular",
+    "start": 155.786,
+    "end": 156.366
+  },
+  {
+    "word": "author.",
+    "start": 156.366,
+    "end": 157.005
+  },
+  {
+    "word": "Other",
+    "start": 157.005,
+    "end": 157.295
+  },
+  {
+    "word": "observers",
+    "start": 157.295,
+    "end": 157.817
+  },
+  {
+    "word": "questioned",
+    "start": 157.817,
+    "end": 158.397
+  },
+  {
+    "word": "whether",
+    "start": 158.397,
+    "end": 158.803
+  },
+  {
+    "word": "the",
+    "start": 158.803,
+    "end": 158.977
+  },
+  {
+    "word": "evidence",
+    "start": 158.977,
+    "end": 159.441
+  },
+  {
+    "word": "was",
+    "start": 159.441,
+    "end": 159.615
+  },
+  {
+    "word": "conclusive.",
+    "start": 159.615,
+    "end": 160.486
+  },
+  {
+    "word": "The",
+    "start": 160.486,
+    "end": 160.66
+  },
+  {
+    "word": "case",
+    "start": 160.66,
+    "end": 160.892
+  },
+  {
+    "word": "became",
+    "start": 160.892,
+    "end": 161.24
+  },
+  {
+    "word": "a",
+    "start": 161.24,
+    "end": 161.356
+  },
+  {
+    "word": "story",
+    "start": 161.356,
+    "end": 161.646
+  },
+  {
+    "word": "about",
+    "start": 161.646,
+    "end": 161.936
+  },
+  {
+    "word": "the",
+    "start": 161.936,
+    "end": 162.11
+  },
+  {
+    "word": "limits",
+    "start": 162.11,
+    "end": 162.458
+  },
+  {
+    "word": "of",
+    "start": 162.458,
+    "end": 162.575
+  },
+  {
+    "word": "forensic",
+    "start": 162.575,
+    "end": 163.039
+  },
+  {
+    "word": "document",
+    "start": 163.039,
+    "end": 163.503
+  },
+  {
+    "word": "examination.",
+    "start": 163.503,
+    "end": 164.431
+  },
+  {
+    "word": "A",
+    "start": 164.431,
+    "end": 164.547
+  },
+  {
+    "word": "handwriting",
+    "start": 164.547,
+    "end": 165.185
+  },
+  {
+    "word": "resemblance",
+    "start": 165.185,
+    "end": 165.824
+  },
+  {
+    "word": "is",
+    "start": 165.824,
+    "end": 165.94
+  },
+  {
+    "word": "not",
+    "start": 165.94,
+    "end": 166.114
+  },
+  {
+    "word": "the",
+    "start": 166.114,
+    "end": 166.288
+  },
+  {
+    "word": "same",
+    "start": 166.288,
+    "end": 166.52
+  },
+  {
+    "word": "as",
+    "start": 166.52,
+    "end": 166.636
+  },
+  {
+    "word": "an",
+    "start": 166.636,
+    "end": 166.752
+  },
+  {
+    "word": "unquestionable",
+    "start": 166.752,
+    "end": 167.564
+  },
+  {
+    "word": "identification.",
+    "start": 167.564,
+    "end": 168.667
+  },
+  {
+    "word": "Residents",
+    "start": 168.667,
+    "end": 169.189
+  },
+  {
+    "word": "had",
+    "start": 169.189,
+    "end": 169.363
+  },
+  {
+    "word": "to",
+    "start": 169.363,
+    "end": 169.479
+  },
+  {
+    "word": "live",
+    "start": 169.479,
+    "end": 169.711
+  },
+  {
+    "word": "with",
+    "start": 169.711,
+    "end": 169.943
+  },
+  {
+    "word": "the",
+    "start": 169.943,
+    "end": 170.117
+  },
+  {
+    "word": "consequences",
+    "start": 170.117,
+    "end": 170.813
+  },
+  {
+    "word": "while",
+    "start": 170.813,
+    "end": 171.104
+  },
+  {
+    "word": "the",
+    "start": 171.104,
+    "end": 171.278
+  },
+  {
+    "word": "investigation",
+    "start": 171.278,
+    "end": 172.032
+  },
+  {
+    "word": "and",
+    "start": 172.032,
+    "end": 172.206
+  },
+  {
+    "word": "public",
+    "start": 172.206,
+    "end": 172.554
+  },
+  {
+    "word": "arguments",
+    "start": 172.554,
+    "end": 173.076
+  },
+  {
+    "word": "continued.",
+    "start": 173.076,
+    "end": 173.889
+  },
+  {
+    "word": "Suspicion",
+    "start": 173.889,
+    "end": 174.411
+  },
+  {
+    "word": "itself",
+    "start": 174.411,
+    "end": 174.759
+  },
+  {
+    "word": "became",
+    "start": 174.759,
+    "end": 175.107
+  },
+  {
+    "word": "part",
+    "start": 175.107,
+    "end": 175.339
+  },
+  {
+    "word": "of",
+    "start": 175.339,
+    "end": 175.455
+  },
+  {
+    "word": "the",
+    "start": 175.455,
+    "end": 175.629
+  },
+  {
+    "word": "damage.",
+    "start": 175.629,
+    "end": 176.267
+  },
+  {
+    "word": "Some",
+    "start": 176.267,
+    "end": 176.5
+  },
+  {
+    "word": "letters",
+    "start": 176.5,
+    "end": 176.906
+  },
+  {
+    "word": "threatened",
+    "start": 176.906,
+    "end": 177.486
+  },
+  {
+    "word": "exposure;",
+    "start": 177.486,
+    "end": 178.066
+  },
+  {
+    "word": "others",
+    "start": 178.066,
+    "end": 178.414
+  },
+  {
+    "word": "seemed",
+    "start": 178.414,
+    "end": 178.762
+  },
+  {
+    "word": "designed",
+    "start": 178.762,
+    "end": 179.227
+  },
+  {
+    "word": "to",
+    "start": 179.227,
+    "end": 179.343
+  },
+  {
+    "word": "provoke",
+    "start": 179.343,
+    "end": 179.749
+  },
+  {
+    "word": "conflict.",
+    "start": 179.749,
+    "end": 180.503
+  },
+  {
+    "word": "Their",
+    "start": 180.503,
+    "end": 180.793
+  },
+  {
+    "word": "psychological",
+    "start": 180.793,
+    "end": 181.547
+  },
+  {
+    "word": "effect",
+    "start": 181.547,
+    "end": 181.895
+  },
+  {
+    "word": "was",
+    "start": 181.895,
+    "end": 182.07
+  },
+  {
+    "word": "a",
+    "start": 182.07,
+    "end": 182.186
+  },
+  {
+    "word": "major",
+    "start": 182.186,
+    "end": 182.476
+  },
+  {
+    "word": "part",
+    "start": 182.476,
+    "end": 182.708
+  },
+  {
+    "word": "of",
+    "start": 182.708,
+    "end": 182.824
+  },
+  {
+    "word": "why",
+    "start": 182.824,
+    "end": 182.998
+  },
+  {
+    "word": "the",
+    "start": 182.998,
+    "end": 183.172
+  },
+  {
+    "word": "case",
+    "start": 183.172,
+    "end": 183.404
+  },
+  {
+    "word": "endured.",
+    "start": 183.404,
+    "end": 184.1
+  },
+  {
+    "word": "The",
+    "start": 184.1,
+    "end": 184.274
+  },
+  {
+    "word": "writer",
+    "start": 184.274,
+    "end": 184.622
+  },
+  {
+    "word": "appeared",
+    "start": 184.622,
+    "end": 185.087
+  },
+  {
+    "word": "to",
+    "start": 185.087,
+    "end": 185.203
+  },
+  {
+    "word": "understand",
+    "start": 185.203,
+    "end": 185.783
+  },
+  {
+    "word": "how",
+    "start": 185.783,
+    "end": 185.957
+  },
+  {
+    "word": "to",
+    "start": 185.957,
+    "end": 186.073
+  },
+  {
+    "word": "exploit",
+    "start": 186.073,
+    "end": 186.479
+  },
+  {
+    "word": "small-town",
+    "start": 186.479,
+    "end": 187.001
+  },
+  {
+    "word": "relationships.",
+    "start": 187.001,
+    "end": 188.046
+  },
+  {
+    "word": "A",
+    "start": 188.046,
+    "end": 188.162
+  },
+  {
+    "word": "few",
+    "start": 188.162,
+    "end": 188.336
+  },
+  {
+    "word": "lines",
+    "start": 188.336,
+    "end": 188.626
+  },
+  {
+    "word": "on",
+    "start": 188.626,
+    "end": 188.742
+  },
+  {
+    "word": "paper",
+    "start": 188.742,
+    "end": 189.032
+  },
+  {
+    "word": "could",
+    "start": 189.032,
+    "end": 189.322
+  },
+  {
+    "word": "damage",
+    "start": 189.322,
+    "end": 189.67
+  },
+  {
+    "word": "reputations",
+    "start": 189.67,
+    "end": 190.309
+  },
+  {
+    "word": "and",
+    "start": 190.309,
+    "end": 190.483
+  },
+  {
+    "word": "make",
+    "start": 190.483,
+    "end": 190.715
+  },
+  {
+    "word": "ordinary",
+    "start": 190.715,
+    "end": 191.179
+  },
+  {
+    "word": "encounters",
+    "start": 191.179,
+    "end": 191.759
+  },
+  {
+    "word": "feel",
+    "start": 191.759,
+    "end": 191.991
+  },
+  {
+    "word": "threatening.",
+    "start": 191.991,
+    "end": 192.919
+  },
+  {
+    "word": "The",
+    "start": 192.919,
+    "end": 193.094
+  },
+  {
+    "word": "criminal",
+    "start": 193.094,
+    "end": 193.558
+  },
+  {
+    "word": "case",
+    "start": 193.558,
+    "end": 193.79
+  },
+  {
+    "word": "did",
+    "start": 193.79,
+    "end": 193.964
+  },
+  {
+    "word": "not",
+    "start": 193.964,
+    "end": 194.138
+  },
+  {
+    "word": "answer",
+    "start": 194.138,
+    "end": 194.486
+  },
+  {
+    "word": "every",
+    "start": 194.486,
+    "end": 194.776
+  },
+  {
+    "word": "question",
+    "start": 194.776,
+    "end": 195.24
+  },
+  {
+    "word": "about",
+    "start": 195.24,
+    "end": 195.53
+  },
+  {
+    "word": "the",
+    "start": 195.53,
+    "end": 195.704
+  },
+  {
+    "word": "entire",
+    "start": 195.704,
+    "end": 196.053
+  },
+  {
+    "word": "campaign.",
+    "start": 196.053,
+    "end": 196.807
+  },
+  {
+    "word": "It",
+    "start": 196.807,
+    "end": 196.923
+  },
+  {
+    "word": "addressed",
+    "start": 196.923,
+    "end": 197.445
+  },
+  {
+    "word": "a",
+    "start": 197.445,
+    "end": 197.561
+  },
+  {
+    "word": "specific",
+    "start": 197.561,
+    "end": 198.025
+  },
+  {
+    "word": "incident,",
+    "start": 198.025,
+    "end": 198.605
+  },
+  {
+    "word": "while",
+    "start": 198.605,
+    "end": 198.896
+  },
+  {
+    "word": "the",
+    "start": 198.896,
+    "end": 199.07
+  },
+  {
+    "word": "larger",
+    "start": 199.07,
+    "end": 199.418
+  },
+  {
+    "word": "identity",
+    "start": 199.418,
+    "end": 199.882
+  },
+  {
+    "word": "mystery",
+    "start": 199.882,
+    "end": 200.288
+  },
+  {
+    "word": "remained",
+    "start": 200.288,
+    "end": 200.752
+  },
+  {
+    "word": "contested.",
+    "start": 200.752,
+    "end": 201.565
+  },
+  {
+    "word": "Years",
+    "start": 201.565,
+    "end": 201.855
+  },
+  {
+    "word": "passed,",
+    "start": 201.855,
+    "end": 202.319
+  },
+  {
+    "word": "and",
+    "start": 202.319,
+    "end": 202.493
+  },
+  {
+    "word": "the",
+    "start": 202.493,
+    "end": 202.667
+  },
+  {
+    "word": "letters",
+    "start": 202.667,
+    "end": 203.073
+  },
+  {
+    "word": "became",
+    "start": 203.073,
+    "end": 203.421
+  },
+  {
+    "word": "part",
+    "start": 203.421,
+    "end": 203.653
+  },
+  {
+    "word": "of",
+    "start": 203.653,
+    "end": 203.769
+  },
+  {
+    "word": "Circleville's",
+    "start": 203.769,
+    "end": 204.466
+  },
+  {
+    "word": "local",
+    "start": 204.466,
+    "end": 204.756
+  },
+  {
+    "word": "history.",
+    "start": 204.756,
+    "end": 205.452
+  },
+  {
+    "word": "New",
+    "start": 205.452,
+    "end": 205.626
+  },
+  {
+    "word": "generations",
+    "start": 205.626,
+    "end": 206.264
+  },
+  {
+    "word": "encountered",
+    "start": 206.264,
+    "end": 206.902
+  },
+  {
+    "word": "a",
+    "start": 206.902,
+    "end": 207.019
+  },
+  {
+    "word": "story",
+    "start": 207.019,
+    "end": 207.309
+  },
+  {
+    "word": "that",
+    "start": 207.309,
+    "end": 207.541
+  },
+  {
+    "word": "was",
+    "start": 207.541,
+    "end": 207.715
+  },
+  {
+    "word": "still",
+    "start": 207.715,
+    "end": 208.005
+  },
+  {
+    "word": "difficult",
+    "start": 208.005,
+    "end": 208.527
+  },
+  {
+    "word": "to",
+    "start": 208.527,
+    "end": 208.643
+  },
+  {
+    "word": "resolve.",
+    "start": 208.643,
+    "end": 209.339
+  },
+  {
+    "word": "Journalists",
+    "start": 209.339,
+    "end": 209.978
+  },
+  {
+    "word": "revisited",
+    "start": 209.978,
+    "end": 210.5
+  },
+  {
+    "word": "the",
+    "start": 210.5,
+    "end": 210.674
+  },
+  {
+    "word": "case",
+    "start": 210.674,
+    "end": 210.906
+  },
+  {
+    "word": "and",
+    "start": 210.906,
+    "end": 211.08
+  },
+  {
+    "word": "interviewed",
+    "start": 211.08,
+    "end": 211.718
+  },
+  {
+    "word": "people",
+    "start": 211.718,
+    "end": 212.066
+  },
+  {
+    "word": "connected",
+    "start": 212.066,
+    "end": 212.589
+  },
+  {
+    "word": "to",
+    "start": 212.589,
+    "end": 212.705
+  },
+  {
+    "word": "the",
+    "start": 212.705,
+    "end": 212.879
+  },
+  {
+    "word": "events.",
+    "start": 212.879,
+    "end": 213.517
+  },
+  {
+    "word": "Their",
+    "start": 213.517,
+    "end": 213.807
+  },
+  {
+    "word": "reporting",
+    "start": 213.807,
+    "end": 214.329
+  },
+  {
+    "word": "introduced",
+    "start": 214.329,
+    "end": 214.909
+  },
+  {
+    "word": "fresh",
+    "start": 214.909,
+    "end": 215.199
+  },
+  {
+    "word": "interpretations",
+    "start": 215.199,
+    "end": 216.07
+  },
+  {
+    "word": "but",
+    "start": 216.07,
+    "end": 216.244
+  },
+  {
+    "word": "did",
+    "start": 216.244,
+    "end": 216.418
+  },
+  {
+    "word": "not",
+    "start": 216.418,
+    "end": 216.592
+  },
+  {
+    "word": "erase",
+    "start": 216.592,
+    "end": 216.882
+  },
+  {
+    "word": "the",
+    "start": 216.882,
+    "end": 217.056
+  },
+  {
+    "word": "disagreements.",
+    "start": 217.056,
+    "end": 218.101
+  },
+  {
+    "word": "One",
+    "start": 218.101,
+    "end": 218.275
+  },
+  {
+    "word": "question",
+    "start": 218.275,
+    "end": 218.739
+  },
+  {
+    "word": "concerned",
+    "start": 218.739,
+    "end": 219.261
+  },
+  {
+    "word": "motive.",
+    "start": 219.261,
+    "end": 219.899
+  },
+  {
+    "word": "Was",
+    "start": 219.899,
+    "end": 220.073
+  },
+  {
+    "word": "the",
+    "start": 220.073,
+    "end": 220.247
+  },
+  {
+    "word": "writer",
+    "start": 220.247,
+    "end": 220.595
+  },
+  {
+    "word": "seeking",
+    "start": 220.595,
+    "end": 221.002
+  },
+  {
+    "word": "revenge,",
+    "start": 221.002,
+    "end": 221.524
+  },
+  {
+    "word": "trying",
+    "start": 221.524,
+    "end": 221.872
+  },
+  {
+    "word": "to",
+    "start": 221.872,
+    "end": 221.988
+  },
+  {
+    "word": "expose",
+    "start": 221.988,
+    "end": 222.336
+  },
+  {
+    "word": "wrongdoing,",
+    "start": 222.336,
+    "end": 223.032
+  },
+  {
+    "word": "or",
+    "start": 223.032,
+    "end": 223.148
+  },
+  {
+    "word": "simply",
+    "start": 223.148,
+    "end": 223.496
+  },
+  {
+    "word": "enjoying",
+    "start": 223.496,
+    "end": 223.961
+  },
+  {
+    "word": "the",
+    "start": 223.961,
+    "end": 224.135
+  },
+  {
+    "word": "power",
+    "start": 224.135,
+    "end": 224.425
+  },
+  {
+    "word": "to",
+    "start": 224.425,
+    "end": 224.541
+  },
+  {
+    "word": "frighten",
+    "start": 224.541,
+    "end": 225.005
+  },
+  {
+    "word": "people?",
+    "start": 225.005,
+    "end": 225.643
+  },
+  {
+    "word": "Another",
+    "start": 225.643,
+    "end": 226.049
+  },
+  {
+    "word": "question",
+    "start": 226.049,
+    "end": 226.514
+  },
+  {
+    "word": "concerned",
+    "start": 226.514,
+    "end": 227.036
+  },
+  {
+    "word": "access.",
+    "start": 227.036,
+    "end": 227.674
+  },
+  {
+    "word": "How",
+    "start": 227.674,
+    "end": 227.848
+  },
+  {
+    "word": "did",
+    "start": 227.848,
+    "end": 228.022
+  },
+  {
+    "word": "the",
+    "start": 228.022,
+    "end": 228.196
+  },
+  {
+    "word": "sender",
+    "start": 228.196,
+    "end": 228.544
+  },
+  {
+    "word": "obtain",
+    "start": 228.544,
+    "end": 228.892
+  },
+  {
+    "word": "private",
+    "start": 228.892,
+    "end": 229.299
+  },
+  {
+    "word": "information,",
+    "start": 229.299,
+    "end": 230.053
+  },
+  {
+    "word": "and",
+    "start": 230.053,
+    "end": 230.227
+  },
+  {
+    "word": "how",
+    "start": 230.227,
+    "end": 230.401
+  },
+  {
+    "word": "much",
+    "start": 230.401,
+    "end": 230.633
+  },
+  {
+    "word": "of",
+    "start": 230.633,
+    "end": 230.749
+  },
+  {
+    "word": "that",
+    "start": 230.749,
+    "end": 230.981
+  },
+  {
+    "word": "information",
+    "start": 230.981,
+    "end": 231.619
+  },
+  {
+    "word": "was",
+    "start": 231.619,
+    "end": 231.793
+  },
+  {
+    "word": "accurate?",
+    "start": 231.793,
+    "end": 232.548
+  },
+  {
+    "word": "The",
+    "start": 232.548,
+    "end": 232.722
+  },
+  {
+    "word": "case",
+    "start": 232.722,
+    "end": 232.954
+  },
+  {
+    "word": "also",
+    "start": 232.954,
+    "end": 233.186
+  },
+  {
+    "word": "raises",
+    "start": 233.186,
+    "end": 233.534
+  },
+  {
+    "word": "a",
+    "start": 233.534,
+    "end": 233.65
+  },
+  {
+    "word": "caution",
+    "start": 233.65,
+    "end": 234.056
+  },
+  {
+    "word": "about",
+    "start": 234.056,
+    "end": 234.346
+  },
+  {
+    "word": "rumor.",
+    "start": 234.346,
+    "end": 234.927
+  },
+  {
+    "word": "Repeated",
+    "start": 234.927,
+    "end": 235.391
+  },
+  {
+    "word": "accusations",
+    "start": 235.391,
+    "end": 236.029
+  },
+  {
+    "word": "can",
+    "start": 236.029,
+    "end": 236.203
+  },
+  {
+    "word": "begin",
+    "start": 236.203,
+    "end": 236.493
+  },
+  {
+    "word": "to",
+    "start": 236.493,
+    "end": 236.609
+  },
+  {
+    "word": "sound",
+    "start": 236.609,
+    "end": 236.899
+  },
+  {
+    "word": "factual",
+    "start": 236.899,
+    "end": 237.305
+  },
+  {
+    "word": "even",
+    "start": 237.305,
+    "end": 237.538
+  },
+  {
+    "word": "when",
+    "start": 237.538,
+    "end": 237.77
+  },
+  {
+    "word": "they",
+    "start": 237.77,
+    "end": 238.002
+  },
+  {
+    "word": "have",
+    "start": 238.002,
+    "end": 238.234
+  },
+  {
+    "word": "never",
+    "start": 238.234,
+    "end": 238.524
+  },
+  {
+    "word": "been",
+    "start": 238.524,
+    "end": 238.756
+  },
+  {
+    "word": "proven.",
+    "start": 238.756,
+    "end": 239.394
+  },
+  {
+    "word": "Some",
+    "start": 239.394,
+    "end": 239.626
+  },
+  {
+    "word": "residents",
+    "start": 239.626,
+    "end": 240.148
+  },
+  {
+    "word": "believed",
+    "start": 240.148,
+    "end": 240.613
+  },
+  {
+    "word": "the",
+    "start": 240.613,
+    "end": 240.787
+  },
+  {
+    "word": "wrong",
+    "start": 240.787,
+    "end": 241.077
+  },
+  {
+    "word": "person",
+    "start": 241.077,
+    "end": 241.425
+  },
+  {
+    "word": "had",
+    "start": 241.425,
+    "end": 241.599
+  },
+  {
+    "word": "been",
+    "start": 241.599,
+    "end": 241.831
+  },
+  {
+    "word": "punished.",
+    "start": 241.831,
+    "end": 242.585
+  },
+  {
+    "word": "Others",
+    "start": 242.585,
+    "end": 242.933
+  },
+  {
+    "word": "viewed",
+    "start": 242.933,
+    "end": 243.282
+  },
+  {
+    "word": "the",
+    "start": 243.282,
+    "end": 243.456
+  },
+  {
+    "word": "conviction",
+    "start": 243.456,
+    "end": 244.036
+  },
+  {
+    "word": "as",
+    "start": 244.036,
+    "end": 244.152
+  },
+  {
+    "word": "an",
+    "start": 244.152,
+    "end": 244.268
+  },
+  {
+    "word": "important",
+    "start": 244.268,
+    "end": 244.79
+  },
+  {
+    "word": "part",
+    "start": 244.79,
+    "end": 245.022
+  },
+  {
+    "word": "of",
+    "start": 245.022,
+    "end": 245.138
+  },
+  {
+    "word": "the",
+    "start": 245.138,
+    "end": 245.312
+  },
+  {
+    "word": "story.",
+    "start": 245.312,
+    "end": 245.893
+  },
+  {
+    "word": "The",
+    "start": 245.893,
+    "end": 246.067
+  },
+  {
+    "word": "divide",
+    "start": 246.067,
+    "end": 246.415
+  },
+  {
+    "word": "has",
+    "start": 246.415,
+    "end": 246.589
+  },
+  {
+    "word": "never",
+    "start": 246.589,
+    "end": 246.879
+  },
+  {
+    "word": "fully",
+    "start": 246.879,
+    "end": 247.169
+  },
+  {
+    "word": "disappeared.",
+    "start": 247.169,
+    "end": 248.097
+  },
+  {
+    "word": "Even",
+    "start": 248.097,
+    "end": 248.329
+  },
+  {
+    "word": "the",
+    "start": 248.329,
+    "end": 248.503
+  },
+  {
+    "word": "timeline",
+    "start": 248.503,
+    "end": 248.968
+  },
+  {
+    "word": "can",
+    "start": 248.968,
+    "end": 249.142
+  },
+  {
+    "word": "be",
+    "start": 249.142,
+    "end": 249.258
+  },
+  {
+    "word": "difficult",
+    "start": 249.258,
+    "end": 249.78
+  },
+  {
+    "word": "to",
+    "start": 249.78,
+    "end": 249.896
+  },
+  {
+    "word": "interpret",
+    "start": 249.896,
+    "end": 250.418
+  },
+  {
+    "word": "because",
+    "start": 250.418,
+    "end": 250.824
+  },
+  {
+    "word": "the",
+    "start": 250.824,
+    "end": 250.998
+  },
+  {
+    "word": "letters",
+    "start": 250.998,
+    "end": 251.404
+  },
+  {
+    "word": "were",
+    "start": 251.404,
+    "end": 251.637
+  },
+  {
+    "word": "numerous",
+    "start": 251.637,
+    "end": 252.101
+  },
+  {
+    "word": "and",
+    "start": 252.101,
+    "end": 252.275
+  },
+  {
+    "word": "circulated",
+    "start": 252.275,
+    "end": 252.855
+  },
+  {
+    "word": "over",
+    "start": 252.855,
+    "end": 253.087
+  },
+  {
+    "word": "many",
+    "start": 253.087,
+    "end": 253.319
+  },
+  {
+    "word": "years.",
+    "start": 253.319,
+    "end": 253.899
+  },
+  {
+    "word": "Not",
+    "start": 253.899,
+    "end": 254.073
+  },
+  {
+    "word": "every",
+    "start": 254.073,
+    "end": 254.364
+  },
+  {
+    "word": "message",
+    "start": 254.364,
+    "end": 254.77
+  },
+  {
+    "word": "can",
+    "start": 254.77,
+    "end": 254.944
+  },
+  {
+    "word": "be",
+    "start": 254.944,
+    "end": 255.06
+  },
+  {
+    "word": "confidently",
+    "start": 255.06,
+    "end": 255.698
+  },
+  {
+    "word": "assigned",
+    "start": 255.698,
+    "end": 256.162
+  },
+  {
+    "word": "to",
+    "start": 256.162,
+    "end": 256.278
+  },
+  {
+    "word": "one",
+    "start": 256.278,
+    "end": 256.452
+  },
+  {
+    "word": "author.",
+    "start": 256.452,
+    "end": 257.091
+  },
+  {
+    "word": "The",
+    "start": 257.091,
+    "end": 257.265
+  },
+  {
+    "word": "booby-trap",
+    "start": 257.265,
+    "end": 257.787
+  },
+  {
+    "word": "incident",
+    "start": 257.787,
+    "end": 258.251
+  },
+  {
+    "word": "remains",
+    "start": 258.251,
+    "end": 258.657
+  },
+  {
+    "word": "a",
+    "start": 258.657,
+    "end": 258.773
+  },
+  {
+    "word": "documented",
+    "start": 258.773,
+    "end": 259.353
+  },
+  {
+    "word": "turning",
+    "start": 259.353,
+    "end": 259.76
+  },
+  {
+    "word": "point.",
+    "start": 259.76,
+    "end": 260.34
+  },
+  {
+    "word": "It",
+    "start": 260.34,
+    "end": 260.456
+  },
+  {
+    "word": "gave",
+    "start": 260.456,
+    "end": 260.688
+  },
+  {
+    "word": "investigators",
+    "start": 260.688,
+    "end": 261.442
+  },
+  {
+    "word": "a",
+    "start": 261.442,
+    "end": 261.558
+  },
+  {
+    "word": "tangible",
+    "start": 261.558,
+    "end": 262.022
+  },
+  {
+    "word": "event",
+    "start": 262.022,
+    "end": 262.312
+  },
+  {
+    "word": "amid",
+    "start": 262.312,
+    "end": 262.545
+  },
+  {
+    "word": "a",
+    "start": 262.545,
+    "end": 262.661
+  },
+  {
+    "word": "campaign",
+    "start": 262.661,
+    "end": 263.125
+  },
+  {
+    "word": "built",
+    "start": 263.125,
+    "end": 263.415
+  },
+  {
+    "word": "largely",
+    "start": 263.415,
+    "end": 263.821
+  },
+  {
+    "word": "from",
+    "start": 263.821,
+    "end": 264.053
+  },
+  {
+    "word": "anonymous",
+    "start": 264.053,
+    "end": 264.575
+  },
+  {
+    "word": "communication.",
+    "start": 264.575,
+    "end": 265.62
+  },
+  {
+    "word": "The",
+    "start": 265.62,
+    "end": 265.794
+  },
+  {
+    "word": "continued",
+    "start": 265.794,
+    "end": 266.316
+  },
+  {
+    "word": "letters",
+    "start": 266.316,
+    "end": 266.722
+  },
+  {
+    "word": "after",
+    "start": 266.722,
+    "end": 267.012
+  },
+  {
+    "word": "the",
+    "start": 267.012,
+    "end": 267.186
+  },
+  {
+    "word": "conviction",
+    "start": 267.186,
+    "end": 267.766
+  },
+  {
+    "word": "became",
+    "start": 267.766,
+    "end": 268.115
+  },
+  {
+    "word": "the",
+    "start": 268.115,
+    "end": 268.289
+  },
+  {
+    "word": "detail",
+    "start": 268.289,
+    "end": 268.637
+  },
+  {
+    "word": "that",
+    "start": 268.637,
+    "end": 268.869
+  },
+  {
+    "word": "kept",
+    "start": 268.869,
+    "end": 269.101
+  },
+  {
+    "word": "the",
+    "start": 269.101,
+    "end": 269.275
+  },
+  {
+    "word": "mystery",
+    "start": 269.275,
+    "end": 269.681
+  },
+  {
+    "word": "alive.",
+    "start": 269.681,
+    "end": 270.261
+  },
+  {
+    "word": "They",
+    "start": 270.261,
+    "end": 270.493
+  },
+  {
+    "word": "challenged",
+    "start": 270.493,
+    "end": 271.074
+  },
+  {
+    "word": "the",
+    "start": 271.074,
+    "end": 271.248
+  },
+  {
+    "word": "simple",
+    "start": 271.248,
+    "end": 271.596
+  },
+  {
+    "word": "idea",
+    "start": 271.596,
+    "end": 271.828
+  },
+  {
+    "word": "that",
+    "start": 271.828,
+    "end": 272.06
+  },
+  {
+    "word": "one",
+    "start": 272.06,
+    "end": 272.234
+  },
+  {
+    "word": "arrest",
+    "start": 272.234,
+    "end": 272.582
+  },
+  {
+    "word": "had",
+    "start": 272.582,
+    "end": 272.756
+  },
+  {
+    "word": "ended",
+    "start": 272.756,
+    "end": 273.046
+  },
+  {
+    "word": "everything.",
+    "start": 273.046,
+    "end": 273.917
+  },
+  {
+    "word": "Could",
+    "start": 273.917,
+    "end": 274.207
+  },
+  {
+    "word": "one",
+    "start": 274.207,
+    "end": 274.381
+  },
+  {
+    "word": "person",
+    "start": 274.381,
+    "end": 274.729
+  },
+  {
+    "word": "have",
+    "start": 274.729,
+    "end": 274.961
+  },
+  {
+    "word": "maintained",
+    "start": 274.961,
+    "end": 275.541
+  },
+  {
+    "word": "the",
+    "start": 275.541,
+    "end": 275.715
+  },
+  {
+    "word": "campaign",
+    "start": 275.715,
+    "end": 276.179
+  },
+  {
+    "word": "from",
+    "start": 276.179,
+    "end": 276.412
+  },
+  {
+    "word": "behind",
+    "start": 276.412,
+    "end": 276.76
+  },
+  {
+    "word": "the",
+    "start": 276.76,
+    "end": 276.934
+  },
+  {
+    "word": "scenes?",
+    "start": 276.934,
+    "end": 277.572
+  },
+  {
+    "word": "Or",
+    "start": 277.572,
+    "end": 277.688
+  },
+  {
+    "word": "did",
+    "start": 277.688,
+    "end": 277.862
+  },
+  {
+    "word": "more",
+    "start": 277.862,
+    "end": 278.094
+  },
+  {
+    "word": "than",
+    "start": 278.094,
+    "end": 278.326
+  },
+  {
+    "word": "one",
+    "start": 278.326,
+    "end": 278.5
+  },
+  {
+    "word": "person",
+    "start": 278.5,
+    "end": 278.848
+  },
+  {
+    "word": "contribute?",
+    "start": 278.848,
+    "end": 279.719
+  },
+  {
+    "word": "Public",
+    "start": 279.719,
+    "end": 280.067
+  },
+  {
+    "word": "evidence",
+    "start": 280.067,
+    "end": 280.531
+  },
+  {
+    "word": "has",
+    "start": 280.531,
+    "end": 280.705
+  },
+  {
+    "word": "not",
+    "start": 280.705,
+    "end": 280.879
+  },
+  {
+    "word": "settled",
+    "start": 280.879,
+    "end": 281.285
+  },
+  {
+    "word": "every",
+    "start": 281.285,
+    "end": 281.575
+  },
+  {
+    "word": "possibility.",
+    "start": 281.575,
+    "end": 282.504
+  },
+  {
+    "word": "The",
+    "start": 282.504,
+    "end": 282.678
+  },
+  {
+    "word": "people",
+    "start": 282.678,
+    "end": 283.026
+  },
+  {
+    "word": "who",
+    "start": 283.026,
+    "end": 283.2
+  },
+  {
+    "word": "received",
+    "start": 283.2,
+    "end": 283.664
+  },
+  {
+    "word": "the",
+    "start": 283.664,
+    "end": 283.838
+  },
+  {
+    "word": "letters",
+    "start": 283.838,
+    "end": 284.244
+  },
+  {
+    "word": "were",
+    "start": 284.244,
+    "end": 284.476
+  },
+  {
+    "word": "not",
+    "start": 284.476,
+    "end": 284.65
+  },
+  {
+    "word": "characters",
+    "start": 284.65,
+    "end": 285.231
+  },
+  {
+    "word": "in",
+    "start": 285.231,
+    "end": 285.347
+  },
+  {
+    "word": "a",
+    "start": 285.347,
+    "end": 285.463
+  },
+  {
+    "word": "puzzle.",
+    "start": 285.463,
+    "end": 286.101
+  },
+  {
+    "word": "They",
+    "start": 286.101,
+    "end": 286.333
+  },
+  {
+    "word": "were",
+    "start": 286.333,
+    "end": 286.565
+  },
+  {
+    "word": "residents",
+    "start": 286.565,
+    "end": 287.087
+  },
+  {
+    "word": "whose",
+    "start": 287.087,
+    "end": 287.377
+  },
+  {
+    "word": "privacy",
+    "start": 287.377,
+    "end": 287.784
+  },
+  {
+    "word": "and",
+    "start": 287.784,
+    "end": 287.958
+  },
+  {
+    "word": "sense",
+    "start": 287.958,
+    "end": 288.248
+  },
+  {
+    "word": "of",
+    "start": 288.248,
+    "end": 288.364
+  },
+  {
+    "word": "safety",
+    "start": 288.364,
+    "end": 288.712
+  },
+  {
+    "word": "were",
+    "start": 288.712,
+    "end": 288.944
+  },
+  {
+    "word": "repeatedly",
+    "start": 288.944,
+    "end": 289.524
+  },
+  {
+    "word": "violated.",
+    "start": 289.524,
+    "end": 290.278
+  },
+  {
+    "word": "Today,",
+    "start": 290.278,
+    "end": 290.685
+  },
+  {
+    "word": "the",
+    "start": 290.685,
+    "end": 290.859
+  },
+  {
+    "word": "Circleville",
+    "start": 290.859,
+    "end": 291.497
+  },
+  {
+    "word": "letters",
+    "start": 291.497,
+    "end": 291.903
+  },
+  {
+    "word": "are",
+    "start": 291.903,
+    "end": 292.077
+  },
+  {
+    "word": "remembered",
+    "start": 292.077,
+    "end": 292.657
+  },
+  {
+    "word": "as",
+    "start": 292.657,
+    "end": 292.773
+  },
+  {
+    "word": "a",
+    "start": 292.773,
+    "end": 292.889
+  },
+  {
+    "word": "strange",
+    "start": 292.889,
+    "end": 293.296
+  },
+  {
+    "word": "intersection",
+    "start": 293.296,
+    "end": 293.992
+  },
+  {
+    "word": "of",
+    "start": 293.992,
+    "end": 294.108
+  },
+  {
+    "word": "anonymous",
+    "start": 294.108,
+    "end": 294.63
+  },
+  {
+    "word": "harassment,",
+    "start": 294.63,
+    "end": 295.326
+  },
+  {
+    "word": "local",
+    "start": 295.326,
+    "end": 295.616
+  },
+  {
+    "word": "rumor,",
+    "start": 295.616,
+    "end": 296.023
+  },
+  {
+    "word": "forensic",
+    "start": 296.023,
+    "end": 296.487
+  },
+  {
+    "word": "debate,",
+    "start": 296.487,
+    "end": 296.951
+  },
+  {
+    "word": "and",
+    "start": 296.951,
+    "end": 297.125
+  },
+  {
+    "word": "a",
+    "start": 297.125,
+    "end": 297.241
+  },
+  {
+    "word": "criminal",
+    "start": 297.241,
+    "end": 297.705
+  },
+  {
+    "word": "case.",
+    "start": 297.705,
+    "end": 298.227
+  },
+  {
+    "word": "The",
+    "start": 298.227,
+    "end": 298.401
+  },
+  {
+    "word": "story",
+    "start": 298.401,
+    "end": 298.692
+  },
+  {
+    "word": "is",
+    "start": 298.692,
+    "end": 298.808
+  },
+  {
+    "word": "not",
+    "start": 298.808,
+    "end": 298.982
+  },
+  {
+    "word": "proof",
+    "start": 298.982,
+    "end": 299.272
+  },
+  {
+    "word": "that",
+    "start": 299.272,
+    "end": 299.504
+  },
+  {
+    "word": "every",
+    "start": 299.504,
+    "end": 299.794
+  },
+  {
+    "word": "accusation",
+    "start": 299.794,
+    "end": 300.374
+  },
+  {
+    "word": "in",
+    "start": 300.374,
+    "end": 300.49
+  },
+  {
+    "word": "the",
+    "start": 300.49,
+    "end": 300.664
+  },
+  {
+    "word": "letters",
+    "start": 300.664,
+    "end": 301.07
+  },
+  {
+    "word": "was",
+    "start": 301.07,
+    "end": 301.244
+  },
+  {
+    "word": "true.",
+    "start": 301.244,
+    "end": 301.767
+  },
+  {
+    "word": "It",
+    "start": 301.767,
+    "end": 301.883
+  },
+  {
+    "word": "is",
+    "start": 301.883,
+    "end": 301.999
+  },
+  {
+    "word": "a",
+    "start": 301.999,
+    "end": 302.115
+  },
+  {
+    "word": "reminder",
+    "start": 302.115,
+    "end": 302.579
+  },
+  {
+    "word": "of",
+    "start": 302.579,
+    "end": 302.695
+  },
+  {
+    "word": "how",
+    "start": 302.695,
+    "end": 302.869
+  },
+  {
+    "word": "easily",
+    "start": 302.869,
+    "end": 303.217
+  },
+  {
+    "word": "fear",
+    "start": 303.217,
+    "end": 303.449
+  },
+  {
+    "word": "can",
+    "start": 303.449,
+    "end": 303.623
+  },
+  {
+    "word": "spread",
+    "start": 303.623,
+    "end": 303.971
+  },
+  {
+    "word": "when",
+    "start": 303.971,
+    "end": 304.204
+  },
+  {
+    "word": "the",
+    "start": 304.204,
+    "end": 304.378
+  },
+  {
+    "word": "author",
+    "start": 304.378,
+    "end": 304.726
+  },
+  {
+    "word": "remains",
+    "start": 304.726,
+    "end": 305.132
+  },
+  {
+    "word": "unseen.",
+    "start": 305.132,
+    "end": 305.77
+  },
+  {
+    "word": "Who",
+    "start": 305.77,
+    "end": 305.944
+  },
+  {
+    "word": "wrote",
+    "start": 305.944,
+    "end": 306.234
+  },
+  {
+    "word": "the",
+    "start": 306.234,
+    "end": 306.408
+  },
+  {
+    "word": "letters,",
+    "start": 306.408,
+    "end": 306.93
+  },
+  {
+    "word": "and",
+    "start": 306.93,
+    "end": 307.105
+  },
+  {
+    "word": "how",
+    "start": 307.105,
+    "end": 307.279
+  },
+  {
+    "word": "many",
+    "start": 307.279,
+    "end": 307.511
+  },
+  {
+    "word": "people",
+    "start": 307.511,
+    "end": 307.859
+  },
+  {
+    "word": "were",
+    "start": 307.859,
+    "end": 308.091
+  },
+  {
+    "word": "involved?",
+    "start": 308.091,
+    "end": 308.845
+  },
+  {
+    "word": "The",
+    "start": 308.845,
+    "end": 309.019
+  },
+  {
+    "word": "surviving",
+    "start": 309.019,
+    "end": 309.541
+  },
+  {
+    "word": "record",
+    "start": 309.541,
+    "end": 309.89
+  },
+  {
+    "word": "supports",
+    "start": 309.89,
+    "end": 310.354
+  },
+  {
+    "word": "competing",
+    "start": 310.354,
+    "end": 310.876
+  },
+  {
+    "word": "interpretations,",
+    "start": 310.876,
+    "end": 311.862
+  },
+  {
+    "word": "not",
+    "start": 311.862,
+    "end": 312.036
+  },
+  {
+    "word": "a",
+    "start": 312.036,
+    "end": 312.152
+  },
+  {
+    "word": "universally",
+    "start": 312.152,
+    "end": 312.791
+  },
+  {
+    "word": "accepted",
+    "start": 312.791,
+    "end": 313.255
+  },
+  {
+    "word": "answer.",
+    "start": 313.255,
+    "end": 313.893
+  },
+  {
+    "word": "For",
+    "start": 313.893,
+    "end": 314.067
+  },
+  {
+    "word": "nearly",
+    "start": 314.067,
+    "end": 314.415
+  },
+  {
+    "word": "two",
+    "start": 314.415,
+    "end": 314.589
+  },
+  {
+    "word": "decades,",
+    "start": 314.589,
+    "end": 315.111
+  },
+  {
+    "word": "an",
+    "start": 315.111,
+    "end": 315.227
+  },
+  {
+    "word": "unknown",
+    "start": 315.227,
+    "end": 315.634
+  },
+  {
+    "word": "voice",
+    "start": 315.634,
+    "end": 315.924
+  },
+  {
+    "word": "seemed",
+    "start": 315.924,
+    "end": 316.272
+  },
+  {
+    "word": "to",
+    "start": 316.272,
+    "end": 316.388
+  },
+  {
+    "word": "speak",
+    "start": 316.388,
+    "end": 316.678
+  },
+  {
+    "word": "through",
+    "start": 316.678,
+    "end": 317.084
+  },
+  {
+    "word": "the",
+    "start": 317.084,
+    "end": 317.258
+  },
+  {
+    "word": "mailboxes",
+    "start": 317.258,
+    "end": 317.78
+  },
+  {
+    "word": "of",
+    "start": 317.78,
+    "end": 317.896
+  },
+  {
+    "word": "Circleville.",
+    "start": 317.896,
+    "end": 318.825
+  },
+  {
+    "word": "The",
+    "start": 318.825,
+    "end": 318.999
+  },
+  {
+    "word": "letters",
+    "start": 318.999,
+    "end": 319.405
+  },
+  {
+    "word": "stopped,",
+    "start": 319.405,
+    "end": 319.927
+  },
+  {
+    "word": "but",
+    "start": 319.927,
+    "end": 320.101
+  },
+  {
+    "word": "the",
+    "start": 320.101,
+    "end": 320.275
+  },
+  {
+    "word": "questions",
+    "start": 320.275,
+    "end": 320.797
+  },
+  {
+    "word": "they",
+    "start": 320.797,
+    "end": 321.03
+  },
+  {
+    "word": "left",
+    "start": 321.03,
+    "end": 321.262
+  },
+  {
+    "word": "behind",
+    "start": 321.262,
+    "end": 321.61
+  },
+  {
+    "word": "did",
+    "start": 321.61,
+    "end": 321.784
+  },
+  {
+    "word": "not.",
+    "start": 321.784,
+    "end": 322.248
+  }
+]
