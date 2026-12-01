@@ -1,0 +1,382 @@
+[
+  {
+    "word": "In",
+    "start": 0,
+    "end": 0.127
+  },
+  {
+    "word": "May",
+    "start": 0.127,
+    "end": 0.317
+  },
+  {
+    "word": "1967,",
+    "start": 0.317,
+    "end": 0.698
+  },
+  {
+    "word": "a",
+    "start": 0.698,
+    "end": 0.825
+  },
+  {
+    "word": "Canadian",
+    "start": 0.825,
+    "end": 1.333
+  },
+  {
+    "word": "prospector",
+    "start": 1.333,
+    "end": 1.968
+  },
+  {
+    "word": "named",
+    "start": 1.968,
+    "end": 2.285
+  },
+  {
+    "word": "Stefan",
+    "start": 2.285,
+    "end": 2.666
+  },
+  {
+    "word": "Michalak",
+    "start": 2.666,
+    "end": 3.174
+  },
+  {
+    "word": "was",
+    "start": 3.174,
+    "end": 3.364
+  },
+  {
+    "word": "searching",
+    "start": 3.364,
+    "end": 3.935
+  },
+  {
+    "word": "for",
+    "start": 3.935,
+    "end": 4.126
+  },
+  {
+    "word": "minerals",
+    "start": 4.126,
+    "end": 4.633
+  },
+  {
+    "word": "near",
+    "start": 4.633,
+    "end": 4.887
+  },
+  {
+    "word": "Falcon",
+    "start": 4.887,
+    "end": 5.268
+  },
+  {
+    "word": "Lake.",
+    "start": 5.268,
+    "end": 5.839
+  },
+  {
+    "word": "He",
+    "start": 5.839,
+    "end": 5.966
+  },
+  {
+    "word": "later",
+    "start": 5.966,
+    "end": 6.284
+  },
+  {
+    "word": "said",
+    "start": 6.284,
+    "end": 6.537
+  },
+  {
+    "word": "he",
+    "start": 6.537,
+    "end": 6.664
+  },
+  {
+    "word": "saw",
+    "start": 6.664,
+    "end": 6.855
+  },
+  {
+    "word": "two",
+    "start": 6.855,
+    "end": 7.045
+  },
+  {
+    "word": "unusual",
+    "start": 7.045,
+    "end": 7.49
+  },
+  {
+    "word": "glowing",
+    "start": 7.49,
+    "end": 7.934
+  },
+  {
+    "word": "objects",
+    "start": 7.934,
+    "end": 8.378
+  },
+  {
+    "word": "descend",
+    "start": 8.378,
+    "end": 8.822
+  },
+  {
+    "word": "near",
+    "start": 8.822,
+    "end": 9.076
+  },
+  {
+    "word": "the",
+    "start": 9.076,
+    "end": 9.267
+  },
+  {
+    "word": "forest.",
+    "start": 9.267,
+    "end": 9.965
+  },
+  {
+    "word": "According",
+    "start": 9.965,
+    "end": 10.536
+  },
+  {
+    "word": "to",
+    "start": 10.536,
+    "end": 10.663
+  },
+  {
+    "word": "his",
+    "start": 10.663,
+    "end": 10.853
+  },
+  {
+    "word": "account,",
+    "start": 10.853,
+    "end": 11.425
+  },
+  {
+    "word": "one",
+    "start": 11.425,
+    "end": 11.615
+  },
+  {
+    "word": "object",
+    "start": 11.615,
+    "end": 11.996
+  },
+  {
+    "word": "approached",
+    "start": 11.996,
+    "end": 12.631
+  },
+  {
+    "word": "him",
+    "start": 12.631,
+    "end": 12.821
+  },
+  {
+    "word": "while",
+    "start": 12.821,
+    "end": 13.138
+  },
+  {
+    "word": "the",
+    "start": 13.138,
+    "end": 13.329
+  },
+  {
+    "word": "other",
+    "start": 13.329,
+    "end": 13.646
+  },
+  {
+    "word": "rose",
+    "start": 13.646,
+    "end": 13.9
+  },
+  {
+    "word": "into",
+    "start": 13.9,
+    "end": 14.154
+  },
+  {
+    "word": "the",
+    "start": 14.154,
+    "end": 14.344
+  },
+  {
+    "word": "sky.",
+    "start": 14.344,
+    "end": 14.852
+  },
+  {
+    "word": "He",
+    "start": 14.852,
+    "end": 14.979
+  },
+  {
+    "word": "reported",
+    "start": 14.979,
+    "end": 15.487
+  },
+  {
+    "word": "a",
+    "start": 15.487,
+    "end": 15.614
+  },
+  {
+    "word": "sudden",
+    "start": 15.614,
+    "end": 15.995
+  },
+  {
+    "word": "blast",
+    "start": 15.995,
+    "end": 16.312
+  },
+  {
+    "word": "of",
+    "start": 16.312,
+    "end": 16.439
+  },
+  {
+    "word": "hot",
+    "start": 16.439,
+    "end": 16.629
+  },
+  {
+    "word": "air",
+    "start": 16.629,
+    "end": 16.82
+  },
+  {
+    "word": "and",
+    "start": 16.82,
+    "end": 17.01
+  },
+  {
+    "word": "later",
+    "start": 17.01,
+    "end": 17.327
+  },
+  {
+    "word": "showed",
+    "start": 17.327,
+    "end": 17.708
+  },
+  {
+    "word": "doctors",
+    "start": 17.708,
+    "end": 18.153
+  },
+  {
+    "word": "a",
+    "start": 18.153,
+    "end": 18.28
+  },
+  {
+    "word": "pattern",
+    "start": 18.28,
+    "end": 18.724
+  },
+  {
+    "word": "of",
+    "start": 18.724,
+    "end": 18.851
+  },
+  {
+    "word": "burn-like",
+    "start": 18.851,
+    "end": 19.359
+  },
+  {
+    "word": "marks.",
+    "start": 19.359,
+    "end": 19.993
+  },
+  {
+    "word": "Investigators",
+    "start": 19.993,
+    "end": 20.818
+  },
+  {
+    "word": "examined",
+    "start": 20.818,
+    "end": 21.326
+  },
+  {
+    "word": "the",
+    "start": 21.326,
+    "end": 21.517
+  },
+  {
+    "word": "case,",
+    "start": 21.517,
+    "end": 21.897
+  },
+  {
+    "word": "but",
+    "start": 21.897,
+    "end": 22.088
+  },
+  {
+    "word": "the",
+    "start": 22.088,
+    "end": 22.278
+  },
+  {
+    "word": "precise",
+    "start": 22.278,
+    "end": 22.722
+  },
+  {
+    "word": "cause",
+    "start": 22.722,
+    "end": 23.04
+  },
+  {
+    "word": "of",
+    "start": 23.04,
+    "end": 23.167
+  },
+  {
+    "word": "the",
+    "start": 23.167,
+    "end": 23.357
+  },
+  {
+    "word": "encounter",
+    "start": 23.357,
+    "end": 23.928
+  },
+  {
+    "word": "and",
+    "start": 23.928,
+    "end": 24.119
+  },
+  {
+    "word": "injuries",
+    "start": 24.119,
+    "end": 24.627
+  },
+  {
+    "word": "remains",
+    "start": 24.627,
+    "end": 25.071
+  },
+  {
+    "word": "disputed.",
+    "start": 25.071,
+    "end": 25.896
+  }
+]
