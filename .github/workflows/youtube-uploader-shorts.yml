@@ -1,9 +1,10 @@
-
-name: YouTube Uploader (09:00 IST)
+name: YouTube Uploader - Shorts
 
 on:
   schedule:
     - cron: "30 3 * * *"
+    - cron: "30 8 * * *"
+    - cron: "30 14 * * *"
 
   workflow_dispatch:
     inputs:
@@ -21,7 +22,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: youtube-uploader
+  group: youtube-uploader-shorts
   cancel-in-progress: false
 
 jobs:
@@ -36,23 +37,6 @@ jobs:
           ref: main
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Verify repository files
-        run: |
-          echo "Repository:"
-          git remote -v
-
-          echo "Branch:"
-          git branch --show-current
-
-          echo "Commit:"
-          git rev-parse HEAD
-
-          echo "Scripts directory:"
-          ls -la scripts/
-
-          echo "Checking uploader:"
-          test -f scripts/youtube_uploader.py
-
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
@@ -64,38 +48,22 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Upload videos to YouTube
+      - name: Upload Shorts
         env:
           YOUTUBE_TOKEN_JSON: ${{ secrets.YOUTUBE_TOKEN_JSON }}
           YOUTUBE_PRIVACY_STATUS: ${{ inputs.privacy_status || 'public' }}
-        run: python -u scripts/youtube_uploader.py
+        run: python -u scripts/youtube_uploader.py --type shorts
 
       - name: Commit upload status
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add data/
+          git add data/shorts/
 
           if ! git diff --cached --quiet; then
-            git commit -m "Update YouTube upload status"
+            git commit -m "Update Shorts upload status"
             git push
           else
             echo "No upload status changes."
           fi
-
-
-
-
-curl -L -X POST \
-  -H "Accept: application/vnd.github+json" \
-  -H "Authorization: Bearer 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" \
-  -H "X-GitHub-Api-Version: 2022-11-28" \
-  -H "Content-Type: application/json" \
-  https://api.github.com/repos/beastboyrocks06-arch/AI-Cold-Cases/actions/workflows/youtube-uploader.yml/dispatches \
-  -d '{
-    "ref": "main",
-    "inputs": {
-      "privacy_status": "public"
-    }
-  }'

@@ -6,11 +6,11 @@ import re
 import subprocess
 import sys
 from pathlib import Path
+from story_data import get_story_files
 
 from caption_generator import compute_fingerprint, generate_caption_data
 
 BASE_DIR = Path(__file__).resolve().parent.parent
-DATA_DIR = BASE_DIR / "data"
 OUTPUT_DIR = BASE_DIR / "output"
 MUSIC_DIR = BASE_DIR / "assets" / "music"
 FONTS_DIR = BASE_DIR / "fonts"
@@ -695,7 +695,7 @@ def build_video(
     run_command(command)
 
 
-def prepare_captions(data, video_id, story_output, width, height, pace_factor, force_regenerate=False):
+def prepare_captions(data, video_id, story_output, story_json_path, width, height, pace_factor, force_regenerate=False):
     caption_path = story_output / "captions.json"
 
     if force_regenerate or not caption_path.exists():
@@ -704,7 +704,7 @@ def prepare_captions(data, video_id, story_output, width, height, pace_factor, f
         if not result:
             raise RuntimeError("Caption generator returned no data.")
         data["captions_generated"] = True
-        save_json(DATA_DIR / f"{video_id}.json", data)
+        save_json(story_json_path, data)
 
     caption_data = load_json(caption_path)
     if not caption_data.get("captions"):
@@ -771,6 +771,7 @@ def process_story(json_path, force_rerender=False):
         data,
         video_id,
         story_output,
+        json_path,
         width=width,
         height=height,
         pace_factor=pace_factor,
@@ -863,9 +864,9 @@ def process_story(json_path, force_rerender=False):
 
 def main(filename=None, force_rerender=False):
     if filename:
-        json_files = [DATA_DIR / filename]
+        json_files = get_story_files(filename)
     else:
-        json_files = sorted(DATA_DIR.glob("*.json"))
+        json_files = get_story_files()
 
     if not json_files:
         print("[INFO] No JSON files found.")

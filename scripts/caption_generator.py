@@ -4,9 +4,9 @@ import json
 import re
 import sys
 from pathlib import Path
+from story_data import find_story_file, get_story_files
 
 BASE_DIR = Path(__file__).resolve().parent.parent
-DATA_DIR = BASE_DIR / "data"
 OUTPUT_DIR = BASE_DIR / "output"
 FONTS_DIR = BASE_DIR / "fonts"
 
@@ -325,10 +325,10 @@ def generate_caption_data(
         )
 
     if story_data is None:
-        story_json_path = DATA_DIR / f"{video_id}.json"
+        story_json_path = find_story_file(video_id)
         story_data = (
             load_json(story_json_path)
-            if story_json_path.exists()
+            if story_json_path
             else {}
         )
 
@@ -463,9 +463,9 @@ def process_story(json_path, force=False):
 
 def main(filename=None, force=False):
     json_files = (
-        [DATA_DIR / filename]
+        get_story_files(filename)
         if filename
-        else sorted(DATA_DIR.glob("*.json"))
+        else get_story_files()
     )
 
     pending = []

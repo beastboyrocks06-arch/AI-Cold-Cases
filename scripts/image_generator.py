@@ -2,14 +2,15 @@
 import os
 import json
 import base64
+import argparse
 import requests
 
 from io import BytesIO
 from pathlib import Path
 from PIL import Image, ImageOps
+from story_data import get_story_files
 
 BASE_DIR = Path(__file__).resolve().parent.parent
-DATA_DIR = BASE_DIR / "data"
 OUTPUT_DIR = BASE_DIR / "output"
 
 from dotenv import load_dotenv
@@ -132,13 +133,13 @@ def process_story(json_path):
     save_json(json_path, data)
 
 
-def main():
+def main(video_type=None):
     if not ACCOUNT_ID or not API_TOKEN:
         raise RuntimeError("Missing Cloudflare credentials in environment variables.")
 
     MAX_STORIES_PER_RUN = 3
 
-    json_files = sorted(DATA_DIR.glob("*.json"))
+    json_files = get_story_files(video_type=video_type)
 
     if not json_files:
         print("[INFO] No JSON files found.")
@@ -183,5 +184,8 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--type", choices=("shorts", "long"))
+    args = parser.parse_args()
+    main(video_type=args.type)
 

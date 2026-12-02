@@ -14,16 +14,16 @@ Style: Caption,Bangers,140,&H00FFFFFF,&H00FBA018,&H000A0705,&H80000000,0,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.11,0:00:02.42,Caption,,0,0,0,,{\q2\fsp-1}
-Dialogue: 0,0:00:02.44,0:00:04.00,Caption,,0,0,0,,{\q2\fsp-1}
-Dialogue: 0,0:00:04.02,0:00:05.88,Caption,,0,0,0,,{\q2\fsp-1}
-Dialogue: 0,0:00:05.89,0:00:07.17,Caption,,0,0,0,,{\q2\fsp-1}
-Dialogue: 0,0:00:07.18,0:00:08.54,Caption,,0,0,0,,{\q2\fsp-1}
-Dialogue: 0,0:00:08.55,0:00:09.99,Caption,,0,0,0,,{\q2\fsp-1}
-Dialogue: 0,0:00:10.01,0:00:10.94,Caption,,0,0,0,,{\q2\fsp-1}
-Dialogue: 0,0:00:10.95,0:00:12.68,Caption,,0,0,0,,{\q2\fsp-1}
-Dialogue: 0,0:00:12.92,0:00:14.35,Caption,,0,0,0,,{\q2\fsp-1}
-Dialogue: 0,0:00:14.37,0:00:15.74,Caption,,0,0,0,,{\q2\fsp-1}
-Dialogue: 0,0:00:16.11,0:00:17.14,Caption,,0,0,0,,{\q2\fsp-1}
-Dialogue: 0,0:00:17.15,0:00:17.98,Caption,,0,0,0,,{\q2\fsp-1}
-Dialogue: 0,0:00:17.99,0:00:19.49,Caption,,0,0,0,,{\q2\fsp-1}
+Dialogue: 0,0:00:00.11,0:00:02.42,Caption,,0,0,0,,{\k141}IN 1872{\k21} {\k3}A{\k1} {\k28}SHIP\N{\k36}DRIFTED
+Dialogue: 0,0:00:02.44,0:00:04.00,Caption,,0,0,0,,{\k39}ACROSS{\k1} {\k10}THE\N{\k52}ATLANTIC{\k1} {\k52}COMPLETELY
+Dialogue: 0,0:00:04.02,0:00:05.88,Caption,,0,0,0,,{\k49}ALONE{\k37} {\k21}ITS\N{\k41}CARGO{\k1} {\k35}REMAINED
+Dialogue: 0,0:00:05.89,0:00:07.17,Caption,,0,0,0,,{\k39}ABOARD{\k31} {\k9}AND{\k1} {\k7}THE\N{\k40}SAILS
+Dialogue: 0,0:00:07.18,0:00:08.54,Caption,,0,0,0,,{\k13}WERE{\k1} {\k26}STILL{\k1} {\k40}SET\N{\k17}THE
+Dialogue: 0,0:00:08.55,0:00:09.99,Caption,,0,0,0,,{\k45}LIFEBOAT{\k1} {\k13}WAS\N{\k47}MISSING{\k22} {\k14}BUT
+Dialogue: 0,0:00:10.01,0:00:10.94,Caption,,0,0,0,,{\k12}THERE{\k1} {\k14}WAS{\k1} {\k27}NO\N{\k36}SIGN
+Dialogue: 0,0:00:10.95,0:00:12.68,Caption,,0,0,0,,{\k8}OF{\k1} {\k60}VIOLENCE\N{\k18}THE{\k1} {\k48}CAPTAIN
+Dialogue: 0,0:00:12.92,0:00:14.35,Caption,,0,0,0,,{\k13}HIS{\k1} {\k52}FAMILY{\k27} {\k13}AND\N{\k36}SEVEN
+Dialogue: 0,0:00:14.37,0:00:15.74,Caption,,0,0,0,,{\k18}CREW{\k1} {\k40}MEMBERS\N{\k13}HAD{\k1} {\k62}DISAPPEARED
+Dialogue: 0,0:00:16.11,0:00:17.14,Caption,,0,0,0,,{\k27}NO{\k1} {\k14}ONE{\k1} {\k19}EVER\N{\k38}PROVED
+Dialogue: 0,0:00:17.15,0:00:17.98,Caption,,0,0,0,,{\k12}WHY{\k1} {\k13}THEY\N{\k50}ABANDONED{\k1} {\k4}A
+Dialogue: 0,0:00:17.99,0:00:19.49,Caption,,0,0,0,,{\k58}PERFECTLY\N{\k48}SEAWORTHY{\k1} {\k41}SHIP

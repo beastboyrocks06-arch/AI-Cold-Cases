@@ -8,9 +8,9 @@ import edge_tts
 from pathlib import Path
 from mutagen.mp3 import MP3
 from dotenv import load_dotenv
+from story_data import get_story_files
 
 BASE_DIR = Path(__file__).resolve().parent.parent
-DATA_DIR = BASE_DIR / "data"
 OUTPUT_DIR = BASE_DIR / "output"
 
 load_dotenv(BASE_DIR / ".env")
@@ -263,18 +263,13 @@ async def process_story(json_path):
 
 async def main(filename=None):
     if filename:
-        json_path = Path(filename)
-
-        if not json_path.is_absolute():
-            json_path = DATA_DIR / json_path
-
+        json_path = get_story_files(filename)[0]
         if not json_path.exists():
             raise FileNotFoundError(f"Story JSON not found: {json_path}")
-
         await process_story(json_path)
         return
 
-    json_files = sorted(DATA_DIR.glob("*.json"))
+    json_files = get_story_files()
 
     if not json_files:
         print("[INFO] No story JSON files found.")

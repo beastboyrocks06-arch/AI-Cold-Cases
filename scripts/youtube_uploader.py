@@ -1,10 +1,11 @@
 
 import json
 import os
-import sys
 import time
-from pathlib import Path
+import argparse
 from datetime import datetime, timezone
+from pathlib import Path
+from story_data import get_story_files
 
 from google.auth.transport.requests import Request
 from google.oauth2.credentials import Credentials
@@ -14,7 +15,6 @@ from googleapiclient.http import MediaFileUpload
 from googleapiclient.errors import HttpError
 
 BASE_DIR = Path(__file__).resolve().parent.parent
-DATA_DIR = BASE_DIR / "data"
 OUTPUT_DIR = BASE_DIR / "output"
 CONFIG_DIR = BASE_DIR / "config"
 
@@ -294,11 +294,8 @@ def process_video(json_path, youtube):
         print(f"[ERROR] {video_id}: {e}")
 
 
-def main(filename=None):
-    if filename:
-        json_files = [DATA_DIR / filename]
-    else:
-        json_files = sorted(DATA_DIR.glob("*.json"))
+def main(filename=None, video_type=None):
+    json_files = get_story_files(filename, video_type)
 
     if not json_files:
         print("[INFO] No JSON files found.")
@@ -366,5 +363,8 @@ def main(filename=None):
 
 
 if __name__ == "__main__":
-    filename = sys.argv[1] if len(sys.argv) > 1 else None
-    main(filename)
+    parser = argparse.ArgumentParser()
+    parser.add_argument("filename", nargs="?")
+    parser.add_argument("--type", choices=("shorts", "long"))
+    args = parser.parse_args()
+    main(args.filename, video_type=args.type)
