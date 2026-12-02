@@ -2,21 +2,27 @@
   "video_id": "mystery_001_mary_celeste",
   "width": 1080,
   "height": 1920,
-  "style_name": "yellow_bold_large",
+  "style_name": "streamer_dynamic",
   "font": {
-    "filename": "dejavu-sans-bold.ttf",
-    "path": "D:\\Project\\AI-Philosopher\\fonts\\dejavu-sans-bold.ttf"
+    "filename": "Bangers-Regular.ttf",
+    "path": "D:\\Project\\AI-Cold-Cases\\fonts\\Bangers-Regular.ttf"
   },
   "style": {
-    "font_size": 94,
-    "font_color": "#FFD21F",
+    "mode": "shorts",
+    "base_font_size": 140,
+    "uppercase": true,
+    "base_color": "#FFFFFF",
+    "highlight_color": "#18A0FB",
     "outline_color": "#000000",
-    "outline_width": 7,
-    "shadow": 3,
-    "bold": true,
-    "italic": true,
-    "position": "center"
+    "outline_width": 9,
+    "shadow": 4,
+    "bold": false,
+    "italic": false,
+    "pop_effect": true,
+    "position": "lower_center",
+    "font_size": 140
   },
+  "fingerprint": "f90566a4aecb821e",
   "caption_count": 13,
   "captions": [
     {
@@ -25,22 +31,22 @@
       "text": "IN 1872 A SHIP DRIFTED",
       "words": [
         {
-          "text": "In 1872",
+          "text": "IN 1872",
           "start": 0.1,
           "end": 1.398
         },
         {
-          "text": "a",
+          "text": "A",
           "start": 1.588,
           "end": 1.612
         },
         {
-          "text": "ship",
+          "text": "SHIP",
           "start": 1.624,
           "end": 1.886
         },
         {
-          "text": "drifted",
+          "text": "DRIFTED",
           "start": 1.898,
           "end": 2.231
         }
@@ -52,22 +58,22 @@
       "text": "ACROSS THE ATLANTIC COMPLETELY",
       "words": [
         {
-          "text": "across",
+          "text": "ACROSS",
           "start": 2.243,
           "end": 2.6
         },
         {
-          "text": "the",
+          "text": "THE",
           "start": 2.612,
           "end": 2.707
         },
         {
-          "text": "Atlantic",
+          "text": "ATLANTIC",
           "start": 2.719,
           "end": 3.195
         },
         {
-          "text": "completely",
+          "text": "COMPLETELY",
           "start": 3.207,
           "end": 3.683
         }
@@ -79,22 +85,22 @@
       "text": "ALONE ITS CARGO REMAINED",
       "words": [
         {
-          "text": "alone",
+          "text": "ALONE",
           "start": 3.695,
           "end": 4.148
         },
         {
-          "text": "Its",
+          "text": "ITS",
           "start": 4.49,
           "end": 4.681
         },
         {
-          "text": "cargo",
+          "text": "CARGO",
           "start": 4.693,
           "end": 5.074
         },
         {
-          "text": "remained",
+          "text": "REMAINED",
           "start": 5.086,
           "end": 5.407
         }
@@ -106,22 +112,22 @@
       "text": "ABOARD AND THE SAILS",
       "words": [
         {
-          "text": "aboard",
+          "text": "ABOARD",
           "start": 5.419,
           "end": 5.776
         },
         {
-          "text": "and",
+          "text": "AND",
           "start": 6.062,
           "end": 6.145
         },
         {
-          "text": "the",
+          "text": "THE",
           "start": 6.157,
           "end": 6.217
         },
         {
-          "text": "sails",
+          "text": "SAILS",
           "start": 6.229,
           "end": 6.598
         }
@@ -133,22 +139,22 @@
       "text": "WERE STILL SET THE",
       "words": [
         {
-          "text": "were",
+          "text": "WERE",
           "start": 6.61,
           "end": 6.729
         },
         {
-          "text": "still",
+          "text": "STILL",
           "start": 6.74,
           "end": 6.979
         },
         {
-          "text": "set",
+          "text": "SET",
           "start": 6.99,
           "end": 7.359
         },
         {
-          "text": "The",
+          "text": "THE",
           "start": 7.705,
           "end": 7.859
         }
@@ -160,22 +166,22 @@
       "text": "LIFEBOAT WAS MISSING BUT",
       "words": [
         {
-          "text": "lifeboat",
+          "text": "LIFEBOAT",
           "start": 7.871,
           "end": 8.288
         },
         {
-          "text": "was",
+          "text": "WAS",
           "start": 8.3,
           "end": 8.419
         },
         {
-          "text": "missing",
+          "text": "MISSING",
           "start": 8.431,
           "end": 8.86
         },
         {
-          "text": "but",
+          "text": "BUT",
           "start": 9.062,
           "end": 9.193
         }
@@ -187,22 +193,22 @@
       "text": "THERE WAS NO SIGN",
       "words": [
         {
-          "text": "there",
+          "text": "THERE",
           "start": 9.205,
           "end": 9.312
         },
         {
-          "text": "was",
+          "text": "WAS",
           "start": 9.324,
           "end": 9.455
         },
         {
-          "text": "no",
+          "text": "NO",
           "start": 9.467,
           "end": 9.717
         },
         {
-          "text": "sign",
+          "text": "SIGN",
           "start": 9.729,
           "end": 10.062
         }
@@ -214,22 +220,22 @@
       "text": "OF VIOLENCE THE CAPTAIN",
       "words": [
         {
-          "text": "of",
+          "text": "OF",
           "start": 10.074,
           "end": 10.145
         },
         {
-          "text": "violence",
+          "text": "VIOLENCE",
           "start": 10.157,
           "end": 10.705
         },
         {
-          "text": "The",
+          "text": "THE",
           "start": 11.05,
           "end": 11.217
         },
         {
-          "text": "captain",
+          "text": "CAPTAIN",
           "start": 11.229,
           "end": 11.669
         }
@@ -241,22 +247,22 @@
       "text": "HIS FAMILY AND SEVEN",
       "words": [
         {
-          "text": "his",
+          "text": "HIS",
           "start": 11.883,
           "end": 12.002
         },
         {
-          "text": "family",
+          "text": "FAMILY",
           "start": 12.014,
           "end": 12.49
         },
         {
-          "text": "and",
+          "text": "AND",
           "start": 12.74,
           "end": 12.859
         },
         {
-          "text": "seven",
+          "text": "SEVEN",
           "start": 12.871,
           "end": 13.205
         }
@@ -268,22 +274,22 @@
       "text": "CREW MEMBERS HAD DISAPPEARED",
       "words": [
         {
-          "text": "crew",
+          "text": "CREW",
           "start": 13.217,
           "end": 13.383
         },
         {
-          "text": "members",
+          "text": "MEMBERS",
           "start": 13.395,
           "end": 13.764
         },
         {
-          "text": "had",
+          "text": "HAD",
           "start": 13.776,
           "end": 13.895
         },
         {
-          "text": "disappeared",
+          "text": "DISAPPEARED",
           "start": 13.907,
           "end": 14.479
         }
@@ -295,22 +301,22 @@
       "text": "NO ONE EVER PROVED",
       "words": [
         {
-          "text": "No",
+          "text": "NO",
           "start": 14.824,
           "end": 15.074
         },
         {
-          "text": "one",
+          "text": "ONE",
           "start": 15.086,
           "end": 15.217
         },
         {
-          "text": "ever",
+          "text": "EVER",
           "start": 15.229,
           "end": 15.407
         },
         {
-          "text": "proved",
+          "text": "PROVED",
           "start": 15.419,
           "end": 15.764
         }
@@ -322,22 +328,22 @@
       "text": "WHY THEY ABANDONED A",
       "words": [
         {
-          "text": "why",
+          "text": "WHY",
           "start": 15.776,
           "end": 15.883
         },
         {
-          "text": "they",
+          "text": "THEY",
           "start": 15.895,
           "end": 16.014
         },
         {
-          "text": "abandoned",
+          "text": "ABANDONED",
           "start": 16.026,
           "end": 16.49
         },
         {
-          "text": "a",
+          "text": "A",
           "start": 16.502,
           "end": 16.538
         }
@@ -349,17 +355,17 @@
       "text": "PERFECTLY SEAWORTHY SHIP",
       "words": [
         {
-          "text": "perfectly",
+          "text": "PERFECTLY",
           "start": 16.55,
           "end": 17.086
         },
         {
-          "text": "seaworthy",
+          "text": "SEAWORTHY",
           "start": 17.098,
           "end": 17.538
         },
         {
-          "text": "ship",
+          "text": "SHIP",
           "start": 17.55,
           "end": 17.931
         }
