@@ -249,6 +249,9 @@
   "voiceover_generated": true,
   "slides_generated": true,
   "video_generated": true,
-  "uploaded": false,
-  "captions_generated": true
+  "uploaded": true,
+  "captions_generated": true,
+  "youtube_id": "XN46YG_NwPo",
+  "video_url": "https://www.youtube.com/watch?v=XN46YG_NwPo",
+  "uploaded_at": "2026-12-02T16:44:50.474987+00:00"
 }
