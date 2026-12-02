@@ -41,7 +41,7 @@
       "image_generated": true
     }
   ],
-  "voiceover_generated": true,
+  "voiceover_generated": false,
   "slides_generated": true,
   "video_generated": true,
   "uploaded": true,
