@@ -1,11 +1,6 @@
 name: YouTube Uploader - Shorts
 
 on:
-  schedule:
-    - cron: "30 3 * * *"
-    - cron: "30 8 * * *"
-    - cron: "30 14 * * *"
-
   workflow_dispatch:
     inputs:
       privacy_status:

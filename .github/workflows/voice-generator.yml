@@ -1,9 +1,6 @@
-name: Voice Generator (06:00 IST)
+name: Voice Generator
 
 on:
-  schedule:
-    - cron: "30 0 * * *"
-
   workflow_dispatch:
     inputs:
       force:
