@@ -502,7 +502,9 @@ def generate_ass_file(caption_data, ass_path, width, height):
 
                 escaped = escape_ass_text(w["text"])
 
-                karaoke_parts = [r"{\q2\fsp-1}"]
+                karaoke_parts.append(
+                    f"{{\\k{dur_cs}}}{escaped}"
+                )
 
                 cursor = w_end
         script.append(
