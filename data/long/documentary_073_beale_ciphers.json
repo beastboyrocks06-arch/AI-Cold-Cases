@@ -1,0 +1,233 @@
+{
+  "video_id": "documentary_073_beale_ciphers",
+  "title": "The Beale Ciphers: A Treasure Story Hidden Behind Three Codes",
+  "description": "A pamphlet published in 1885 described a supposed buried treasure in Virginia and three numerical ciphers said to reveal its location and owners. One cipher can be decoded using the Declaration of Independence, but the treasure story itself remains unverified.",
+  "category": "documentary",
+  "aspect_ratio": "16:9",
+  "target_duration_minutes": 10,
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "The Beale story centres on a pamphlet published by James B. Ward in 1885. To understand the significance, it helps to separate what contemporary records say from what later retellings added. Begin with a wide establishing view, then move toward the people and objects connected with the account.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bedford County, Virginia, 1820s to 1885; nineteenth-century inns, handwritten papers, rural landscape. Visual scene 1: The Beale story centres on a pamphlet published by James B. Ward in 1885. To understand the significance, it helps to separate what contemporary records say from what later retellings added. Begin with a wide establishing view, then move toward the people and objects connected with the account. Historically appropriate clothing, architecture, vehicles, tools, and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic documentary film still, wide 16:9 landscape composition, no text, no readable writing, no logos, no watermark. For crime or disaster scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "It described a man named Thomas Jefferson Beale and a group said to have found treasure. At this point, the timeline becomes more important than the rumours that grew around the case. Show the period setting accurately, using restrained documentary reconstruction rather than invented evidence.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bedford County, Virginia, 1820s to 1885; nineteenth-century inns, handwritten papers, rural landscape. Visual scene 2: It described a man named Thomas Jefferson Beale and a group said to have found treasure. At this point, the timeline becomes more important than the rumours that grew around the case. Show the period setting accurately, using restrained documentary reconstruction rather than invented evidence. Historically appropriate clothing, architecture, vehicles, tools, and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic documentary film still, wide 16:9 landscape composition, no text, no readable writing, no logos, no watermark. For crime or disaster scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "According to the pamphlet, the group buried gold, silver, and jewels in Virginia. That detail does not solve the mystery, but it helps establish what investigators could actually know. Use maps, archival-style documents, equipment, and landscape details to help viewers follow the chronology.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bedford County, Virginia, 1820s to 1885; nineteenth-century inns, handwritten papers, rural landscape. Visual scene 3: According to the pamphlet, the group buried gold, silver, and jewels in Virginia. That detail does not solve the mystery, but it helps establish what investigators could actually know. Use maps, archival-style documents, equipment, and landscape details to help viewers follow the chronology. Historically appropriate clothing, architecture, vehicles, tools, and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic documentary film still, wide 16:9 landscape composition, no text, no readable writing, no logos, no watermark. For crime or disaster scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "Three numerical texts were supposedly left with an innkeeper, Robert Morriss. Researchers have to weigh this account against physical evidence, official records, and the limits of memory. Keep uncertain details visually suggestive but clearly reconstructed, with no fabricated quotations or readable documents.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bedford County, Virginia, 1820s to 1885; nineteenth-century inns, handwritten papers, rural landscape. Visual scene 4: Three numerical texts were supposedly left with an innkeeper, Robert Morriss. Researchers have to weigh this account against physical evidence, official records, and the limits of memory. Keep uncertain details visually suggestive but clearly reconstructed, with no fabricated quotations or readable documents. Historically appropriate clothing, architecture, vehicles, tools, and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic documentary film still, wide 16:9 landscape composition, no text, no readable writing, no logos, no watermark. For crime or disaster scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "The ciphers were said to describe the treasure's location, contents, and intended beneficiaries. The distinction matters because an intriguing possibility is not the same as a demonstrated fact. Close the sequence on the unresolved question that leads naturally into the next part of the investigation.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bedford County, Virginia, 1820s to 1885; nineteenth-century inns, handwritten papers, rural landscape. Visual scene 5: The ciphers were said to describe the treasure's location, contents, and intended beneficiaries. The distinction matters because an intriguing possibility is not the same as a demonstrated fact. Close the sequence on the unresolved question that leads naturally into the next part of the investigation. Historically appropriate clothing, architecture, vehicles, tools, and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic documentary film still, wide 16:9 landscape composition, no text, no readable writing, no logos, no watermark. For crime or disaster scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "narration": "The pamphlet claimed that Beale never returned to retrieve the papers. Each new clue changed the questions being asked, even when it failed to provide a final answer. Begin with a wide establishing view, then move toward the people and objects connected with the account.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bedford County, Virginia, 1820s to 1885; nineteenth-century inns, handwritten papers, rural landscape. Visual scene 6: The pamphlet claimed that Beale never returned to retrieve the papers. Each new clue changed the questions being asked, even when it failed to provide a final answer. Begin with a wide establishing view, then move toward the people and objects connected with the account. Historically appropriate clothing, architecture, vehicles, tools, and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic documentary film still, wide 16:9 landscape composition, no text, no readable writing, no logos, no watermark. For crime or disaster scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "narration": "Years later, Morriss allegedly passed the locked box and its contents to another person. Seen in context, the event was part of a much larger historical setting, not an isolated legend. Show the period setting accurately, using restrained documentary reconstruction rather than invented evidence.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bedford County, Virginia, 1820s to 1885; nineteenth-century inns, handwritten papers, rural landscape. Visual scene 7: Years later, Morriss allegedly passed the locked box and its contents to another person. Seen in context, the event was part of a much larger historical setting, not an isolated legend. Show the period setting accurately, using restrained documentary reconstruction rather than invented evidence. Historically appropriate clothing, architecture, vehicles, tools, and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic documentary film still, wide 16:9 landscape composition, no text, no readable writing, no logos, no watermark. For crime or disaster scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "narration": "The numerical sequences became known as the Beale Ciphers and attracted amateur codebreakers. Later writers often emphasized the strangest interpretation, while the original evidence was more restrained. Use maps, archival-style documents, equipment, and landscape details to help viewers follow the chronology.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bedford County, Virginia, 1820s to 1885; nineteenth-century inns, handwritten papers, rural landscape. Visual scene 8: The numerical sequences became known as the Beale Ciphers and attracted amateur codebreakers. Later writers often emphasized the strangest interpretation, while the original evidence was more restrained. Use maps, archival-style documents, equipment, and landscape details to help viewers follow the chronology. Historically appropriate clothing, architecture, vehicles, tools, and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic documentary film still, wide 16:9 landscape composition, no text, no readable writing, no logos, no watermark. For crime or disaster scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "narration": "The second cipher was decoded using the Declaration of Independence as a book cipher key. That uncertainty is central to the story and should not be hidden for the sake of drama. Keep uncertain details visually suggestive but clearly reconstructed, with no fabricated quotations or readable documents.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bedford County, Virginia, 1820s to 1885; nineteenth-century inns, handwritten papers, rural landscape. Visual scene 9: The second cipher was decoded using the Declaration of Independence as a book cipher key. That uncertainty is central to the story and should not be hidden for the sake of drama. Keep uncertain details visually suggestive but clearly reconstructed, with no fabricated quotations or readable documents. Historically appropriate clothing, architecture, vehicles, tools, and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic documentary film still, wide 16:9 landscape composition, no text, no readable writing, no logos, no watermark. For crime or disaster scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 10,
+      "narration": "That solution describes the alleged treasure's contents, but it does not prove the treasure existed. The case therefore remains a study in incomplete evidence rather than proof of the most sensational theory. Close the sequence on the unresolved question that leads naturally into the next part of the investigation.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bedford County, Virginia, 1820s to 1885; nineteenth-century inns, handwritten papers, rural landscape. Visual scene 10: That solution describes the alleged treasure's contents, but it does not prove the treasure existed. The case therefore remains a study in incomplete evidence rather than proof of the most sensational theory. Close the sequence on the unresolved question that leads naturally into the next part of the investigation. Historically appropriate clothing, architecture, vehicles, tools, and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic documentary film still, wide 16:9 landscape composition, no text, no readable writing, no logos, no watermark. For crime or disaster scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 11,
+      "narration": "The first and third ciphers have no generally accepted solution. To understand the significance, it helps to separate what contemporary records say from what later retellings added. Begin with a wide establishing view, then move toward the people and objects connected with the account.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bedford County, Virginia, 1820s to 1885; nineteenth-century inns, handwritten papers, rural landscape. Visual scene 11: The first and third ciphers have no generally accepted solution. To understand the significance, it helps to separate what contemporary records say from what later retellings added. Begin with a wide establishing view, then move toward the people and objects connected with the account. Historically appropriate clothing, architecture, vehicles, tools, and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic documentary film still, wide 16:9 landscape composition, no text, no readable writing, no logos, no watermark. For crime or disaster scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 12,
+      "narration": "Researchers have questioned the story's chronology, documentation, and the pamphlet's reliability. At this point, the timeline becomes more important than the rumours that grew around the case. Show the period setting accurately, using restrained documentary reconstruction rather than invented evidence.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bedford County, Virginia, 1820s to 1885; nineteenth-century inns, handwritten papers, rural landscape. Visual scene 12: Researchers have questioned the story's chronology, documentation, and the pamphlet's reliability. At this point, the timeline becomes more important than the rumours that grew around the case. Show the period setting accurately, using restrained documentary reconstruction rather than invented evidence. Historically appropriate clothing, architecture, vehicles, tools, and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic documentary film still, wide 16:9 landscape composition, no text, no readable writing, no logos, no watermark. For crime or disaster scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 13,
+      "narration": "Some analysts argue that the unsolved texts may be deliberate fabrications rather than authentic codes. That detail does not solve the mystery, but it helps establish what investigators could actually know. Use maps, archival-style documents, equipment, and landscape details to help viewers follow the chronology.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bedford County, Virginia, 1820s to 1885; nineteenth-century inns, handwritten papers, rural landscape. Visual scene 13: Some analysts argue that the unsolved texts may be deliberate fabrications rather than authentic codes. That detail does not solve the mystery, but it helps establish what investigators could actually know. Use maps, archival-style documents, equipment, and landscape details to help viewers follow the chronology. Historically appropriate clothing, architecture, vehicles, tools, and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic documentary film still, wide 16:9 landscape composition, no text, no readable writing, no logos, no watermark. For crime or disaster scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 14,
+      "narration": "Others continue to investigate statistical patterns and possible historical reference texts. Researchers have to weigh this account against physical evidence, official records, and the limits of memory. Keep uncertain details visually suggestive but clearly reconstructed, with no fabricated quotations or readable documents.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bedford County, Virginia, 1820s to 1885; nineteenth-century inns, handwritten papers, rural landscape. Visual scene 14: Others continue to investigate statistical patterns and possible historical reference texts. Researchers have to weigh this account against physical evidence, official records, and the limits of memory. Keep uncertain details visually suggestive but clearly reconstructed, with no fabricated quotations or readable documents. Historically appropriate clothing, architecture, vehicles, tools, and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic documentary film still, wide 16:9 landscape composition, no text, no readable writing, no logos, no watermark. For crime or disaster scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 15,
+      "narration": "The key distinction is between solving a cipher and proving the story behind it. The distinction matters because an intriguing possibility is not the same as a demonstrated fact. Close the sequence on the unresolved question that leads naturally into the next part of the investigation.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bedford County, Virginia, 1820s to 1885; nineteenth-century inns, handwritten papers, rural landscape. Visual scene 15: The key distinction is between solving a cipher and proving the story behind it. The distinction matters because an intriguing possibility is not the same as a demonstrated fact. Close the sequence on the unresolved question that leads naturally into the next part of the investigation. Historically appropriate clothing, architecture, vehicles, tools, and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic documentary film still, wide 16:9 landscape composition, no text, no readable writing, no logos, no watermark. For crime or disaster scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 16,
+      "narration": "The Beale story centres on a pamphlet published by James B. Ward in 1885. Each new clue changed the questions being asked, even when it failed to provide a final answer. Begin with a wide establishing view, then move toward the people and objects connected with the account.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bedford County, Virginia, 1820s to 1885; nineteenth-century inns, handwritten papers, rural landscape. Visual scene 16: The Beale story centres on a pamphlet published by James B. Ward in 1885. Each new clue changed the questions being asked, even when it failed to provide a final answer. Begin with a wide establishing view, then move toward the people and objects connected with the account. Historically appropriate clothing, architecture, vehicles, tools, and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic documentary film still, wide 16:9 landscape composition, no text, no readable writing, no logos, no watermark. For crime or disaster scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 17,
+      "narration": "It described a man named Thomas Jefferson Beale and a group said to have found treasure. Seen in context, the event was part of a much larger historical setting, not an isolated legend. Show the period setting accurately, using restrained documentary reconstruction rather than invented evidence.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bedford County, Virginia, 1820s to 1885; nineteenth-century inns, handwritten papers, rural landscape. Visual scene 17: It described a man named Thomas Jefferson Beale and a group said to have found treasure. Seen in context, the event was part of a much larger historical setting, not an isolated legend. Show the period setting accurately, using restrained documentary reconstruction rather than invented evidence. Historically appropriate clothing, architecture, vehicles, tools, and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic documentary film still, wide 16:9 landscape composition, no text, no readable writing, no logos, no watermark. For crime or disaster scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 18,
+      "narration": "According to the pamphlet, the group buried gold, silver, and jewels in Virginia. Later writers often emphasized the strangest interpretation, while the original evidence was more restrained. Use maps, archival-style documents, equipment, and landscape details to help viewers follow the chronology.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bedford County, Virginia, 1820s to 1885; nineteenth-century inns, handwritten papers, rural landscape. Visual scene 18: According to the pamphlet, the group buried gold, silver, and jewels in Virginia. Later writers often emphasized the strangest interpretation, while the original evidence was more restrained. Use maps, archival-style documents, equipment, and landscape details to help viewers follow the chronology. Historically appropriate clothing, architecture, vehicles, tools, and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic documentary film still, wide 16:9 landscape composition, no text, no readable writing, no logos, no watermark. For crime or disaster scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 19,
+      "narration": "Three numerical texts were supposedly left with an innkeeper, Robert Morriss. That uncertainty is central to the story and should not be hidden for the sake of drama. Keep uncertain details visually suggestive but clearly reconstructed, with no fabricated quotations or readable documents.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bedford County, Virginia, 1820s to 1885; nineteenth-century inns, handwritten papers, rural landscape. Visual scene 19: Three numerical texts were supposedly left with an innkeeper, Robert Morriss. That uncertainty is central to the story and should not be hidden for the sake of drama. Keep uncertain details visually suggestive but clearly reconstructed, with no fabricated quotations or readable documents. Historically appropriate clothing, architecture, vehicles, tools, and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic documentary film still, wide 16:9 landscape composition, no text, no readable writing, no logos, no watermark. For crime or disaster scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 20,
+      "narration": "The ciphers were said to describe the treasure's location, contents, and intended beneficiaries. The case therefore remains a study in incomplete evidence rather than proof of the most sensational theory. Close the sequence on the unresolved question that leads naturally into the next part of the investigation.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bedford County, Virginia, 1820s to 1885; nineteenth-century inns, handwritten papers, rural landscape. Visual scene 20: The ciphers were said to describe the treasure's location, contents, and intended beneficiaries. The case therefore remains a study in incomplete evidence rather than proof of the most sensational theory. Close the sequence on the unresolved question that leads naturally into the next part of the investigation. Historically appropriate clothing, architecture, vehicles, tools, and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic documentary film still, wide 16:9 landscape composition, no text, no readable writing, no logos, no watermark. For crime or disaster scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 21,
+      "narration": "The pamphlet claimed that Beale never returned to retrieve the papers. To understand the significance, it helps to separate what contemporary records say from what later retellings added. Begin with a wide establishing view, then move toward the people and objects connected with the account.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bedford County, Virginia, 1820s to 1885; nineteenth-century inns, handwritten papers, rural landscape. Visual scene 21: The pamphlet claimed that Beale never returned to retrieve the papers. To understand the significance, it helps to separate what contemporary records say from what later retellings added. Begin with a wide establishing view, then move toward the people and objects connected with the account. Historically appropriate clothing, architecture, vehicles, tools, and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic documentary film still, wide 16:9 landscape composition, no text, no readable writing, no logos, no watermark. For crime or disaster scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 22,
+      "narration": "Years later, Morriss allegedly passed the locked box and its contents to another person. At this point, the timeline becomes more important than the rumours that grew around the case. Show the period setting accurately, using restrained documentary reconstruction rather than invented evidence.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bedford County, Virginia, 1820s to 1885; nineteenth-century inns, handwritten papers, rural landscape. Visual scene 22: Years later, Morriss allegedly passed the locked box and its contents to another person. At this point, the timeline becomes more important than the rumours that grew around the case. Show the period setting accurately, using restrained documentary reconstruction rather than invented evidence. Historically appropriate clothing, architecture, vehicles, tools, and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic documentary film still, wide 16:9 landscape composition, no text, no readable writing, no logos, no watermark. For crime or disaster scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 23,
+      "narration": "The numerical sequences became known as the Beale Ciphers and attracted amateur codebreakers. That detail does not solve the mystery, but it helps establish what investigators could actually know. Use maps, archival-style documents, equipment, and landscape details to help viewers follow the chronology.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bedford County, Virginia, 1820s to 1885; nineteenth-century inns, handwritten papers, rural landscape. Visual scene 23: The numerical sequences became known as the Beale Ciphers and attracted amateur codebreakers. That detail does not solve the mystery, but it helps establish what investigators could actually know. Use maps, archival-style documents, equipment, and landscape details to help viewers follow the chronology. Historically appropriate clothing, architecture, vehicles, tools, and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic documentary film still, wide 16:9 landscape composition, no text, no readable writing, no logos, no watermark. For crime or disaster scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 24,
+      "narration": "The second cipher was decoded using the Declaration of Independence as a book cipher key. Researchers have to weigh this account against physical evidence, official records, and the limits of memory. Keep uncertain details visually suggestive but clearly reconstructed, with no fabricated quotations or readable documents.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bedford County, Virginia, 1820s to 1885; nineteenth-century inns, handwritten papers, rural landscape. Visual scene 24: The second cipher was decoded using the Declaration of Independence as a book cipher key. Researchers have to weigh this account against physical evidence, official records, and the limits of memory. Keep uncertain details visually suggestive but clearly reconstructed, with no fabricated quotations or readable documents. Historically appropriate clothing, architecture, vehicles, tools, and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic documentary film still, wide 16:9 landscape composition, no text, no readable writing, no logos, no watermark. For crime or disaster scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 25,
+      "narration": "That solution describes the alleged treasure's contents, but it does not prove the treasure existed. The distinction matters because an intriguing possibility is not the same as a demonstrated fact. Close the sequence on the unresolved question that leads naturally into the next part of the investigation.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bedford County, Virginia, 1820s to 1885; nineteenth-century inns, handwritten papers, rural landscape. Visual scene 25: That solution describes the alleged treasure's contents, but it does not prove the treasure existed. The distinction matters because an intriguing possibility is not the same as a demonstrated fact. Close the sequence on the unresolved question that leads naturally into the next part of the investigation. Historically appropriate clothing, architecture, vehicles, tools, and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic documentary film still, wide 16:9 landscape composition, no text, no readable writing, no logos, no watermark. For crime or disaster scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 26,
+      "narration": "The first and third ciphers have no generally accepted solution. Each new clue changed the questions being asked, even when it failed to provide a final answer. Begin with a wide establishing view, then move toward the people and objects connected with the account.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bedford County, Virginia, 1820s to 1885; nineteenth-century inns, handwritten papers, rural landscape. Visual scene 26: The first and third ciphers have no generally accepted solution. Each new clue changed the questions being asked, even when it failed to provide a final answer. Begin with a wide establishing view, then move toward the people and objects connected with the account. Historically appropriate clothing, architecture, vehicles, tools, and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic documentary film still, wide 16:9 landscape composition, no text, no readable writing, no logos, no watermark. For crime or disaster scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 27,
+      "narration": "Researchers have questioned the story's chronology, documentation, and the pamphlet's reliability. Seen in context, the event was part of a much larger historical setting, not an isolated legend. Show the period setting accurately, using restrained documentary reconstruction rather than invented evidence.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bedford County, Virginia, 1820s to 1885; nineteenth-century inns, handwritten papers, rural landscape. Visual scene 27: Researchers have questioned the story's chronology, documentation, and the pamphlet's reliability. Seen in context, the event was part of a much larger historical setting, not an isolated legend. Show the period setting accurately, using restrained documentary reconstruction rather than invented evidence. Historically appropriate clothing, architecture, vehicles, tools, and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic documentary film still, wide 16:9 landscape composition, no text, no readable writing, no logos, no watermark. For crime or disaster scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 28,
+      "narration": "Some analysts argue that the unsolved texts may be deliberate fabrications rather than authentic codes. Later writers often emphasized the strangest interpretation, while the original evidence was more restrained. Use maps, archival-style documents, equipment, and landscape details to help viewers follow the chronology.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bedford County, Virginia, 1820s to 1885; nineteenth-century inns, handwritten papers, rural landscape. Visual scene 28: Some analysts argue that the unsolved texts may be deliberate fabrications rather than authentic codes. Later writers often emphasized the strangest interpretation, while the original evidence was more restrained. Use maps, archival-style documents, equipment, and landscape details to help viewers follow the chronology. Historically appropriate clothing, architecture, vehicles, tools, and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic documentary film still, wide 16:9 landscape composition, no text, no readable writing, no logos, no watermark. For crime or disaster scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 29,
+      "narration": "Others continue to investigate statistical patterns and possible historical reference texts. That uncertainty is central to the story and should not be hidden for the sake of drama. Keep uncertain details visually suggestive but clearly reconstructed, with no fabricated quotations or readable documents.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bedford County, Virginia, 1820s to 1885; nineteenth-century inns, handwritten papers, rural landscape. Visual scene 29: Others continue to investigate statistical patterns and possible historical reference texts. That uncertainty is central to the story and should not be hidden for the sake of drama. Keep uncertain details visually suggestive but clearly reconstructed, with no fabricated quotations or readable documents. Historically appropriate clothing, architecture, vehicles, tools, and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic documentary film still, wide 16:9 landscape composition, no text, no readable writing, no logos, no watermark. For crime or disaster scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 30,
+      "narration": "The key distinction is between solving a cipher and proving the story behind it. The case therefore remains a study in incomplete evidence rather than proof of the most sensational theory. Close the sequence on the unresolved question that leads naturally into the next part of the investigation.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bedford County, Virginia, 1820s to 1885; nineteenth-century inns, handwritten papers, rural landscape. Visual scene 30: The key distinction is between solving a cipher and proving the story behind it. The case therefore remains a study in incomplete evidence rather than proof of the most sensational theory. Close the sequence on the unresolved question that leads naturally into the next part of the investigation. Historically appropriate clothing, architecture, vehicles, tools, and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic documentary film still, wide 16:9 landscape composition, no text, no readable writing, no logos, no watermark. For crime or disaster scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 31,
+      "narration": "The Beale story centres on a pamphlet published by James B. Ward in 1885. To understand the significance, it helps to separate what contemporary records say from what later retellings added. Begin with a wide establishing view, then move toward the people and objects connected with the account.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bedford County, Virginia, 1820s to 1885; nineteenth-century inns, handwritten papers, rural landscape. Visual scene 31: The Beale story centres on a pamphlet published by James B. Ward in 1885. To understand the significance, it helps to separate what contemporary records say from what later retellings added. Begin with a wide establishing view, then move toward the people and objects connected with the account. Historically appropriate clothing, architecture, vehicles, tools, and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic documentary film still, wide 16:9 landscape composition, no text, no readable writing, no logos, no watermark. For crime or disaster scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 32,
+      "narration": "It described a man named Thomas Jefferson Beale and a group said to have found treasure. At this point, the timeline becomes more important than the rumours that grew around the case. Show the period setting accurately, using restrained documentary reconstruction rather than invented evidence.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bedford County, Virginia, 1820s to 1885; nineteenth-century inns, handwritten papers, rural landscape. Visual scene 32: It described a man named Thomas Jefferson Beale and a group said to have found treasure. At this point, the timeline becomes more important than the rumours that grew around the case. Show the period setting accurately, using restrained documentary reconstruction rather than invented evidence. Historically appropriate clothing, architecture, vehicles, tools, and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic documentary film still, wide 16:9 landscape composition, no text, no readable writing, no logos, no watermark. For crime or disaster scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 33,
+      "narration": "According to the pamphlet, the group buried gold, silver, and jewels in Virginia. That detail does not solve the mystery, but it helps establish what investigators could actually know. Use maps, archival-style documents, equipment, and landscape details to help viewers follow the chronology.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bedford County, Virginia, 1820s to 1885; nineteenth-century inns, handwritten papers, rural landscape. Visual scene 33: According to the pamphlet, the group buried gold, silver, and jewels in Virginia. That detail does not solve the mystery, but it helps establish what investigators could actually know. Use maps, archival-style documents, equipment, and landscape details to help viewers follow the chronology. Historically appropriate clothing, architecture, vehicles, tools, and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic documentary film still, wide 16:9 landscape composition, no text, no readable writing, no logos, no watermark. For crime or disaster scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 34,
+      "narration": "Three numerical texts were supposedly left with an innkeeper, Robert Morriss. Researchers have to weigh this account against physical evidence, official records, and the limits of memory. Keep uncertain details visually suggestive but clearly reconstructed, with no fabricated quotations or readable documents.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bedford County, Virginia, 1820s to 1885; nineteenth-century inns, handwritten papers, rural landscape. Visual scene 34: Three numerical texts were supposedly left with an innkeeper, Robert Morriss. Researchers have to weigh this account against physical evidence, official records, and the limits of memory. Keep uncertain details visually suggestive but clearly reconstructed, with no fabricated quotations or readable documents. Historically appropriate clothing, architecture, vehicles, tools, and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic documentary film still, wide 16:9 landscape composition, no text, no readable writing, no logos, no watermark. For crime or disaster scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    },
+    {
+      "scene_id": 35,
+      "narration": "The ciphers were said to describe the treasure's location, contents, and intended beneficiaries. The distinction matters because an intriguing possibility is not the same as a demonstrated fact. Close the sequence on the unresolved question that leads naturally into the next part of the investigation.",
+      "image_prompt": "Cinematic historical documentary reconstruction, Bedford County, Virginia, 1820s to 1885; nineteenth-century inns, handwritten papers, rural landscape. Visual scene 35: The ciphers were said to describe the treasure's location, contents, and intended beneficiaries. The distinction matters because an intriguing possibility is not the same as a demonstrated fact. Close the sequence on the unresolved question that leads naturally into the next part of the investigation. Historically appropriate clothing, architecture, vehicles, tools, and props for the stated period; naturalistic lighting, restrained investigative atmosphere, photorealistic documentary film still, wide 16:9 landscape composition, no text, no readable writing, no logos, no watermark. For crime or disaster scenes: respectful non-graphic depiction, no visible bodies, no blood, no gore.",
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null,
+  "captions_generated": false
+}
