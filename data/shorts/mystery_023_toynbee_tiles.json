@@ -20,25 +20,25 @@
       "scene_id": 2,
       "narration": "The plaques became known as Toynbee Tiles, after a recurring reference to the historian Arnold Toynbee.",
       "image_prompt": "Urban street intersection with a small cryptic pavement plaque, pedestrians walking past, realistic city documentary scene, vertical 9:16 composition, no text, no watermark",
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 3,
       "narration": "Their unusual message describes bringing the dead back to life on the planet Jupiter.",
       "image_prompt": "Macro view of a worn mosaic-like pavement tile with abstract lettering, no newly invented readable words, mysterious urban atmosphere, vertical 9:16 composition, no text, no watermark",
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 4,
       "narration": "Tiles were reported in cities across the United States and beyond, often disappearing as roads were repaired.",
       "image_prompt": "Urban road maintenance workers examining a small embedded tile on a city street, modern documentary realism, vertical 9:16 composition, no text, no watermark",
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 5,
       "narration": "The mystery inspired years of searching for the maker, with investigations pointing toward possible individuals but leaving debate.",
       "image_prompt": "Nighttime city sidewalk with a single weathered pavement tile under a streetlamp, cinematic investigative mystery image, vertical 9:16 composition, no text, no watermark",
-      "image_generated": false
+      "image_generated": true
     }
   ],
   "voiceover_generated": false,
