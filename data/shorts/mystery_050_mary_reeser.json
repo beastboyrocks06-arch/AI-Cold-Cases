@@ -1,0 +1,49 @@
+{
+  "video_id": "mystery_050_mary_reeser",
+  "title": "The Mysterious Death of the Cinder Woman",
+  "description": "In 1951, Mary Reeser was found dead in her Florida apartment after a fire. The room showed limited fire damage, creating a notorious mystery that later investigations have attempted to explain.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "In 1951, neighbours noticed smoke coming from a Florida apartment.",
+      "image_prompt": "A quiet 1951 St Petersburg apartment building at dawn, faint smoke at one window, period-correct architecture, cinematic documentary realism, vertical 9:16, no text, no watermark",
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "Inside, investigators found an intensely burned scene.",
+      "image_prompt": "A dim mid-century apartment interior with fire-damaged furniture and investigators seen only in silhouette, respectful non-graphic forensic scene, vertical 9:16, no text, no watermark",
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "Much of the room appeared far less damaged than expected.",
+      "image_prompt": "A contrast between a heavily damaged armchair area and relatively intact mid-century room furnishings, non-graphic investigative realism, vertical 9:16, no text, no watermark",
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "The case became linked to the debated idea of spontaneous human combustion.",
+      "image_prompt": "A 1950s forensic investigator studying a fire-damaged room with notebook and evidence photographs, atmospheric but grounded, vertical 9:16, no text, no watermark",
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "Fire experts have offered ordinary explanations, but the case remains famous.",
+      "image_prompt": "An old case file and black-and-white apartment photograph on a desk under a single lamp, historical mystery documentary, vertical 9:16, no text, no watermark",
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false
+}

@@ -1,0 +1,49 @@
+{
+  "video_id": "mystery_060_antikythera_mechanism",
+  "title": "The Ancient Machine Found in a Shipwreck",
+  "description": "Divers recovered the Antikythera mechanism from a Greek shipwreck in 1901. Its intricate gears appear to have modelled astronomical cycles, revealing a level of ancient engineering that surprised researchers.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "In 1901, divers explored an ancient shipwreck near the Greek island of Antikythera.",
+      "image_prompt": "Early 20th-century sponge divers descending beside a Greek island shipwreck, underwater historical documentary realism, vertical 9:16, no text, no watermark",
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "Among the wreckage, they recovered a corroded lump of bronze.",
+      "image_prompt": "A diver's hands lifting a corroded bronze object from an ancient underwater wreck, shafts of sunlight, vertical 9:16, no text, no watermark",
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "Researchers later discovered intricate gears hidden inside it.",
+      "image_prompt": "Close-up reconstruction of the Antikythera mechanism's tiny interlocking bronze gears, museum-quality detail, vertical 9:16, no text, no watermark",
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "The device could model astronomical cycles and predict celestial events.",
+      "image_prompt": "Ancient Greek astronomical instrument reconstruction with rotating gear rings and star chart, historically grounded, vertical 9:16, no text, no watermark",
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "How its makers achieved such precision remains a remarkable historical question.",
+      "image_prompt": "Conservator studying the Antikythera mechanism under magnification in a museum laboratory, cinematic documentary realism, vertical 9:16, no text, no watermark",
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false
+}

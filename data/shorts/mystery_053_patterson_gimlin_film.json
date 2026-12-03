@@ -1,0 +1,49 @@
+{
+  "video_id": "mystery_053_patterson_gimlin_film",
+  "title": "The Footage That Made Bigfoot Famous",
+  "description": "In 1967, Roger Patterson and Bob Gimlin filmed a large, human-like figure walking through a California forest. The short film became famous, but its authenticity remains disputed.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "In 1967, two men rode through a remote California creek bed.",
+      "image_prompt": "Two 1960s outdoorsmen on horseback moving through a rugged Northern California creek bed, documentary historical realism, vertical 9:16, no text, no watermark",
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "One of them claimed to see a large figure near the trees.",
+      "image_prompt": "A distant tall, indistinct humanoid silhouette at the edge of a forest clearing, no facial detail, suspenseful but restrained, vertical 9:16, no text, no watermark",
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "He grabbed a camera and filmed the figure walking away.",
+      "image_prompt": "Vintage 16mm film camera aimed toward a distant dark figure crossing a forest clearing, 1960s documentary aesthetic, vertical 9:16, no text, no watermark",
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "The footage became one of the most debated pieces of cryptid evidence.",
+      "image_prompt": "Old film reels and a projected grainy forest silhouette in a dark screening room, investigative documentary mood, vertical 9:16, no text, no watermark",
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "Decades later, experts and enthusiasts still disagree about what it shows.",
+      "image_prompt": "Researchers examining enlarged film frames on a light table, notebooks and reels, cinematic documentary realism, vertical 9:16, no text, no watermark",
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false
+}

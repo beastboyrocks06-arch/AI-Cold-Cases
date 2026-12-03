@@ -1,0 +1,49 @@
+{
+  "video_id": "mystery_063_boy_in_the_box",
+  "title": "The Child Known Only as the Boy in the Box",
+  "description": "In 1957, a young boy was found dead in a box in Philadelphia and remained unidentified for decades. In 2022, investigators publicly announced an identification, bringing a long-standing mystery closer to resolution.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "In 1957, a young boy was found in a box in Philadelphia.",
+      "image_prompt": "A snowy 1950s Philadelphia woodland edge with police searching near a cardboard box, respectful non-graphic historical documentary scene, vertical 9:16, no text, no watermark",
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "For decades, investigators could not establish his identity.",
+      "image_prompt": "1950s detectives examining a small child's coat and case photographs on a desk, no graphic imagery, vertical 9:16, no text, no watermark",
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "The public came to know him as the Boy in the Box.",
+      "image_prompt": "A solemn memorial display with a child's small shoes and a vintage case file, respectful documentary realism, vertical 9:16, no text, no watermark",
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "In 2022, authorities announced that genetic genealogy had identified him.",
+      "image_prompt": "Modern forensic genealogy laboratory with scientist reviewing DNA analysis on a computer, clean documentary realism, vertical 9:16, no text, no watermark",
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "The identification answered one question, while the full story of his death remains painful.",
+      "image_prompt": "A quiet Philadelphia memorial site in winter, bare trees and soft morning light, respectful unresolved-case atmosphere, vertical 9:16, no text, no watermark",
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false
+}

@@ -1,0 +1,49 @@
+{
+  "video_id": "mystery_055_dighton_rock",
+  "title": "The Strange Carvings on Dighton Rock",
+  "description": "Dighton Rock in Massachusetts bears mysterious markings that have inspired theories about their makers. Indigenous, European, and other explanations have been proposed, but no single interpretation is universally accepted.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "A large boulder sits beside the Taunton River in Massachusetts.",
+      "image_prompt": "A massive weathered boulder at the edge of a New England river, low tide and autumn trees, cinematic archaeological documentary realism, vertical 9:16, no text, no watermark",
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "Its surface carries lines, shapes, and carved symbols.",
+      "image_prompt": "Close-up of weathered grooves and irregular markings on dark stone, raking side light reveals texture, vertical 9:16, no text, no watermark",
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "For centuries, visitors have argued over who made them.",
+      "image_prompt": "Historical explorers and local observers studying the boulder from a respectful distance, period-neutral documentary illustration, vertical 9:16, no text, no watermark",
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "Some theories connect the marks to Indigenous peoples; others suggest visitors from overseas.",
+      "image_prompt": "Archaeologist comparing stone markings with historical maps and Indigenous material culture references on a field table, vertical 9:16, no text, no watermark",
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "No proposed reading has settled the mystery for everyone.",
+      "image_prompt": "The boulder beside the quiet river at sunset, close view of its enigmatic carved surface, atmospheric realism, vertical 9:16, no text, no watermark",
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false
+}

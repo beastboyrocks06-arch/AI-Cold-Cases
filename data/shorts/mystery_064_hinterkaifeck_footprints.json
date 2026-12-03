@@ -1,0 +1,49 @@
+{
+  "video_id": "mystery_064_hinterkaifeck_footprints",
+  "title": "The Footprints That Led to a Haunted Farm",
+  "description": "In 1922, the Hinterkaifeck murders shocked rural Bavaria. Before the killings, the farmer reported footprints in snow leading from the woods to the farm, but none leading back. The case remains unsolved.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "In 1922, a remote Bavarian farm stood surrounded by snow.",
+      "image_prompt": "An isolated Bavarian farmhouse in winter 1922, snow-covered fields and dark forest beyond, historical cinematic realism, vertical 9:16, no text, no watermark",
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "The farmer reported footprints leading from the woods toward the house.",
+      "image_prompt": "Fresh single-file footprints crossing snow from a dense forest toward a rural farmhouse, suspenseful documentary style, vertical 9:16, no text, no watermark",
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "He said he could find no matching tracks leading away.",
+      "image_prompt": "Close-up of footprints ending near a farmhouse doorway, untouched snow stretching back toward the woods, vertical 9:16, no text, no watermark",
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "Strange noises and missing keys added to the family's fears.",
+      "image_prompt": "A dim farmhouse corridor with an old key hook, locked door and lantern glow, period-accurate mystery atmosphere, vertical 9:16, no text, no watermark",
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "Days later, six people were murdered, and the killer was never identified.",
+      "image_prompt": "A distant view of the isolated Hinterkaifeck farmhouse beneath a dark Bavarian sky, respectful non-graphic true-crime documentary realism, vertical 9:16, no text, no watermark",
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false
+}

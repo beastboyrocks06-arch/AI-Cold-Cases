@@ -1,0 +1,49 @@
+{
+  "video_id": "mystery_066_ghost_blamey",
+  "title": "The Lighthouse Keeper Who Reported a Phantom Ship",
+  "description": "The story of the Phantom Ship of Northumberland Strait tells of a glowing vessel seen off Canada's east coast. The tale has many versions and is generally treated as maritime folklore rather than a verified event.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "For generations, sailors have told stories of a glowing ship off Canada's east coast.",
+      "image_prompt": "A distant luminous sailing ship on a dark Northumberland Strait horizon, cold Atlantic mist, maritime folklore illustration, vertical 9:16, no text, no watermark",
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "Witnesses described bright sails and a vessel that seemed to hover above the water.",
+      "image_prompt": "A ghostly-looking tall ship with softly glowing sails seen through sea fog, clearly folkloric visual treatment, vertical 9:16, no text, no watermark",
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "Some versions say the strange ship vanished when people approached.",
+      "image_prompt": "A small coastal boat moving toward a distant glowing ship that fades into dense fog, atmospheric maritime folklore, vertical 9:16, no text, no watermark",
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "The legend has been retold in different forms across the region.",
+      "image_prompt": "An old maritime tavern with sailors sharing a story beside a window overlooking a foggy sea, historical illustration realism, vertical 9:16, no text, no watermark",
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "No reliable evidence proves a supernatural vessel ever appeared.",
+      "image_prompt": "A quiet Atlantic coastline at twilight with ordinary fishing boats and rolling mist, reflective folklore documentary mood, vertical 9:16, no text, no watermark",
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false
+}

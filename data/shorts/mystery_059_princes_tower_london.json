@@ -1,0 +1,49 @@
+{
+  "video_id": "mystery_059_princes_tower_london",
+  "title": "The Princes Who Disappeared in the Tower",
+  "description": "In 1483, Edward V and his younger brother Richard were placed in the Tower of London. They were seen less often afterward, and their fate became one of the enduring mysteries of English history.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "In 1483, two young princes were taken to the Tower of London.",
+      "image_prompt": "The Tower of London in the late 15th century, two young royal boys accompanied through a stone courtyard, historical cinematic realism, vertical 9:16, no text, no watermark",
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "They were Edward V and his younger brother Richard.",
+      "image_prompt": "Two young princes in historically inspired medieval clothing standing near a castle window, solemn non-portrait illustration, vertical 9:16, no text, no watermark",
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "After a time, reports of seeing them became rare.",
+      "image_prompt": "An empty medieval tower chamber with a narrow window and two small garments on a bench, atmospheric historical realism, vertical 9:16, no text, no watermark",
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "Rumours spread that they had been murdered, but responsibility remains disputed.",
+      "image_prompt": "A medieval council chamber with nobles in shadow debating around a table, no identifiable historical faces, vertical 9:16, no text, no watermark",
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "Centuries later, two skeletons found near the Tower raised new questions.",
+      "image_prompt": "Archaeologists examining an old stone burial site near a medieval tower, respectful non-graphic scene, vertical 9:16, no text, no watermark",
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false
+}

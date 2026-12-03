@@ -1,0 +1,49 @@
+{
+  "video_id": "mystery_065_dancing_mania_1518",
+  "title": "The Summer a City Danced Until It Collapsed",
+  "description": "In 1518, people in Strasbourg reportedly began dancing uncontrollably in the streets. Contemporary accounts describe a strange dancing episode, though its scale, causes, and details remain debated.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "In the summer of 1518, an unusual event shook Strasbourg.",
+      "image_prompt": "A 16th-century Strasbourg street in summer, timber-framed buildings and townspeople gathering in confusion, historical realism, vertical 9:16, no text, no watermark",
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "One woman reportedly began dancing in the street and could not stop.",
+      "image_prompt": "A lone woman in historically accurate 16th-century clothing dancing in a narrow street, concerned bystanders at a distance, non-sensational historical illustration, vertical 9:16, no text, no watermark",
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "Soon, other people were said to have joined her.",
+      "image_prompt": "A small group of townspeople moving in a crowded medieval square while others watch in alarm, period-accurate documentary illustration, vertical 9:16, no text, no watermark",
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "Some accounts claim the episode continued for days or weeks.",
+      "image_prompt": "A medieval town square under changing daylight with exhausted townspeople and musicians in the distance, restrained historical realism, vertical 9:16, no text, no watermark",
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "Historians still debate what caused the so-called dancing plague.",
+      "image_prompt": "An historian studying 16th-century chronicles and a map of Strasbourg by candlelight, scholarly mystery atmosphere, vertical 9:16, no text, no watermark",
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false
+}

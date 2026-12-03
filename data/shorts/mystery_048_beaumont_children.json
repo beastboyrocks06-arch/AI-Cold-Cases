@@ -1,0 +1,49 @@
+{
+  "video_id": "mystery_048_beaumont_children",
+  "title": "The Three Children Who Vanished From a Beach",
+  "description": "In 1966, three siblings disappeared from an Adelaide beach in Australia. Despite a huge search and decades of investigation, their fate has never been established.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "On Australia Day in 1966, three siblings went to Glenelg Beach.",
+      "image_prompt": "A sunny 1960s Australian beach crowded with families, three young siblings walking toward the shoreline, historical documentary realism, vertical 9:16, no text, no watermark",
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "They were seen playing near the water and speaking with a man.",
+      "image_prompt": "Distant view of children near a beach promenade with an indistinct adult figure far in the background, non-identifiable, tense historical atmosphere, vertical 9:16, no text, no watermark",
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "But they never returned home to their family.",
+      "image_prompt": "An empty 1960s beach towel and children's sandals on sand as afternoon light fades, cinematic mystery, vertical 9:16, no text, no watermark",
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "A massive search found no reliable trace of the children.",
+      "image_prompt": "Australian coastal search scene with police and volunteers scanning shoreline and dunes, 1960s documentary realism, vertical 9:16, no text, no watermark",
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "The Beaumont children have never been conclusively found.",
+      "image_prompt": "A quiet view of Glenelg Beach at dusk, empty shoreline and calm waves, solemn unresolved mystery, vertical 9:16, no text, no watermark",
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false
+}
