@@ -353,7 +353,6 @@ def generate_ass_file(caption_data, ass_path, width, height):
         "Montserrat-ExtraBold.ttf": "Montserrat",
         "Lato-Regular.ttf": "Lato",
         "Lato-Bold.ttf": "Lato",
-        "dejavu-sans-bold.ttf": "DejaVu Sans",
     }
 
     font_name = FONT_FAMILY_MAP.get(
