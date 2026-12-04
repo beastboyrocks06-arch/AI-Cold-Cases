@@ -1,0 +1,35 @@
+﻿[Script Info]
+Title: Cold Case Captions
+; ColdCaseCaptionFormat: steady-karaoke-v5
+; DataFingerprint: d6bd61e5b673f2b6
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Bangers,140,&H00FFFFFF,&H00FBA018,&H000A0705,&H80000000,0,0,0,0,100,100,0,0,1,9,4,2,65,65,370,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.96,Caption,,0,0,0,,{\k14}IN{\k0} {\k27}JUNE{\k0} {\k41}1912,\N{\k14}AN
+Dialogue: 0,0:00:00.96,0:00:02.34,Caption,,0,0,0,,{\k55}ORDINARY\N{\k41}FAMILY{\k0} {\k28}HOME{\k0} {\k14}IN
+Dialogue: 0,0:00:02.34,0:00:04.07,Caption,,0,0,0,,{\k69}VILLISCA,\N{\k41}IOWA,{\k0} {\k41}BECAME{\k0} {\k21}THE
+Dialogue: 0,0:00:04.07,0:00:05.24,Caption,,0,0,0,,{\k34}SCENE{\k0} {\k14}OF{\k0} {\k14}A\N{\k55}SHOCKING
+Dialogue: 0,0:00:05.24,0:00:05.92,Caption,,0,0,0,,{\k69}CRIME.
+Dialogue: 0,0:00:05.92,0:00:07.65,Caption,,0,0,0,,{\k34}EIGHT{\k0} {\k55}PEOPLE,\N{\k62}INCLUDING{\k0} {\k21}SIX
+Dialogue: 0,0:00:07.65,0:00:09.51,Caption,,0,0,0,,{\k69}CHILDREN,{\k0} {\k28}WERE\N{\k35}FOUND{\k0} {\k55}MURDERED
+Dialogue: 0,0:00:09.51,0:00:10.82,Caption,,0,0,0,,{\k41}INSIDE{\k0} {\k21}THE\N{\k69}HOUSE.
+Dialogue: 0,0:00:10.82,0:00:13.16,Caption,,0,0,0,,{\k90}INVESTIGATORS\N{\k35}NOTED{\k0} {\k48}UNUSUAL{\k0} {\k62}DETAILS,
+Dialogue: 0,0:00:13.16,0:00:14.95,Caption,,0,0,0,,{\k62}INCLUDING\N{\k48}COVERED{\k0} {\k48}MIRRORS{\k0} {\k21}AND
+Dialogue: 0,0:00:14.95,0:00:16.60,Caption,,0,0,0,,{\k14}A{\k0} {\k62}HOUSEHOLD\N{\k28}LEFT{\k0} {\k62}STRANGELY
+Dialogue: 0,0:00:16.60,0:00:17.71,Caption,,0,0,0,,{\k110}UNDISTURBED.
+Dialogue: 0,0:00:17.71,0:00:19.91,Caption,,0,0,0,,{\k21}THE\N{\k90}INVESTIGATION{\k0} {\k55}EXAMINED{\k0} {\k55}NUMEROUS
+Dialogue: 0,0:00:19.91,0:00:21.70,Caption,,0,0,0,,{\k69}SUSPECTS,{\k0} {\k21}BUT\N{\k55}EVIDENCE{\k0} {\k34}NEVER
+Dialogue: 0,0:00:21.70,0:00:23.22,Caption,,0,0,0,,{\k21}LED{\k0} {\k14}TO{\k0} {\k14}A\N{\k103}CONVICTION.
+Dialogue: 0,0:00:23.22,0:00:24.39,Caption,,0,0,0,,{\k27}MORE{\k0} {\k28}THAN{\k0} {\k14}A\N{\k48}CENTURY
+Dialogue: 0,0:00:24.39,0:00:25.91,Caption,,0,0,0,,{\k48}LATER,{\k0} {\k21}THE\N{\k55}VILLISCA{\k0} {\k28}CASE
+Dialogue: 0,0:00:25.91,0:00:27.28,Caption,,0,0,0,,{\k48}REMAINS{\k0} {\k21}ONE{\k0} {\k14}OF\N{\k55}AMERICA'S
+Dialogue: 0,0:00:27.28,0:00:29.56,Caption,,0,0,0,,{\k62}BEST-KNOWN\N{\k55}UNSOLVED{\k0} {\k27}MASS{\k0} {\k83}MURDERS.
