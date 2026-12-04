@@ -1,4 +1,3 @@
-
 name: Video Generator
 
 on:
@@ -47,22 +46,25 @@ jobs:
       - name: Generate videos
         env:
           FORCE_GENERATION: ${{ inputs.force }}
-        run: python scripts/video_generator.py
+        run: |
+          if [ "$FORCE_GENERATION" = "true" ]; then
+            python scripts/video_generator.py --force
+          else
+            python scripts/video_generator.py
+          fi
 
-      - name: Commit generated videos and JSON
+      - name: Commit generated data and captions
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
           git add data/ output/
+          git reset HEAD -- "*.mp4" "*.tmp.mp4" 2>/dev/null || true
 
           if ! git diff --cached --quiet; then
-            git commit -m "Generate story videos"
+            git commit -m "Generate story data and captions"
+            git pull --rebase origin "${GITHUB_REF_NAME:-main}"
             git push
           else
             echo "No generated files to commit."
           fi
-
-
-
-
