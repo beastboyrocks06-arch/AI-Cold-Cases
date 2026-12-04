@@ -1,0 +1,372 @@
+[
+  {
+    "word": "In",
+    "start": 0,
+    "end": 0.125
+  },
+  {
+    "word": "March",
+    "start": 0.125,
+    "end": 0.437
+  },
+  {
+    "word": "1876,",
+    "start": 0.437,
+    "end": 0.812
+  },
+  {
+    "word": "a",
+    "start": 0.812,
+    "end": 0.937
+  },
+  {
+    "word": "Kentucky",
+    "start": 0.937,
+    "end": 1.437
+  },
+  {
+    "word": "farm",
+    "start": 1.437,
+    "end": 1.687
+  },
+  {
+    "word": "became",
+    "start": 1.687,
+    "end": 2.062
+  },
+  {
+    "word": "the",
+    "start": 2.062,
+    "end": 2.25
+  },
+  {
+    "word": "center",
+    "start": 2.25,
+    "end": 2.625
+  },
+  {
+    "word": "of",
+    "start": 2.625,
+    "end": 2.75
+  },
+  {
+    "word": "one",
+    "start": 2.75,
+    "end": 2.937
+  },
+  {
+    "word": "of",
+    "start": 2.937,
+    "end": 3.062
+  },
+  {
+    "word": "history's",
+    "start": 3.062,
+    "end": 3.562
+  },
+  {
+    "word": "strangest",
+    "start": 3.562,
+    "end": 4.125
+  },
+  {
+    "word": "reported",
+    "start": 4.125,
+    "end": 4.625
+  },
+  {
+    "word": "events.",
+    "start": 4.625,
+    "end": 5.312
+  },
+  {
+    "word": "Witnesses",
+    "start": 5.312,
+    "end": 5.875
+  },
+  {
+    "word": "said",
+    "start": 5.875,
+    "end": 6.125
+  },
+  {
+    "word": "pieces",
+    "start": 6.125,
+    "end": 6.5
+  },
+  {
+    "word": "of",
+    "start": 6.5,
+    "end": 6.625
+  },
+  {
+    "word": "a",
+    "start": 6.625,
+    "end": 6.75
+  },
+  {
+    "word": "strange",
+    "start": 6.75,
+    "end": 7.187
+  },
+  {
+    "word": "substance",
+    "start": 7.187,
+    "end": 7.749
+  },
+  {
+    "word": "fell",
+    "start": 7.749,
+    "end": 7.999
+  },
+  {
+    "word": "from",
+    "start": 7.999,
+    "end": 8.249
+  },
+  {
+    "word": "the",
+    "start": 8.249,
+    "end": 8.437
+  },
+  {
+    "word": "sky",
+    "start": 8.437,
+    "end": 8.624
+  },
+  {
+    "word": "across",
+    "start": 8.624,
+    "end": 8.999
+  },
+  {
+    "word": "a",
+    "start": 8.999,
+    "end": 9.124
+  },
+  {
+    "word": "field.",
+    "start": 9.124,
+    "end": 9.749
+  },
+  {
+    "word": "The",
+    "start": 9.749,
+    "end": 9.937
+  },
+  {
+    "word": "material",
+    "start": 9.937,
+    "end": 10.437
+  },
+  {
+    "word": "was",
+    "start": 10.437,
+    "end": 10.624
+  },
+  {
+    "word": "described",
+    "start": 10.624,
+    "end": 11.187
+  },
+  {
+    "word": "as",
+    "start": 11.187,
+    "end": 11.312
+  },
+  {
+    "word": "resembling",
+    "start": 11.312,
+    "end": 11.937
+  },
+  {
+    "word": "meat,",
+    "start": 11.937,
+    "end": 12.312
+  },
+  {
+    "word": "and",
+    "start": 12.312,
+    "end": 12.499
+  },
+  {
+    "word": "samples",
+    "start": 12.499,
+    "end": 12.937
+  },
+  {
+    "word": "reportedly",
+    "start": 12.937,
+    "end": 13.562
+  },
+  {
+    "word": "attracted",
+    "start": 13.562,
+    "end": 14.124
+  },
+  {
+    "word": "scientific",
+    "start": 14.124,
+    "end": 14.749
+  },
+  {
+    "word": "attention.",
+    "start": 14.749,
+    "end": 15.624
+  },
+  {
+    "word": "Explanations",
+    "start": 15.624,
+    "end": 16.374
+  },
+  {
+    "word": "ranged",
+    "start": 16.374,
+    "end": 16.749
+  },
+  {
+    "word": "from",
+    "start": 16.749,
+    "end": 16.999
+  },
+  {
+    "word": "animal",
+    "start": 16.999,
+    "end": 17.374
+  },
+  {
+    "word": "remains",
+    "start": 17.374,
+    "end": 17.811
+  },
+  {
+    "word": "carried",
+    "start": 17.811,
+    "end": 18.249
+  },
+  {
+    "word": "by",
+    "start": 18.249,
+    "end": 18.374
+  },
+  {
+    "word": "birds",
+    "start": 18.374,
+    "end": 18.686
+  },
+  {
+    "word": "to",
+    "start": 18.686,
+    "end": 18.811
+  },
+  {
+    "word": "other",
+    "start": 18.811,
+    "end": 19.124
+  },
+  {
+    "word": "natural",
+    "start": 19.124,
+    "end": 19.561
+  },
+  {
+    "word": "possibilities.",
+    "start": 19.561,
+    "end": 20.686
+  },
+  {
+    "word": "More",
+    "start": 20.686,
+    "end": 20.936
+  },
+  {
+    "word": "than",
+    "start": 20.936,
+    "end": 21.186
+  },
+  {
+    "word": "a",
+    "start": 21.186,
+    "end": 21.311
+  },
+  {
+    "word": "century",
+    "start": 21.311,
+    "end": 21.748
+  },
+  {
+    "word": "later,",
+    "start": 21.748,
+    "end": 22.186
+  },
+  {
+    "word": "the",
+    "start": 22.186,
+    "end": 22.373
+  },
+  {
+    "word": "Kentucky",
+    "start": 22.373,
+    "end": 22.873
+  },
+  {
+    "word": "Meat",
+    "start": 22.873,
+    "end": 23.123
+  },
+  {
+    "word": "Shower",
+    "start": 23.123,
+    "end": 23.498
+  },
+  {
+    "word": "remains",
+    "start": 23.498,
+    "end": 23.936
+  },
+  {
+    "word": "an",
+    "start": 23.936,
+    "end": 24.061
+  },
+  {
+    "word": "unusual",
+    "start": 24.061,
+    "end": 24.498
+  },
+  {
+    "word": "historical",
+    "start": 24.498,
+    "end": 25.123
+  },
+  {
+    "word": "report",
+    "start": 25.123,
+    "end": 25.498
+  },
+  {
+    "word": "without",
+    "start": 25.498,
+    "end": 25.936
+  },
+  {
+    "word": "a",
+    "start": 25.936,
+    "end": 26.061
+  },
+  {
+    "word": "universally",
+    "start": 26.061,
+    "end": 26.748
+  },
+  {
+    "word": "accepted",
+    "start": 26.748,
+    "end": 27.248
+  },
+  {
+    "word": "explanation.",
+    "start": 27.248,
+    "end": 28.248
+  }
+]
