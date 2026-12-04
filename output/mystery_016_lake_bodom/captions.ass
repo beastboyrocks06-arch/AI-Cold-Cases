@@ -1,0 +1,34 @@
+﻿[Script Info]
+Title: Cold Case Captions
+; ColdCaseCaptionFormat: steady-karaoke-v5
+; DataFingerprint: 5ecec06339b58f31
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Bangers,140,&H00FFFFFF,&H00FBA018,&H000A0705,&H80000000,0,0,0,0,100,100,0,0,1,9,4,2,65,65,370,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.05,Caption,,0,0,0,,{\k13}IN{\k0} {\k26}JUNE{\k0} {\k40}1960,\N{\k26}FOUR
+Dialogue: 0,0:00:01.05,0:00:02.56,Caption,,0,0,0,,{\k59}TEENAGERS\N{\k39}CAMPED{\k0} {\k39}BESIDE{\k0} {\k13}A
+Dialogue: 0,0:00:02.56,0:00:04.27,Caption,,0,0,0,,{\k52}PEACEFUL{\k0} {\k26}LAKE\N{\k13}IN{\k0} {\k79}FINLAND.
+Dialogue: 0,0:00:04.27,0:00:05.78,Caption,,0,0,0,,{\k39}DURING{\k0} {\k20}THE\N{\k46}NIGHT,{\k0} {\k46}SOMEONE
+Dialogue: 0,0:00:05.78,0:00:07.22,Caption,,0,0,0,,{\k53}ATTACKED{\k0} {\k33}THEIR\N{\k26}TENT{\k0} {\k33}WHILE
+Dialogue: 0,0:00:07.22,0:00:08.14,Caption,,0,0,0,,{\k26}THEY{\k0} {\k66}SLEPT.
+Dialogue: 0,0:00:08.14,0:00:09.85,Caption,,0,0,0,,{\k33}THREE\N{\k59}TEENAGERS{\k0} {\k26}WERE{\k0} {\k53}KILLED,
+Dialogue: 0,0:00:09.85,0:00:11.16,Caption,,0,0,0,,{\k33}WHILE{\k0} {\k20}ONE\N{\k52}SURVIVED{\k0} {\k26}WITH
+Dialogue: 0,0:00:11.16,0:00:13.39,Caption,,0,0,0,,{\k52}INJURIES{\k0} {\k20}AND\N{\k66}INCOMPLETE{\k0} {\k85}MEMORIES.
+Dialogue: 0,0:00:13.39,0:00:14.84,Caption,,0,0,0,,{\k46}DECADES{\k0} {\k46}LATER,\N{\k13}A{\k0} {\k39}FORMER
+Dialogue: 0,0:00:14.84,0:00:16.02,Caption,,0,0,0,,{\k53}SURVIVOR{\k0} {\k20}WAS\N{\k33}TRIED{\k0} {\k13}IN
+Dialogue: 0,0:00:16.02,0:00:17.60,Caption,,0,0,0,,{\k66}CONNECTION\N{\k26}WITH{\k0} {\k20}THE{\k0} {\k46}MURDERS
+Dialogue: 0,0:00:17.60,0:00:18.91,Caption,,0,0,0,,{\k20}BUT{\k0} {\k20}WAS\N{\k92}ACQUITTED.
+Dialogue: 0,0:00:18.91,0:00:20.55,Caption,,0,0,0,,{\k20}THE{\k0} {\k46}KILLER'S\N{\k52}IDENTITY{\k0} {\k46}REMAINS
+Dialogue: 0,0:00:20.55,0:00:21.86,Caption,,0,0,0,,{\k59}UNKNOWN,{\k0} {\k20}AND\N{\k20}THE{\k0} {\k33}QUIET
+Dialogue: 0,0:00:21.86,0:00:23.44,Caption,,0,0,0,,{\k53}LAKESIDE\N{\k53}CAMPSITE{\k0} {\k39}BECAME{\k0} {\k13}A
+Dialogue: 0,0:00:23.44,0:00:24.62,Caption,,0,0,0,,{\k46}LASTING{\k0} {\k39}SYMBOL\N{\k13}OF{\k0} {\k20}THE
+Dialogue: 0,0:00:24.62,0:00:25.41,Caption,,0,0,0,,{\k79}MYSTERY.

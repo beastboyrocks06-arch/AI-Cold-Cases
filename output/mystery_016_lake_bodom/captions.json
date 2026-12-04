@@ -1,0 +1,485 @@
+{
+  "video_id": "mystery_016_lake_bodom",
+  "width": 1080,
+  "height": 1920,
+  "style_name": "streamer_dynamic",
+  "font": {
+    "filename": "Bangers-Regular.ttf",
+    "path": "/home/runner/work/AI-Cold-Cases/AI-Cold-Cases/fonts/Bangers-Regular.ttf"
+  },
+  "style": {
+    "mode": "shorts",
+    "base_font_size": 140,
+    "uppercase": true,
+    "base_color": "#FFFFFF",
+    "highlight_color": "#18A0FB",
+    "outline_color": "#000000",
+    "outline_width": 9,
+    "shadow": 4,
+    "bold": false,
+    "italic": false,
+    "pop_effect": true,
+    "position": "lower_center",
+    "font_size": 140
+  },
+  "fingerprint": "55a42c488f436eb7",
+  "caption_count": 18,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 0.966,
+      "text": "IN JUNE 1960, FOUR",
+      "words": [
+        {
+          "text": "IN",
+          "start": 0.0,
+          "end": 0.121
+        },
+        {
+          "text": "JUNE",
+          "start": 0.121,
+          "end": 0.362
+        },
+        {
+          "text": "1960,",
+          "start": 0.362,
+          "end": 0.725
+        },
+        {
+          "text": "FOUR",
+          "start": 0.725,
+          "end": 0.966
+        }
+      ]
+    },
+    {
+      "start": 0.966,
+      "end": 2.356,
+      "text": "TEENAGERS CAMPED BESIDE A",
+      "words": [
+        {
+          "text": "TEENAGERS",
+          "start": 0.966,
+          "end": 1.51
+        },
+        {
+          "text": "CAMPED",
+          "start": 1.51,
+          "end": 1.872
+        },
+        {
+          "text": "BESIDE",
+          "start": 1.872,
+          "end": 2.235
+        },
+        {
+          "text": "A",
+          "start": 2.235,
+          "end": 2.356
+        }
+      ]
+    },
+    {
+      "start": 2.356,
+      "end": 3.926,
+      "text": "PEACEFUL LAKE IN FINLAND.",
+      "words": [
+        {
+          "text": "PEACEFUL",
+          "start": 2.356,
+          "end": 2.839
+        },
+        {
+          "text": "LAKE",
+          "start": 2.839,
+          "end": 3.081
+        },
+        {
+          "text": "IN",
+          "start": 3.081,
+          "end": 3.201
+        },
+        {
+          "text": "FINLAND.",
+          "start": 3.201,
+          "end": 3.926
+        }
+      ]
+    },
+    {
+      "start": 3.926,
+      "end": 5.315,
+      "text": "DURING THE NIGHT, SOMEONE",
+      "words": [
+        {
+          "text": "DURING",
+          "start": 3.926,
+          "end": 4.289
+        },
+        {
+          "text": "THE",
+          "start": 4.289,
+          "end": 4.47
+        },
+        {
+          "text": "NIGHT,",
+          "start": 4.47,
+          "end": 4.893
+        },
+        {
+          "text": "SOMEONE",
+          "start": 4.893,
+          "end": 5.315
+        }
+      ]
+    },
+    {
+      "start": 5.315,
+      "end": 6.644,
+      "text": "ATTACKED THEIR TENT WHILE",
+      "words": [
+        {
+          "text": "ATTACKED",
+          "start": 5.315,
+          "end": 5.799
+        },
+        {
+          "text": "THEIR",
+          "start": 5.799,
+          "end": 6.101
+        },
+        {
+          "text": "TENT",
+          "start": 6.101,
+          "end": 6.342
+        },
+        {
+          "text": "WHILE",
+          "start": 6.342,
+          "end": 6.644
+        }
+      ]
+    },
+    {
+      "start": 6.644,
+      "end": 7.49,
+      "text": "THEY SLEPT.",
+      "words": [
+        {
+          "text": "THEY",
+          "start": 6.644,
+          "end": 6.886
+        },
+        {
+          "text": "SLEPT.",
+          "start": 6.886,
+          "end": 7.49
+        }
+      ]
+    },
+    {
+      "start": 7.49,
+      "end": 9.06,
+      "text": "THREE TEENAGERS WERE KILLED,",
+      "words": [
+        {
+          "text": "THREE",
+          "start": 7.49,
+          "end": 7.792
+        },
+        {
+          "text": "TEENAGERS",
+          "start": 7.792,
+          "end": 8.336
+        },
+        {
+          "text": "WERE",
+          "start": 8.336,
+          "end": 8.577
+        },
+        {
+          "text": "KILLED,",
+          "start": 8.577,
+          "end": 9.06
+        }
+      ]
+    },
+    {
+      "start": 9.06,
+      "end": 10.269,
+      "text": "WHILE ONE SURVIVED WITH",
+      "words": [
+        {
+          "text": "WHILE",
+          "start": 9.06,
+          "end": 9.362
+        },
+        {
+          "text": "ONE",
+          "start": 9.362,
+          "end": 9.544
+        },
+        {
+          "text": "SURVIVED",
+          "start": 9.544,
+          "end": 10.027
+        },
+        {
+          "text": "WITH",
+          "start": 10.027,
+          "end": 10.269
+        }
+      ]
+    },
+    {
+      "start": 10.269,
+      "end": 12.322,
+      "text": "INJURIES AND INCOMPLETE MEMORIES.",
+      "words": [
+        {
+          "text": "INJURIES",
+          "start": 10.269,
+          "end": 10.752
+        },
+        {
+          "text": "AND",
+          "start": 10.752,
+          "end": 10.933
+        },
+        {
+          "text": "INCOMPLETE",
+          "start": 10.933,
+          "end": 11.537
+        },
+        {
+          "text": "MEMORIES.",
+          "start": 11.537,
+          "end": 12.322
+        }
+      ]
+    },
+    {
+      "start": 12.322,
+      "end": 13.651,
+      "text": "DECADES LATER, A FORMER",
+      "words": [
+        {
+          "text": "DECADES",
+          "start": 12.322,
+          "end": 12.745
+        },
+        {
+          "text": "LATER,",
+          "start": 12.745,
+          "end": 13.168
+        },
+        {
+          "text": "A",
+          "start": 13.168,
+          "end": 13.289
+        },
+        {
+          "text": "FORMER",
+          "start": 13.289,
+          "end": 13.651
+        }
+      ]
+    },
+    {
+      "start": 13.651,
+      "end": 14.738,
+      "text": "SURVIVOR WAS TRIED IN",
+      "words": [
+        {
+          "text": "SURVIVOR",
+          "start": 13.651,
+          "end": 14.134
+        },
+        {
+          "text": "WAS",
+          "start": 14.134,
+          "end": 14.316
+        },
+        {
+          "text": "TRIED",
+          "start": 14.316,
+          "end": 14.618
+        },
+        {
+          "text": "IN",
+          "start": 14.618,
+          "end": 14.738
+        }
+      ]
+    },
+    {
+      "start": 14.738,
+      "end": 16.188,
+      "text": "CONNECTION WITH THE MURDERS",
+      "words": [
+        {
+          "text": "CONNECTION",
+          "start": 14.738,
+          "end": 15.342
+        },
+        {
+          "text": "WITH",
+          "start": 15.342,
+          "end": 15.584
+        },
+        {
+          "text": "THE",
+          "start": 15.584,
+          "end": 15.765
+        },
+        {
+          "text": "MURDERS",
+          "start": 15.765,
+          "end": 16.188
+        }
+      ]
+    },
+    {
+      "start": 16.188,
+      "end": 17.396,
+      "text": "BUT WAS ACQUITTED.",
+      "words": [
+        {
+          "text": "BUT",
+          "start": 16.188,
+          "end": 16.369
+        },
+        {
+          "text": "WAS",
+          "start": 16.369,
+          "end": 16.55
+        },
+        {
+          "text": "ACQUITTED.",
+          "start": 16.55,
+          "end": 17.396
+        }
+      ]
+    },
+    {
+      "start": 17.396,
+      "end": 18.906,
+      "text": "THE KILLER'S IDENTITY REMAINS",
+      "words": [
+        {
+          "text": "THE",
+          "start": 17.396,
+          "end": 17.577
+        },
+        {
+          "text": "KILLER'S",
+          "start": 17.577,
+          "end": 18.0
+        },
+        {
+          "text": "IDENTITY",
+          "start": 18.0,
+          "end": 18.483
+        },
+        {
+          "text": "REMAINS",
+          "start": 18.483,
+          "end": 18.906
+        }
+      ]
+    },
+    {
+      "start": 18.906,
+      "end": 20.114,
+      "text": "UNKNOWN, AND THE QUIET",
+      "words": [
+        {
+          "text": "UNKNOWN,",
+          "start": 18.906,
+          "end": 19.45
+        },
+        {
+          "text": "AND",
+          "start": 19.45,
+          "end": 19.631
+        },
+        {
+          "text": "THE",
+          "start": 19.631,
+          "end": 19.812
+        },
+        {
+          "text": "QUIET",
+          "start": 19.812,
+          "end": 20.114
+        }
+      ]
+    },
+    {
+      "start": 20.114,
+      "end": 21.564,
+      "text": "LAKESIDE CAMPSITE BECAME A",
+      "words": [
+        {
+          "text": "LAKESIDE",
+          "start": 20.114,
+          "end": 20.597
+        },
+        {
+          "text": "CAMPSITE",
+          "start": 20.597,
+          "end": 21.081
+        },
+        {
+          "text": "BECAME",
+          "start": 21.081,
+          "end": 21.443
+        },
+        {
+          "text": "A",
+          "start": 21.443,
+          "end": 21.564
+        }
+      ]
+    },
+    {
+      "start": 21.564,
+      "end": 22.651,
+      "text": "LASTING SYMBOL OF THE",
+      "words": [
+        {
+          "text": "LASTING",
+          "start": 21.564,
+          "end": 21.987
+        },
+        {
+          "text": "SYMBOL",
+          "start": 21.987,
+          "end": 22.349
+        },
+        {
+          "text": "OF",
+          "start": 22.349,
+          "end": 22.47
+        },
+        {
+          "text": "THE",
+          "start": 22.47,
+          "end": 22.651
+        }
+      ]
+    },
+    {
+      "start": 22.651,
+      "end": 23.376,
+      "text": "MYSTERY.",
+      "words": [
+        {
+          "text": "MYSTERY.",
+          "start": 22.651,
+          "end": 23.376
+        }
+      ]
+    }
+  ]
+}
