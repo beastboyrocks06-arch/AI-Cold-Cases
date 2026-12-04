@@ -225,9 +225,9 @@
   "voiceover_generated": true,
   "slides_generated": true,
   "video_generated": true,
-  "uploaded": false,
-  "youtube_id": null,
-  "video_url": null,
-  "uploaded_at": null,
+  "uploaded": true,
+  "youtube_id": "SyCxuUQigiU",
+  "video_url": "https://www.youtube.com/watch?v=SyCxuUQigiU",
+  "uploaded_at": "2026-12-04T15:45:47.922866+00:00",
   "captions_generated": true
 }
