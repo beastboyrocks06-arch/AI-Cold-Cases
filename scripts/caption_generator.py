@@ -73,7 +73,6 @@ CAPTION_STYLES = {
         "font_candidates": [
             "Lato-Regular.ttf",
             "Lato-Bold.ttf",
-            "dejavu-sans-bold.ttf",
         ],
     },
 }
