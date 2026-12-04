@@ -34,7 +34,7 @@ VIDEO_PRESET = "medium"
 
 MAX_VIDEOS_PER_RUN = 3
 
-CAPTION_FORMAT_MARKER = "; ColdCaseCaptionFormat: multi-style-v4"
+CAPTION_FORMAT_MARKER = "; ColdCaseCaptionFormat: steady-karaoke-v5"
 
 MUSIC_EXTENSIONS = {
     ".mp3", ".wav", ".m4a", ".aac", ".ogg", ".flac"
@@ -73,6 +73,14 @@ def save_json(path, data):
     with open(temp_path, "w", encoding="utf-8") as f:
         json.dump(data, f, indent=2, ensure_ascii=False)
     temp_path.replace(path)
+
+
+def is_already_done(data, final_path):
+    if data.get("uploaded") is True:
+        return True
+    if data.get("video_generated") is True and final_path.exists() and final_path.stat().st_size > 0:
+        return True
+    return False
 
 
 def run_command(command):
@@ -329,7 +337,19 @@ def compute_ass_fingerprint(caption_data, width, height):
         f"{fp}:{width}x{height}:{CAPTION_FORMAT_MARKER}".encode("utf-8")
     ).hexdigest()[:16]
 
-CAPTION_FORMAT_MARKER = "; ColdCaseCaptionFormat: steady-karaoke-v5"
+
+def resolve_font_file(font_filename):
+    if font_filename:
+        candidate = FONTS_DIR / font_filename
+        if candidate.is_file():
+            return candidate
+
+    available = sorted(FONTS_DIR.glob("*.ttf")) if FONTS_DIR.exists() else []
+    if available:
+        print(f"[WARNING] Missing font '{font_filename}', using '{available[0].name}'.")
+        return available[0]
+
+    raise FileNotFoundError(f"Caption font missing: {FONTS_DIR / (font_filename or 'unknown.ttf')}")
 
 
 def generate_ass_file(caption_data, ass_path, width, height):
@@ -340,11 +360,9 @@ def generate_ass_file(caption_data, ass_path, width, height):
         raise ValueError("No captions found.")
 
     font_info = caption_data.get("font", {})
-    font_filename = font_info.get("filename", "")
-    font_path = FONTS_DIR / font_filename
-
-    if not font_path.exists():
-        raise FileNotFoundError(f"Caption font missing: {font_path}")
+    requested_filename = font_info.get("filename", "")
+    font_path = resolve_font_file(requested_filename)
+    font_filename = font_path.name
 
     FONT_FAMILY_MAP = {
         "Bangers-Regular.ttf": "Bangers",
@@ -355,10 +373,7 @@ def generate_ass_file(caption_data, ass_path, width, height):
         "Lato-Bold.ttf": "Lato",
     }
 
-    font_name = FONT_FAMILY_MAP.get(
-        font_filename,
-        font_path.stem
-    )
+    font_name = FONT_FAMILY_MAP.get(font_filename, font_path.stem)
     font_size = int(style.get("font_size", 44))
     bold_flag = -1 if style.get("bold", True) else 0
     italic_flag = -1 if style.get("italic", False) else 0
@@ -370,7 +385,6 @@ def generate_ass_file(caption_data, ass_path, width, height):
     print(f"[CAPTION FONT] ASS family: {font_name}")
     print(f"[CAPTION FONT] Exists: {font_path.exists()}")
 
-    # Left-aligned (Alignment 1) for long/landscape videos; bottom-center (Alignment 2) for vertical shorts
     if is_landscape:
         alignment = 1
         margin_l = 120
@@ -386,7 +400,6 @@ def generate_ass_file(caption_data, ass_path, width, height):
         outline_width = max(8, int(style.get("outline_width", 10)))
         shadow = max(4, int(style.get("shadow", 5)))
 
-    # In ASS: PrimaryColour = unhighlighted base color; SecondaryColour = karaoke highlight color
     base_col = ass_color(style.get("base_color", "#FFFFFF"))
     highlight_col = ass_color(style.get("highlight_color", "#FFD21F"))
     outline_col = ass_color("#05070A")
@@ -467,10 +480,8 @@ def generate_ass_file(caption_data, ass_path, width, height):
             max_lines=2,
         )
 
-        # Build one continuous event per caption so the block never flickers mid-phrase
         karaoke_parts = []
         cursor = start
-
 
         for line_idx, line_words in enumerate(line_groups):
             if not line_words:
@@ -480,32 +491,18 @@ def generate_ass_file(caption_data, ass_path, width, height):
                 karaoke_parts.append(r"\N")
 
             for w_idx, w in enumerate(line_words):
-
                 w_start = max(cursor, w["start"])
                 w_end = max(w_start + 0.02, w["end"])
 
-                # Attach the gap timing to the preceding space.
                 if w_idx > 0:
-                    gap_cs = max(
-                        0,
-                        round((w_start - cursor) * 100)
-                    )
-                    karaoke_parts.append(
-                        f"{{\\k{gap_cs}}} "
-                    )
+                    gap_cs = max(0, round((w_start - cursor) * 100))
+                    karaoke_parts.append(f"{{\\k{gap_cs}}} ")
 
-                dur_cs = max(
-                    1,
-                    round((w_end - w_start) * 100)
-                )
-
+                dur_cs = max(1, round((w_end - w_start) * 100))
                 escaped = escape_ass_text(w["text"])
-
-                karaoke_parts.append(
-                    f"{{\\k{dur_cs}}}{escaped}"
-                )
-
+                karaoke_parts.append(f"{{\\k{dur_cs}}}{escaped}")
                 cursor = w_end
+
         script.append(
             f"Dialogue: 0,{ass_time(start)},{ass_time(end)},"
             f"Caption,,0,0,0,,{''.join(karaoke_parts)}"
@@ -516,6 +513,7 @@ def generate_ass_file(caption_data, ass_path, width, height):
         f.write("\n".join(script) + "\n")
 
     return ass_path
+
 
 def is_ass_up_to_date(ass_path, caption_data, width, height):
     if not ass_path.is_file():
@@ -715,19 +713,22 @@ def prepare_captions(data, video_id, story_output, story_json_path, width, heigh
 
 def process_story(json_path, force_rerender=False):
     data = load_json(json_path)
-    width, height = get_video_dimensions(data)
-    pace_factor = get_pace_factor(data)
-    print(f"[VIDEO SIZE] {width}x{height} | [PACE] {pace_factor:.2f}x")
-
     video_id = data.get("video_id", json_path.stem)
     title = data.get("title", video_id)
 
     story_output = OUTPUT_DIR / video_id
-    story_output.mkdir(parents=True, exist_ok=True)
-
     final_path = story_output / "final_video.mp4"
     temp_path = story_output / "final_video.tmp.mp4"
 
+    if not force_rerender and is_already_done(data, final_path):
+        print(f"[SKIP] {video_id}: Already generated or uploaded.")
+        return
+
+    width, height = get_video_dimensions(data)
+    pace_factor = get_pace_factor(data)
+    print(f"[VIDEO SIZE] {width}x{height} | [PACE] {pace_factor:.2f}x")
+
+    story_output.mkdir(parents=True, exist_ok=True)
     audio_path = story_output / "voiceover.mp3"
     timing_path = story_output / "timing.json"
     ass_path = story_output / "captions.ass"
@@ -780,16 +781,6 @@ def process_story(json_path, force_rerender=False):
     ass_up_to_date = is_ass_up_to_date(ass_path, caption_data, width, height)
     if force_rerender or not ass_up_to_date:
         generate_ass_file(caption_data, ass_path, width=width, height=height)
-
-    if (
-        not force_rerender
-        and data.get("video_generated")
-        and final_path.exists()
-        and final_path.stat().st_size > 0
-        and ass_up_to_date
-    ):
-        print(f"[SKIP] {video_id}: Video and captions are already up to date.")
-        return
 
     print(
         f"[CAPTIONS] Style: {caption_data.get('style_name', 'custom')} "
@@ -862,10 +853,7 @@ def process_story(json_path, force_rerender=False):
 
 
 def main(filename=None, force_rerender=False):
-    if filename:
-        json_files = get_story_files(filename)
-    else:
-        json_files = get_story_files()
+    json_files = get_story_files(filename) if filename else get_story_files()
 
     if not json_files:
         print("[INFO] No JSON files found.")
@@ -881,29 +869,16 @@ def main(filename=None, force_rerender=False):
         try:
             data = load_json(json_path)
             video_id = data.get("video_id", json_path.stem)
+            final_path = OUTPUT_DIR / video_id / "final_video.mp4"
+
+            if not force_rerender and is_already_done(data, final_path):
+                continue
 
             if not data.get("slides_generated"):
                 continue
 
             if not data.get("voiceover_generated"):
                 continue
-
-            final_path = OUTPUT_DIR / video_id / "final_video.mp4"
-            if (
-                not force_rerender
-                and data.get("video_generated")
-                and final_path.exists()
-                and final_path.stat().st_size > 0
-            ):
-                caption_path = OUTPUT_DIR / video_id / "captions.json"
-                ass_path = OUTPUT_DIR / video_id / "captions.ass"
-                if caption_path.exists() and ass_path.exists():
-                    cap_data = load_json(caption_path)
-                    width, height = get_video_dimensions(data)
-                    pace_factor = get_pace_factor(data)
-                    scaled_cap = scale_caption_data_timing(cap_data, pace_factor)
-                    if is_ass_up_to_date(ass_path, scaled_cap, width, height):
-                        continue
 
             pending_files.append(json_path)
 
