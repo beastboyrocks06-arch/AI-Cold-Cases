@@ -52,19 +52,25 @@ jobs:
           else
             python scripts/video_generator.py
           fi
-
       - name: Commit generated data and captions
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
+      
           git add data/ output/
           git reset HEAD -- "*.mp4" "*.tmp.mp4" 2>/dev/null || true
-
+      
           if ! git diff --cached --quiet; then
             git commit -m "Generate story data and captions"
-            git pull --rebase origin "${GITHUB_REF_NAME:-main}"
-            git push
+      
+            # Fetch the latest remote changes
+            git fetch origin main
+      
+            # Rebase generated changes on top of remote main
+            git rebase origin/main
+      
+            # Push updated branch
+            git push origin HEAD:main
           else
             echo "No generated files to commit."
           fi
