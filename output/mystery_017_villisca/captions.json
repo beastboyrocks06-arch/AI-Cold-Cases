@@ -1,0 +1,507 @@
+{
+  "video_id": "mystery_017_villisca",
+  "width": 1080,
+  "height": 1920,
+  "style_name": "streamer_dynamic",
+  "font": {
+    "filename": "Bangers-Regular.ttf",
+    "path": "/home/runner/work/AI-Cold-Cases/AI-Cold-Cases/fonts/Bangers-Regular.ttf"
+  },
+  "style": {
+    "mode": "shorts",
+    "base_font_size": 140,
+    "uppercase": true,
+    "base_color": "#FFFFFF",
+    "highlight_color": "#18A0FB",
+    "outline_color": "#000000",
+    "outline_width": 9,
+    "shadow": 4,
+    "bold": false,
+    "italic": false,
+    "pop_effect": true,
+    "position": "lower_center",
+    "font_size": 140
+  },
+  "fingerprint": "4e245d2ebbb6cbaf",
+  "caption_count": 19,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 0.887,
+      "text": "IN JUNE 1912, AN",
+      "words": [
+        {
+          "text": "IN",
+          "start": 0.0,
+          "end": 0.127
+        },
+        {
+          "text": "JUNE",
+          "start": 0.127,
+          "end": 0.38
+        },
+        {
+          "text": "1912,",
+          "start": 0.38,
+          "end": 0.761
+        },
+        {
+          "text": "AN",
+          "start": 0.761,
+          "end": 0.887
+        }
+      ]
+    },
+    {
+      "start": 0.887,
+      "end": 2.155,
+      "text": "ORDINARY FAMILY HOME IN",
+      "words": [
+        {
+          "text": "ORDINARY",
+          "start": 0.887,
+          "end": 1.394
+        },
+        {
+          "text": "FAMILY",
+          "start": 1.394,
+          "end": 1.775
+        },
+        {
+          "text": "HOME",
+          "start": 1.775,
+          "end": 2.028
+        },
+        {
+          "text": "IN",
+          "start": 2.028,
+          "end": 2.155
+        }
+      ]
+    },
+    {
+      "start": 2.155,
+      "end": 3.74,
+      "text": "VILLISCA, IOWA, BECAME THE",
+      "words": [
+        {
+          "text": "VILLISCA,",
+          "start": 2.155,
+          "end": 2.789
+        },
+        {
+          "text": "IOWA,",
+          "start": 2.789,
+          "end": 3.169
+        },
+        {
+          "text": "BECAME",
+          "start": 3.169,
+          "end": 3.55
+        },
+        {
+          "text": "THE",
+          "start": 3.55,
+          "end": 3.74
+        }
+      ]
+    },
+    {
+      "start": 3.74,
+      "end": 4.817,
+      "text": "SCENE OF A SHOCKING",
+      "words": [
+        {
+          "text": "SCENE",
+          "start": 3.74,
+          "end": 4.057
+        },
+        {
+          "text": "OF",
+          "start": 4.057,
+          "end": 4.183
+        },
+        {
+          "text": "A",
+          "start": 4.183,
+          "end": 4.31
+        },
+        {
+          "text": "SHOCKING",
+          "start": 4.31,
+          "end": 4.817
+        }
+      ]
+    },
+    {
+      "start": 4.817,
+      "end": 5.451,
+      "text": "CRIME.",
+      "words": [
+        {
+          "text": "CRIME.",
+          "start": 4.817,
+          "end": 5.451
+        }
+      ]
+    },
+    {
+      "start": 5.451,
+      "end": 7.036,
+      "text": "EIGHT PEOPLE, INCLUDING SIX",
+      "words": [
+        {
+          "text": "EIGHT",
+          "start": 5.451,
+          "end": 5.768
+        },
+        {
+          "text": "PEOPLE,",
+          "start": 5.768,
+          "end": 6.275
+        },
+        {
+          "text": "INCLUDING",
+          "start": 6.275,
+          "end": 6.846
+        },
+        {
+          "text": "SIX",
+          "start": 6.846,
+          "end": 7.036
+        }
+      ]
+    },
+    {
+      "start": 7.036,
+      "end": 8.747,
+      "text": "CHILDREN, WERE FOUND MURDERED",
+      "words": [
+        {
+          "text": "CHILDREN,",
+          "start": 7.036,
+          "end": 7.67
+        },
+        {
+          "text": "WERE",
+          "start": 7.67,
+          "end": 7.923
+        },
+        {
+          "text": "FOUND",
+          "start": 7.923,
+          "end": 8.24
+        },
+        {
+          "text": "MURDERED",
+          "start": 8.24,
+          "end": 8.747
+        }
+      ]
+    },
+    {
+      "start": 8.747,
+      "end": 9.951,
+      "text": "INSIDE THE HOUSE.",
+      "words": [
+        {
+          "text": "INSIDE",
+          "start": 8.747,
+          "end": 9.127
+        },
+        {
+          "text": "THE",
+          "start": 9.127,
+          "end": 9.318
+        },
+        {
+          "text": "HOUSE.",
+          "start": 9.318,
+          "end": 9.951
+        }
+      ]
+    },
+    {
+      "start": 9.951,
+      "end": 12.106,
+      "text": "INVESTIGATORS NOTED UNUSUAL DETAILS,",
+      "words": [
+        {
+          "text": "INVESTIGATORS",
+          "start": 9.951,
+          "end": 10.775
+        },
+        {
+          "text": "NOTED",
+          "start": 10.775,
+          "end": 11.092
+        },
+        {
+          "text": "UNUSUAL",
+          "start": 11.092,
+          "end": 11.536
+        },
+        {
+          "text": "DETAILS,",
+          "start": 11.536,
+          "end": 12.106
+        }
+      ]
+    },
+    {
+      "start": 12.106,
+      "end": 13.754,
+      "text": "INCLUDING COVERED MIRRORS AND",
+      "words": [
+        {
+          "text": "INCLUDING",
+          "start": 12.106,
+          "end": 12.677
+        },
+        {
+          "text": "COVERED",
+          "start": 12.677,
+          "end": 13.121
+        },
+        {
+          "text": "MIRRORS",
+          "start": 13.121,
+          "end": 13.564
+        },
+        {
+          "text": "AND",
+          "start": 13.564,
+          "end": 13.754
+        }
+      ]
+    },
+    {
+      "start": 13.754,
+      "end": 15.276,
+      "text": "A HOUSEHOLD LEFT STRANGELY",
+      "words": [
+        {
+          "text": "A",
+          "start": 13.754,
+          "end": 13.881
+        },
+        {
+          "text": "HOUSEHOLD",
+          "start": 13.881,
+          "end": 14.452
+        },
+        {
+          "text": "LEFT",
+          "start": 14.452,
+          "end": 14.705
+        },
+        {
+          "text": "STRANGELY",
+          "start": 14.705,
+          "end": 15.276
+        }
+      ]
+    },
+    {
+      "start": 15.276,
+      "end": 16.29,
+      "text": "UNDISTURBED.",
+      "words": [
+        {
+          "text": "UNDISTURBED.",
+          "start": 15.276,
+          "end": 16.29
+        }
+      ]
+    },
+    {
+      "start": 16.29,
+      "end": 18.318,
+      "text": "THE INVESTIGATION EXAMINED NUMEROUS",
+      "words": [
+        {
+          "text": "THE",
+          "start": 16.29,
+          "end": 16.48
+        },
+        {
+          "text": "INVESTIGATION",
+          "start": 16.48,
+          "end": 17.304
+        },
+        {
+          "text": "EXAMINED",
+          "start": 17.304,
+          "end": 17.811
+        },
+        {
+          "text": "NUMEROUS",
+          "start": 17.811,
+          "end": 18.318
+        }
+      ]
+    },
+    {
+      "start": 18.318,
+      "end": 19.966,
+      "text": "SUSPECTS, BUT EVIDENCE NEVER",
+      "words": [
+        {
+          "text": "SUSPECTS,",
+          "start": 18.318,
+          "end": 18.952
+        },
+        {
+          "text": "BUT",
+          "start": 18.952,
+          "end": 19.142
+        },
+        {
+          "text": "EVIDENCE",
+          "start": 19.142,
+          "end": 19.649
+        },
+        {
+          "text": "NEVER",
+          "start": 19.649,
+          "end": 19.966
+        }
+      ]
+    },
+    {
+      "start": 19.966,
+      "end": 21.361,
+      "text": "LED TO A CONVICTION.",
+      "words": [
+        {
+          "text": "LED",
+          "start": 19.966,
+          "end": 20.156
+        },
+        {
+          "text": "TO",
+          "start": 20.156,
+          "end": 20.283
+        },
+        {
+          "text": "A",
+          "start": 20.283,
+          "end": 20.41
+        },
+        {
+          "text": "CONVICTION.",
+          "start": 20.41,
+          "end": 21.361
+        }
+      ]
+    },
+    {
+      "start": 21.361,
+      "end": 22.438,
+      "text": "MORE THAN A CENTURY",
+      "words": [
+        {
+          "text": "MORE",
+          "start": 21.361,
+          "end": 21.614
+        },
+        {
+          "text": "THAN",
+          "start": 21.614,
+          "end": 21.868
+        },
+        {
+          "text": "A",
+          "start": 21.868,
+          "end": 21.994
+        },
+        {
+          "text": "CENTURY",
+          "start": 21.994,
+          "end": 22.438
+        }
+      ]
+    },
+    {
+      "start": 22.438,
+      "end": 23.833,
+      "text": "LATER, THE VILLISCA CASE",
+      "words": [
+        {
+          "text": "LATER,",
+          "start": 22.438,
+          "end": 22.882
+        },
+        {
+          "text": "THE",
+          "start": 22.882,
+          "end": 23.072
+        },
+        {
+          "text": "VILLISCA",
+          "start": 23.072,
+          "end": 23.579
+        },
+        {
+          "text": "CASE",
+          "start": 23.579,
+          "end": 23.833
+        }
+      ]
+    },
+    {
+      "start": 23.833,
+      "end": 25.1,
+      "text": "REMAINS ONE OF AMERICA'S",
+      "words": [
+        {
+          "text": "REMAINS",
+          "start": 23.833,
+          "end": 24.276
+        },
+        {
+          "text": "ONE",
+          "start": 24.276,
+          "end": 24.466
+        },
+        {
+          "text": "OF",
+          "start": 24.466,
+          "end": 24.593
+        },
+        {
+          "text": "AMERICA'S",
+          "start": 24.593,
+          "end": 25.1
+        }
+      ]
+    },
+    {
+      "start": 25.1,
+      "end": 27.192,
+      "text": "BEST-KNOWN UNSOLVED MASS MURDERS.",
+      "words": [
+        {
+          "text": "BEST-KNOWN",
+          "start": 25.1,
+          "end": 25.671
+        },
+        {
+          "text": "UNSOLVED",
+          "start": 25.671,
+          "end": 26.178
+        },
+        {
+          "text": "MASS",
+          "start": 26.178,
+          "end": 26.431
+        },
+        {
+          "text": "MURDERS.",
+          "start": 26.431,
+          "end": 27.192
+        }
+      ]
+    }
+  ]
+}
