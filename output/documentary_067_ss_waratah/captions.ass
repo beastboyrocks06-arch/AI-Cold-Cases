@@ -1,0 +1,311 @@
+﻿[Script Info]
+Title: Cold Case Captions
+; ColdCaseCaptionFormat: steady-karaoke-v5
+; DataFingerprint: 1f4fc6b96a124459
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Lato,46,&H00F4F4F4,&H008ED9F5,&H000A0705,&H80000000,0,0,0,0,100,100,0,0,1,3,2,1,120,360,85,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.96,Caption,,0,0,0,,{\k20}The{\k0} {\k13}SS{\k0} {\k46}Waratah{\k0} {\k20}was{\k0} {\k33}built{\k0} {\k13}in{\k0} {\k52}Scotland
+Dialogue: 0,0:00:01.96,0:00:04.32,Caption,,0,0,0,,{\k13}as{\k0} {\k13}a{\k0} {\k59}passenger{\k0} {\k20}and{\k0} {\k33}cargo{\k0} {\k46}steamer{\k0} {\k52}intended
+Dialogue: 0,0:00:04.32,0:00:05.96,Caption,,0,0,0,,{\k20}for{\k0} {\k20}the{\k0} {\k59}Australia{\k0} {\k65}route.
+Dialogue: 0,0:00:05.96,0:00:08.44,Caption,,0,0,0,,{\k13}To{\k0} {\k65}understand{\k0} {\k20}the{\k0} {\k92}significance,{\k0} {\k13}it{\k0} {\k33}helps{\k0} {\k13}to
+Dialogue: 0,0:00:08.44,0:00:11.19,Caption,,0,0,0,,{\k52}separate{\k0} {\k26}what{\k0} {\k79}contemporary{\k0} {\k46}records{\k0} {\k20}say{\k0} {\k26}from{\k0} {\k26}what
+Dialogue: 0,0:00:11.19,0:00:12.83,Caption,,0,0,0,,{\k33}later{\k0} {\k66}retellings{\k0} {\k65}added.
+Dialogue: 0,0:00:12.83,0:00:15.25,Caption,,0,0,0,,{\k33}Begin{\k0} {\k26}with{\k0} {\k13}a{\k0} {\k26}wide{\k0} {\k79}establishing{\k0} {\k39}view,{\k0} {\k26}then
+Dialogue: 0,0:00:15.25,0:00:17.73,Caption,,0,0,0,,{\k26}move{\k0} {\k39}toward{\k0} {\k20}the{\k0} {\k39}people{\k0} {\k20}and{\k0} {\k46}objects{\k0} {\k59}connected
+Dialogue: 0,0:00:17.73,0:00:18.98,Caption,,0,0,0,,{\k26}with{\k0} {\k20}the{\k0} {\k79}account.
+Dialogue: 0,0:00:18.98,0:00:21.73,Caption,,0,0,0,,{\k33}After{\k0} {\k66}completing{\k0} {\k46}voyages{\k0} {\k13}to{\k0} {\k72}Australia,{\k0} {\k20}the{\k0} {\k26}ship
+Dialogue: 0,0:00:21.73,0:00:24.08,Caption,,0,0,0,,{\k52}returned{\k0} {\k13}to{\k0} {\k33}South{\k0} {\k39}Africa{\k0} {\k39}during{\k0} {\k20}the{\k0} {\k39}winter
+Dialogue: 0,0:00:24.08,0:00:24.80,Caption,,0,0,0,,{\k13}of{\k0} {\k59}1909.
+Dialogue: 0,0:00:24.80,0:00:27.09,Caption,,0,0,0,,{\k13}At{\k0} {\k26}this{\k0} {\k46}point,{\k0} {\k20}the{\k0} {\k52}timeline{\k0} {\k46}becomes{\k0} {\k26}more
+Dialogue: 0,0:00:27.09,0:00:29.51,Caption,,0,0,0,,{\k59}important{\k0} {\k26}than{\k0} {\k20}the{\k0} {\k46}rumours{\k0} {\k26}that{\k0} {\k26}grew{\k0} {\k39}around
+Dialogue: 0,0:00:29.51,0:00:30.30,Caption,,0,0,0,,{\k20}the{\k0} {\k59}case.
+Dialogue: 0,0:00:30.30,0:00:33.37,Caption,,0,0,0,,{\k26}Show{\k0} {\k20}the{\k0} {\k39}period{\k0} {\k46}setting{\k0} {\k78}accurately,{\k0} {\k33}using{\k0} {\k65}restrained
+Dialogue: 0,0:00:33.37,0:00:36.19,Caption,,0,0,0,,{\k72}documentary{\k0} {\k91}reconstruction{\k0} {\k39}rather{\k0} {\k26}than{\k0} {\k52}invented
+Dialogue: 0,0:00:36.19,0:00:37.04,Caption,,0,0,0,,{\k85}evidence.
+Dialogue: 0,0:00:37.04,0:00:39.07,Caption,,0,0,0,,{\k13}On{\k0} {\k13}1{\k0} {\k26}July{\k0} {\k39}1909,{\k0} {\k20}the{\k0} {\k46}Waratah{\k0} {\k46}reached
+Dialogue: 0,0:00:39.07,0:00:41.55,Caption,,0,0,0,,{\k39}Durban{\k0} {\k26}with{\k0} {\k65}passengers{\k0} {\k20}and{\k0} {\k26}crew{\k0} {\k72}aboard.
+Dialogue: 0,0:00:41.55,0:00:43.78,Caption,,0,0,0,,{\k26}That{\k0} {\k39}detail{\k0} {\k26}does{\k0} {\k20}not{\k0} {\k33}solve{\k0} {\k20}the{\k0} {\k59}mystery,
+Dialogue: 0,0:00:43.78,0:00:46.46,Caption,,0,0,0,,{\k20}but{\k0} {\k13}it{\k0} {\k33}helps{\k0} {\k59}establish{\k0} {\k26}what{\k0} {\k85}investigators{\k0} {\k33}could
+Dialogue: 0,0:00:46.46,0:00:47.58,Caption,,0,0,0,,{\k52}actually{\k0} {\k59}know.
+Dialogue: 0,0:00:47.58,0:00:50.65,Caption,,0,0,0,,{\k20}Use{\k0} {\k39}maps,{\k0} {\k85}archival-style{\k0} {\k72}documents,{\k0} {\k72}equipment,{\k0} {\k20}and
+Dialogue: 0,0:00:50.65,0:00:53.14,Caption,,0,0,0,,{\k59}landscape{\k0} {\k46}details{\k0} {\k13}to{\k0} {\k26}help{\k0} {\k46}viewers{\k0} {\k39}follow{\k0} {\k20}the
+Dialogue: 0,0:00:53.14,0:00:54.12,Caption,,0,0,0,,{\k98}chronology.
+Dialogue: 0,0:00:54.12,0:00:56.34,Caption,,0,0,0,,{\k20}She{\k0} {\k33}later{\k0} {\k52}departed{\k0} {\k20}for{\k0} {\k26}Cape{\k0} {\k39}Town,{\k0} {\k33}where
+Dialogue: 0,0:00:56.34,0:00:58.05,Caption,,0,0,0,,{\k20}she{\k0} {\k20}was{\k0} {\k52}expected{\k0} {\k13}to{\k0} {\k39}arrive{\k0} {\k13}by{\k0} {\k13}29
+Dialogue: 0,0:00:58.05,0:00:58.63,Caption,,0,0,0,,{\k59}July.
+Dialogue: 0,0:00:58.63,0:01:01.25,Caption,,0,0,0,,{\k72}Researchers{\k0} {\k26}have{\k0} {\k13}to{\k0} {\k33}weigh{\k0} {\k26}this{\k0} {\k46}account{\k0} {\k46}against
+Dialogue: 0,0:01:01.25,0:01:04.33,Caption,,0,0,0,,{\k52}physical{\k0} {\k65}evidence,{\k0} {\k52}official{\k0} {\k59}records,{\k0} {\k20}and{\k0} {\k20}the{\k0} {\k39}limits
+Dialogue: 0,0:01:04.33,0:01:05.18,Caption,,0,0,0,,{\k13}of{\k0} {\k72}memory.
+Dialogue: 0,0:01:05.18,0:01:08.32,Caption,,0,0,0,,{\k26}Keep{\k0} {\k59}uncertain{\k0} {\k46}details{\k0} {\k52}visually{\k0} {\k65}suggestive{\k0} {\k20}but{\k0} {\k46}clearly
+Dialogue: 0,0:01:08.32,0:01:11.66,Caption,,0,0,0,,{\k98}reconstructed,{\k0} {\k26}with{\k0} {\k13}no{\k0} {\k66}fabricated{\k0} {\k65}quotations{\k0} {\k13}or{\k0} {\k52}readable
+Dialogue: 0,0:01:11.66,0:01:12.57,Caption,,0,0,0,,{\k92}documents.
+Dialogue: 0,0:01:12.57,0:01:15.45,Caption,,0,0,0,,{\k20}The{\k0} {\k26}ship{\k0} {\k46}carried{\k0} {\k20}211{\k0} {\k52}people,{\k0} {\k59}including{\k0} {\k65}passengers
+Dialogue: 0,0:01:15.45,0:01:17.42,Caption,,0,0,0,,{\k20}and{\k0} {\k39}crew,{\k0} {\k13}on{\k0} {\k20}the{\k0} {\k33}final{\k0} {\k72}voyage.
+Dialogue: 0,0:01:17.42,0:01:20.75,Caption,,0,0,0,,{\k20}The{\k0} {\k72}distinction{\k0} {\k46}matters{\k0} {\k46}because{\k0} {\k13}an{\k0} {\k66}intriguing{\k0} {\k72}possibility
+Dialogue: 0,0:01:20.75,0:01:22.58,Caption,,0,0,0,,{\k13}is{\k0} {\k19}not{\k0} {\k20}the{\k0} {\k26}same{\k0} {\k13}as{\k0} {\k13}a{\k0} {\k78}demonstrated
+Dialogue: 0,0:01:22.58,0:01:23.17,Caption,,0,0,0,,{\k59}fact.
+Dialogue: 0,0:01:23.17,0:01:25.73,Caption,,0,0,0,,{\k33}Close{\k0} {\k20}the{\k0} {\k52}sequence{\k0} {\k13}on{\k0} {\k20}the{\k0} {\k65}unresolved{\k0} {\k52}question
+Dialogue: 0,0:01:25.73,0:01:27.89,Caption,,0,0,0,,{\k26}that{\k0} {\k33}leads{\k0} {\k59}naturally{\k0} {\k26}into{\k0} {\k20}the{\k0} {\k26}next{\k0} {\k26}part
+Dialogue: 0,0:01:27.89,0:01:29.39,Caption,,0,0,0,,{\k13}of{\k0} {\k20}the{\k0} {\k118}investigation.
+Dialogue: 0,0:01:29.39,0:01:31.68,Caption,,0,0,0,,{\k20}The{\k0} {\k33}coast{\k0} {\k20}was{\k0} {\k46}exposed{\k0} {\k13}to{\k0} {\k59}difficult{\k0} {\k39}winter
+Dialogue: 0,0:01:31.68,0:01:35.08,Caption,,0,0,0,,{\k59}weather,{\k0} {\k33}heavy{\k0} {\k39}seas,{\k0} {\k20}and{\k0} {\k59}dangerous{\k0} {\k33}ocean{\k0} {\k98}conditions.
+Dialogue: 0,0:01:35.08,0:01:37.37,Caption,,0,0,0,,{\k26}Each{\k0} {\k19}new{\k0} {\k26}clue{\k0} {\k46}changed{\k0} {\k20}the{\k0} {\k59}questions{\k0} {\k33}being
+Dialogue: 0,0:01:37.37,0:01:39.47,Caption,,0,0,0,,{\k46}asked,{\k0} {\k26}even{\k0} {\k26}when{\k0} {\k13}it{\k0} {\k39}failed{\k0} {\k13}to{\k0} {\k46}provide
+Dialogue: 0,0:01:39.47,0:01:40.65,Caption,,0,0,0,,{\k13}a{\k0} {\k33}final{\k0} {\k72}answer.
+Dialogue: 0,0:01:40.65,0:01:43.07,Caption,,0,0,0,,{\k33}Begin{\k0} {\k26}with{\k0} {\k13}a{\k0} {\k26}wide{\k0} {\k78}establishing{\k0} {\k39}view,{\k0} {\k26}then
+Dialogue: 0,0:01:43.07,0:01:45.55,Caption,,0,0,0,,{\k26}move{\k0} {\k39}toward{\k0} {\k20}the{\k0} {\k39}people{\k0} {\k20}and{\k0} {\k46}objects{\k0} {\k59}connected
+Dialogue: 0,0:01:45.55,0:01:46.80,Caption,,0,0,0,,{\k26}with{\k0} {\k20}the{\k0} {\k79}account.
+Dialogue: 0,0:01:46.80,0:01:48.83,Caption,,0,0,0,,{\k13}A{\k0} {\k52}reported{\k0} {\k52}sighting{\k0} {\k13}by{\k0} {\k20}the{\k0} {\k13}SS{\k0} {\k39}Harlow
+Dialogue: 0,0:01:48.83,0:01:51.31,Caption,,0,0,0,,{\k59}described{\k0} {\k13}a{\k0} {\k33}large{\k0} {\k46}steamer{\k0} {\k20}and{\k0} {\k46}unusual{\k0} {\k33}smoke
+Dialogue: 0,0:01:51.31,0:01:52.16,Caption,,0,0,0,,{\k85}offshore.
+Dialogue: 0,0:01:52.16,0:01:54.13,Caption,,0,0,0,,{\k26}Seen{\k0} {\k13}in{\k0} {\k59}context,{\k0} {\k20}the{\k0} {\k33}event{\k0} {\k20}was{\k0} {\k26}part
+Dialogue: 0,0:01:54.13,0:01:56.48,Caption,,0,0,0,,{\k13}of{\k0} {\k13}a{\k0} {\k26}much{\k0} {\k39}larger{\k0} {\k66}historical{\k0} {\k59}setting,{\k0} {\k20}not
+Dialogue: 0,0:01:56.48,0:01:57.86,Caption,,0,0,0,,{\k13}an{\k0} {\k52}isolated{\k0} {\k72}legend.
+Dialogue: 0,0:01:57.86,0:02:00.93,Caption,,0,0,0,,{\k26}Show{\k0} {\k20}the{\k0} {\k39}period{\k0} {\k46}setting{\k0} {\k79}accurately,{\k0} {\k33}using{\k0} {\k66}restrained
+Dialogue: 0,0:02:00.93,0:02:03.75,Caption,,0,0,0,,{\k72}documentary{\k0} {\k92}reconstruction{\k0} {\k39}rather{\k0} {\k26}than{\k0} {\k52}invented
+Dialogue: 0,0:02:03.75,0:02:04.60,Caption,,0,0,0,,{\k85}evidence.
+Dialogue: 0,0:02:04.60,0:02:07.08,Caption,,0,0,0,,{\k20}The{\k0} {\k39}Harlow{\k0} {\k46}account{\k0} {\k26}also{\k0} {\k59}mentioned{\k0} {\k20}two{\k0} {\k39}bright
+Dialogue: 0,0:02:07.08,0:02:10.09,Caption,,0,0,0,,{\k46}flashes{\k0} {\k39}before{\k0} {\k19}the{\k0} {\k39}vessel{\k0} {\k72}disappeared{\k0} {\k26}from{\k0} {\k59}view.
+Dialogue: 0,0:02:10.09,0:02:12.65,Caption,,0,0,0,,{\k33}Later{\k0} {\k46}writers{\k0} {\k33}often{\k0} {\k65}emphasized{\k0} {\k20}the{\k0} {\k59}strangest
+Dialogue: 0,0:02:12.65,0:02:15.72,Caption,,0,0,0,,{\k105}interpretation,{\k0} {\k33}while{\k0} {\k20}the{\k0} {\k52}original{\k0} {\k52}evidence{\k0} {\k20}was{\k0} {\k26}more
+Dialogue: 0,0:02:15.72,0:02:16.70,Caption,,0,0,0,,{\k98}restrained.
+Dialogue: 0,0:02:16.70,0:02:19.78,Caption,,0,0,0,,{\k20}Use{\k0} {\k39}maps,{\k0} {\k85}archival-style{\k0} {\k72}documents,{\k0} {\k72}equipment,{\k0} {\k20}and
+Dialogue: 0,0:02:19.78,0:02:22.26,Caption,,0,0,0,,{\k59}landscape{\k0} {\k46}details{\k0} {\k13}to{\k0} {\k26}help{\k0} {\k46}viewers{\k0} {\k39}follow{\k0} {\k19}the
+Dialogue: 0,0:02:22.26,0:02:23.25,Caption,,0,0,0,,{\k98}chronology.
+Dialogue: 0,0:02:23.25,0:02:26.52,Caption,,0,0,0,,{\k46}Another{\k0} {\k26}ship{\k0} {\k66}reportedly{\k0} {\k59}exchanged{\k0} {\k59}uncertain{\k0} {\k26}lamp{\k0} {\k46}signals
+Dialogue: 0,0:02:26.52,0:02:29.07,Caption,,0,0,0,,{\k26}with{\k0} {\k13}a{\k0} {\k39}vessel{\k0} {\k39}during{\k0} {\k39}stormy{\k0} {\k98}conditions.
+Dialogue: 0,0:02:29.07,0:02:31.30,Caption,,0,0,0,,{\k26}That{\k0} {\k72}uncertainty{\k0} {\k13}is{\k0} {\k46}central{\k0} {\k13}to{\k0} {\k20}the{\k0} {\k33}story
+Dialogue: 0,0:02:31.30,0:02:33.00,Caption,,0,0,0,,{\k19}and{\k0} {\k39}should{\k0} {\k20}not{\k0} {\k13}be{\k0} {\k39}hidden{\k0} {\k20}for{\k0} {\k20}the
+Dialogue: 0,0:02:33.00,0:02:34.04,Caption,,0,0,0,,{\k26}sake{\k0} {\k13}of{\k0} {\k66}drama.
+Dialogue: 0,0:02:34.04,0:02:37.19,Caption,,0,0,0,,{\k26}Keep{\k0} {\k59}uncertain{\k0} {\k46}details{\k0} {\k52}visually{\k0} {\k66}suggestive{\k0} {\k20}but{\k0} {\k46}clearly
+Dialogue: 0,0:02:37.19,0:02:40.52,Caption,,0,0,0,,{\k98}reconstructed,{\k0} {\k26}with{\k0} {\k13}no{\k0} {\k65}fabricated{\k0} {\k65}quotations{\k0} {\k13}or{\k0} {\k52}readable
+Dialogue: 0,0:02:40.52,0:02:41.44,Caption,,0,0,0,,{\k91}documents.
+Dialogue: 0,0:02:41.44,0:02:43.86,Caption,,0,0,0,,{\k26}When{\k0} {\k20}the{\k0} {\k46}Waratah{\k0} {\k39}failed{\k0} {\k13}to{\k0} {\k52}arrive,{\k0} {\k46}concern
+Dialogue: 0,0:02:43.86,0:02:45.43,Caption,,0,0,0,,{\k26}grew{\k0} {\k26}that{\k0} {\k20}she{\k0} {\k20}had{\k0} {\k26}been{\k0} {\k26}lost{\k0} {\k13}at
+Dialogue: 0,0:02:45.43,0:02:45.95,Caption,,0,0,0,,{\k52}sea.
+Dialogue: 0,0:02:45.95,0:02:48.05,Caption,,0,0,0,,{\k20}The{\k0} {\k26}case{\k0} {\k59}therefore{\k0} {\k46}remains{\k0} {\k13}a{\k0} {\k33}study{\k0} {\k13}in
+Dialogue: 0,0:02:48.05,0:02:50.54,Caption,,0,0,0,,{\k65}incomplete{\k0} {\k52}evidence{\k0} {\k39}rather{\k0} {\k26}than{\k0} {\k33}proof{\k0} {\k13}of{\k0} {\k20}the
+Dialogue: 0,0:02:50.54,0:02:52.24,Caption,,0,0,0,,{\k26}most{\k0} {\k72}sensational{\k0} {\k72}theory.
+Dialogue: 0,0:02:52.24,0:02:54.79,Caption,,0,0,0,,{\k33}Close{\k0} {\k20}the{\k0} {\k52}sequence{\k0} {\k13}on{\k0} {\k20}the{\k0} {\k65}unresolved{\k0} {\k52}question
+Dialogue: 0,0:02:54.79,0:02:56.95,Caption,,0,0,0,,{\k26}that{\k0} {\k33}leads{\k0} {\k59}naturally{\k0} {\k26}into{\k0} {\k20}the{\k0} {\k26}next{\k0} {\k26}part
+Dialogue: 0,0:02:56.95,0:02:58.45,Caption,,0,0,0,,{\k13}of{\k0} {\k20}the{\k0} {\k118}investigation.
+Dialogue: 0,0:02:58.45,0:03:00.81,Caption,,0,0,0,,{\k52}Searches{\k0} {\k20}did{\k0} {\k20}not{\k0} {\k39}locate{\k0} {\k13}a{\k0} {\k59}confirmed{\k0} {\k33}wreck
+Dialogue: 0,0:03:00.81,0:03:03.49,Caption,,0,0,0,,{\k13}or{\k0} {\k66}convincing{\k0} {\k33}trace{\k0} {\k13}of{\k0} {\k20}the{\k0} {\k46}missing{\k0} {\k78}steamer.
+Dialogue: 0,0:03:03.49,0:03:05.98,Caption,,0,0,0,,{\k13}To{\k0} {\k65}understand{\k0} {\k20}the{\k0} {\k92}significance,{\k0} {\k13}it{\k0} {\k33}helps{\k0} {\k13}to
+Dialogue: 0,0:03:05.98,0:03:08.73,Caption,,0,0,0,,{\k52}separate{\k0} {\k26}what{\k0} {\k79}contemporary{\k0} {\k46}records{\k0} {\k20}say{\k0} {\k26}from{\k0} {\k26}what
+Dialogue: 0,0:03:08.73,0:03:10.36,Caption,,0,0,0,,{\k33}later{\k0} {\k66}retellings{\k0} {\k65}added.
+Dialogue: 0,0:03:10.36,0:03:12.78,Caption,,0,0,0,,{\k33}Begin{\k0} {\k26}with{\k0} {\k13}a{\k0} {\k26}wide{\k0} {\k78}establishing{\k0} {\k39}view,{\k0} {\k26}then
+Dialogue: 0,0:03:12.78,0:03:15.27,Caption,,0,0,0,,{\k26}move{\k0} {\k39}toward{\k0} {\k20}the{\k0} {\k39}people{\k0} {\k20}and{\k0} {\k46}objects{\k0} {\k59}connected
+Dialogue: 0,0:03:15.27,0:03:16.51,Caption,,0,0,0,,{\k26}with{\k0} {\k20}the{\k0} {\k79}account.
+Dialogue: 0,0:03:16.51,0:03:19.53,Caption,,0,0,0,,{\k33}Later{\k0} {\k52}searches{\k0} {\k20}and{\k0} {\k52}reported{\k0} {\k33}wreck{\k0} {\k59}sightings{\k0} {\k52}produced
+Dialogue: 0,0:03:19.53,0:03:21.82,Caption,,0,0,0,,{\k98}possibilities,{\k0} {\k20}but{\k0} {\k26}none{\k0} {\k39}proved{\k0} {\k13}to{\k0} {\k13}be{\k0} {\k20}the
+Dialogue: 0,0:03:21.82,0:03:22.60,Caption,,0,0,0,,{\k78}Waratah.
+Dialogue: 0,0:03:22.60,0:03:24.89,Caption,,0,0,0,,{\k13}At{\k0} {\k26}this{\k0} {\k46}point,{\k0} {\k20}the{\k0} {\k52}timeline{\k0} {\k46}becomes{\k0} {\k26}more
+Dialogue: 0,0:03:24.89,0:03:27.31,Caption,,0,0,0,,{\k59}important{\k0} {\k26}than{\k0} {\k20}the{\k0} {\k46}rumours{\k0} {\k26}that{\k0} {\k26}grew{\k0} {\k39}around
+Dialogue: 0,0:03:27.31,0:03:28.10,Caption,,0,0,0,,{\k20}the{\k0} {\k59}case.
+Dialogue: 0,0:03:28.10,0:03:31.17,Caption,,0,0,0,,{\k26}Show{\k0} {\k20}the{\k0} {\k39}period{\k0} {\k46}setting{\k0} {\k78}accurately,{\k0} {\k33}using{\k0} {\k65}restrained
+Dialogue: 0,0:03:31.17,0:03:33.99,Caption,,0,0,0,,{\k72}documentary{\k0} {\k92}reconstruction{\k0} {\k39}rather{\k0} {\k26}than{\k0} {\k52}invented
+Dialogue: 0,0:03:33.99,0:03:34.84,Caption,,0,0,0,,{\k85}evidence.
+Dialogue: 0,0:03:34.84,0:03:37.46,Caption,,0,0,0,,{\k20}One{\k0} {\k72}explanation{\k0} {\k52}proposes{\k0} {\k26}that{\k0} {\k13}a{\k0} {\k52}powerful{\k0} {\k26}wave
+Dialogue: 0,0:03:37.46,0:03:40.34,Caption,,0,0,0,,{\k33}could{\k0} {\k26}have{\k0} {\k72}overwhelmed{\k0} {\k13}or{\k0} {\k52}capsized{\k0} {\k20}the{\k0} {\k72}vessel.
+Dialogue: 0,0:03:40.34,0:03:42.56,Caption,,0,0,0,,{\k26}That{\k0} {\k39}detail{\k0} {\k26}does{\k0} {\k20}not{\k0} {\k33}solve{\k0} {\k20}the{\k0} {\k59}mystery,
+Dialogue: 0,0:03:42.56,0:03:45.24,Caption,,0,0,0,,{\k20}but{\k0} {\k13}it{\k0} {\k33}helps{\k0} {\k59}establish{\k0} {\k26}what{\k0} {\k85}investigators{\k0} {\k33}could
+Dialogue: 0,0:03:45.24,0:03:46.35,Caption,,0,0,0,,{\k52}actually{\k0} {\k59}know.
+Dialogue: 0,0:03:46.35,0:03:49.43,Caption,,0,0,0,,{\k20}Use{\k0} {\k39}maps,{\k0} {\k85}archival-style{\k0} {\k72}documents,{\k0} {\k72}equipment,{\k0} {\k20}and
+Dialogue: 0,0:03:49.43,0:03:51.92,Caption,,0,0,0,,{\k59}landscape{\k0} {\k46}details{\k0} {\k13}to{\k0} {\k26}help{\k0} {\k46}viewers{\k0} {\k39}follow{\k0} {\k20}the
+Dialogue: 0,0:03:51.92,0:03:52.90,Caption,,0,0,0,,{\k98}chronology.
+Dialogue: 0,0:03:52.90,0:03:55.97,Caption,,0,0,0,,{\k33}Other{\k0} {\k52}theories{\k0} {\k26}have{\k0} {\k65}considered{\k0} {\k66}structural{\k0} {\k65}problems,
+Dialogue: 0,0:03:55.97,0:03:58.92,Caption,,0,0,0,,{\k46}cargo,{\k0} {\k72}stability,{\k0} {\k39}fire,{\k0} {\k20}and{\k0} {\k39}severe{\k0} {\k78}weather.
+Dialogue: 0,0:03:58.92,0:04:01.54,Caption,,0,0,0,,{\k72}Researchers{\k0} {\k26}have{\k0} {\k13}to{\k0} {\k33}weigh{\k0} {\k26}this{\k0} {\k46}account{\k0} {\k46}against
+Dialogue: 0,0:04:01.54,0:04:04.61,Caption,,0,0,0,,{\k52}physical{\k0} {\k65}evidence,{\k0} {\k52}official{\k0} {\k59}records,{\k0} {\k20}and{\k0} {\k20}the{\k0} {\k39}limits
+Dialogue: 0,0:04:04.61,0:04:05.46,Caption,,0,0,0,,{\k13}of{\k0} {\k72}memory.
+Dialogue: 0,0:04:05.46,0:04:08.60,Caption,,0,0,0,,{\k26}Keep{\k0} {\k59}uncertain{\k0} {\k46}details{\k0} {\k52}visually{\k0} {\k65}suggestive{\k0} {\k20}but{\k0} {\k46}clearly
+Dialogue: 0,0:04:08.60,0:04:11.94,Caption,,0,0,0,,{\k98}reconstructed,{\k0} {\k26}with{\k0} {\k13}no{\k0} {\k65}fabricated{\k0} {\k65}quotations{\k0} {\k13}or{\k0} {\k52}readable
+Dialogue: 0,0:04:11.94,0:04:12.86,Caption,,0,0,0,,{\k92}documents.
+Dialogue: 0,0:04:12.86,0:04:15.94,Caption,,0,0,0,,{\k46}Without{\k0} {\k13}a{\k0} {\k52}verified{\k0} {\k33}wreck{\k0} {\k39}site,{\k0} {\k85}investigators{\k0} {\k39}cannot
+Dialogue: 0,0:04:15.94,0:04:19.07,Caption,,0,0,0,,{\k79}conclusively{\k0} {\k72}reconstruct{\k0} {\k20}the{\k0} {\k33}ship's{\k0} {\k33}final{\k0} {\k78}moments.
+Dialogue: 0,0:04:19.07,0:04:22.41,Caption,,0,0,0,,{\k20}The{\k0} {\k72}distinction{\k0} {\k46}matters{\k0} {\k46}because{\k0} {\k13}an{\k0} {\k65}intriguing{\k0} {\k72}possibility
+Dialogue: 0,0:04:22.41,0:04:24.25,Caption,,0,0,0,,{\k13}is{\k0} {\k20}not{\k0} {\k20}the{\k0} {\k26}same{\k0} {\k13}as{\k0} {\k13}a{\k0} {\k79}demonstrated
+Dialogue: 0,0:04:24.25,0:04:24.83,Caption,,0,0,0,,{\k59}fact.
+Dialogue: 0,0:04:24.83,0:04:27.39,Caption,,0,0,0,,{\k33}Close{\k0} {\k20}the{\k0} {\k52}sequence{\k0} {\k13}on{\k0} {\k20}the{\k0} {\k65}unresolved{\k0} {\k52}question
+Dialogue: 0,0:04:27.39,0:04:29.55,Caption,,0,0,0,,{\k26}that{\k0} {\k33}leads{\k0} {\k59}naturally{\k0} {\k26}into{\k0} {\k20}the{\k0} {\k26}next{\k0} {\k26}part
+Dialogue: 0,0:04:29.55,0:04:31.05,Caption,,0,0,0,,{\k13}of{\k0} {\k20}the{\k0} {\k118}investigation.
+Dialogue: 0,0:04:31.05,0:04:33.01,Caption,,0,0,0,,{\k20}The{\k0} {\k13}SS{\k0} {\k46}Waratah{\k0} {\k20}was{\k0} {\k33}built{\k0} {\k13}in{\k0} {\k52}Scotland
+Dialogue: 0,0:04:33.01,0:04:35.37,Caption,,0,0,0,,{\k13}as{\k0} {\k13}a{\k0} {\k59}passenger{\k0} {\k20}and{\k0} {\k33}cargo{\k0} {\k46}steamer{\k0} {\k52}intended
+Dialogue: 0,0:04:35.37,0:04:37.00,Caption,,0,0,0,,{\k20}for{\k0} {\k20}the{\k0} {\k59}Australia{\k0} {\k65}route.
+Dialogue: 0,0:04:37.00,0:04:39.30,Caption,,0,0,0,,{\k26}Each{\k0} {\k20}new{\k0} {\k26}clue{\k0} {\k46}changed{\k0} {\k20}the{\k0} {\k59}questions{\k0} {\k33}being
+Dialogue: 0,0:04:39.30,0:04:41.39,Caption,,0,0,0,,{\k46}asked,{\k0} {\k26}even{\k0} {\k26}when{\k0} {\k13}it{\k0} {\k39}failed{\k0} {\k13}to{\k0} {\k46}provide
+Dialogue: 0,0:04:41.39,0:04:42.57,Caption,,0,0,0,,{\k13}a{\k0} {\k33}final{\k0} {\k72}answer.
+Dialogue: 0,0:04:42.57,0:04:44.99,Caption,,0,0,0,,{\k33}Begin{\k0} {\k26}with{\k0} {\k13}a{\k0} {\k26}wide{\k0} {\k78}establishing{\k0} {\k39}view,{\k0} {\k26}then
+Dialogue: 0,0:04:44.99,0:04:47.48,Caption,,0,0,0,,{\k26}move{\k0} {\k39}toward{\k0} {\k20}the{\k0} {\k39}people{\k0} {\k20}and{\k0} {\k46}objects{\k0} {\k59}connected
+Dialogue: 0,0:04:47.48,0:04:48.72,Caption,,0,0,0,,{\k26}with{\k0} {\k20}the{\k0} {\k79}account.
+Dialogue: 0,0:04:48.72,0:04:51.47,Caption,,0,0,0,,{\k33}After{\k0} {\k65}completing{\k0} {\k46}voyages{\k0} {\k13}to{\k0} {\k72}Australia,{\k0} {\k20}the{\k0} {\k26}ship
+Dialogue: 0,0:04:51.47,0:04:53.82,Caption,,0,0,0,,{\k52}returned{\k0} {\k13}to{\k0} {\k33}South{\k0} {\k39}Africa{\k0} {\k39}during{\k0} {\k20}the{\k0} {\k39}winter
+Dialogue: 0,0:04:53.82,0:04:54.54,Caption,,0,0,0,,{\k13}of{\k0} {\k59}1909.
+Dialogue: 0,0:04:54.54,0:04:56.51,Caption,,0,0,0,,{\k26}Seen{\k0} {\k13}in{\k0} {\k59}context,{\k0} {\k20}the{\k0} {\k33}event{\k0} {\k20}was{\k0} {\k26}part
+Dialogue: 0,0:04:56.51,0:04:58.86,Caption,,0,0,0,,{\k13}of{\k0} {\k13}a{\k0} {\k26}much{\k0} {\k39}larger{\k0} {\k65}historical{\k0} {\k59}setting,{\k0} {\k20}not
+Dialogue: 0,0:04:58.86,0:05:00.24,Caption,,0,0,0,,{\k13}an{\k0} {\k52}isolated{\k0} {\k72}legend.
+Dialogue: 0,0:05:00.24,0:05:03.31,Caption,,0,0,0,,{\k26}Show{\k0} {\k20}the{\k0} {\k39}period{\k0} {\k46}setting{\k0} {\k79}accurately,{\k0} {\k33}using{\k0} {\k65}restrained
+Dialogue: 0,0:05:03.31,0:05:06.13,Caption,,0,0,0,,{\k72}documentary{\k0} {\k92}reconstruction{\k0} {\k39}rather{\k0} {\k26}than{\k0} {\k52}invented
+Dialogue: 0,0:05:06.13,0:05:06.98,Caption,,0,0,0,,{\k85}evidence.
+Dialogue: 0,0:05:06.98,0:05:09.00,Caption,,0,0,0,,{\k13}On{\k0} {\k13}1{\k0} {\k26}July{\k0} {\k39}1909,{\k0} {\k20}the{\k0} {\k46}Waratah{\k0} {\k46}reached
+Dialogue: 0,0:05:09.00,0:05:11.49,Caption,,0,0,0,,{\k39}Durban{\k0} {\k26}with{\k0} {\k65}passengers{\k0} {\k20}and{\k0} {\k26}crew{\k0} {\k72}aboard.
+Dialogue: 0,0:05:11.49,0:05:14.05,Caption,,0,0,0,,{\k33}Later{\k0} {\k46}writers{\k0} {\k33}often{\k0} {\k65}emphasized{\k0} {\k19}the{\k0} {\k59}strangest
+Dialogue: 0,0:05:14.05,0:05:17.12,Caption,,0,0,0,,{\k105}interpretation,{\k0} {\k33}while{\k0} {\k20}the{\k0} {\k52}original{\k0} {\k52}evidence{\k0} {\k20}was{\k0} {\k26}more
+Dialogue: 0,0:05:17.12,0:05:18.10,Caption,,0,0,0,,{\k98}restrained.
+Dialogue: 0,0:05:18.10,0:05:21.18,Caption,,0,0,0,,{\k20}Use{\k0} {\k39}maps,{\k0} {\k85}archival-style{\k0} {\k72}documents,{\k0} {\k72}equipment,{\k0} {\k19}and
+Dialogue: 0,0:05:21.18,0:05:23.66,Caption,,0,0,0,,{\k59}landscape{\k0} {\k46}details{\k0} {\k13}to{\k0} {\k26}help{\k0} {\k46}viewers{\k0} {\k39}follow{\k0} {\k20}the
+Dialogue: 0,0:05:23.66,0:05:24.65,Caption,,0,0,0,,{\k98}chronology.
+Dialogue: 0,0:05:24.65,0:05:26.87,Caption,,0,0,0,,{\k20}She{\k0} {\k33}later{\k0} {\k52}departed{\k0} {\k20}for{\k0} {\k26}Cape{\k0} {\k39}Town,{\k0} {\k33}where
+Dialogue: 0,0:05:26.87,0:05:28.57,Caption,,0,0,0,,{\k20}she{\k0} {\k20}was{\k0} {\k52}expected{\k0} {\k13}to{\k0} {\k39}arrive{\k0} {\k13}by{\k0} {\k13}29
+Dialogue: 0,0:05:28.57,0:05:29.16,Caption,,0,0,0,,{\k59}July.
+Dialogue: 0,0:05:29.16,0:05:31.39,Caption,,0,0,0,,{\k26}That{\k0} {\k72}uncertainty{\k0} {\k13}is{\k0} {\k46}central{\k0} {\k13}to{\k0} {\k20}the{\k0} {\k33}story
+Dialogue: 0,0:05:31.39,0:05:33.09,Caption,,0,0,0,,{\k20}and{\k0} {\k39}should{\k0} {\k20}not{\k0} {\k13}be{\k0} {\k39}hidden{\k0} {\k20}for{\k0} {\k20}the
+Dialogue: 0,0:05:33.09,0:05:34.13,Caption,,0,0,0,,{\k26}sake{\k0} {\k13}of{\k0} {\k65}drama.
+Dialogue: 0,0:05:34.13,0:05:37.28,Caption,,0,0,0,,{\k26}Keep{\k0} {\k59}uncertain{\k0} {\k46}details{\k0} {\k52}visually{\k0} {\k66}suggestive{\k0} {\k19}but{\k0} {\k46}clearly
+Dialogue: 0,0:05:37.28,0:05:40.61,Caption,,0,0,0,,{\k98}reconstructed,{\k0} {\k26}with{\k0} {\k13}no{\k0} {\k65}fabricated{\k0} {\k66}quotations{\k0} {\k13}or{\k0} {\k52}readable
+Dialogue: 0,0:05:40.61,0:05:41.53,Caption,,0,0,0,,{\k92}documents.
+Dialogue: 0,0:05:41.53,0:05:44.41,Caption,,0,0,0,,{\k20}The{\k0} {\k26}ship{\k0} {\k46}carried{\k0} {\k19}211{\k0} {\k52}people,{\k0} {\k59}including{\k0} {\k65}passengers
+Dialogue: 0,0:05:44.41,0:05:46.37,Caption,,0,0,0,,{\k20}and{\k0} {\k39}crew,{\k0} {\k13}on{\k0} {\k20}the{\k0} {\k33}final{\k0} {\k72}voyage.
+Dialogue: 0,0:05:46.37,0:05:48.47,Caption,,0,0,0,,{\k20}The{\k0} {\k26}case{\k0} {\k59}therefore{\k0} {\k46}remains{\k0} {\k13}a{\k0} {\k33}study{\k0} {\k13}in
+Dialogue: 0,0:05:48.47,0:05:50.95,Caption,,0,0,0,,{\k65}incomplete{\k0} {\k52}evidence{\k0} {\k39}rather{\k0} {\k26}than{\k0} {\k33}proof{\k0} {\k13}of{\k0} {\k19}the
+Dialogue: 0,0:05:50.95,0:05:52.65,Caption,,0,0,0,,{\k26}most{\k0} {\k72}sensational{\k0} {\k72}theory.
+Dialogue: 0,0:05:52.65,0:05:55.21,Caption,,0,0,0,,{\k33}Close{\k0} {\k19}the{\k0} {\k52}sequence{\k0} {\k13}on{\k0} {\k20}the{\k0} {\k65}unresolved{\k0} {\k52}question
+Dialogue: 0,0:05:55.21,0:05:57.37,Caption,,0,0,0,,{\k26}that{\k0} {\k33}leads{\k0} {\k59}naturally{\k0} {\k26}into{\k0} {\k20}the{\k0} {\k26}next{\k0} {\k26}part
+Dialogue: 0,0:05:57.37,0:05:58.87,Caption,,0,0,0,,{\k13}of{\k0} {\k20}the{\k0} {\k118}investigation.
+Dialogue: 0,0:05:58.87,0:06:01.16,Caption,,0,0,0,,{\k20}The{\k0} {\k33}coast{\k0} {\k19}was{\k0} {\k46}exposed{\k0} {\k13}to{\k0} {\k59}difficult{\k0} {\k39}winter
+Dialogue: 0,0:06:01.16,0:06:04.56,Caption,,0,0,0,,{\k59}weather,{\k0} {\k33}heavy{\k0} {\k39}seas,{\k0} {\k20}and{\k0} {\k59}dangerous{\k0} {\k33}ocean{\k0} {\k98}conditions.
+Dialogue: 0,0:06:04.56,0:06:07.05,Caption,,0,0,0,,{\k13}To{\k0} {\k65}understand{\k0} {\k20}the{\k0} {\k92}significance,{\k0} {\k13}it{\k0} {\k33}helps{\k0} {\k13}to
+Dialogue: 0,0:06:07.05,0:06:09.80,Caption,,0,0,0,,{\k52}separate{\k0} {\k26}what{\k0} {\k79}contemporary{\k0} {\k46}records{\k0} {\k20}say{\k0} {\k26}from{\k0} {\k26}what
+Dialogue: 0,0:06:09.80,0:06:11.44,Caption,,0,0,0,,{\k33}later{\k0} {\k65}retellings{\k0} {\k66}added.
+Dialogue: 0,0:06:11.44,0:06:13.86,Caption,,0,0,0,,{\k33}Begin{\k0} {\k26}with{\k0} {\k13}a{\k0} {\k26}wide{\k0} {\k79}establishing{\k0} {\k39}view,{\k0} {\k26}then
+Dialogue: 0,0:06:13.86,0:06:16.34,Caption,,0,0,0,,{\k26}move{\k0} {\k39}toward{\k0} {\k20}the{\k0} {\k39}people{\k0} {\k20}and{\k0} {\k46}objects{\k0} {\k59}connected
+Dialogue: 0,0:06:16.34,0:06:17.59,Caption,,0,0,0,,{\k26}with{\k0} {\k20}the{\k0} {\k79}account.
+Dialogue: 0,0:06:17.59,0:06:19.62,Caption,,0,0,0,,{\k13}A{\k0} {\k52}reported{\k0} {\k52}sighting{\k0} {\k13}by{\k0} {\k19}the{\k0} {\k13}SS{\k0} {\k39}Harlow
+Dialogue: 0,0:06:19.62,0:06:22.10,Caption,,0,0,0,,{\k59}described{\k0} {\k13}a{\k0} {\k33}large{\k0} {\k46}steamer{\k0} {\k19}and{\k0} {\k46}unusual{\k0} {\k33}smoke
+Dialogue: 0,0:06:22.10,0:06:22.95,Caption,,0,0,0,,{\k85}offshore.
+Dialogue: 0,0:06:22.95,0:06:25.24,Caption,,0,0,0,,{\k13}At{\k0} {\k26}this{\k0} {\k46}point,{\k0} {\k20}the{\k0} {\k52}timeline{\k0} {\k46}becomes{\k0} {\k26}more
+Dialogue: 0,0:06:25.24,0:06:27.66,Caption,,0,0,0,,{\k59}important{\k0} {\k26}than{\k0} {\k20}the{\k0} {\k46}rumours{\k0} {\k26}that{\k0} {\k26}grew{\k0} {\k39}around
+Dialogue: 0,0:06:27.66,0:06:28.45,Caption,,0,0,0,,{\k20}the{\k0} {\k59}case.
+Dialogue: 0,0:06:28.45,0:06:31.52,Caption,,0,0,0,,{\k26}Show{\k0} {\k20}the{\k0} {\k39}period{\k0} {\k46}setting{\k0} {\k78}accurately,{\k0} {\k33}using{\k0} {\k65}restrained
+Dialogue: 0,0:06:31.52,0:06:34.34,Caption,,0,0,0,,{\k72}documentary{\k0} {\k92}reconstruction{\k0} {\k39}rather{\k0} {\k26}than{\k0} {\k52}invented
+Dialogue: 0,0:06:34.34,0:06:35.19,Caption,,0,0,0,,{\k85}evidence.
+Dialogue: 0,0:06:35.19,0:06:37.68,Caption,,0,0,0,,{\k20}The{\k0} {\k39}Harlow{\k0} {\k46}account{\k0} {\k26}also{\k0} {\k59}mentioned{\k0} {\k20}two{\k0} {\k39}bright
+Dialogue: 0,0:06:37.68,0:06:40.69,Caption,,0,0,0,,{\k46}flashes{\k0} {\k39}before{\k0} {\k20}the{\k0} {\k39}vessel{\k0} {\k72}disappeared{\k0} {\k26}from{\k0} {\k59}view.
+Dialogue: 0,0:06:40.69,0:06:42.91,Caption,,0,0,0,,{\k26}That{\k0} {\k39}detail{\k0} {\k26}does{\k0} {\k20}not{\k0} {\k33}solve{\k0} {\k20}the{\k0} {\k59}mystery,
+Dialogue: 0,0:06:42.91,0:06:45.60,Caption,,0,0,0,,{\k20}but{\k0} {\k13}it{\k0} {\k33}helps{\k0} {\k59}establish{\k0} {\k26}what{\k0} {\k85}investigators{\k0} {\k33}could
+Dialogue: 0,0:06:45.60,0:06:46.71,Caption,,0,0,0,,{\k52}actually{\k0} {\k59}know.
+Dialogue: 0,0:06:46.71,0:06:49.78,Caption,,0,0,0,,{\k19}Use{\k0} {\k39}maps,{\k0} {\k85}archival-style{\k0} {\k72}documents,{\k0} {\k72}equipment,{\k0} {\k20}and
+Dialogue: 0,0:06:49.78,0:06:52.27,Caption,,0,0,0,,{\k59}landscape{\k0} {\k46}details{\k0} {\k13}to{\k0} {\k26}help{\k0} {\k46}viewers{\k0} {\k39}follow{\k0} {\k20}the
+Dialogue: 0,0:06:52.27,0:06:53.25,Caption,,0,0,0,,{\k98}chronology.
+Dialogue: 0,0:06:53.25,0:06:56.52,Caption,,0,0,0,,{\k46}Another{\k0} {\k26}ship{\k0} {\k65}reportedly{\k0} {\k59}exchanged{\k0} {\k59}uncertain{\k0} {\k26}lamp{\k0} {\k46}signals
+Dialogue: 0,0:06:56.52,0:06:59.07,Caption,,0,0,0,,{\k26}with{\k0} {\k13}a{\k0} {\k39}vessel{\k0} {\k39}during{\k0} {\k39}stormy{\k0} {\k98}conditions.
+Dialogue: 0,0:06:59.07,0:07:01.69,Caption,,0,0,0,,{\k72}Researchers{\k0} {\k26}have{\k0} {\k13}to{\k0} {\k33}weigh{\k0} {\k26}this{\k0} {\k46}account{\k0} {\k46}against
+Dialogue: 0,0:07:01.69,0:07:04.77,Caption,,0,0,0,,{\k52}physical{\k0} {\k65}evidence,{\k0} {\k52}official{\k0} {\k59}records,{\k0} {\k19}and{\k0} {\k20}the{\k0} {\k39}limits
+Dialogue: 0,0:07:04.77,0:07:05.62,Caption,,0,0,0,,{\k13}of{\k0} {\k72}memory.
+Dialogue: 0,0:07:05.62,0:07:08.76,Caption,,0,0,0,,{\k26}Keep{\k0} {\k59}uncertain{\k0} {\k46}details{\k0} {\k52}visually{\k0} {\k65}suggestive{\k0} {\k20}but{\k0} {\k46}clearly
+Dialogue: 0,0:07:08.76,0:07:12.10,Caption,,0,0,0,,{\k98}reconstructed,{\k0} {\k26}with{\k0} {\k13}no{\k0} {\k65}fabricated{\k0} {\k65}quotations{\k0} {\k13}or{\k0} {\k52}readable
+Dialogue: 0,0:07:12.10,0:07:13.01,Caption,,0,0,0,,{\k92}documents.
+Dialogue: 0,0:07:13.01,0:07:15.44,Caption,,0,0,0,,{\k26}When{\k0} {\k20}the{\k0} {\k46}Waratah{\k0} {\k39}failed{\k0} {\k13}to{\k0} {\k52}arrive,{\k0} {\k46}concern
+Dialogue: 0,0:07:15.44,0:07:17.00,Caption,,0,0,0,,{\k26}grew{\k0} {\k26}that{\k0} {\k20}she{\k0} {\k20}had{\k0} {\k26}been{\k0} {\k26}lost{\k0} {\k13}at
+Dialogue: 0,0:07:17.00,0:07:17.53,Caption,,0,0,0,,{\k52}sea.
+Dialogue: 0,0:07:17.53,0:07:20.87,Caption,,0,0,0,,{\k20}The{\k0} {\k72}distinction{\k0} {\k46}matters{\k0} {\k46}because{\k0} {\k13}an{\k0} {\k65}intriguing{\k0} {\k72}possibility
+Dialogue: 0,0:07:20.87,0:07:22.70,Caption,,0,0,0,,{\k13}is{\k0} {\k19}not{\k0} {\k20}the{\k0} {\k26}same{\k0} {\k13}as{\k0} {\k13}a{\k0} {\k79}demonstrated
+Dialogue: 0,0:07:22.70,0:07:23.29,Caption,,0,0,0,,{\k59}fact.
+Dialogue: 0,0:07:23.29,0:07:25.84,Caption,,0,0,0,,{\k33}Close{\k0} {\k20}the{\k0} {\k52}sequence{\k0} {\k13}on{\k0} {\k20}the{\k0} {\k65}unresolved{\k0} {\k52}question
+Dialogue: 0,0:07:25.84,0:07:28.00,Caption,,0,0,0,,{\k26}that{\k0} {\k33}leads{\k0} {\k59}naturally{\k0} {\k26}into{\k0} {\k20}the{\k0} {\k26}next{\k0} {\k26}part
+Dialogue: 0,0:07:28.00,0:07:29.50,Caption,,0,0,0,,{\k13}of{\k0} {\k20}the{\k0} {\k118}investigation.
+Dialogue: 0,0:07:29.50,0:07:31.86,Caption,,0,0,0,,{\k52}Searches{\k0} {\k20}did{\k0} {\k20}not{\k0} {\k39}locate{\k0} {\k13}a{\k0} {\k59}confirmed{\k0} {\k33}wreck
+Dialogue: 0,0:07:31.86,0:07:34.54,Caption,,0,0,0,,{\k13}or{\k0} {\k66}convincing{\k0} {\k33}trace{\k0} {\k13}of{\k0} {\k20}the{\k0} {\k46}missing{\k0} {\k78}steamer.
+Dialogue: 0,0:07:34.54,0:07:36.83,Caption,,0,0,0,,{\k26}Each{\k0} {\k20}new{\k0} {\k26}clue{\k0} {\k46}changed{\k0} {\k19}the{\k0} {\k59}questions{\k0} {\k33}being
+Dialogue: 0,0:07:36.83,0:07:38.93,Caption,,0,0,0,,{\k46}asked,{\k0} {\k26}even{\k0} {\k26}when{\k0} {\k13}it{\k0} {\k39}failed{\k0} {\k13}to{\k0} {\k46}provide
+Dialogue: 0,0:07:38.93,0:07:40.11,Caption,,0,0,0,,{\k13}a{\k0} {\k33}final{\k0} {\k72}answer.
+Dialogue: 0,0:07:40.11,0:07:42.53,Caption,,0,0,0,,{\k33}Begin{\k0} {\k26}with{\k0} {\k13}a{\k0} {\k26}wide{\k0} {\k78}establishing{\k0} {\k39}view,{\k0} {\k26}then
+Dialogue: 0,0:07:42.53,0:07:45.01,Caption,,0,0,0,,{\k26}move{\k0} {\k39}toward{\k0} {\k20}the{\k0} {\k39}people{\k0} {\k20}and{\k0} {\k46}objects{\k0} {\k59}connected
+Dialogue: 0,0:07:45.01,0:07:46.26,Caption,,0,0,0,,{\k26}with{\k0} {\k20}the{\k0} {\k79}account.
+Dialogue: 0,0:07:46.26,0:07:49.27,Caption,,0,0,0,,{\k33}Later{\k0} {\k52}searches{\k0} {\k20}and{\k0} {\k52}reported{\k0} {\k33}wreck{\k0} {\k59}sightings{\k0} {\k52}produced
+Dialogue: 0,0:07:49.27,0:07:51.56,Caption,,0,0,0,,{\k98}possibilities,{\k0} {\k20}but{\k0} {\k26}none{\k0} {\k39}proved{\k0} {\k13}to{\k0} {\k13}be{\k0} {\k20}the
+Dialogue: 0,0:07:51.56,0:07:52.34,Caption,,0,0,0,,{\k79}Waratah.
+Dialogue: 0,0:07:52.34,0:07:54.31,Caption,,0,0,0,,{\k26}Seen{\k0} {\k13}in{\k0} {\k59}context,{\k0} {\k20}the{\k0} {\k33}event{\k0} {\k20}was{\k0} {\k26}part
+Dialogue: 0,0:07:54.31,0:07:56.66,Caption,,0,0,0,,{\k13}of{\k0} {\k13}a{\k0} {\k26}much{\k0} {\k39}larger{\k0} {\k65}historical{\k0} {\k59}setting,{\k0} {\k20}not
+Dialogue: 0,0:07:56.66,0:07:58.04,Caption,,0,0,0,,{\k13}an{\k0} {\k52}isolated{\k0} {\k72}legend.
+Dialogue: 0,0:07:58.04,0:08:01.11,Caption,,0,0,0,,{\k26}Show{\k0} {\k20}the{\k0} {\k39}period{\k0} {\k46}setting{\k0} {\k78}accurately,{\k0} {\k33}using{\k0} {\k65}restrained
+Dialogue: 0,0:08:01.11,0:08:03.93,Caption,,0,0,0,,{\k72}documentary{\k0} {\k92}reconstruction{\k0} {\k39}rather{\k0} {\k26}than{\k0} {\k52}invented
+Dialogue: 0,0:08:03.93,0:08:04.78,Caption,,0,0,0,,{\k85}evidence.
+Dialogue: 0,0:08:04.78,0:08:07.39,Caption,,0,0,0,,{\k20}One{\k0} {\k72}explanation{\k0} {\k52}proposes{\k0} {\k26}that{\k0} {\k13}a{\k0} {\k52}powerful{\k0} {\k26}wave
+Dialogue: 0,0:08:07.39,0:08:10.27,Caption,,0,0,0,,{\k33}could{\k0} {\k26}have{\k0} {\k72}overwhelmed{\k0} {\k13}or{\k0} {\k52}capsized{\k0} {\k19}the{\k0} {\k72}vessel.
+Dialogue: 0,0:08:10.27,0:08:12.83,Caption,,0,0,0,,{\k33}Later{\k0} {\k46}writers{\k0} {\k33}often{\k0} {\k65}emphasized{\k0} {\k20}the{\k0} {\k59}strangest
+Dialogue: 0,0:08:12.83,0:08:15.90,Caption,,0,0,0,,{\k105}interpretation,{\k0} {\k33}while{\k0} {\k20}the{\k0} {\k52}original{\k0} {\k52}evidence{\k0} {\k20}was{\k0} {\k26}more
+Dialogue: 0,0:08:15.90,0:08:16.88,Caption,,0,0,0,,{\k98}restrained.
+Dialogue: 0,0:08:16.88,0:08:19.96,Caption,,0,0,0,,{\k20}Use{\k0} {\k39}maps,{\k0} {\k85}archival-style{\k0} {\k72}documents,{\k0} {\k72}equipment,{\k0} {\k20}and
+Dialogue: 0,0:08:19.96,0:08:22.45,Caption,,0,0,0,,{\k59}landscape{\k0} {\k46}details{\k0} {\k13}to{\k0} {\k26}help{\k0} {\k46}viewers{\k0} {\k39}follow{\k0} {\k20}the
+Dialogue: 0,0:08:22.45,0:08:23.43,Caption,,0,0,0,,{\k98}chronology.
+Dialogue: 0,0:08:23.43,0:08:26.50,Caption,,0,0,0,,{\k33}Other{\k0} {\k52}theories{\k0} {\k26}have{\k0} {\k65}considered{\k0} {\k66}structural{\k0} {\k65}problems,
+Dialogue: 0,0:08:26.50,0:08:29.45,Caption,,0,0,0,,{\k46}cargo,{\k0} {\k72}stability,{\k0} {\k39}fire,{\k0} {\k20}and{\k0} {\k39}severe{\k0} {\k79}weather.
+Dialogue: 0,0:08:29.45,0:08:31.67,Caption,,0,0,0,,{\k26}That{\k0} {\k72}uncertainty{\k0} {\k13}is{\k0} {\k46}central{\k0} {\k13}to{\k0} {\k20}the{\k0} {\k33}story
+Dialogue: 0,0:08:31.67,0:08:33.37,Caption,,0,0,0,,{\k19}and{\k0} {\k39}should{\k0} {\k20}not{\k0} {\k13}be{\k0} {\k39}hidden{\k0} {\k20}for{\k0} {\k20}the
+Dialogue: 0,0:08:33.37,0:08:34.42,Caption,,0,0,0,,{\k26}sake{\k0} {\k13}of{\k0} {\k66}drama.
+Dialogue: 0,0:08:34.42,0:08:37.56,Caption,,0,0,0,,{\k26}Keep{\k0} {\k59}uncertain{\k0} {\k46}details{\k0} {\k52}visually{\k0} {\k65}suggestive{\k0} {\k20}but{\k0} {\k46}clearly
+Dialogue: 0,0:08:37.56,0:08:40.90,Caption,,0,0,0,,{\k98}reconstructed,{\k0} {\k26}with{\k0} {\k13}no{\k0} {\k65}fabricated{\k0} {\k65}quotations{\k0} {\k13}or{\k0} {\k52}readable
+Dialogue: 0,0:08:40.90,0:08:41.82,Caption,,0,0,0,,{\k92}documents.
+Dialogue: 0,0:08:41.82,0:08:44.89,Caption,,0,0,0,,{\k46}Without{\k0} {\k13}a{\k0} {\k52}verified{\k0} {\k33}wreck{\k0} {\k39}site,{\k0} {\k85}investigators{\k0} {\k39}cannot
+Dialogue: 0,0:08:44.89,0:08:48.03,Caption,,0,0,0,,{\k79}conclusively{\k0} {\k72}reconstruct{\k0} {\k19}the{\k0} {\k33}ship's{\k0} {\k33}final{\k0} {\k79}moments.
+Dialogue: 0,0:08:48.03,0:08:50.13,Caption,,0,0,0,,{\k19}The{\k0} {\k26}case{\k0} {\k59}therefore{\k0} {\k46}remains{\k0} {\k13}a{\k0} {\k33}study{\k0} {\k13}in
+Dialogue: 0,0:08:50.13,0:08:52.61,Caption,,0,0,0,,{\k65}incomplete{\k0} {\k52}evidence{\k0} {\k39}rather{\k0} {\k26}than{\k0} {\k33}proof{\k0} {\k13}of{\k0} {\k20}the
+Dialogue: 0,0:08:52.61,0:08:54.31,Caption,,0,0,0,,{\k26}most{\k0} {\k72}sensational{\k0} {\k72}theory.
+Dialogue: 0,0:08:54.31,0:08:56.87,Caption,,0,0,0,,{\k33}Close{\k0} {\k20}the{\k0} {\k52}sequence{\k0} {\k13}on{\k0} {\k20}the{\k0} {\k65}unresolved{\k0} {\k52}question
+Dialogue: 0,0:08:56.87,0:08:59.03,Caption,,0,0,0,,{\k26}that{\k0} {\k33}leads{\k0} {\k59}naturally{\k0} {\k26}into{\k0} {\k19}the{\k0} {\k26}next{\k0} {\k26}part
+Dialogue: 0,0:08:59.03,0:09:00.53,Caption,,0,0,0,,{\k13}of{\k0} {\k20}the{\k0} {\k118}investigation.
+Dialogue: 0,0:09:00.53,0:09:02.50,Caption,,0,0,0,,{\k19}The{\k0} {\k13}SS{\k0} {\k46}Waratah{\k0} {\k20}was{\k0} {\k33}built{\k0} {\k13}in{\k0} {\k52}Scotland
+Dialogue: 0,0:09:02.50,0:09:04.85,Caption,,0,0,0,,{\k13}as{\k0} {\k13}a{\k0} {\k59}passenger{\k0} {\k20}and{\k0} {\k33}cargo{\k0} {\k46}steamer{\k0} {\k52}intended
+Dialogue: 0,0:09:04.85,0:09:06.49,Caption,,0,0,0,,{\k20}for{\k0} {\k19}the{\k0} {\k59}Australia{\k0} {\k65}route.
+Dialogue: 0,0:09:06.49,0:09:08.97,Caption,,0,0,0,,{\k13}To{\k0} {\k66}understand{\k0} {\k19}the{\k0} {\k92}significance,{\k0} {\k13}it{\k0} {\k33}helps{\k0} {\k13}to
+Dialogue: 0,0:09:08.97,0:09:11.72,Caption,,0,0,0,,{\k52}separate{\k0} {\k26}what{\k0} {\k78}contemporary{\k0} {\k46}records{\k0} {\k20}say{\k0} {\k26}from{\k0} {\k26}what
+Dialogue: 0,0:09:11.72,0:09:13.36,Caption,,0,0,0,,{\k33}later{\k0} {\k65}retellings{\k0} {\k65}added.
+Dialogue: 0,0:09:13.36,0:09:15.78,Caption,,0,0,0,,{\k33}Begin{\k0} {\k26}with{\k0} {\k13}a{\k0} {\k26}wide{\k0} {\k78}establishing{\k0} {\k39}view,{\k0} {\k26}then
+Dialogue: 0,0:09:15.78,0:09:18.26,Caption,,0,0,0,,{\k26}move{\k0} {\k39}toward{\k0} {\k20}the{\k0} {\k39}people{\k0} {\k20}and{\k0} {\k46}objects{\k0} {\k59}connected
+Dialogue: 0,0:09:18.26,0:09:19.51,Caption,,0,0,0,,{\k26}with{\k0} {\k20}the{\k0} {\k78}account.
+Dialogue: 0,0:09:19.51,0:09:22.26,Caption,,0,0,0,,{\k33}After{\k0} {\k65}completing{\k0} {\k46}voyages{\k0} {\k13}to{\k0} {\k72}Australia,{\k0} {\k20}the{\k0} {\k26}ship
+Dialogue: 0,0:09:22.26,0:09:24.61,Caption,,0,0,0,,{\k52}returned{\k0} {\k13}to{\k0} {\k33}South{\k0} {\k39}Africa{\k0} {\k39}during{\k0} {\k20}the{\k0} {\k39}winter
+Dialogue: 0,0:09:24.61,0:09:25.33,Caption,,0,0,0,,{\k13}of{\k0} {\k59}1909.
+Dialogue: 0,0:09:25.33,0:09:27.62,Caption,,0,0,0,,{\k13}At{\k0} {\k26}this{\k0} {\k46}point,{\k0} {\k20}the{\k0} {\k52}timeline{\k0} {\k46}becomes{\k0} {\k26}more
+Dialogue: 0,0:09:27.62,0:09:30.04,Caption,,0,0,0,,{\k59}important{\k0} {\k26}than{\k0} {\k20}the{\k0} {\k46}rumours{\k0} {\k26}that{\k0} {\k26}grew{\k0} {\k39}around
+Dialogue: 0,0:09:30.04,0:09:30.83,Caption,,0,0,0,,{\k20}the{\k0} {\k59}case.
+Dialogue: 0,0:09:30.83,0:09:33.90,Caption,,0,0,0,,{\k26}Show{\k0} {\k20}the{\k0} {\k39}period{\k0} {\k46}setting{\k0} {\k79}accurately,{\k0} {\k33}using{\k0} {\k65}restrained
+Dialogue: 0,0:09:33.90,0:09:36.72,Caption,,0,0,0,,{\k72}documentary{\k0} {\k92}reconstruction{\k0} {\k39}rather{\k0} {\k26}than{\k0} {\k52}invented
+Dialogue: 0,0:09:36.72,0:09:37.57,Caption,,0,0,0,,{\k85}evidence.
+Dialogue: 0,0:09:37.57,0:09:39.60,Caption,,0,0,0,,{\k13}On{\k0} {\k13}1{\k0} {\k26}July{\k0} {\k39}1909,{\k0} {\k20}the{\k0} {\k46}Waratah{\k0} {\k46}reached
+Dialogue: 0,0:09:39.60,0:09:42.09,Caption,,0,0,0,,{\k39}Durban{\k0} {\k26}with{\k0} {\k65}passengers{\k0} {\k19}and{\k0} {\k26}crew{\k0} {\k72}aboard.
+Dialogue: 0,0:09:42.09,0:09:44.31,Caption,,0,0,0,,{\k26}That{\k0} {\k39}detail{\k0} {\k26}does{\k0} {\k20}not{\k0} {\k33}solve{\k0} {\k20}the{\k0} {\k59}mystery,
+Dialogue: 0,0:09:44.31,0:09:46.99,Caption,,0,0,0,,{\k20}but{\k0} {\k13}it{\k0} {\k33}helps{\k0} {\k59}establish{\k0} {\k26}what{\k0} {\k85}investigators{\k0} {\k33}could
+Dialogue: 0,0:09:46.99,0:09:48.11,Caption,,0,0,0,,{\k52}actually{\k0} {\k59}know.
+Dialogue: 0,0:09:48.11,0:09:51.18,Caption,,0,0,0,,{\k20}Use{\k0} {\k39}maps,{\k0} {\k85}archival-style{\k0} {\k72}documents,{\k0} {\k72}equipment,{\k0} {\k20}and
+Dialogue: 0,0:09:51.18,0:09:53.67,Caption,,0,0,0,,{\k59}landscape{\k0} {\k46}details{\k0} {\k13}to{\k0} {\k26}help{\k0} {\k46}viewers{\k0} {\k39}follow{\k0} {\k20}the
+Dialogue: 0,0:09:53.67,0:09:54.65,Caption,,0,0,0,,{\k98}chronology.
+Dialogue: 0,0:09:54.65,0:09:56.88,Caption,,0,0,0,,{\k20}She{\k0} {\k33}later{\k0} {\k52}departed{\k0} {\k20}for{\k0} {\k26}Cape{\k0} {\k39}Town,{\k0} {\k33}where
+Dialogue: 0,0:09:56.88,0:09:58.58,Caption,,0,0,0,,{\k20}she{\k0} {\k20}was{\k0} {\k52}expected{\k0} {\k13}to{\k0} {\k39}arrive{\k0} {\k13}by{\k0} {\k13}29
+Dialogue: 0,0:09:58.58,0:09:59.16,Caption,,0,0,0,,{\k59}July.
+Dialogue: 0,0:09:59.16,0:10:01.78,Caption,,0,0,0,,{\k72}Researchers{\k0} {\k26}have{\k0} {\k13}to{\k0} {\k33}weigh{\k0} {\k26}this{\k0} {\k46}account{\k0} {\k46}against
+Dialogue: 0,0:10:01.78,0:10:04.86,Caption,,0,0,0,,{\k52}physical{\k0} {\k65}evidence,{\k0} {\k52}official{\k0} {\k59}records,{\k0} {\k20}and{\k0} {\k20}the{\k0} {\k39}limits
+Dialogue: 0,0:10:04.86,0:10:05.71,Caption,,0,0,0,,{\k13}of{\k0} {\k72}memory.
+Dialogue: 0,0:10:05.71,0:10:08.85,Caption,,0,0,0,,{\k26}Keep{\k0} {\k59}uncertain{\k0} {\k46}details{\k0} {\k52}visually{\k0} {\k65}suggestive{\k0} {\k20}but{\k0} {\k46}clearly
+Dialogue: 0,0:10:08.85,0:10:12.19,Caption,,0,0,0,,{\k98}reconstructed,{\k0} {\k26}with{\k0} {\k13}no{\k0} {\k65}fabricated{\k0} {\k65}quotations{\k0} {\k13}or{\k0} {\k52}readable
+Dialogue: 0,0:10:12.19,0:10:13.10,Caption,,0,0,0,,{\k91}documents.
+Dialogue: 0,0:10:13.10,0:10:15.98,Caption,,0,0,0,,{\k20}The{\k0} {\k26}ship{\k0} {\k46}carried{\k0} {\k20}211{\k0} {\k52}people,{\k0} {\k59}including{\k0} {\k65}passengers
+Dialogue: 0,0:10:15.98,0:10:17.95,Caption,,0,0,0,,{\k20}and{\k0} {\k39}crew,{\k0} {\k13}on{\k0} {\k20}the{\k0} {\k33}final{\k0} {\k72}voyage.
+Dialogue: 0,0:10:17.95,0:10:21.28,Caption,,0,0,0,,{\k20}The{\k0} {\k72}distinction{\k0} {\k46}matters{\k0} {\k46}because{\k0} {\k13}an{\k0} {\k65}intriguing{\k0} {\k72}possibility
+Dialogue: 0,0:10:21.28,0:10:23.12,Caption,,0,0,0,,{\k13}is{\k0} {\k20}not{\k0} {\k20}the{\k0} {\k26}same{\k0} {\k13}as{\k0} {\k13}a{\k0} {\k79}demonstrated
+Dialogue: 0,0:10:23.12,0:10:23.71,Caption,,0,0,0,,{\k59}fact.
+Dialogue: 0,0:10:23.71,0:10:26.26,Caption,,0,0,0,,{\k33}Close{\k0} {\k19}the{\k0} {\k52}sequence{\k0} {\k13}on{\k0} {\k20}the{\k0} {\k66}unresolved{\k0} {\k52}question
+Dialogue: 0,0:10:26.26,0:10:28.42,Caption,,0,0,0,,{\k26}that{\k0} {\k33}leads{\k0} {\k59}naturally{\k0} {\k26}into{\k0} {\k20}the{\k0} {\k26}next{\k0} {\k26}part
+Dialogue: 0,0:10:28.42,0:10:29.92,Caption,,0,0,0,,{\k13}of{\k0} {\k20}the{\k0} {\k118}investigation.

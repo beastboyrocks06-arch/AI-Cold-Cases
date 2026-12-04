@@ -1,0 +1,310 @@
+﻿[Script Info]
+Title: Cold Case Captions
+; ColdCaseCaptionFormat: steady-karaoke-v5
+; DataFingerprint: c09130f14d044e24
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Lato,46,&H00F4F4F4,&H008ED9F5,&H000A0705,&H80000000,0,0,0,0,100,100,0,0,1,3,2,1,120,360,85,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.71,Caption,,0,0,0,,{\k13}On{\k0} {\k20}the{\k0} {\k46}morning{\k0} {\k13}of{\k0} {\k13}30{\k0} {\k26}June{\k0} {\k39}1908,
+Dialogue: 0,0:00:01.71,0:00:04.46,Caption,,0,0,0,,{\k59}witnesses{\k0} {\k39}across{\k0} {\k46}Siberia{\k0} {\k20}saw{\k0} {\k13}a{\k0} {\k59}brilliant{\k0} {\k39}object
+Dialogue: 0,0:00:04.46,0:00:05.71,Caption,,0,0,0,,{\k52}crossing{\k0} {\k20}the{\k0} {\k53}sky.
+Dialogue: 0,0:00:05.71,0:00:08.21,Caption,,0,0,0,,{\k13}To{\k0} {\k66}understand{\k0} {\k20}the{\k0} {\k92}significance,{\k0} {\k13}it{\k0} {\k33}helps{\k0} {\k13}to
+Dialogue: 0,0:00:08.21,0:00:10.96,Caption,,0,0,0,,{\k53}separate{\k0} {\k26}what{\k0} {\k79}contemporary{\k0} {\k46}records{\k0} {\k20}say{\k0} {\k26}from{\k0} {\k26}what
+Dialogue: 0,0:00:10.96,0:00:12.60,Caption,,0,0,0,,{\k33}later{\k0} {\k66}retellings{\k0} {\k66}added.
+Dialogue: 0,0:00:12.60,0:00:15.03,Caption,,0,0,0,,{\k33}Begin{\k0} {\k26}with{\k0} {\k13}a{\k0} {\k26}wide{\k0} {\k79}establishing{\k0} {\k40}view,{\k0} {\k26}then
+Dialogue: 0,0:00:15.03,0:00:17.53,Caption,,0,0,0,,{\k26}move{\k0} {\k39}toward{\k0} {\k20}the{\k0} {\k39}people{\k0} {\k20}and{\k0} {\k46}objects{\k0} {\k59}connected
+Dialogue: 0,0:00:17.53,0:00:18.77,Caption,,0,0,0,,{\k26}with{\k0} {\k20}the{\k0} {\k79}account.
+Dialogue: 0,0:00:18.77,0:00:21.40,Caption,,0,0,0,,{\k46}Reports{\k0} {\k59}described{\k0} {\k13}a{\k0} {\k46}flash,{\k0} {\k46}intense{\k0} {\k39}heat,{\k0} {\k13}a
+Dialogue: 0,0:00:21.40,0:00:24.29,Caption,,0,0,0,,{\k66}tremendous{\k0} {\k46}blast,{\k0} {\k20}and{\k0} {\k53}powerful{\k0} {\k72}atmospheric{\k0} {\k33}shock
+Dialogue: 0,0:00:24.29,0:00:24.95,Caption,,0,0,0,,{\k66}waves.
+Dialogue: 0,0:00:24.95,0:00:27.24,Caption,,0,0,0,,{\k13}At{\k0} {\k26}this{\k0} {\k46}point,{\k0} {\k20}the{\k0} {\k53}timeline{\k0} {\k46}becomes{\k0} {\k26}more
+Dialogue: 0,0:00:27.24,0:00:29.67,Caption,,0,0,0,,{\k59}important{\k0} {\k26}than{\k0} {\k20}the{\k0} {\k46}rumours{\k0} {\k26}that{\k0} {\k26}grew{\k0} {\k39}around
+Dialogue: 0,0:00:29.67,0:00:30.46,Caption,,0,0,0,,{\k20}the{\k0} {\k59}case.
+Dialogue: 0,0:00:30.46,0:00:33.55,Caption,,0,0,0,,{\k26}Show{\k0} {\k20}the{\k0} {\k39}period{\k0} {\k46}setting{\k0} {\k79}accurately,{\k0} {\k33}using{\k0} {\k66}restrained
+Dialogue: 0,0:00:33.55,0:00:36.37,Caption,,0,0,0,,{\k72}documentary{\k0} {\k92}reconstruction{\k0} {\k39}rather{\k0} {\k26}than{\k0} {\k52}invented
+Dialogue: 0,0:00:36.37,0:00:37.22,Caption,,0,0,0,,{\k86}evidence.
+Dialogue: 0,0:00:37.22,0:00:40.31,Caption,,0,0,0,,{\k20}The{\k0} {\k59}explosion{\k0} {\k52}occurred{\k0} {\k26}near{\k0} {\k20}the{\k0} {\k79}Podkamennaya{\k0} {\k53}Tunguska
+Dialogue: 0,0:00:40.31,0:00:42.74,Caption,,0,0,0,,{\k33}River{\k0} {\k13}in{\k0} {\k13}a{\k0} {\k52}sparsely{\k0} {\k59}populated{\k0} {\k72}region.
+Dialogue: 0,0:00:42.74,0:00:44.97,Caption,,0,0,0,,{\k26}That{\k0} {\k39}detail{\k0} {\k26}does{\k0} {\k20}not{\k0} {\k33}solve{\k0} {\k20}the{\k0} {\k59}mystery,
+Dialogue: 0,0:00:44.97,0:00:47.66,Caption,,0,0,0,,{\k20}but{\k0} {\k13}it{\k0} {\k33}helps{\k0} {\k59}establish{\k0} {\k26}what{\k0} {\k85}investigators{\k0} {\k33}could
+Dialogue: 0,0:00:47.66,0:00:48.77,Caption,,0,0,0,,{\k52}actually{\k0} {\k59}know.
+Dialogue: 0,0:00:48.77,0:00:51.86,Caption,,0,0,0,,{\k20}Use{\k0} {\k39}maps,{\k0} {\k85}archival-style{\k0} {\k72}documents,{\k0} {\k72}equipment,{\k0} {\k20}and
+Dialogue: 0,0:00:51.86,0:00:54.35,Caption,,0,0,0,,{\k59}landscape{\k0} {\k46}details{\k0} {\k13}to{\k0} {\k26}help{\k0} {\k46}viewers{\k0} {\k39}follow{\k0} {\k20}the
+Dialogue: 0,0:00:54.35,0:00:55.34,Caption,,0,0,0,,{\k98}chronology.
+Dialogue: 0,0:00:55.34,0:00:57.70,Caption,,0,0,0,,{\k33}Trees{\k0} {\k26}were{\k0} {\k46}knocked{\k0} {\k26}down{\k0} {\k39}across{\k0} {\k13}an{\k0} {\k53}enormous
+Dialogue: 0,0:00:57.70,0:01:00.07,Caption,,0,0,0,,{\k39}area,{\k0} {\k26}with{\k0} {\k26}many{\k0} {\k39}trunks{\k0} {\k53}pointing{\k0} {\k26}away{\k0} {\k26}from
+Dialogue: 0,0:01:00.07,0:01:00.98,Caption,,0,0,0,,{\k20}the{\k0} {\k72}centre.
+Dialogue: 0,0:01:00.98,0:01:03.61,Caption,,0,0,0,,{\k72}Researchers{\k0} {\k26}have{\k0} {\k13}to{\k0} {\k33}weigh{\k0} {\k26}this{\k0} {\k46}account{\k0} {\k46}against
+Dialogue: 0,0:01:03.61,0:01:06.70,Caption,,0,0,0,,{\k52}physical{\k0} {\k66}evidence,{\k0} {\k52}official{\k0} {\k59}records,{\k0} {\k20}and{\k0} {\k20}the{\k0} {\k39}limits
+Dialogue: 0,0:01:06.70,0:01:07.55,Caption,,0,0,0,,{\k13}of{\k0} {\k72}memory.
+Dialogue: 0,0:01:07.55,0:01:10.70,Caption,,0,0,0,,{\k26}Keep{\k0} {\k59}uncertain{\k0} {\k46}details{\k0} {\k53}visually{\k0} {\k66}suggestive{\k0} {\k20}but{\k0} {\k46}clearly
+Dialogue: 0,0:01:10.70,0:01:14.05,Caption,,0,0,0,,{\k99}reconstructed,{\k0} {\k26}with{\k0} {\k13}no{\k0} {\k66}fabricated{\k0} {\k66}quotations{\k0} {\k13}or{\k0} {\k53}readable
+Dialogue: 0,0:01:14.05,0:01:14.97,Caption,,0,0,0,,{\k92}documents.
+Dialogue: 0,0:01:14.97,0:01:17.92,Caption,,0,0,0,,{\k46}Seismic{\k0} {\k72}instruments{\k0} {\k53}recorded{\k0} {\k92}disturbances,{\k0} {\k33}while
+Dialogue: 0,0:01:17.92,0:01:20.55,Caption,,0,0,0,,{\k72}atmospheric{\k0} {\k46}effects{\k0} {\k26}were{\k0} {\k53}reported{\k0} {\k20}far{\k0} {\k26}from{\k0} {\k20}the
+Dialogue: 0,0:01:20.55,0:01:21.14,Caption,,0,0,0,,{\k59}site.
+Dialogue: 0,0:01:21.14,0:01:24.49,Caption,,0,0,0,,{\k20}The{\k0} {\k72}distinction{\k0} {\k46}matters{\k0} {\k46}because{\k0} {\k13}an{\k0} {\k66}intriguing{\k0} {\k72}possibility
+Dialogue: 0,0:01:24.49,0:01:26.32,Caption,,0,0,0,,{\k13}is{\k0} {\k20}not{\k0} {\k20}the{\k0} {\k26}same{\k0} {\k13}as{\k0} {\k13}a{\k0} {\k79}demonstrated
+Dialogue: 0,0:01:26.32,0:01:26.92,Caption,,0,0,0,,{\k59}fact.
+Dialogue: 0,0:01:26.92,0:01:29.47,Caption,,0,0,0,,{\k33}Close{\k0} {\k20}the{\k0} {\k53}sequence{\k0} {\k13}on{\k0} {\k20}the{\k0} {\k66}unresolved{\k0} {\k52}question
+Dialogue: 0,0:01:29.47,0:01:31.64,Caption,,0,0,0,,{\k26}that{\k0} {\k33}leads{\k0} {\k59}naturally{\k0} {\k26}into{\k0} {\k20}the{\k0} {\k26}next{\k0} {\k26}part
+Dialogue: 0,0:01:31.64,0:01:33.15,Caption,,0,0,0,,{\k13}of{\k0} {\k20}the{\k0} {\k118}investigation.
+Dialogue: 0,0:01:33.15,0:01:35.38,Caption,,0,0,0,,{\k46}Because{\k0} {\k20}the{\k0} {\k39}region{\k0} {\k20}was{\k0} {\k53}remote,{\k0} {\k13}a{\k0} {\k33}major
+Dialogue: 0,0:01:35.38,0:01:38.73,Caption,,0,0,0,,{\k66}scientific{\k0} {\k85}investigation{\k0} {\k20}did{\k0} {\k20}not{\k0} {\k39}arrive{\k0} {\k105}immediately.
+Dialogue: 0,0:01:38.73,0:01:41.03,Caption,,0,0,0,,{\k26}Each{\k0} {\k20}new{\k0} {\k26}clue{\k0} {\k46}changed{\k0} {\k20}the{\k0} {\k59}questions{\k0} {\k33}being
+Dialogue: 0,0:01:41.03,0:01:43.13,Caption,,0,0,0,,{\k46}asked,{\k0} {\k26}even{\k0} {\k26}when{\k0} {\k13}it{\k0} {\k39}failed{\k0} {\k13}to{\k0} {\k46}provide
+Dialogue: 0,0:01:43.13,0:01:44.31,Caption,,0,0,0,,{\k13}a{\k0} {\k33}final{\k0} {\k72}answer.
+Dialogue: 0,0:01:44.31,0:01:46.74,Caption,,0,0,0,,{\k33}Begin{\k0} {\k26}with{\k0} {\k13}a{\k0} {\k26}wide{\k0} {\k79}establishing{\k0} {\k39}view,{\k0} {\k26}then
+Dialogue: 0,0:01:46.74,0:01:49.23,Caption,,0,0,0,,{\k26}move{\k0} {\k39}toward{\k0} {\k20}the{\k0} {\k39}people{\k0} {\k20}and{\k0} {\k46}objects{\k0} {\k59}connected
+Dialogue: 0,0:01:49.23,0:01:50.48,Caption,,0,0,0,,{\k26}with{\k0} {\k20}the{\k0} {\k79}account.
+Dialogue: 0,0:01:50.48,0:01:53.31,Caption,,0,0,0,,{\k46}Russian{\k0} {\k66}researcher{\k0} {\k39}Leonid{\k0} {\k33}Kulik{\k0} {\k20}led{\k0} {\k13}an{\k0} {\k66}expedition
+Dialogue: 0,0:01:53.31,0:01:54.62,Caption,,0,0,0,,{\k13}to{\k0} {\k20}the{\k0} {\k26}area{\k0} {\k13}in{\k0} {\k59}1927.
+Dialogue: 0,0:01:54.62,0:01:56.59,Caption,,0,0,0,,{\k26}Seen{\k0} {\k13}in{\k0} {\k59}context,{\k0} {\k20}the{\k0} {\k33}event{\k0} {\k20}was{\k0} {\k26}part
+Dialogue: 0,0:01:56.59,0:01:58.95,Caption,,0,0,0,,{\k13}of{\k0} {\k13}a{\k0} {\k26}much{\k0} {\k40}larger{\k0} {\k66}historical{\k0} {\k59}setting,{\k0} {\k20}not
+Dialogue: 0,0:01:58.95,0:02:00.33,Caption,,0,0,0,,{\k13}an{\k0} {\k53}isolated{\k0} {\k72}legend.
+Dialogue: 0,0:02:00.33,0:02:03.41,Caption,,0,0,0,,{\k26}Show{\k0} {\k20}the{\k0} {\k40}period{\k0} {\k46}setting{\k0} {\k79}accurately,{\k0} {\k33}using{\k0} {\k66}restrained
+Dialogue: 0,0:02:03.41,0:02:06.24,Caption,,0,0,0,,{\k72}documentary{\k0} {\k92}reconstruction{\k0} {\k39}rather{\k0} {\k26}than{\k0} {\k52}invented
+Dialogue: 0,0:02:06.24,0:02:07.09,Caption,,0,0,0,,{\k85}evidence.
+Dialogue: 0,0:02:07.09,0:02:09.65,Caption,,0,0,0,,{\k85}Investigators{\k0} {\k33}found{\k0} {\k13}a{\k0} {\k26}vast{\k0} {\k26}zone{\k0} {\k13}of{\k0} {\k59}flattened
+Dialogue: 0,0:02:09.65,0:02:12.74,Caption,,0,0,0,,{\k39}forest{\k0} {\k20}but{\k0} {\k13}no{\k0} {\k46}obvious{\k0} {\k79}conventional{\k0} {\k39}impact{\k0} {\k72}crater.
+Dialogue: 0,0:02:12.74,0:02:15.30,Caption,,0,0,0,,{\k33}Later{\k0} {\k46}writers{\k0} {\k33}often{\k0} {\k66}emphasized{\k0} {\k20}the{\k0} {\k59}strangest
+Dialogue: 0,0:02:15.30,0:02:18.38,Caption,,0,0,0,,{\k105}interpretation,{\k0} {\k33}while{\k0} {\k20}the{\k0} {\k52}original{\k0} {\k53}evidence{\k0} {\k20}was{\k0} {\k26}more
+Dialogue: 0,0:02:18.38,0:02:19.37,Caption,,0,0,0,,{\k98}restrained.
+Dialogue: 0,0:02:19.37,0:02:22.45,Caption,,0,0,0,,{\k20}Use{\k0} {\k40}maps,{\k0} {\k85}archival-style{\k0} {\k72}documents,{\k0} {\k72}equipment,{\k0} {\k20}and
+Dialogue: 0,0:02:22.45,0:02:24.95,Caption,,0,0,0,,{\k59}landscape{\k0} {\k46}details{\k0} {\k13}to{\k0} {\k26}help{\k0} {\k46}viewers{\k0} {\k39}follow{\k0} {\k20}the
+Dialogue: 0,0:02:24.95,0:02:25.93,Caption,,0,0,0,,{\k98}chronology.
+Dialogue: 0,0:02:25.93,0:02:27.64,Caption,,0,0,0,,{\k20}The{\k0} {\k26}lack{\k0} {\k13}of{\k0} {\k13}a{\k0} {\k39}crater{\k0} {\k39}became{\k0} {\k20}one
+Dialogue: 0,0:02:27.64,0:02:30.85,Caption,,0,0,0,,{\k39}reason{\k0} {\k20}the{\k0} {\k33}event{\k0} {\k59}attracted{\k0} {\k59}competing{\k0} {\k112}explanations.
+Dialogue: 0,0:02:30.85,0:02:33.09,Caption,,0,0,0,,{\k26}That{\k0} {\k72}uncertainty{\k0} {\k13}is{\k0} {\k46}central{\k0} {\k13}to{\k0} {\k20}the{\k0} {\k33}story
+Dialogue: 0,0:02:33.09,0:02:34.79,Caption,,0,0,0,,{\k20}and{\k0} {\k39}should{\k0} {\k20}not{\k0} {\k13}be{\k0} {\k39}hidden{\k0} {\k20}for{\k0} {\k20}the
+Dialogue: 0,0:02:34.79,0:02:35.84,Caption,,0,0,0,,{\k26}sake{\k0} {\k13}of{\k0} {\k66}drama.
+Dialogue: 0,0:02:35.84,0:02:39.00,Caption,,0,0,0,,{\k26}Keep{\k0} {\k59}uncertain{\k0} {\k46}details{\k0} {\k52}visually{\k0} {\k66}suggestive{\k0} {\k20}but{\k0} {\k46}clearly
+Dialogue: 0,0:02:39.00,0:02:42.34,Caption,,0,0,0,,{\k98}reconstructed,{\k0} {\k26}with{\k0} {\k13}no{\k0} {\k66}fabricated{\k0} {\k66}quotations{\k0} {\k13}or{\k0} {\k53}readable
+Dialogue: 0,0:02:42.34,0:02:43.26,Caption,,0,0,0,,{\k92}documents.
+Dialogue: 0,0:02:43.26,0:02:46.61,Caption,,0,0,0,,{\k33}Early{\k0} {\k72}speculation{\k0} {\k52}included{\k0} {\k53}volcanic{\k0} {\k66}activity,{\k0} {\k13}an{\k0} {\k46}unusual
+Dialogue: 0,0:02:46.61,0:02:49.17,Caption,,0,0,0,,{\k72}meteorite,{\k0} {\k20}and{\k0} {\k26}even{\k0} {\k39}exotic{\k0} {\k98}mechanisms.
+Dialogue: 0,0:02:49.17,0:02:51.27,Caption,,0,0,0,,{\k20}The{\k0} {\k26}case{\k0} {\k59}therefore{\k0} {\k46}remains{\k0} {\k13}a{\k0} {\k33}study{\k0} {\k13}in
+Dialogue: 0,0:02:51.27,0:02:53.76,Caption,,0,0,0,,{\k66}incomplete{\k0} {\k53}evidence{\k0} {\k39}rather{\k0} {\k26}than{\k0} {\k33}proof{\k0} {\k13}of{\k0} {\k20}the
+Dialogue: 0,0:02:53.76,0:02:55.47,Caption,,0,0,0,,{\k26}most{\k0} {\k72}sensational{\k0} {\k72}theory.
+Dialogue: 0,0:02:55.47,0:02:58.03,Caption,,0,0,0,,{\k33}Close{\k0} {\k20}the{\k0} {\k52}sequence{\k0} {\k13}on{\k0} {\k20}the{\k0} {\k66}unresolved{\k0} {\k53}question
+Dialogue: 0,0:02:58.03,0:03:00.20,Caption,,0,0,0,,{\k26}that{\k0} {\k33}leads{\k0} {\k59}naturally{\k0} {\k26}into{\k0} {\k20}the{\k0} {\k26}next{\k0} {\k26}part
+Dialogue: 0,0:03:00.20,0:03:01.71,Caption,,0,0,0,,{\k13}of{\k0} {\k20}the{\k0} {\k118}investigation.
+Dialogue: 0,0:03:01.71,0:03:04.86,Caption,,0,0,0,,{\k33}Later{\k0} {\k66}scientific{\k0} {\k53}analysis{\k0} {\k59}supported{\k0} {\k13}an{\k0} {\k53}incoming{\k0} {\k39}cosmic
+Dialogue: 0,0:03:04.86,0:03:07.35,Caption,,0,0,0,,{\k39}object{\k0} {\k26}that{\k0} {\k53}exploded{\k0} {\k13}in{\k0} {\k20}the{\k0} {\k99}atmosphere.
+Dialogue: 0,0:03:07.35,0:03:09.85,Caption,,0,0,0,,{\k13}To{\k0} {\k66}understand{\k0} {\k20}the{\k0} {\k92}significance,{\k0} {\k13}it{\k0} {\k33}helps{\k0} {\k13}to
+Dialogue: 0,0:03:09.85,0:03:12.60,Caption,,0,0,0,,{\k52}separate{\k0} {\k26}what{\k0} {\k79}contemporary{\k0} {\k46}records{\k0} {\k20}say{\k0} {\k26}from{\k0} {\k26}what
+Dialogue: 0,0:03:12.60,0:03:14.25,Caption,,0,0,0,,{\k33}later{\k0} {\k66}retellings{\k0} {\k66}added.
+Dialogue: 0,0:03:14.25,0:03:16.68,Caption,,0,0,0,,{\k33}Begin{\k0} {\k26}with{\k0} {\k13}a{\k0} {\k26}wide{\k0} {\k79}establishing{\k0} {\k40}view,{\k0} {\k26}then
+Dialogue: 0,0:03:16.68,0:03:19.17,Caption,,0,0,0,,{\k26}move{\k0} {\k39}toward{\k0} {\k20}the{\k0} {\k40}people{\k0} {\k20}and{\k0} {\k46}objects{\k0} {\k59}connected
+Dialogue: 0,0:03:19.17,0:03:20.42,Caption,,0,0,0,,{\k26}with{\k0} {\k20}the{\k0} {\k79}account.
+Dialogue: 0,0:03:20.42,0:03:22.98,Caption,,0,0,0,,{\k13}An{\k0} {\k53}asteroid{\k0} {\k13}or{\k0} {\k33}comet{\k0} {\k53}fragment{\k0} {\k39}likely{\k0} {\k53}released
+Dialogue: 0,0:03:22.98,0:03:25.41,Caption,,0,0,0,,{\k20}its{\k0} {\k39}energy{\k0} {\k39}before{\k0} {\k53}reaching{\k0} {\k20}the{\k0} {\k72}ground.
+Dialogue: 0,0:03:25.41,0:03:27.70,Caption,,0,0,0,,{\k13}At{\k0} {\k26}this{\k0} {\k46}point,{\k0} {\k20}the{\k0} {\k53}timeline{\k0} {\k46}becomes{\k0} {\k26}more
+Dialogue: 0,0:03:27.70,0:03:30.13,Caption,,0,0,0,,{\k59}important{\k0} {\k26}than{\k0} {\k20}the{\k0} {\k46}rumours{\k0} {\k26}that{\k0} {\k26}grew{\k0} {\k39}around
+Dialogue: 0,0:03:30.13,0:03:30.92,Caption,,0,0,0,,{\k20}the{\k0} {\k59}case.
+Dialogue: 0,0:03:30.92,0:03:34.00,Caption,,0,0,0,,{\k26}Show{\k0} {\k20}the{\k0} {\k39}period{\k0} {\k46}setting{\k0} {\k79}accurately,{\k0} {\k33}using{\k0} {\k66}restrained
+Dialogue: 0,0:03:34.00,0:03:36.83,Caption,,0,0,0,,{\k72}documentary{\k0} {\k92}reconstruction{\k0} {\k39}rather{\k0} {\k26}than{\k0} {\k53}invented
+Dialogue: 0,0:03:36.83,0:03:37.68,Caption,,0,0,0,,{\k85}evidence.
+Dialogue: 0,0:03:37.68,0:03:40.11,Caption,,0,0,0,,{\k20}The{\k0} {\k33}event{\k0} {\k79}demonstrated{\k0} {\k26}that{\k0} {\k13}an{\k0} {\k52}airburst{\k0} {\k20}can
+Dialogue: 0,0:03:40.11,0:03:42.80,Caption,,0,0,0,,{\k59}devastate{\k0} {\k13}a{\k0} {\k59}landscape{\k0} {\k46}without{\k0} {\k46}leaving{\k0} {\k13}a{\k0} {\k33}large
+Dialogue: 0,0:03:42.80,0:03:43.53,Caption,,0,0,0,,{\k72}crater.
+Dialogue: 0,0:03:43.53,0:03:45.76,Caption,,0,0,0,,{\k26}That{\k0} {\k39}detail{\k0} {\k26}does{\k0} {\k20}not{\k0} {\k33}solve{\k0} {\k20}the{\k0} {\k59}mystery,
+Dialogue: 0,0:03:45.76,0:03:48.45,Caption,,0,0,0,,{\k20}but{\k0} {\k13}it{\k0} {\k33}helps{\k0} {\k59}establish{\k0} {\k26}what{\k0} {\k85}investigators{\k0} {\k33}could
+Dialogue: 0,0:03:48.45,0:03:49.56,Caption,,0,0,0,,{\k53}actually{\k0} {\k59}know.
+Dialogue: 0,0:03:49.56,0:03:52.65,Caption,,0,0,0,,{\k20}Use{\k0} {\k39}maps,{\k0} {\k85}archival-style{\k0} {\k72}documents,{\k0} {\k72}equipment,{\k0} {\k20}and
+Dialogue: 0,0:03:52.65,0:03:55.14,Caption,,0,0,0,,{\k59}landscape{\k0} {\k46}details{\k0} {\k13}to{\k0} {\k26}help{\k0} {\k46}viewers{\k0} {\k39}follow{\k0} {\k20}the
+Dialogue: 0,0:03:55.14,0:03:56.13,Caption,,0,0,0,,{\k98}chronology.
+Dialogue: 0,0:03:56.13,0:03:58.95,Caption,,0,0,0,,{\k33}Small{\k0} {\k66}variations{\k0} {\k13}in{\k0} {\k39}models{\k0} {\k53}remain,{\k0} {\k59}including{\k0} {\k20}the
+Dialogue: 0,0:03:58.95,0:04:02.17,Caption,,0,0,0,,{\k46}object's{\k0} {\k85}composition,{\k0} {\k79}trajectory,{\k0} {\k20}and{\k0} {\k33}exact{\k0} {\k59}size.
+Dialogue: 0,0:04:02.17,0:04:04.79,Caption,,0,0,0,,{\k72}Researchers{\k0} {\k26}have{\k0} {\k13}to{\k0} {\k33}weigh{\k0} {\k26}this{\k0} {\k46}account{\k0} {\k46}against
+Dialogue: 0,0:04:04.79,0:04:07.88,Caption,,0,0,0,,{\k53}physical{\k0} {\k66}evidence,{\k0} {\k53}official{\k0} {\k59}records,{\k0} {\k20}and{\k0} {\k20}the{\k0} {\k39}limits
+Dialogue: 0,0:04:07.88,0:04:08.73,Caption,,0,0,0,,{\k13}of{\k0} {\k72}memory.
+Dialogue: 0,0:04:08.73,0:04:11.88,Caption,,0,0,0,,{\k26}Keep{\k0} {\k59}uncertain{\k0} {\k46}details{\k0} {\k53}visually{\k0} {\k66}suggestive{\k0} {\k20}but{\k0} {\k46}clearly
+Dialogue: 0,0:04:11.88,0:04:15.23,Caption,,0,0,0,,{\k98}reconstructed,{\k0} {\k26}with{\k0} {\k13}no{\k0} {\k66}fabricated{\k0} {\k66}quotations{\k0} {\k13}or{\k0} {\k53}readable
+Dialogue: 0,0:04:15.23,0:04:16.15,Caption,,0,0,0,,{\k92}documents.
+Dialogue: 0,0:04:16.15,0:04:18.19,Caption,,0,0,0,,{\k53}Tunguska{\k0} {\k13}is{\k0} {\k20}now{\k0} {\k46}studied{\k0} {\k13}as{\k0} {\k13}a{\k0} {\k46}warning
+Dialogue: 0,0:04:18.19,0:04:20.88,Caption,,0,0,0,,{\k33}about{\k0} {\k20}the{\k0} {\k33}risks{\k0} {\k33}posed{\k0} {\k13}by{\k0} {\k59}near-Earth{\k0} {\k79}objects.
+Dialogue: 0,0:04:20.88,0:04:24.23,Caption,,0,0,0,,{\k20}The{\k0} {\k72}distinction{\k0} {\k46}matters{\k0} {\k46}because{\k0} {\k13}an{\k0} {\k66}intriguing{\k0} {\k72}possibility
+Dialogue: 0,0:04:24.23,0:04:26.06,Caption,,0,0,0,,{\k13}is{\k0} {\k20}not{\k0} {\k20}the{\k0} {\k26}same{\k0} {\k13}as{\k0} {\k13}a{\k0} {\k79}demonstrated
+Dialogue: 0,0:04:26.06,0:04:26.65,Caption,,0,0,0,,{\k59}fact.
+Dialogue: 0,0:04:26.65,0:04:29.21,Caption,,0,0,0,,{\k33}Close{\k0} {\k20}the{\k0} {\k53}sequence{\k0} {\k13}on{\k0} {\k20}the{\k0} {\k66}unresolved{\k0} {\k52}question
+Dialogue: 0,0:04:29.21,0:04:31.38,Caption,,0,0,0,,{\k26}that{\k0} {\k33}leads{\k0} {\k59}naturally{\k0} {\k26}into{\k0} {\k20}the{\k0} {\k26}next{\k0} {\k26}part
+Dialogue: 0,0:04:31.38,0:04:32.89,Caption,,0,0,0,,{\k13}of{\k0} {\k20}the{\k0} {\k118}investigation.
+Dialogue: 0,0:04:32.89,0:04:34.60,Caption,,0,0,0,,{\k13}On{\k0} {\k20}the{\k0} {\k46}morning{\k0} {\k13}of{\k0} {\k13}30{\k0} {\k26}June{\k0} {\k39}1908,
+Dialogue: 0,0:04:34.60,0:04:37.35,Caption,,0,0,0,,{\k59}witnesses{\k0} {\k39}across{\k0} {\k46}Siberia{\k0} {\k20}saw{\k0} {\k13}a{\k0} {\k59}brilliant{\k0} {\k39}object
+Dialogue: 0,0:04:37.35,0:04:38.60,Caption,,0,0,0,,{\k53}crossing{\k0} {\k20}the{\k0} {\k52}sky.
+Dialogue: 0,0:04:38.60,0:04:40.90,Caption,,0,0,0,,{\k26}Each{\k0} {\k20}new{\k0} {\k26}clue{\k0} {\k46}changed{\k0} {\k20}the{\k0} {\k59}questions{\k0} {\k33}being
+Dialogue: 0,0:04:40.90,0:04:43.00,Caption,,0,0,0,,{\k46}asked,{\k0} {\k26}even{\k0} {\k26}when{\k0} {\k13}it{\k0} {\k39}failed{\k0} {\k13}to{\k0} {\k46}provide
+Dialogue: 0,0:04:43.00,0:04:44.18,Caption,,0,0,0,,{\k13}a{\k0} {\k33}final{\k0} {\k72}answer.
+Dialogue: 0,0:04:44.18,0:04:46.61,Caption,,0,0,0,,{\k33}Begin{\k0} {\k26}with{\k0} {\k13}a{\k0} {\k26}wide{\k0} {\k79}establishing{\k0} {\k40}view,{\k0} {\k26}then
+Dialogue: 0,0:04:46.61,0:04:49.10,Caption,,0,0,0,,{\k26}move{\k0} {\k39}toward{\k0} {\k20}the{\k0} {\k39}people{\k0} {\k20}and{\k0} {\k46}objects{\k0} {\k59}connected
+Dialogue: 0,0:04:49.10,0:04:50.35,Caption,,0,0,0,,{\k26}with{\k0} {\k20}the{\k0} {\k79}account.
+Dialogue: 0,0:04:50.35,0:04:52.98,Caption,,0,0,0,,{\k46}Reports{\k0} {\k59}described{\k0} {\k13}a{\k0} {\k46}flash,{\k0} {\k46}intense{\k0} {\k39}heat,{\k0} {\k13}a
+Dialogue: 0,0:04:52.98,0:04:55.87,Caption,,0,0,0,,{\k66}tremendous{\k0} {\k46}blast,{\k0} {\k20}and{\k0} {\k52}powerful{\k0} {\k72}atmospheric{\k0} {\k33}shock
+Dialogue: 0,0:04:55.87,0:04:56.52,Caption,,0,0,0,,{\k66}waves.
+Dialogue: 0,0:04:56.52,0:04:58.49,Caption,,0,0,0,,{\k26}Seen{\k0} {\k13}in{\k0} {\k59}context,{\k0} {\k20}the{\k0} {\k33}event{\k0} {\k20}was{\k0} {\k26}part
+Dialogue: 0,0:04:58.49,0:05:00.86,Caption,,0,0,0,,{\k13}of{\k0} {\k13}a{\k0} {\k26}much{\k0} {\k39}larger{\k0} {\k66}historical{\k0} {\k59}setting,{\k0} {\k20}not
+Dialogue: 0,0:05:00.86,0:05:02.23,Caption,,0,0,0,,{\k13}an{\k0} {\k52}isolated{\k0} {\k72}legend.
+Dialogue: 0,0:05:02.23,0:05:05.32,Caption,,0,0,0,,{\k26}Show{\k0} {\k20}the{\k0} {\k39}period{\k0} {\k46}setting{\k0} {\k79}accurately,{\k0} {\k33}using{\k0} {\k66}restrained
+Dialogue: 0,0:05:05.32,0:05:08.14,Caption,,0,0,0,,{\k72}documentary{\k0} {\k92}reconstruction{\k0} {\k39}rather{\k0} {\k26}than{\k0} {\k52}invented
+Dialogue: 0,0:05:08.14,0:05:09.00,Caption,,0,0,0,,{\k85}evidence.
+Dialogue: 0,0:05:09.00,0:05:12.08,Caption,,0,0,0,,{\k20}The{\k0} {\k59}explosion{\k0} {\k53}occurred{\k0} {\k26}near{\k0} {\k20}the{\k0} {\k79}Podkamennaya{\k0} {\k52}Tunguska
+Dialogue: 0,0:05:12.08,0:05:14.51,Caption,,0,0,0,,{\k33}River{\k0} {\k13}in{\k0} {\k13}a{\k0} {\k52}sparsely{\k0} {\k59}populated{\k0} {\k72}region.
+Dialogue: 0,0:05:14.51,0:05:17.07,Caption,,0,0,0,,{\k33}Later{\k0} {\k46}writers{\k0} {\k33}often{\k0} {\k66}emphasized{\k0} {\k20}the{\k0} {\k59}strangest
+Dialogue: 0,0:05:17.07,0:05:20.15,Caption,,0,0,0,,{\k105}interpretation,{\k0} {\k33}while{\k0} {\k20}the{\k0} {\k52}original{\k0} {\k53}evidence{\k0} {\k20}was{\k0} {\k26}more
+Dialogue: 0,0:05:20.15,0:05:21.14,Caption,,0,0,0,,{\k99}restrained.
+Dialogue: 0,0:05:21.14,0:05:24.23,Caption,,0,0,0,,{\k20}Use{\k0} {\k39}maps,{\k0} {\k85}archival-style{\k0} {\k72}documents,{\k0} {\k72}equipment,{\k0} {\k20}and
+Dialogue: 0,0:05:24.23,0:05:26.72,Caption,,0,0,0,,{\k59}landscape{\k0} {\k46}details{\k0} {\k13}to{\k0} {\k26}help{\k0} {\k46}viewers{\k0} {\k39}follow{\k0} {\k20}the
+Dialogue: 0,0:05:26.72,0:05:27.70,Caption,,0,0,0,,{\k98}chronology.
+Dialogue: 0,0:05:27.70,0:05:30.07,Caption,,0,0,0,,{\k33}Trees{\k0} {\k26}were{\k0} {\k46}knocked{\k0} {\k26}down{\k0} {\k39}across{\k0} {\k13}an{\k0} {\k53}enormous
+Dialogue: 0,0:05:30.07,0:05:32.43,Caption,,0,0,0,,{\k39}area,{\k0} {\k26}with{\k0} {\k26}many{\k0} {\k39}trunks{\k0} {\k52}pointing{\k0} {\k26}away{\k0} {\k26}from
+Dialogue: 0,0:05:32.43,0:05:33.35,Caption,,0,0,0,,{\k20}the{\k0} {\k72}centre.
+Dialogue: 0,0:05:33.35,0:05:35.58,Caption,,0,0,0,,{\k26}That{\k0} {\k72}uncertainty{\k0} {\k13}is{\k0} {\k46}central{\k0} {\k13}to{\k0} {\k20}the{\k0} {\k33}story
+Dialogue: 0,0:05:35.58,0:05:37.29,Caption,,0,0,0,,{\k20}and{\k0} {\k39}should{\k0} {\k20}not{\k0} {\k13}be{\k0} {\k39}hidden{\k0} {\k20}for{\k0} {\k20}the
+Dialogue: 0,0:05:37.29,0:05:38.34,Caption,,0,0,0,,{\k26}sake{\k0} {\k13}of{\k0} {\k66}drama.
+Dialogue: 0,0:05:38.34,0:05:41.49,Caption,,0,0,0,,{\k26}Keep{\k0} {\k59}uncertain{\k0} {\k46}details{\k0} {\k53}visually{\k0} {\k66}suggestive{\k0} {\k20}but{\k0} {\k46}clearly
+Dialogue: 0,0:05:41.49,0:05:44.84,Caption,,0,0,0,,{\k99}reconstructed,{\k0} {\k26}with{\k0} {\k13}no{\k0} {\k66}fabricated{\k0} {\k66}quotations{\k0} {\k13}or{\k0} {\k53}readable
+Dialogue: 0,0:05:44.84,0:05:45.76,Caption,,0,0,0,,{\k92}documents.
+Dialogue: 0,0:05:45.76,0:05:48.71,Caption,,0,0,0,,{\k46}Seismic{\k0} {\k72}instruments{\k0} {\k52}recorded{\k0} {\k92}disturbances,{\k0} {\k33}while
+Dialogue: 0,0:05:48.71,0:05:51.34,Caption,,0,0,0,,{\k72}atmospheric{\k0} {\k46}effects{\k0} {\k26}were{\k0} {\k53}reported{\k0} {\k20}far{\k0} {\k26}from{\k0} {\k20}the
+Dialogue: 0,0:05:51.34,0:05:51.93,Caption,,0,0,0,,{\k59}site.
+Dialogue: 0,0:05:51.93,0:05:54.03,Caption,,0,0,0,,{\k20}The{\k0} {\k26}case{\k0} {\k59}therefore{\k0} {\k46}remains{\k0} {\k13}a{\k0} {\k33}study{\k0} {\k13}in
+Dialogue: 0,0:05:54.03,0:05:56.52,Caption,,0,0,0,,{\k66}incomplete{\k0} {\k52}evidence{\k0} {\k39}rather{\k0} {\k26}than{\k0} {\k33}proof{\k0} {\k13}of{\k0} {\k20}the
+Dialogue: 0,0:05:56.52,0:05:58.23,Caption,,0,0,0,,{\k26}most{\k0} {\k72}sensational{\k0} {\k72}theory.
+Dialogue: 0,0:05:58.23,0:06:00.79,Caption,,0,0,0,,{\k33}Close{\k0} {\k20}the{\k0} {\k52}sequence{\k0} {\k13}on{\k0} {\k20}the{\k0} {\k66}unresolved{\k0} {\k53}question
+Dialogue: 0,0:06:00.79,0:06:02.96,Caption,,0,0,0,,{\k26}that{\k0} {\k33}leads{\k0} {\k59}naturally{\k0} {\k26}into{\k0} {\k20}the{\k0} {\k26}next{\k0} {\k26}part
+Dialogue: 0,0:06:02.96,0:06:04.47,Caption,,0,0,0,,{\k13}of{\k0} {\k20}the{\k0} {\k118}investigation.
+Dialogue: 0,0:06:04.47,0:06:06.70,Caption,,0,0,0,,{\k46}Because{\k0} {\k20}the{\k0} {\k39}region{\k0} {\k20}was{\k0} {\k53}remote,{\k0} {\k13}a{\k0} {\k33}major
+Dialogue: 0,0:06:06.70,0:06:10.05,Caption,,0,0,0,,{\k66}scientific{\k0} {\k85}investigation{\k0} {\k20}did{\k0} {\k20}not{\k0} {\k39}arrive{\k0} {\k105}immediately.
+Dialogue: 0,0:06:10.05,0:06:12.54,Caption,,0,0,0,,{\k13}To{\k0} {\k66}understand{\k0} {\k20}the{\k0} {\k92}significance,{\k0} {\k13}it{\k0} {\k33}helps{\k0} {\k13}to
+Dialogue: 0,0:06:12.54,0:06:15.30,Caption,,0,0,0,,{\k52}separate{\k0} {\k26}what{\k0} {\k79}contemporary{\k0} {\k46}records{\k0} {\k20}say{\k0} {\k26}from{\k0} {\k26}what
+Dialogue: 0,0:06:15.30,0:06:16.94,Caption,,0,0,0,,{\k33}later{\k0} {\k66}retellings{\k0} {\k66}added.
+Dialogue: 0,0:06:16.94,0:06:19.37,Caption,,0,0,0,,{\k33}Begin{\k0} {\k26}with{\k0} {\k13}a{\k0} {\k26}wide{\k0} {\k79}establishing{\k0} {\k39}view,{\k0} {\k26}then
+Dialogue: 0,0:06:19.37,0:06:21.86,Caption,,0,0,0,,{\k26}move{\k0} {\k39}toward{\k0} {\k20}the{\k0} {\k39}people{\k0} {\k20}and{\k0} {\k46}objects{\k0} {\k59}connected
+Dialogue: 0,0:06:21.86,0:06:23.11,Caption,,0,0,0,,{\k26}with{\k0} {\k20}the{\k0} {\k79}account.
+Dialogue: 0,0:06:23.11,0:06:25.93,Caption,,0,0,0,,{\k46}Russian{\k0} {\k66}researcher{\k0} {\k39}Leonid{\k0} {\k33}Kulik{\k0} {\k20}led{\k0} {\k13}an{\k0} {\k66}expedition
+Dialogue: 0,0:06:25.93,0:06:27.25,Caption,,0,0,0,,{\k13}to{\k0} {\k20}the{\k0} {\k26}area{\k0} {\k13}in{\k0} {\k59}1927.
+Dialogue: 0,0:06:27.25,0:06:29.54,Caption,,0,0,0,,{\k13}At{\k0} {\k26}this{\k0} {\k46}point,{\k0} {\k20}the{\k0} {\k53}timeline{\k0} {\k46}becomes{\k0} {\k26}more
+Dialogue: 0,0:06:29.54,0:06:31.97,Caption,,0,0,0,,{\k59}important{\k0} {\k26}than{\k0} {\k20}the{\k0} {\k46}rumours{\k0} {\k26}that{\k0} {\k26}grew{\k0} {\k39}around
+Dialogue: 0,0:06:31.97,0:06:32.76,Caption,,0,0,0,,{\k20}the{\k0} {\k59}case.
+Dialogue: 0,0:06:32.76,0:06:35.85,Caption,,0,0,0,,{\k26}Show{\k0} {\k20}the{\k0} {\k39}period{\k0} {\k46}setting{\k0} {\k79}accurately,{\k0} {\k33}using{\k0} {\k66}restrained
+Dialogue: 0,0:06:35.85,0:06:38.67,Caption,,0,0,0,,{\k72}documentary{\k0} {\k92}reconstruction{\k0} {\k39}rather{\k0} {\k26}than{\k0} {\k52}invented
+Dialogue: 0,0:06:38.67,0:06:39.52,Caption,,0,0,0,,{\k86}evidence.
+Dialogue: 0,0:06:39.52,0:06:42.08,Caption,,0,0,0,,{\k85}Investigators{\k0} {\k33}found{\k0} {\k13}a{\k0} {\k26}vast{\k0} {\k26}zone{\k0} {\k13}of{\k0} {\k59}flattened
+Dialogue: 0,0:06:42.08,0:06:45.17,Caption,,0,0,0,,{\k39}forest{\k0} {\k20}but{\k0} {\k13}no{\k0} {\k46}obvious{\k0} {\k79}conventional{\k0} {\k39}impact{\k0} {\k72}crater.
+Dialogue: 0,0:06:45.17,0:06:47.40,Caption,,0,0,0,,{\k26}That{\k0} {\k39}detail{\k0} {\k26}does{\k0} {\k20}not{\k0} {\k33}solve{\k0} {\k20}the{\k0} {\k59}mystery,
+Dialogue: 0,0:06:47.40,0:06:50.09,Caption,,0,0,0,,{\k20}but{\k0} {\k13}it{\k0} {\k33}helps{\k0} {\k59}establish{\k0} {\k26}what{\k0} {\k85}investigators{\k0} {\k33}could
+Dialogue: 0,0:06:50.09,0:06:51.21,Caption,,0,0,0,,{\k53}actually{\k0} {\k59}know.
+Dialogue: 0,0:06:51.21,0:06:54.29,Caption,,0,0,0,,{\k20}Use{\k0} {\k39}maps,{\k0} {\k85}archival-style{\k0} {\k72}documents,{\k0} {\k72}equipment,{\k0} {\k20}and
+Dialogue: 0,0:06:54.29,0:06:56.79,Caption,,0,0,0,,{\k59}landscape{\k0} {\k46}details{\k0} {\k13}to{\k0} {\k26}help{\k0} {\k46}viewers{\k0} {\k39}follow{\k0} {\k20}the
+Dialogue: 0,0:06:56.79,0:06:57.77,Caption,,0,0,0,,{\k99}chronology.
+Dialogue: 0,0:06:57.77,0:06:59.48,Caption,,0,0,0,,{\k20}The{\k0} {\k26}lack{\k0} {\k13}of{\k0} {\k13}a{\k0} {\k39}crater{\k0} {\k39}became{\k0} {\k20}one
+Dialogue: 0,0:06:59.48,0:07:02.69,Caption,,0,0,0,,{\k40}reason{\k0} {\k20}the{\k0} {\k33}event{\k0} {\k59}attracted{\k0} {\k59}competing{\k0} {\k112}explanations.
+Dialogue: 0,0:07:02.69,0:07:05.32,Caption,,0,0,0,,{\k72}Researchers{\k0} {\k26}have{\k0} {\k13}to{\k0} {\k33}weigh{\k0} {\k26}this{\k0} {\k46}account{\k0} {\k46}against
+Dialogue: 0,0:07:05.32,0:07:08.40,Caption,,0,0,0,,{\k53}physical{\k0} {\k66}evidence,{\k0} {\k52}official{\k0} {\k59}records,{\k0} {\k20}and{\k0} {\k20}the{\k0} {\k39}limits
+Dialogue: 0,0:07:08.40,0:07:09.26,Caption,,0,0,0,,{\k13}of{\k0} {\k72}memory.
+Dialogue: 0,0:07:09.26,0:07:12.41,Caption,,0,0,0,,{\k26}Keep{\k0} {\k59}uncertain{\k0} {\k46}details{\k0} {\k52}visually{\k0} {\k66}suggestive{\k0} {\k20}but{\k0} {\k46}clearly
+Dialogue: 0,0:07:12.41,0:07:15.76,Caption,,0,0,0,,{\k98}reconstructed,{\k0} {\k26}with{\k0} {\k13}no{\k0} {\k66}fabricated{\k0} {\k66}quotations{\k0} {\k13}or{\k0} {\k52}readable
+Dialogue: 0,0:07:15.76,0:07:16.68,Caption,,0,0,0,,{\k92}documents.
+Dialogue: 0,0:07:16.68,0:07:20.02,Caption,,0,0,0,,{\k33}Early{\k0} {\k72}speculation{\k0} {\k53}included{\k0} {\k52}volcanic{\k0} {\k66}activity,{\k0} {\k13}an{\k0} {\k46}unusual
+Dialogue: 0,0:07:20.02,0:07:22.58,Caption,,0,0,0,,{\k72}meteorite,{\k0} {\k20}and{\k0} {\k26}even{\k0} {\k39}exotic{\k0} {\k98}mechanisms.
+Dialogue: 0,0:07:22.58,0:07:25.93,Caption,,0,0,0,,{\k20}The{\k0} {\k72}distinction{\k0} {\k46}matters{\k0} {\k46}because{\k0} {\k13}an{\k0} {\k66}intriguing{\k0} {\k72}possibility
+Dialogue: 0,0:07:25.93,0:07:27.77,Caption,,0,0,0,,{\k13}is{\k0} {\k20}not{\k0} {\k20}the{\k0} {\k26}same{\k0} {\k13}as{\k0} {\k13}a{\k0} {\k79}demonstrated
+Dialogue: 0,0:07:27.77,0:07:28.36,Caption,,0,0,0,,{\k59}fact.
+Dialogue: 0,0:07:28.36,0:07:30.92,Caption,,0,0,0,,{\k33}Close{\k0} {\k20}the{\k0} {\k52}sequence{\k0} {\k13}on{\k0} {\k20}the{\k0} {\k66}unresolved{\k0} {\k53}question
+Dialogue: 0,0:07:30.92,0:07:33.09,Caption,,0,0,0,,{\k26}that{\k0} {\k33}leads{\k0} {\k59}naturally{\k0} {\k26}into{\k0} {\k20}the{\k0} {\k26}next{\k0} {\k26}part
+Dialogue: 0,0:07:33.09,0:07:34.60,Caption,,0,0,0,,{\k13}of{\k0} {\k20}the{\k0} {\k118}investigation.
+Dialogue: 0,0:07:34.60,0:07:37.75,Caption,,0,0,0,,{\k33}Later{\k0} {\k66}scientific{\k0} {\k52}analysis{\k0} {\k59}supported{\k0} {\k13}an{\k0} {\k53}incoming{\k0} {\k39}cosmic
+Dialogue: 0,0:07:37.75,0:07:40.24,Caption,,0,0,0,,{\k39}object{\k0} {\k26}that{\k0} {\k53}exploded{\k0} {\k13}in{\k0} {\k20}the{\k0} {\k98}atmosphere.
+Dialogue: 0,0:07:40.24,0:07:42.54,Caption,,0,0,0,,{\k26}Each{\k0} {\k20}new{\k0} {\k26}clue{\k0} {\k46}changed{\k0} {\k20}the{\k0} {\k59}questions{\k0} {\k33}being
+Dialogue: 0,0:07:42.54,0:07:44.64,Caption,,0,0,0,,{\k46}asked,{\k0} {\k26}even{\k0} {\k26}when{\k0} {\k13}it{\k0} {\k39}failed{\k0} {\k13}to{\k0} {\k46}provide
+Dialogue: 0,0:07:44.64,0:07:45.82,Caption,,0,0,0,,{\k13}a{\k0} {\k33}final{\k0} {\k72}answer.
+Dialogue: 0,0:07:45.82,0:07:48.25,Caption,,0,0,0,,{\k33}Begin{\k0} {\k26}with{\k0} {\k13}a{\k0} {\k26}wide{\k0} {\k79}establishing{\k0} {\k39}view,{\k0} {\k26}then
+Dialogue: 0,0:07:48.25,0:07:50.75,Caption,,0,0,0,,{\k26}move{\k0} {\k39}toward{\k0} {\k20}the{\k0} {\k39}people{\k0} {\k20}and{\k0} {\k46}objects{\k0} {\k59}connected
+Dialogue: 0,0:07:50.75,0:07:52.00,Caption,,0,0,0,,{\k26}with{\k0} {\k20}the{\k0} {\k79}account.
+Dialogue: 0,0:07:52.00,0:07:54.55,Caption,,0,0,0,,{\k13}An{\k0} {\k53}asteroid{\k0} {\k13}or{\k0} {\k33}comet{\k0} {\k53}fragment{\k0} {\k39}likely{\k0} {\k52}released
+Dialogue: 0,0:07:54.55,0:07:56.98,Caption,,0,0,0,,{\k20}its{\k0} {\k40}energy{\k0} {\k39}before{\k0} {\k53}reaching{\k0} {\k20}the{\k0} {\k72}ground.
+Dialogue: 0,0:07:56.98,0:07:58.95,Caption,,0,0,0,,{\k26}Seen{\k0} {\k13}in{\k0} {\k59}context,{\k0} {\k20}the{\k0} {\k33}event{\k0} {\k20}was{\k0} {\k26}part
+Dialogue: 0,0:07:58.95,0:08:01.32,Caption,,0,0,0,,{\k13}of{\k0} {\k13}a{\k0} {\k26}much{\k0} {\k39}larger{\k0} {\k66}historical{\k0} {\k59}setting,{\k0} {\k20}not
+Dialogue: 0,0:08:01.32,0:08:02.69,Caption,,0,0,0,,{\k13}an{\k0} {\k53}isolated{\k0} {\k72}legend.
+Dialogue: 0,0:08:02.69,0:08:05.78,Caption,,0,0,0,,{\k26}Show{\k0} {\k20}the{\k0} {\k39}period{\k0} {\k46}setting{\k0} {\k79}accurately,{\k0} {\k33}using{\k0} {\k66}restrained
+Dialogue: 0,0:08:05.78,0:08:08.60,Caption,,0,0,0,,{\k72}documentary{\k0} {\k92}reconstruction{\k0} {\k39}rather{\k0} {\k26}than{\k0} {\k53}invented
+Dialogue: 0,0:08:08.60,0:08:09.46,Caption,,0,0,0,,{\k85}evidence.
+Dialogue: 0,0:08:09.46,0:08:11.88,Caption,,0,0,0,,{\k20}The{\k0} {\k33}event{\k0} {\k79}demonstrated{\k0} {\k26}that{\k0} {\k13}an{\k0} {\k52}airburst{\k0} {\k20}can
+Dialogue: 0,0:08:11.88,0:08:14.58,Caption,,0,0,0,,{\k59}devastate{\k0} {\k13}a{\k0} {\k59}landscape{\k0} {\k46}without{\k0} {\k46}leaving{\k0} {\k13}a{\k0} {\k33}large
+Dialogue: 0,0:08:14.58,0:08:15.30,Caption,,0,0,0,,{\k72}crater.
+Dialogue: 0,0:08:15.30,0:08:17.86,Caption,,0,0,0,,{\k33}Later{\k0} {\k46}writers{\k0} {\k33}often{\k0} {\k66}emphasized{\k0} {\k20}the{\k0} {\k59}strangest
+Dialogue: 0,0:08:17.86,0:08:20.94,Caption,,0,0,0,,{\k105}interpretation,{\k0} {\k33}while{\k0} {\k20}the{\k0} {\k52}original{\k0} {\k53}evidence{\k0} {\k20}was{\k0} {\k26}more
+Dialogue: 0,0:08:20.94,0:08:21.93,Caption,,0,0,0,,{\k98}restrained.
+Dialogue: 0,0:08:21.93,0:08:25.01,Caption,,0,0,0,,{\k20}Use{\k0} {\k39}maps,{\k0} {\k85}archival-style{\k0} {\k72}documents,{\k0} {\k72}equipment,{\k0} {\k20}and
+Dialogue: 0,0:08:25.01,0:08:27.51,Caption,,0,0,0,,{\k59}landscape{\k0} {\k46}details{\k0} {\k13}to{\k0} {\k26}help{\k0} {\k46}viewers{\k0} {\k39}follow{\k0} {\k20}the
+Dialogue: 0,0:08:27.51,0:08:28.49,Caption,,0,0,0,,{\k98}chronology.
+Dialogue: 0,0:08:28.49,0:08:31.32,Caption,,0,0,0,,{\k33}Small{\k0} {\k66}variations{\k0} {\k13}in{\k0} {\k39}models{\k0} {\k53}remain,{\k0} {\k59}including{\k0} {\k20}the
+Dialogue: 0,0:08:31.32,0:08:34.53,Caption,,0,0,0,,{\k46}object's{\k0} {\k85}composition,{\k0} {\k79}trajectory,{\k0} {\k20}and{\k0} {\k33}exact{\k0} {\k59}size.
+Dialogue: 0,0:08:34.53,0:08:36.76,Caption,,0,0,0,,{\k26}That{\k0} {\k72}uncertainty{\k0} {\k13}is{\k0} {\k46}central{\k0} {\k13}to{\k0} {\k20}the{\k0} {\k33}story
+Dialogue: 0,0:08:36.76,0:08:38.47,Caption,,0,0,0,,{\k20}and{\k0} {\k39}should{\k0} {\k20}not{\k0} {\k13}be{\k0} {\k39}hidden{\k0} {\k20}for{\k0} {\k20}the
+Dialogue: 0,0:08:38.47,0:08:39.52,Caption,,0,0,0,,{\k26}sake{\k0} {\k13}of{\k0} {\k66}drama.
+Dialogue: 0,0:08:39.52,0:08:42.67,Caption,,0,0,0,,{\k26}Keep{\k0} {\k59}uncertain{\k0} {\k46}details{\k0} {\k52}visually{\k0} {\k66}suggestive{\k0} {\k20}but{\k0} {\k46}clearly
+Dialogue: 0,0:08:42.67,0:08:46.02,Caption,,0,0,0,,{\k99}reconstructed,{\k0} {\k26}with{\k0} {\k13}no{\k0} {\k66}fabricated{\k0} {\k66}quotations{\k0} {\k13}or{\k0} {\k52}readable
+Dialogue: 0,0:08:46.02,0:08:46.94,Caption,,0,0,0,,{\k92}documents.
+Dialogue: 0,0:08:46.94,0:08:48.98,Caption,,0,0,0,,{\k52}Tunguska{\k0} {\k13}is{\k0} {\k20}now{\k0} {\k46}studied{\k0} {\k13}as{\k0} {\k13}a{\k0} {\k46}warning
+Dialogue: 0,0:08:48.98,0:08:51.67,Caption,,0,0,0,,{\k33}about{\k0} {\k20}the{\k0} {\k33}risks{\k0} {\k33}posed{\k0} {\k13}by{\k0} {\k59}near-Earth{\k0} {\k79}objects.
+Dialogue: 0,0:08:51.67,0:08:53.77,Caption,,0,0,0,,{\k20}The{\k0} {\k26}case{\k0} {\k59}therefore{\k0} {\k46}remains{\k0} {\k13}a{\k0} {\k33}study{\k0} {\k13}in
+Dialogue: 0,0:08:53.77,0:08:56.26,Caption,,0,0,0,,{\k66}incomplete{\k0} {\k52}evidence{\k0} {\k39}rather{\k0} {\k26}than{\k0} {\k33}proof{\k0} {\k13}of{\k0} {\k20}the
+Dialogue: 0,0:08:56.26,0:08:57.97,Caption,,0,0,0,,{\k26}most{\k0} {\k72}sensational{\k0} {\k72}theory.
+Dialogue: 0,0:08:57.97,0:09:00.53,Caption,,0,0,0,,{\k33}Close{\k0} {\k20}the{\k0} {\k52}sequence{\k0} {\k13}on{\k0} {\k20}the{\k0} {\k66}unresolved{\k0} {\k52}question
+Dialogue: 0,0:09:00.53,0:09:02.70,Caption,,0,0,0,,{\k26}that{\k0} {\k33}leads{\k0} {\k59}naturally{\k0} {\k26}into{\k0} {\k20}the{\k0} {\k26}next{\k0} {\k26}part
+Dialogue: 0,0:09:02.70,0:09:04.21,Caption,,0,0,0,,{\k13}of{\k0} {\k20}the{\k0} {\k118}investigation.
+Dialogue: 0,0:09:04.21,0:09:05.91,Caption,,0,0,0,,{\k13}On{\k0} {\k20}the{\k0} {\k46}morning{\k0} {\k13}of{\k0} {\k13}30{\k0} {\k26}June{\k0} {\k39}1908,
+Dialogue: 0,0:09:05.91,0:09:08.67,Caption,,0,0,0,,{\k59}witnesses{\k0} {\k40}across{\k0} {\k46}Siberia{\k0} {\k20}saw{\k0} {\k13}a{\k0} {\k59}brilliant{\k0} {\k39}object
+Dialogue: 0,0:09:08.67,0:09:09.92,Caption,,0,0,0,,{\k52}crossing{\k0} {\k20}the{\k0} {\k53}sky.
+Dialogue: 0,0:09:09.92,0:09:12.41,Caption,,0,0,0,,{\k13}To{\k0} {\k66}understand{\k0} {\k20}the{\k0} {\k92}significance,{\k0} {\k13}it{\k0} {\k33}helps{\k0} {\k13}to
+Dialogue: 0,0:09:12.41,0:09:15.17,Caption,,0,0,0,,{\k53}separate{\k0} {\k26}what{\k0} {\k79}contemporary{\k0} {\k46}records{\k0} {\k20}say{\k0} {\k26}from{\k0} {\k26}what
+Dialogue: 0,0:09:15.17,0:09:16.81,Caption,,0,0,0,,{\k33}later{\k0} {\k66}retellings{\k0} {\k66}added.
+Dialogue: 0,0:09:16.81,0:09:19.24,Caption,,0,0,0,,{\k33}Begin{\k0} {\k26}with{\k0} {\k13}a{\k0} {\k26}wide{\k0} {\k79}establishing{\k0} {\k39}view,{\k0} {\k26}then
+Dialogue: 0,0:09:19.24,0:09:21.73,Caption,,0,0,0,,{\k26}move{\k0} {\k39}toward{\k0} {\k20}the{\k0} {\k39}people{\k0} {\k20}and{\k0} {\k46}objects{\k0} {\k59}connected
+Dialogue: 0,0:09:21.73,0:09:22.98,Caption,,0,0,0,,{\k26}with{\k0} {\k20}the{\k0} {\k79}account.
+Dialogue: 0,0:09:22.98,0:09:25.61,Caption,,0,0,0,,{\k46}Reports{\k0} {\k59}described{\k0} {\k13}a{\k0} {\k46}flash,{\k0} {\k46}intense{\k0} {\k39}heat,{\k0} {\k13}a
+Dialogue: 0,0:09:25.61,0:09:28.49,Caption,,0,0,0,,{\k66}tremendous{\k0} {\k46}blast,{\k0} {\k20}and{\k0} {\k52}powerful{\k0} {\k72}atmospheric{\k0} {\k33}shock
+Dialogue: 0,0:09:28.49,0:09:29.15,Caption,,0,0,0,,{\k66}waves.
+Dialogue: 0,0:09:29.15,0:09:31.45,Caption,,0,0,0,,{\k13}At{\k0} {\k26}this{\k0} {\k46}point,{\k0} {\k20}the{\k0} {\k52}timeline{\k0} {\k46}becomes{\k0} {\k26}more
+Dialogue: 0,0:09:31.45,0:09:33.88,Caption,,0,0,0,,{\k59}important{\k0} {\k26}than{\k0} {\k20}the{\k0} {\k46}rumours{\k0} {\k26}that{\k0} {\k26}grew{\k0} {\k39}around
+Dialogue: 0,0:09:33.88,0:09:34.66,Caption,,0,0,0,,{\k20}the{\k0} {\k59}case.
+Dialogue: 0,0:09:34.66,0:09:37.75,Caption,,0,0,0,,{\k26}Show{\k0} {\k20}the{\k0} {\k39}period{\k0} {\k46}setting{\k0} {\k79}accurately,{\k0} {\k33}using{\k0} {\k66}restrained
+Dialogue: 0,0:09:37.75,0:09:40.57,Caption,,0,0,0,,{\k72}documentary{\k0} {\k92}reconstruction{\k0} {\k39}rather{\k0} {\k26}than{\k0} {\k52}invented
+Dialogue: 0,0:09:40.57,0:09:41.43,Caption,,0,0,0,,{\k85}evidence.
+Dialogue: 0,0:09:41.43,0:09:44.51,Caption,,0,0,0,,{\k20}The{\k0} {\k59}explosion{\k0} {\k52}occurred{\k0} {\k26}near{\k0} {\k20}the{\k0} {\k79}Podkamennaya{\k0} {\k53}Tunguska
+Dialogue: 0,0:09:44.51,0:09:46.94,Caption,,0,0,0,,{\k33}River{\k0} {\k13}in{\k0} {\k13}a{\k0} {\k52}sparsely{\k0} {\k59}populated{\k0} {\k72}region.
+Dialogue: 0,0:09:46.94,0:09:49.17,Caption,,0,0,0,,{\k26}That{\k0} {\k39}detail{\k0} {\k26}does{\k0} {\k20}not{\k0} {\k33}solve{\k0} {\k20}the{\k0} {\k59}mystery,
+Dialogue: 0,0:09:49.17,0:09:51.86,Caption,,0,0,0,,{\k20}but{\k0} {\k13}it{\k0} {\k33}helps{\k0} {\k59}establish{\k0} {\k26}what{\k0} {\k85}investigators{\k0} {\k33}could
+Dialogue: 0,0:09:51.86,0:09:52.98,Caption,,0,0,0,,{\k52}actually{\k0} {\k59}know.
+Dialogue: 0,0:09:52.98,0:09:56.07,Caption,,0,0,0,,{\k20}Use{\k0} {\k39}maps,{\k0} {\k85}archival-style{\k0} {\k72}documents,{\k0} {\k72}equipment,{\k0} {\k20}and
+Dialogue: 0,0:09:56.07,0:09:58.56,Caption,,0,0,0,,{\k59}landscape{\k0} {\k46}details{\k0} {\k13}to{\k0} {\k26}help{\k0} {\k46}viewers{\k0} {\k40}follow{\k0} {\k20}the
+Dialogue: 0,0:09:58.56,0:09:59.54,Caption,,0,0,0,,{\k99}chronology.
+Dialogue: 0,0:09:59.54,0:10:01.91,Caption,,0,0,0,,{\k33}Trees{\k0} {\k26}were{\k0} {\k46}knocked{\k0} {\k26}down{\k0} {\k39}across{\k0} {\k13}an{\k0} {\k52}enormous
+Dialogue: 0,0:10:01.91,0:10:04.27,Caption,,0,0,0,,{\k39}area,{\k0} {\k26}with{\k0} {\k26}many{\k0} {\k39}trunks{\k0} {\k52}pointing{\k0} {\k26}away{\k0} {\k26}from
+Dialogue: 0,0:10:04.27,0:10:05.19,Caption,,0,0,0,,{\k20}the{\k0} {\k72}centre.
+Dialogue: 0,0:10:05.19,0:10:07.82,Caption,,0,0,0,,{\k72}Researchers{\k0} {\k26}have{\k0} {\k13}to{\k0} {\k33}weigh{\k0} {\k26}this{\k0} {\k46}account{\k0} {\k46}against
+Dialogue: 0,0:10:07.82,0:10:10.90,Caption,,0,0,0,,{\k52}physical{\k0} {\k66}evidence,{\k0} {\k52}official{\k0} {\k59}records,{\k0} {\k20}and{\k0} {\k20}the{\k0} {\k39}limits
+Dialogue: 0,0:10:10.90,0:10:11.75,Caption,,0,0,0,,{\k13}of{\k0} {\k72}memory.
+Dialogue: 0,0:10:11.75,0:10:14.90,Caption,,0,0,0,,{\k26}Keep{\k0} {\k59}uncertain{\k0} {\k46}details{\k0} {\k52}visually{\k0} {\k66}suggestive{\k0} {\k20}but{\k0} {\k46}clearly
+Dialogue: 0,0:10:14.90,0:10:18.25,Caption,,0,0,0,,{\k99}reconstructed,{\k0} {\k26}with{\k0} {\k13}no{\k0} {\k66}fabricated{\k0} {\k66}quotations{\k0} {\k13}or{\k0} {\k53}readable
+Dialogue: 0,0:10:18.25,0:10:19.17,Caption,,0,0,0,,{\k92}documents.
+Dialogue: 0,0:10:19.17,0:10:22.13,Caption,,0,0,0,,{\k46}Seismic{\k0} {\k72}instruments{\k0} {\k52}recorded{\k0} {\k92}disturbances,{\k0} {\k33}while
+Dialogue: 0,0:10:22.13,0:10:24.75,Caption,,0,0,0,,{\k72}atmospheric{\k0} {\k46}effects{\k0} {\k26}were{\k0} {\k52}reported{\k0} {\k20}far{\k0} {\k26}from{\k0} {\k20}the
+Dialogue: 0,0:10:24.75,0:10:25.34,Caption,,0,0,0,,{\k59}site.
+Dialogue: 0,0:10:25.34,0:10:28.69,Caption,,0,0,0,,{\k20}The{\k0} {\k72}distinction{\k0} {\k46}matters{\k0} {\k46}because{\k0} {\k13}an{\k0} {\k66}intriguing{\k0} {\k72}possibility
+Dialogue: 0,0:10:28.69,0:10:30.53,Caption,,0,0,0,,{\k13}is{\k0} {\k20}not{\k0} {\k20}the{\k0} {\k26}same{\k0} {\k13}as{\k0} {\k13}a{\k0} {\k79}demonstrated
+Dialogue: 0,0:10:30.53,0:10:31.12,Caption,,0,0,0,,{\k59}fact.
+Dialogue: 0,0:10:31.12,0:10:33.68,Caption,,0,0,0,,{\k33}Close{\k0} {\k20}the{\k0} {\k53}sequence{\k0} {\k13}on{\k0} {\k20}the{\k0} {\k66}unresolved{\k0} {\k52}question
+Dialogue: 0,0:10:33.68,0:10:35.85,Caption,,0,0,0,,{\k26}that{\k0} {\k33}leads{\k0} {\k59}naturally{\k0} {\k26}into{\k0} {\k20}the{\k0} {\k26}next{\k0} {\k26}part
+Dialogue: 0,0:10:35.85,0:10:37.36,Caption,,0,0,0,,{\k13}of{\k0} {\k20}the{\k0} {\k118}investigation.
