@@ -32,7 +32,7 @@ DEFAULT_PACE_FACTOR = 0.92
 VIDEO_CRF = 22
 VIDEO_PRESET = "medium"
 
-MAX_VIDEOS_PER_RUN = 1
+MAX_VIDEOS_PER_RUN = 3
 
 CAPTION_FORMAT_MARKER = "; ColdCaseCaptionFormat: steady-karaoke-v5"
 
