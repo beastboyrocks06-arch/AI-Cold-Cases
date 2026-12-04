@@ -852,8 +852,12 @@ def process_story(json_path, force_rerender=False):
         raise
 
 
-def main(filename=None, force_rerender=False):
-    json_files = get_story_files(filename) if filename else get_story_files()
+def main(filename=None, force_rerender=False, video_type=None):
+    json_files = (
+        get_story_files(filename, video_type)
+        if filename
+        else get_story_files(video_type=video_type)
+    )
 
     if not json_files:
         print("[INFO] No JSON files found.")
@@ -893,7 +897,7 @@ def main(filename=None, force_rerender=False):
 
     print(
         f"Processing {len(selected_files)} videos "
-        f"(maximum {MAX_VIDEOS_PER_RUN} per run)."
+        f"(maximum {MAX_VIDEOS_PER_RUN} per run, type={video_type})."
     )
 
     for json_path in selected_files:
@@ -906,7 +910,17 @@ def main(filename=None, force_rerender=False):
 
 
 if __name__ == "__main__":
-    arg1 = sys.argv[1] if len(sys.argv) > 1 else None
-    force = "--force" in sys.argv[1:]
-    target_file = arg1 if (arg1 and not arg1.startswith("--")) else None
-    main(target_file, force_rerender=force)
+    import argparse
+
+    parser = argparse.ArgumentParser()
+    parser.add_argument("filename", nargs="?", default=None)
+    parser.add_argument("--force", action="store_true")
+    parser.add_argument("--type", choices=["long", "shorts"], default=None)
+
+    args = parser.parse_args()
+
+    main(
+        filename=args.filename,
+        force_rerender=args.force,
+        video_type=args.type
+    )
