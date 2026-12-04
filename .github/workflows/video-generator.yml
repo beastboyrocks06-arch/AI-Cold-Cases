@@ -1,4 +1,4 @@
-name: Video Generator
+name: Video Generator and YouTube Uploader
 
 on:
   workflow_dispatch:
@@ -17,7 +17,7 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  generate:
+  generate-and-upload:
     runs-on: ubuntu-latest
     timeout-minutes: 180
 
@@ -43,7 +43,7 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Generate videos
+      - name: Generate video
         env:
           FORCE_GENERATION: ${{ inputs.force }}
         run: |
@@ -52,25 +52,31 @@ jobs:
           else
             python scripts/video_generator.py
           fi
-      - name: Commit generated data and captions
+
+      - name: Upload generated video to YouTube
+        continue-on-error: true
+        env:
+          YOUTUBE_TOKEN_JSON: ${{ secrets.YOUTUBE_TOKEN_JSON }}
+          YOUTUBE_PRIVACY_STATUS: public
+        run: |
+          python scripts/youtube_uploader.py --type long
+
+      - name: Commit generated data and upload status
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-      
-          git add data/ output/
-          git reset HEAD -- "*.mp4" "*.tmp.mp4" 2>/dev/null || true
-      
+
+          git add -A -- data/ output/
+
+          # Keep generated MP4 files out of Git
+          git rm --cached -r --ignore-unmatch -- "*.mp4" "*.tmp.mp4"
+
           if ! git diff --cached --quiet; then
-            git commit -m "Generate story data and captions"
-      
-            # Fetch the latest remote changes
+            git commit -m "Generate and upload documentary video"
+
             git fetch origin main
-      
-            # Rebase generated changes on top of remote main
             git rebase origin/main
-      
-            # Push updated branch
             git push origin HEAD:main
           else
-            echo "No generated files to commit."
+            echo "No generated files or status changes to commit."
           fi
