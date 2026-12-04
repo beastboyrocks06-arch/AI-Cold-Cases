@@ -1,4 +1,4 @@
-name: Image Generator - Long Videos
+name: Image Generator - Long
 
 on:
   workflow_dispatch:

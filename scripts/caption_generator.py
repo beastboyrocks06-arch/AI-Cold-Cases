@@ -24,7 +24,7 @@ LONG_STYLE_NAME = "cinematic_documentary"
 CAPTION_STYLES = {
 "streamer_dynamic": {
     "mode": "shorts",
-    "base_font_size": 140,
+    "base_font_size": 200,
     "uppercase": True,
     "base_color": "#FFFFFF",
     "highlight_color": "#18A0FB",
@@ -41,7 +41,7 @@ CAPTION_STYLES = {
 },
     "hormozi_retainer": {
         "mode": "shorts",
-        "base_font_size": 84,
+        "base_font_size": 200,
         "uppercase": True,
         "base_color": "#FFFFFF",
         "highlight_color": "#FFD21F",
@@ -141,8 +141,8 @@ def compute_caption_font_size(style_cfg, story_data, width, height):
     if is_long_form(story_data, width=width, height=height):
         return 46
 
-    # Large, readable Shorts captions
-    return max(115, min(140, round(base_size)))
+    # Larger, more readable Shorts captions (145–165 px)
+    return max(145, min(180, round(base_size)))
 
 def select_font(style_cfg=None, story_data=None, width=1080, height=1920):
     candidates = list(

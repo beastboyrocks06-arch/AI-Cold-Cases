@@ -374,7 +374,7 @@ def generate_ass_file(caption_data, ass_path, width, height):
     }
 
     font_name = FONT_FAMILY_MAP.get(font_filename, font_path.stem)
-    font_size = int(style.get("font_size", 44))
+    font_size = int(style.get("font_size", 50))
     bold_flag = -1 if style.get("bold", True) else 0
     italic_flag = -1 if style.get("italic", False) else 0
     uppercase = bool(style.get("uppercase", width < height))
@@ -396,7 +396,7 @@ def generate_ass_file(caption_data, ass_path, width, height):
         alignment = 2
         margin_l = 65
         margin_r = 65
-        margin_v = 370
+        margin_v = 500  # Raises Shorts captions slightly
         outline_width = max(8, int(style.get("outline_width", 10)))
         shadow = max(4, int(style.get("shadow", 5)))
 
@@ -425,10 +425,10 @@ def generate_ass_file(caption_data, ass_path, width, height):
         (
             f"Style: Caption,{font_name},{font_size},"
             f"{base_col},{highlight_col},{outline_col},&H80000000,"
-            f"{bold_flag},{italic_flag},0,0,100,100,0,0,"
+            f"{bold_flag},{italic_flag},0,0,100,85,0,0,"
             f"1,{outline_width},{shadow},{alignment},"
             f"{margin_l},{margin_r},{margin_v},1"
-        ),
+        ),  
         "",
         "[Events]",
         "Format: Layer, Start, End, Style, Name, MarginL, "
@@ -480,33 +480,73 @@ def generate_ass_file(caption_data, ass_path, width, height):
             max_lines=2,
         )
 
-        karaoke_parts = []
-        cursor = start
 
-        for line_idx, line_words in enumerate(line_groups):
-            if not line_words:
-                continue
+        if width < height:
+            # Shorts: position each caption line independently
+            line_count = len(line_groups)
+            font_size = int(style.get("font_size", 55))
+            line_step = max(1, int(font_size * 0.78))
+            bottom_line_y = height - margin_v - int(font_size * 0.55)
 
-            if line_idx > 0:
-                karaoke_parts.append(r"\N")
+            for line_idx, line_words in enumerate(line_groups):
+                karaoke_parts = []
+                line_cursor = start
 
-            for w_idx, w in enumerate(line_words):
-                w_start = max(cursor, w["start"])
-                w_end = max(w_start + 0.02, w["end"])
+                for w in line_words:
+                    w_start = max(line_cursor, w["start"])
+                    w_end = max(w_start + 0.02, w["end"])
 
-                if w_idx > 0:
-                    gap_cs = max(0, round((w_start - cursor) * 100))
-                    karaoke_parts.append(f"{{\\k{gap_cs}}} ")
+                    gap_cs = max(0, round((w_start - line_cursor) * 100))
+                    if gap_cs > 0:
+                        karaoke_parts.append(f"{{\\k{gap_cs}}} ")
 
-                dur_cs = max(1, round((w_end - w_start) * 100))
-                escaped = escape_ass_text(w["text"])
-                karaoke_parts.append(f"{{\\k{dur_cs}}}{escaped}")
-                cursor = w_end
+                    dur_cs = max(1, round((w_end - w_start) * 100))
+                    escaped = escape_ass_text(w["text"])
+                    karaoke_parts.append(f"{{\\k{dur_cs}}}{escaped}")
 
-        script.append(
-            f"Dialogue: 0,{ass_time(start)},{ass_time(end)},"
-            f"Caption,,0,0,0,,{''.join(karaoke_parts)}"
-        )
+                    line_cursor = w_end
+
+                line_y = bottom_line_y - (
+                    (line_count - 1 - line_idx) * line_step
+                )
+
+                positioned_text = (
+                    f"{{\\an5\\pos({width // 2},{line_y})}}"
+                    + "".join(karaoke_parts)
+                )
+
+                script.append(
+                    f"Dialogue: 0,{ass_time(start)},{ass_time(end)},"
+                    f"Caption,,0,0,0,,{positioned_text}"
+                )
+
+        else:
+            # Keep existing documentary caption layout
+            karaoke_parts = []
+            cursor = start
+
+            for line_idx, line_words in enumerate(line_groups):
+                if line_idx > 0:
+                    karaoke_parts.append(r"\N")
+
+                for w_idx, w in enumerate(line_words):
+                    w_start = max(cursor, w["start"])
+                    w_end = max(w_start + 0.02, w["end"])
+
+                    if w_idx > 0:
+                        gap_cs = max(0, round((w_start - cursor) * 100))
+                        karaoke_parts.append(f"{{\\k{gap_cs}}} ")
+
+                    dur_cs = max(1, round((w_end - w_start) * 100))
+                    escaped = escape_ass_text(w["text"])
+                    karaoke_parts.append(f"{{\\k{dur_cs}}}{escaped}")
+
+                    cursor = w_end
+
+            script.append(
+                f"Dialogue: 0,{ass_time(start)},{ass_time(end)},"
+                f"Caption,,0,0,0,,{''.join(karaoke_parts)}"
+            )
 
     ass_path.parent.mkdir(parents=True, exist_ok=True)
     with open(ass_path, "w", encoding="utf-8-sig") as f:
