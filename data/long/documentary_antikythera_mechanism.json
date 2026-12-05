@@ -1,0 +1,492 @@
+{
+  "video_id": "documentary_antikythera_mechanism",
+  "title": "The Antikythera Mechanism: An Ancient Computer?",
+  "description": "A bronze device recovered from a Greek shipwreck models the Sun, Moon and eclipses with precision gearing not seen again in Europe for well over a thousand years.",
+  "category": "documentary",
+  "aspect_ratio": "16:9",
+  "target_duration_minutes": 10,
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [
+    {
+      "name": "The gear fragment",
+      "description": "a corroded greenish-brown bronze gear fragment with fine triangular teeth"
+    }
+  ],
+  "research_summary": {
+    "mystery_type": "ARCHAEOLOGICAL_MYSTERY",
+    "central_question": "Who built the Antikythera Mechanism, and how many devices like it existed?",
+    "confirmed_facts": [
+      "Found by sponge divers in 1900 in a shipwreck off Antikythera, dated to about the first century BC",
+      "Valerios Stais noticed a gear in a corroded lump in 1902",
+      "About eighty fragments and about thirty surviving gears, held in the National Archaeological Museum in Athens",
+      "2005 X-ray tomography project, results in Nature in 2006",
+      "Tracked Moon phases, eclipses (Saros), the Metonic cycle and a four-year games cycle"
+    ],
+    "disputed_or_speculative": [
+      "Whether it displayed the five planets (UCL 2021 model is a reconstruction)",
+      "Links to Hipparchus or Rhodes",
+      "Whether other devices existed"
+    ],
+    "unresolved_questions": [
+      "Maker and workshop",
+      "Intended purpose and users",
+      "How many similar devices existed"
+    ],
+    "sources": [
+      "National Archaeological Museum Athens",
+      "Nature 2006 paper by Freeth and colleagues",
+      "Antikythera Mechanism Research Project",
+      "NOTE: compiled without a supplied fact sheet; verify against primary sources before production"
+    ]
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "chapter": "THE HOOK",
+      "narration": "In nineteen oh two, an archaeologist in Athens noticed something odd in a lump of corroded bronze: a wheel with fine, regular teeth. It had come from an ancient shipwreck, and it was far too precise to be ordinary.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Extreme close-up of a corroded greenish-brown bronze gear fragment with fine triangular teeth, embedded in a crust of grey sea deposits, raking light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "chapter": "THE HOOK",
+      "narration": "The object is now known as the Antikythera Mechanism. It is a hand-cranked device that models the movements of the Sun and the Moon, and it was built more than two thousand years ago.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a corroded greenish-brown bronze gear fragment with fine triangular teeth lying on a dark velvet cloth in a museum case, soft spotlight",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "chapter": "THE HOOK",
+      "narration": "Nothing with comparable gearing is known again in Europe for well over a thousand years. Who built it, and how many others were made, remains unknown.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a quiet museum hall with a single lit glass case in the center, dark surroundings",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "chapter": "THE BACKGROUND",
+      "narration": "In nineteen hundred, Greek sponge divers sheltering from a storm discovered an ancient shipwreck off the island of Antikythera. On the seabed lay statues, jewelry and coins.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a small wooden sponge-diving boat on a calm blue Aegean sea beside a rocky island, midday sun",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "chapter": "THE BACKGROUND",
+      "narration": "Antikythera is a small island between the Greek mainland and Crete. The ship that sank there is dated to about the first century BC, and carried statues, jewelry and coins.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of a rocky Greek island with white cliffs and clear turquoise water, bright light",
+      "visual_spec": {
+        "highlight": [
+          "Greece"
+        ],
+        "markers": [
+          {
+            "label": "Antikythera",
+            "lat": 35.87,
+            "lon": 23.31
+          },
+          {
+            "label": "Athens",
+            "lat": 37.98,
+            "lon": 23.73
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "chapter": "THE BACKGROUND",
+      "narration": "In nineteen oh two, archaeologist Valerios Stais noticed a gear wheel embedded in one of the corroded lumps recovered from the wreck. That lump became the Antikythera Mechanism.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Over-the-shoulder shot of a man in a dark suit examining a lump of encrusted bronze at a wooden table, window light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "chapter": "THE BACKGROUND",
+      "narration": "Today it survives in about eighty fragments, held in the National Archaeological Museum in Athens. Scholars generally date its construction to the second century BC or the early first century BC.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of several small fragments of dark corroded metal on a white tray, even cold light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The device was a hand-cranked machine with about thirty surviving bronze gears. Turning a crank moved pointers across dials, showing the positions of the Sun and Moon.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Close-up of a hand turning a small brass crank on a plain wooden box, warm candle light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "chapter": "WHAT HAPPENED",
+      "narration": "In the nineteen fifties, and again in the nineteen seventies, historian Derek de Solla Price studied the fragments with X-rays. He concluded that the machine was a sophisticated astronomical calculator.",
+      "visual_type": "HISTORICAL_PHOTOGRAPH",
+      "image_prompt": "Period-style reconstruction of a scholar in a laboratory coat beside an old X-ray machine, seen from behind, dim light",
+      "visual_spec": null,
+      "archive_query": "Derek de Solla Price Antikythera Mechanism X-ray 1970s photograph",
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 10,
+      "chapter": "WHAT HAPPENED",
+      "narration": "For decades the inscriptions and the inner gearing stayed hard to read. Many of the fragments were too fragile to take apart, and no one could see inside them without damaging them.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of crumbling green and brown corrosion layers on a metal fragment, shallow depth of field",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 11,
+      "chapter": "WHAT HAPPENED",
+      "narration": "In two thousand five, an international research project used modern X-ray computed tomography to look inside the fragments without harming them. It revealed inscriptions that had been hidden for two thousand years.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Large white scanning machine in a bright clean laboratory with a small object on its platform, cold light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 12,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The results were published in the journal Nature in two thousand six. They showed that the device could do far more than anyone had thought.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Quiet university library reading room with long wooden tables and green lamps, warm evening light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 8,
+      "image_generated": false
+    },
+    {
+      "scene_id": 13,
+      "chapter": "WHAT HAPPENED",
+      "narration": "From discovery to understanding took more than a century. Each new technology, from X-rays to computed tomography, uncovered another layer of the mechanism.",
+      "visual_type": "TIMELINE",
+      "image_prompt": "Empty desk in a dim study with a single lamp and a blank notebook, dust in the light",
+      "visual_spec": {
+        "events": [
+          {
+            "date": "1900",
+            "label": "Wreck found by sponge divers"
+          },
+          {
+            "date": "1902",
+            "label": "Stais notices a gear"
+          },
+          {
+            "date": "1974",
+            "label": "Price publishes his study"
+          },
+          {
+            "date": "2005",
+            "label": "X-ray tomography project"
+          },
+          {
+            "date": "2006",
+            "label": "Nature paper published"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 8,
+      "image_generated": false
+    },
+    {
+      "scene_id": 14,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Researchers concluded that the mechanism could track the phases of the Moon and predict eclipses, using a cycle of about two hundred and twenty-three lunar months known as the Saros cycle.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Night sky with a bright full moon partly shadowed in a dark blue star field above a quiet hillside",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 15,
+      "chapter": "THE INVESTIGATION",
+      "narration": "It also followed the nineteen-year Metonic cycle, which links lunar months to the solar year. That cycle mattered for calendars in the ancient Greek world.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Sunlit ancient Greek stone temple columns at dawn with a thin crescent moon still in the pale sky",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 8,
+      "image_generated": false
+    },
+    {
+      "scene_id": 16,
+      "chapter": "THE INVESTIGATION",
+      "narration": "A dial for a four-year cycle tracked the schedule of the ancient Greek games. In other words, the device was both an astronomical model and a kind of calendar.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of an ancient Greek stadium with curved stone seating, golden afternoon light, empty",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 17,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Most remarkable of all, the gearing modeled the Moon's changing speed across the sky. The Moon moves faster at some points in its orbit than at others, and the mechanism reproduced that variation.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Wide shot of a pale moon crossing a dark sky with faint thin motion trail, deep blue night",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 18,
+      "chapter": "THE INVESTIGATION",
+      "narration": "To do this, the makers cut tiny triangular teeth into bronze wheels and meshed them with great precision. Nothing of this mechanical skill is known again in Europe until medieval astronomical clocks, around the fourteenth century.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of fine triangular teeth on a corroded greenish-brown bronze gear fragment with fine triangular teeth, shallow depth of field, cool light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 19,
+      "chapter": "THE INVESTIGATION",
+      "narration": "That gap is what makes the discovery so startling. It suggests that ancient Greek engineers possessed skills that were later lost, or at least that other devices may have existed. None has been found.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a worn bronze tool and a small clay model on a dusty workbench, warm side light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 20,
+      "chapter": "THE EVIDENCE",
+      "narration": "The first piece of evidence is the gears themselves. About thirty survive, and their tooth counts fit the astronomical cycles that the inscriptions describe. That match shows the device was a deliberate astronomical calculator.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Overhead-free close-up three-quarter view of two meshed bronze wheels like a corroded greenish-brown bronze gear fragment with fine triangular teeth, museum light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 21,
+      "chapter": "THE EVIDENCE",
+      "narration": "The second is the inscriptions. Greek text revealed by tomography appears to form a kind of instruction manual for the device. It describes what the dials show and how to read them.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of fine scratched marks on a dark metal plate with no readable words, raking light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 22,
+      "chapter": "THE EVIDENCE",
+      "narration": "The third is the wreck. The ship carried statues, jewelry and coins, which dates it to about the first century BC. That dating sets a latest possible date for the mechanism.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Underwater view of scattered amphorae and a fallen marble figure on a sandy seabed, green-blue light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 23,
+      "chapter": "THE EVIDENCE",
+      "narration": "The fourth is the lack of comparison. No other object like this has ever been found. We cannot say whether it was a unique masterpiece, one of a few, or one of many.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of an empty velvet-lined display tray with a single small gap in the center, spotlight",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 24,
+      "chapter": "THE EVIDENCE",
+      "narration": "The fifth is what the device could not be shown to do. Whether it also displayed the five planets known to the ancient Greeks is not proven, because the front of the mechanism is badly damaged.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of a broken fragment of corroded bronze with a jagged edge on a white lab tray, cold light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 25,
+      "chapter": "THE EVIDENCE",
+      "narration": "In two thousand twenty-one, researchers at University College London proposed a model of how planetary gearing could have fit inside. It is a reconstruction, not recovered hardware. It shows what is possible, not what was built.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Clean bright workbench with brass gears and a blank sheet of paper laid out in rows, soft light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 26,
+      "chapter": "THE THEORIES",
+      "narration": "The first question is who built it. One idea links it to astronomers and mathematicians of the Greek world, such as Hipparchus, or to the island of Rhodes, which had a tradition of astronomy. That link is speculation.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide view of a sunlit Greek harbor with whitewashed buildings and moored wooden boats, hazy sea",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 27,
+      "chapter": "THE THEORIES",
+      "narration": "The strength of the idea is that the astronomy inside the device fits what Greek scholars knew. Its weakness is that no inscription names a maker, and no workshop has ever been found.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Over-the-shoulder shot of a robed scholar at a stone table studying a bronze disc, oil lamp light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 28,
+      "chapter": "THE THEORIES",
+      "narration": "The second question is purpose. Researchers have proposed that the machine was a teaching tool, or a demonstration model for wealthy patrons. Others see it as a practical calendar for religious and civic life.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Silhouette of a seated robed figure turning a small crank in a dim stone room, candle glow",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 29,
+      "chapter": "THE THEORIES",
+      "narration": "Neither idea can be proven. The device was found in a shipwreck, far from any workshop or home, and the context that would tell us who used it is gone.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Underwater wide shot of a dark ship's timber ribs on a sandy seabed, faint green light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 30,
+      "chapter": "THE THEORIES",
+      "narration": "The third question is how many others existed. A machine this refined is unlikely to have been the first and only one, yet none has been found. That may reflect the fate of bronze, which was often melted down.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a pile of broken bronze scraps and a small furnace crucible, orange glow",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 31,
+      "chapter": "THE THEORIES",
+      "narration": "The fourth is the planetary display. If it existed, the mechanism was more ambitious than anyone thought. If it did not, it was still the most advanced known geared device of its time. Either way, the debate continues.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Night sky with five small bright points of light arranged in a gentle arc over a dark hill",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 32,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is settled: the Antikythera Mechanism is a real ancient device, recovered from a wreck dated to about the first century BC, with about thirty surviving gears. It is held in the National Archaeological Museum in Athens.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a corroded greenish-brown bronze gear fragment with fine triangular teeth resting on a neutral grey cloth, even museum light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 33,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is strongly supported: it modeled the movements of the Sun and Moon, tracked calendar cycles and predicted eclipses. Nothing with comparable gearing is known in Europe until medieval astronomical clocks.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of a small circular scale with plain evenly spaced notches on dark bronze, side light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 34,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is unresolved: who built it, whether it showed the planets, and whether other devices existed. The sea floor around the wreck may still hold more of the answer.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Underwater wide shot of a rocky seabed with scattered shapes half buried in sand, green-blue light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 35,
+      "chapter": "THE CONCLUSION",
+      "narration": "The Antikythera Mechanism was made by people who understood the sky well enough to build a model of it in bronze. Then it sank, and it lay forgotten for two thousand years.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Slow descent view of a dark wooden ship hull sinking in blue water, shafts of light from the surface",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 36,
+      "chapter": "THE CONCLUSION",
+      "narration": "Every new scan reveals a little more. Whatever else is found, the mechanism has already changed how we see the ancient world: more precise, and more ingenious, than we once believed.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a bright morning sky over ancient Greek ruins on a hillside, warm light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null,
+  "captions_generated": false
+}

@@ -1,0 +1,515 @@
+{
+  "video_id": "documentary_roopkund_lake",
+  "title": "Roopkund: The Skeleton Lake of the Himalayas",
+  "description": "Hundreds of skeletons lie around a high Himalayan lake in India. A 2019 DNA study showed they were not one doomed party but several groups who died centuries apart.",
+  "category": "documentary",
+  "aspect_ratio": "16:9",
+  "target_duration_minutes": 10,
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [
+    {
+      "name": "The lake",
+      "description": "a small dark glacial lake ringed by grey scree and patches of snow, high Himalayan peaks behind"
+    }
+  ],
+  "research_summary": {
+    "mystery_type": "ARCHAEOLOGICAL_MYSTERY",
+    "central_question": "Who were the people whose skeletons lie at Roopkund, and why did they die there?",
+    "confirmed_facts": [
+      "Skeletons discovered in 1942 by a forest guard at a lake in Uttarakhand at about 5,000 meters",
+      "Remains of several hundred people estimated",
+      "Skull fractures consistent with blows from round objects from above",
+      "2019 Nature Communications study of 38 individuals found three distinct ancestry groups",
+      "Groups died at different times, roughly the 8th to 10th centuries and the 17th to 20th centuries"
+    ],
+    "disputed_or_speculative": [
+      "Hailstorm as the cause of all deaths",
+      "Local legend of Nanda Devi's curse"
+    ],
+    "unresolved_questions": [
+      "Why a group of Mediterranean ancestry was at the lake",
+      "Exact number of dead",
+      "Cause of death for each group"
+    ],
+    "sources": [
+      "Nature Communications 2019 paper by Harney and colleagues",
+      "National Geographic coverage of the 2004 expedition",
+      "Encyclopaedia Britannica",
+      "NOTE: compiled without a supplied fact sheet; verify against primary sources before production"
+    ]
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "chapter": "THE HOOK",
+      "narration": "High in the Indian Himalayas, at around five thousand meters, a small frozen lake lies ringed by human skeletons. Hundreds of people are thought to be scattered in and around it.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a small dark glacial lake ringed by grey scree and patches of snow, high Himalayan peaks behind, pale bones faintly visible on the shore, cold morning light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "chapter": "THE HOOK",
+      "narration": "For decades, one story explained them: a single disaster, long ago, that killed a large party all at once. In two thousand nineteen, DNA overturned it.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of weathered pale bone fragments on dark gravel with a thin crust of frost, side light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "chapter": "THE HOOK",
+      "narration": "The people at Roopkund did not die together. They did not all come from the same place. And some of them died only a few centuries ago. So who were they?",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Silhouettes of a line of travelers in heavy cloaks walking along a high mountain ridge in snow, wide shot, back view",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "chapter": "THE BACKGROUND",
+      "narration": "Roopkund is a small glacial lake in Uttarakhand, in northern India, high in the Himalayas. It lies on the route of the Nanda Devi Raj Jat, a pilgrimage held roughly every twelve years.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of a jagged snow-covered Himalayan range under a clear blue sky, cold bright light",
+      "visual_spec": {
+        "highlight": [
+          "India: Uttarakhand"
+        ],
+        "markers": [
+          {
+            "label": "Roopkund",
+            "lat": 30.26,
+            "lon": 79.73
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "chapter": "THE BACKGROUND",
+      "narration": "In nineteen forty-two, a forest guard discovered human skeletons around the lake. The Second World War was under way, and the find was reported to the British authorities who then governed India.",
+      "visual_type": "HISTORICAL_PHOTOGRAPH",
+      "image_prompt": "Period-style reconstruction of a man in a forest guard uniform standing at a high lake shore, seen from behind, hazy light",
+      "visual_spec": null,
+      "archive_query": "Roopkund skeleton lake 1942 discovery photograph",
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "chapter": "THE BACKGROUND",
+      "narration": "British officials first feared the bones belonged to Japanese soldiers who had crossed the mountains. Investigators soon concluded that the remains were far older than the war.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Over-the-shoulder shot of an official in a heavy coat examining a bone fragment on a rock, mountain wind, grey light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "chapter": "THE BACKGROUND",
+      "narration": "Estimates suggest the remains of several hundred people lie around the lake and beneath the ice. Because many are buried or frozen, the exact number is uncertain.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Aerial view of a small dark glacial lake ringed by grey scree and patches of snow, high Himalayan peaks behind, thin ice at its edges, pale morning sun",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Local tradition has its own explanation. A king and queen, and their entourage, angered the goddess Nanda Devi on a pilgrimage and were destroyed by a violent hailstorm. That is a legend, not a record.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Dark storm clouds over a high mountain pass with hail streaking diagonally in the air, distant silhouettes of people",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "chapter": "WHAT HAPPENED",
+      "narration": "In the following decades, scientists examined the skulls. They found fractures consistent with blows from round objects hitting from above.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of a cracked pale skull fragment on dark rock, harsh raking light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 7,
+      "image_generated": false
+    },
+    {
+      "scene_id": 10,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Researchers proposed a sudden hailstorm with very large hailstones as the cause. The injury pattern supports that idea strongly, though it has not been proven.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Dark heavy clouds releasing streaks of white ice stones over a rocky mountain slope, dramatic grey light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 8,
+      "image_generated": false
+    },
+    {
+      "scene_id": 11,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Early radiocarbon dating placed the remains around the ninth century AD. That seemed to confirm a single catastrophic event, and for a long time it became the accepted story.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a small sample of old bone in a metal laboratory dish, cold light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 12,
+      "chapter": "WHAT HAPPENED",
+      "narration": "For generations, then, the story was simple: one party, one storm, one disaster, centuries ago. That explanation ended abruptly when the genetic evidence arrived.",
+      "visual_type": "TIMELINE",
+      "image_prompt": "Empty mountain trail in snow with a single set of faint footprints fading, pale light",
+      "visual_spec": {
+        "events": [
+          {
+            "date": "850",
+            "label": "Early dating: remains placed around the 9th century"
+          },
+          {
+            "date": "1942",
+            "label": "Skeletons found by a forest guard"
+          },
+          {
+            "date": "2019",
+            "label": "DNA study overturns the single-event story"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 8,
+      "image_generated": false
+    },
+    {
+      "scene_id": 13,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The new tool was ancient DNA, which can show ancestry and relationships that no skull or radiocarbon date can reveal. Researchers sampled bones from the lake, and what they found would turn the legend upside down.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Bright clean laboratory with a small tray of tubes and a glowing screen, cold light, no people",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 14,
+      "chapter": "THE INVESTIGATION",
+      "narration": "In two thousand nineteen, a major study in the journal Nature Communications analyzed DNA from thirty-eight individuals found at the lake. It was an international effort, and its results reached far beyond India.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a research camp of small orange tents beside a high mountain lake, cold morning light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 15,
+      "chapter": "THE INVESTIGATION",
+      "narration": "The results showed three genetically distinct groups. About twenty-three individuals had South Asian ancestry. About fourteen had ancestry closest to present-day people of the Greek island of Crete and the eastern Mediterranean. One had Southeast Asian ancestry.",
+      "visual_type": "COMPARISON_GRAPHIC",
+      "image_prompt": "Aerial view of a calm blue mountain lake with a ring of dark rocks, steady light",
+      "visual_spec": {
+        "items": [
+          {
+            "label": "South Asian ancestry",
+            "value": "about 23 people"
+          },
+          {
+            "label": "Eastern Mediterranean ancestry",
+            "value": "about 14 people"
+          },
+          {
+            "label": "Southeast Asian ancestry",
+            "value": "1 person"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 16,
+      "chapter": "THE INVESTIGATION",
+      "narration": "That alone was surprising. People of Mediterranean ancestry are not expected in the high Himalayas, and no historical record explains why they were there, or how they came to die at this particular lake.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a narrow rocky mountain pass with a thin trail and drifting mist, grey light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 17,
+      "chapter": "THE INVESTIGATION",
+      "narration": "The dating was just as surprising. The South Asian group dated to roughly the eighth to tenth centuries. The Mediterranean group dated to around the seventeenth to twentieth centuries. Hundreds of years separated them.",
+      "visual_type": "TIMELINE",
+      "image_prompt": "Quiet snowy slope with a line of stones marking an old trail, cold light",
+      "visual_spec": {
+        "events": [
+          {
+            "date": "800",
+            "label": "South Asian group: roughly 8th to 10th century"
+          },
+          {
+            "date": "1700",
+            "label": "Mediterranean group: roughly 17th to 20th century"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 18,
+      "chapter": "THE INVESTIGATION",
+      "narration": "That overturned the idea of a single event. The people at Roopkund were not one doomed party. They died at different times, separated by roughly a thousand years.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Wide shot of a frozen lake surface with a faint crack pattern, pale blue light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 19,
+      "chapter": "THE INVESTIGATION",
+      "narration": "The data also raised a harder question. If there was no single hailstorm, why did so many people die at the same remote lake?",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Silhouette of a lone traveler standing at a high lake edge in strong wind, wide shot, low sun",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 8,
+      "image_generated": false
+    },
+    {
+      "scene_id": 20,
+      "chapter": "THE EVIDENCE",
+      "narration": "The first piece of evidence is the injury pattern. Skull fractures consistent with round objects from above support the hailstorm idea. They show how some people died, but not when, or whether all of them died that way.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of a cracked rounded skull fragment on cold stone, shallow depth of field, side light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 21,
+      "chapter": "THE EVIDENCE",
+      "narration": "The second is the radiocarbon dating. Early results pointed to about the ninth century. They remain valid for the South Asian group, but they could not reveal that another group died much later.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a small bone sample being held in steel tweezers above a white dish, cold light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 22,
+      "chapter": "THE EVIDENCE",
+      "narration": "The third is the DNA. Three distinct ancestry groups, dying at different times, show that the lake was not the site of a single event. It is the strongest evidence yet, because it directly contradicts the single-disaster story.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Rows of small glass sample tubes in a rack on a bright bench, cool even light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 23,
+      "chapter": "THE EVIDENCE",
+      "narration": "The fourth is the pilgrim route. The lake lies on the path of the Nanda Devi Raj Jat. That fits the idea that many of the dead were travelers, although the evidence for it is circumstantial.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a long winding mountain trail climbing toward snowy peaks, tiny figures far away, morning light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 24,
+      "chapter": "THE EVIDENCE",
+      "narration": "The fifth is what the evidence cannot tell us. It does not explain the Mediterranean group, and the exact number of the dead is uncertain because many bodies lie buried or frozen.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of a bone half encased in clear ice, bubbles trapped inside, cold blue light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 25,
+      "chapter": "THE EVIDENCE",
+      "narration": "The sixth is the condition of the site. Cold and altitude preserved the bones, but modern damage has been significant. Local authorities have restricted access in recent years because of harm caused by tourists.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a rocky shore trampled with footprints beside a pale lake, overcast",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 26,
+      "chapter": "THE THEORIES",
+      "narration": "The first theory is hail. It rests on the skull injuries, and it fits the legend. It is the best supported explanation for how at least some of the people died. Its weakness is that it cannot explain a thousand years of difference.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Hailstones bouncing on dark rocks beside a mountain lake, motion blur, stormy light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 27,
+      "chapter": "THE THEORIES",
+      "narration": "The second is that the lake was a repeated hazard for pilgrims and travelers. If so, different parties could have died in different centuries, each in a similar storm or accident. That fits the DNA, but it remains a hypothesis.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Silhouettes of pilgrims in cloaks climbing a snowy mountain path, side view, pale dawn",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 28,
+      "chapter": "THE THEORIES",
+      "narration": "The third concerns the Mediterranean group. Why people of Mediterranean ancestry were in the Himalayas between the seventeenth and twentieth centuries is unknown. Researchers have no documented explanation.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a harsh barren high-altitude plateau with a distant thin line of people, haze",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 29,
+      "chapter": "THE THEORIES",
+      "narration": "No historical record names a party of travelers from the Mediterranean in that region. Whether they were pilgrims, traders, workers or explorers remains pure speculation.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of an old worn leather pack and a wooden walking staff lying on frozen ground, cold light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 8,
+      "image_generated": false
+    },
+    {
+      "scene_id": 30,
+      "chapter": "THE THEORIES",
+      "narration": "A fourth possibility is that other causes, such as avalanche, cold or disease, killed some of the dead. The injury evidence does not rule that out. It simply has not been demonstrated.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Wide shot of a steep snow slope under heavy cloud with a faint avalanche scar, cold grey light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 31,
+      "chapter": "THE THEORIES",
+      "narration": "The numbers add a further limit. With only thirty-eight individuals sampled out of several hundred, any conclusion could change as more remains are analyzed.",
+      "visual_type": "COMPARISON_GRAPHIC",
+      "image_prompt": "Aerial view of the lake shore with a few scattered rocks, calm light",
+      "visual_spec": {
+        "items": [
+          {
+            "label": "Individuals sampled",
+            "value": "38"
+          },
+          {
+            "label": "Estimated remains",
+            "value": "several hundred"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 8,
+      "image_generated": false
+    },
+    {
+      "scene_id": 32,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is settled: Roopkund holds the remains of several hundred people, discovered in nineteen forty-two. DNA from thirty-eight of them shows three distinct groups that died at different times.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a pale skull on dark rock beside a small dark glacial lake ringed by grey scree and patches of snow, high Himalayan peaks behind, soft cold light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 33,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is strongly supported: many skulls show fractures consistent with blows from above, which fits a hailstorm. The legend of a single event, however, has been overturned.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of a fractured bone edge on gravel, raking cold light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 34,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is unresolved: why the Mediterranean group was there, how many died, and what finally killed each group. The lake has changed the story once. It may do so again.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide aerial view of a small dark glacial lake ringed by grey scree and patches of snow, high Himalayan peaks behind, a thin shaft of sun breaking through cloud",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 35,
+      "chapter": "THE CONCLUSION",
+      "narration": "For decades, Roopkund looked like a simple tragedy with a simple explanation. Two thousand nineteen showed that it was layered, with many people, many origins and many centuries.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Distant silhouette of a single pilgrim walking along a high ridge at sunrise, back to the viewer",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 36,
+      "chapter": "THE CONCLUSION",
+      "narration": "The skeletons still lie where the ice leaves them. Each new study tells us a little more about who they were, and a little less about how neatly we thought we understood them.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a small dark glacial lake ringed by grey scree and patches of snow, high Himalayan peaks behind, still and silent under falling snow, soft dusk",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null,
+  "captions_generated": false
+}

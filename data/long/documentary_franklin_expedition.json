@@ -1,0 +1,518 @@
+{
+  "video_id": "documentary_franklin_expedition",
+  "title": "The Lost Franklin Expedition: 129 Men and Two Ships",
+  "description": "In 1845 two Royal Navy ships sailed into the Arctic under Sir John Franklin and never returned. A note, Inuit accounts and two wrecks have since revealed part of the story.",
+  "category": "documentary",
+  "aspect_ratio": "16:9",
+  "target_duration_minutes": 10,
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [
+    {
+      "name": "The ship",
+      "description": "a wooden three-masted Royal Navy exploration ship with a black hull and furled sails"
+    }
+  ],
+  "research_summary": {
+    "mystery_type": "EXPLORATION_MYSTERY",
+    "central_question": "What happened to the 129 men of the Franklin expedition, and why did they never come home?",
+    "confirmed_facts": [
+      "HMS Erebus and HMS Terror left England in May 1845 under Sir John Franklin with 129 officers and men",
+      "Last seen by European whalers in Baffin Bay in late July 1845",
+      "Three graves on Beechey Island date to the winter of 1845 to 1846",
+      "The 1859 Victory Point note records the ships trapped in ice since September 1846 and Franklin's death in June 1847",
+      "Erebus was found in 2014 and Terror in 2016, guided by Inuit oral history"
+    ],
+    "disputed_or_speculative": [
+      "Lead poisoning as a main cause of death",
+      "Whether some crew returned to the ships after abandoning them",
+      "Details of cannibalism reports"
+    ],
+    "unresolved_questions": [
+      "Exact sequence of the final months",
+      "Why Terror lies so far south",
+      "Location of Franklin's grave"
+    ],
+    "sources": [
+      "Parks Canada Franklin expedition pages",
+      "Royal Museums Greenwich",
+      "Canadian Encyclopedia",
+      "NOTE: compiled without a supplied fact sheet; verify against primary sources before production"
+    ]
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "chapter": "THE HOOK",
+      "narration": "In September two thousand fourteen, Canadian searchers found a Royal Navy ship in shallow Arctic water. It had been missing for more than a century and a half, and it once carried a crew of one hundred and twenty-nine men.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide aerial shot of a cold grey Arctic bay with broken sea ice and a small research boat far away, overcast light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "chapter": "THE HOOK",
+      "narration": "The ship was HMS Erebus. In eighteen forty-five it sailed from England with HMS Terror, to finish charting a sea route through the Arctic. Neither ship came home, and no European ever saw them again.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of the weathered bow of a wooden three-masted Royal Navy exploration ship with a black hull and furled sails, frost on the rigging, pale low sun",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "chapter": "THE HOOK",
+      "narration": "The Franklin expedition is one of the greatest disappearances in the history of exploration. Where did one hundred and twenty-nine men go, and what finally killed them?",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Distant silhouettes of men in heavy coats walking across a vast white ice field toward a grey horizon, low light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "chapter": "THE BACKGROUND",
+      "narration": "For centuries, European powers wanted a sea route across the top of North America. In eighteen forty-five, the Royal Navy sent two ships to complete the Northwest Passage through the Canadian Arctic.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Aerial view of rugged Arctic islands and channels filled with pack ice, cold blue light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "chapter": "THE BACKGROUND",
+      "narration": "The ships were HMS Erebus and HMS Terror. Both had served on an earlier Royal Navy expedition to Antarctica. Both were now fitted with steam engines and screw propellers, and stocked with food for about three years.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of rows of sealed metal food tins stacked on wooden shelves in a dim ship hold, lantern light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "chapter": "THE BACKGROUND",
+      "narration": "Sir John Franklin, in his late fifties, led the expedition. Francis Crozier commanded Terror. In all, one hundred and twenty-nine officers and men sailed from England in May eighteen forty-five.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Silhouette of a naval officer in a long coat and cap standing on a ship's deck, back to the viewer, harbor dawn",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "chapter": "THE BACKGROUND",
+      "narration": "The ships sailed north and west toward the Canadian Arctic. The last Europeans to see them were the crews of whaling ships in Baffin Bay, in late July eighteen forty-five.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of dark icy water and drifting icebergs under a pale evening sky",
+      "visual_spec": {
+        "highlight": [
+          "Canada"
+        ],
+        "markers": [
+          {
+            "label": "Greenhithe, England",
+            "lat": 51.45,
+            "lon": 0.28
+          },
+          {
+            "label": "Baffin Bay",
+            "lat": 73.0,
+            "lon": -67.0
+          }
+        ],
+        "route": [
+          [
+            51.45,
+            0.28
+          ],
+          [
+            73.0,
+            -67.0
+          ]
+        ]
+      },
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "chapter": "WHAT HAPPENED",
+      "narration": "After that meeting, the expedition vanished. Years passed without word, and by eighteen forty-eight the Admiralty began sending search parties into the Arctic.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Side view of a wooden three-masted Royal Navy exploration ship with a black hull and furled sails in a narrow channel between towering ice walls, fog, muted light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 8,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Lady Jane Franklin, John Franklin's wife, pressed the government to keep searching, and funded some of the expeditions herself. Over the following decade, many ships and sledge parties combed the Arctic coast.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Over-the-shoulder shot of a woman in a dark Victorian dress at a window, looking out at a grey harbor, soft light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 10,
+      "chapter": "WHAT HAPPENED",
+      "narration": "In eighteen fifty, searchers found the expedition's first winter camp on Beechey Island. There were three graves, belonging to crewmen who had died in the winter of eighteen forty-five to eighteen forty-six.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Three simple wooden grave markers on a gravel shore, snow in the cracks, low grey light, wide shot",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 11,
+      "chapter": "WHAT HAPPENED",
+      "narration": "In eighteen fifty-nine, a search led by Francis Leopold McClintock found a note in a stone cairn at Victory Point on King William Island. It told the expedition's story in two messages.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a small rusted metal canister half hidden between grey stones on a frozen beach, snow dust",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 12,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The first message said all was well. The second, added in April eighteen forty-eight, said the ships had been trapped in ice since September eighteen forty-six, and that Franklin had died in June eighteen forty-seven.",
+      "visual_type": "TIMELINE",
+      "image_prompt": "Empty wooden table in a dim naval records room with one lamp, dust in the light",
+      "visual_spec": {
+        "events": [
+          {
+            "date": "1845-05",
+            "label": "Expedition leaves England"
+          },
+          {
+            "date": "1846-09",
+            "label": "Ships trapped in ice"
+          },
+          {
+            "date": "1847-06",
+            "label": "Franklin dies"
+          },
+          {
+            "date": "1848-04",
+            "label": "Ships abandoned"
+          },
+          {
+            "date": "1859",
+            "label": "Note found at Victory Point"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 13,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The note said the survivors planned to walk south toward the Back River. Over the following years, the ships and the men would be found only in pieces: bones, relics and Inuit accounts.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Line of dark distant figures dragging a wooden boat across a snowfield under a heavy grey sky, wide shot",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 14,
+      "chapter": "THE INVESTIGATION",
+      "narration": "In eighteen fifty-four, explorer John Rae obtained accounts from Inuit hunters that white men had starved to death to the west. They also supplied relics. Rae's report caused a storm of controversy in Britain.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Medium shot of a bearded explorer in furs seated by a tent fire with two hunters, seen from behind, warm light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 15,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Rae reported that some men had resorted to cannibalism. Many in Victorian Britain rejected the idea outright, and found it impossible to believe of disciplined naval crews.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide view of a grand Victorian drawing room with high windows and heavy curtains, grey London light, empty",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 16,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Over the decades, skeletal remains were found on King William Island. Some bones carry cut marks that researchers interpret as evidence that survivors eventually ate their dead.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of weathered pale bone fragments lying on dark gravel, harsh side light, shallow depth of field",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 17,
+      "chapter": "THE INVESTIGATION",
+      "narration": "In the nineteen eighties, anthropologist Owen Beattie examined remains and found elevated lead levels in some of the bodies. That raised a theory that lead from the ships' canned food had poisoned the crew.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Quiet laboratory bench with glass vials and a microscope under cold light, no people",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 18,
+      "chapter": "THE INVESTIGATION",
+      "narration": "That theory is disputed. Later studies argued that lead exposure was not unusual for the period, and that it was not the main cause of death.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a sunlit Victorian harbor with moored sailing ships and stacked crates, hazy air",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 19,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Searchers also turned to Inuit oral history, passed down through generations, which described ships and starving men. For decades those accounts were treated with doubt. They would later prove valuable.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Silhouette of an elder and a child sitting on a rocky shore looking at a pale sea at dusk, side view",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 20,
+      "chapter": "THE EVIDENCE",
+      "narration": "The first piece of evidence is the Victory Point note. It shows that the ships were trapped in ice for at least two winters, and that the expedition's leader had died. It does not say why the men died, or why the ships were deserted.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of a rusted metal tube lying on cold gravel, frost on its edge, raking light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 21,
+      "chapter": "THE EVIDENCE",
+      "narration": "The second is the bones on King William Island. Cut marks show that some men were eaten. They cannot show how many, or whether those were the last deaths.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of a weathered rib bone half buried in snow-dusted gravel, cold light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 22,
+      "chapter": "THE EVIDENCE",
+      "narration": "The third is the three graves on Beechey Island. They prove that men were already dying during the first winter, before the ships were ever trapped.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Low-angle shot of three small wooden markers in a row on a barren shore, heavy sky",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 23,
+      "chapter": "THE EVIDENCE",
+      "narration": "The fourth is the lead found in the bodies. It shows exposure, but not a cause of death. By itself, lead does not explain why so many men died so far from help.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Close-up of a corroded tin can on a dark wooden table, flaking metal, side light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 24,
+      "chapter": "THE EVIDENCE",
+      "narration": "The fifth is the wrecks themselves. Parks Canada found Erebus in September two thousand fourteen in Queen Maud Gulf. In September two thousand sixteen, they found Terror in Terror Bay.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of a calm cold bay with scattered rocky islets, pale morning light",
+      "visual_spec": {
+        "highlight": [
+          "Canada: Nunavut"
+        ],
+        "markers": [
+          {
+            "label": "Erebus found (2014)",
+            "lat": 68.23,
+            "lon": -98.8
+          },
+          {
+            "label": "Terror found (2016)",
+            "lat": 68.1,
+            "lon": -96.9
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 25,
+      "chapter": "THE EVIDENCE",
+      "narration": "Terror lay far south of where the note says it was abandoned, in remarkably good condition. Inuit oral history helped guide both discoveries. The wrecks now offer a physical record that no paper ever could.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Underwater view of a sunken wooden ship's rail and mast stumps in green murky light, drifting silt",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 26,
+      "chapter": "THE THEORIES",
+      "narration": "The first explanation is a slow collapse from the cold. Trapped by ice for two winters, the men faced starvation, scurvy and exposure, and the evidence of their final march supports this. It is the best supported view.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Distant line of men in heavy coats trudging across rough ice under a low sun, wide shot",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 27,
+      "chapter": "THE THEORIES",
+      "narration": "The second theory is lead poisoning from canned food. It gained attention in the nineteen eighties, but it is disputed, and many researchers now treat lead as at most a contributing factor.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of an open rusted food tin with crusted seams on a wooden crate, lamp light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 28,
+      "chapter": "THE THEORIES",
+      "narration": "The third is disease. Tuberculosis, scurvy and other illnesses may have weakened the crews. These are plausible contributing causes, and researchers generally see the deaths as the result of several causes at once.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Interior of a dim wooden ship cabin with empty bunks and frost on a small porthole, cold light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 29,
+      "chapter": "THE THEORIES",
+      "narration": "The fourth is that some men survived longer than the note suggests. The position of Terror suggests that some of the crew may have returned to the ships after abandoning them. That is speculation, but the wrecks may now test it.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Side view of a wooden three-masted Royal Navy exploration ship with a black hull and furled sails locked in pack ice beneath a pale green aurora, night",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 30,
+      "chapter": "THE THEORIES",
+      "narration": "Franklin's own grave has never been found. The note records his death in June eighteen forty-seven, but not where he was buried.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a bleak stony Arctic ridge with a lone cairn, wind-blown snow, grey dusk",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 7,
+      "image_generated": false
+    },
+    {
+      "scene_id": 31,
+      "chapter": "THE THEORIES",
+      "narration": "What the physical evidence does show is that the men were pushed past the limits of what the Arctic allowed, and that some resorted to eating their dead.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of frost crystals on a corroded brass ship fitting, cold blue light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 32,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is settled: the expedition left England in May eighteen forty-five and was trapped in ice by September eighteen forty-six. Franklin died in June eighteen forty-seven. Both ships were abandoned in eighteen forty-eight.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a worn brass ship's telescope resting on a dark wooden chart table, lamp light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 33,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is strongly supported: the crews died of a combination of starvation, cold and disease while trying to reach safety, and some survivors resorted to cannibalism. Two wrecks have been found, helped by Inuit memory.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Aerial view of an ice-choked strait with dark open water leads, steel grey sky",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 34,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is unresolved: the exact sequence of the final months, how long some men survived, and why Terror lies so far south. The wrecks may answer some of this, but they have only begun to be explored.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Underwater beam of diver's light across a dark wooden deck covered in silt, drifting particles",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 35,
+      "chapter": "THE CONCLUSION",
+      "narration": "The Franklin expedition began as a confident show of naval power. It ended on a frozen shore, with a note under a pile of stones and a crew that died far from any help.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Lone silhouette of a naval officer standing on a vast frozen plain at dusk, back to the viewer, long shadow",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 36,
+      "chapter": "THE CONCLUSION",
+      "narration": "For more than a century, Inuit knew part of the story. Today divers and historians are listening to those accounts and reading the wrecks. Whatever they find, the men of Erebus and Terror are no longer simply missing.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of calm Arctic water at midnight sun, thin gold light on the horizon, small drifting ice",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null,
+  "captions_generated": false
+}

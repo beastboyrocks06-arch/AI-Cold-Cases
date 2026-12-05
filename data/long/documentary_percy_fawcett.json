@@ -1,0 +1,500 @@
+{
+  "video_id": "documentary_percy_fawcett",
+  "title": "Percy Fawcett and the Lost City of Z",
+  "description": "In 1925 British explorer Percy Fawcett vanished in the Brazilian jungle searching for a lost city he called Z. His fate is unknown, and archaeologists have since found real ancient settlements nearby.",
+  "category": "documentary",
+  "aspect_ratio": "16:9",
+  "target_duration_minutes": 10,
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [
+    {
+      "name": "The explorer",
+      "description": "a lean middle-aged British explorer in a wide-brimmed hat and khaki jacket, boots and canvas pack, always seen only from behind or in silhouette"
+    }
+  ],
+  "research_summary": {
+    "mystery_type": "EXPLORATION_MYSTERY",
+    "central_question": "What happened to Percy Fawcett, his son Jack and Raleigh Rimell in the Brazilian jungle?",
+    "confirmed_facts": [
+      "Fawcett, son Jack and Raleigh Rimell left Cuiabá in 1925",
+      "Last dispatch from Dead Horse Camp at the end of May 1925",
+      "Fawcett told others not to send a rescue",
+      "Bones handed over in 1951 were tested and rejected",
+      "Archaeologists including Michael Heckenberger have documented large settlements in the upper Xingu dated roughly 1000 to 1500 AD"
+    ],
+    "disputed_or_speculative": [
+      "Kalapalo oral history of the party's death",
+      "Whether Manuscript 512 describes a real city"
+    ],
+    "unresolved_questions": [
+      "How the three men died",
+      "Where their remains lie",
+      "Whether city Z existed"
+    ],
+    "sources": [
+      "Royal Geographical Society",
+      "David Grann's reporting",
+      "Academic work by Michael Heckenberger",
+      "NOTE: compiled without a supplied fact sheet; verify against primary sources before production"
+    ]
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "chapter": "THE HOOK",
+      "narration": "In May nineteen twenty-five, a British explorer sent his wife a message from a camp deep in the Brazilian jungle. He said he was heading into unexplored territory. He had told those at home not to send a rescue.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a dense green jungle river with low mist at dawn, a single canvas tent on the bank",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "chapter": "THE HOOK",
+      "narration": "His name was Percy Fawcett. With him were his eldest son Jack, and Jack's friend Raleigh Rimell. None of the three was ever seen again.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Silhouette of a lean middle-aged British explorer in a wide-brimmed hat and khaki jacket, boots and canvas pack walking into dense jungle between huge trees, seen from behind, dappled light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 8,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "chapter": "THE HOOK",
+      "narration": "Fawcett believed a lost city lay somewhere in the jungle. He called it Z. A century later, we still do not know what happened to him, or whether the city he sought was real.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Aerial view of an endless green rainforest canopy with a winding brown river, soft haze",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "chapter": "THE BACKGROUND",
+      "narration": "Percy Harrison Fawcett was born in eighteen sixty-seven and became a British Army officer and surveyor. From nineteen oh six, he surveyed borders in South America for the Royal Geographical Society.",
+      "visual_type": "HISTORICAL_PHOTOGRAPH",
+      "image_prompt": "Period-style reconstruction of a surveyor with a tripod instrument at a river bank in a pith hat, seen from the side",
+      "visual_spec": null,
+      "archive_query": "Percy Fawcett explorer photograph Royal Geographical Society",
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "chapter": "THE BACKGROUND",
+      "narration": "Over years of fieldwork, he came to believe that an ancient city lay hidden in the jungle of Mato Grosso. He gave it a single letter: Z.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Over-the-shoulder shot of a lean middle-aged British explorer in a wide-brimmed hat and khaki jacket, boots and canvas pack at a campfire at night studying the dark forest edge, warm firelight",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "chapter": "THE BACKGROUND",
+      "narration": "His belief rested partly on a Portuguese document known as Manuscript 512, held in a Brazilian library. It describes the discovery of ruins in the interior in the eighteenth century.",
+      "visual_type": "ARCHIVAL_DOCUMENT",
+      "image_prompt": "Old yellowed blank manuscript pages bound with string on a wooden desk, candle light",
+      "visual_spec": "",
+      "archive_query": "Manuscript 512 Biblioteca Nacional Brasil documento 1753 ruinas",
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "chapter": "THE BACKGROUND",
+      "narration": "Fawcett's route led from Cuiabá, in Mato Grosso, toward the Xingu region, a vast stretch of rivers and forest in the Brazilian interior that few outsiders had ever entered.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of a wide brown river winding through dense jungle, afternoon light",
+      "visual_spec": {
+        "highlight": [
+          "Brazil: Mato Grosso"
+        ],
+        "markers": [
+          {
+            "label": "Cuiabá",
+            "lat": -15.6,
+            "lon": -56.1
+          },
+          {
+            "label": "Xingu region",
+            "lat": -12.0,
+            "lon": -53.0
+          }
+        ],
+        "route": [
+          [
+            -15.6,
+            -56.1
+          ],
+          [
+            -12.0,
+            -53.0
+          ]
+        ]
+      },
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "chapter": "WHAT HAPPENED",
+      "narration": "In nineteen twenty-five, Fawcett set out from Cuiabá with his son Jack and Raleigh Rimell. They carried supplies and equipment for a long journey into the interior.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of canvas packs, rope and a tin pot lined up on dusty ground beside a mule, early morning light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Fawcett's last dispatch, sent to his wife Nina, is dated from a place called Dead Horse Camp at the end of May nineteen twenty-five. He wrote that they were entering unexplored territory.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a muddy jungle clearing with a few canvas tents and a smoldering fire, grey dusk",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 10,
+      "chapter": "WHAT HAPPENED",
+      "narration": "He had told those at home not to send a rescue expedition. After that dispatch, no further word ever came back to the coast.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of a weathered hand holding a pencil above a blank notebook page, firelight",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 8,
+      "image_generated": false
+    },
+    {
+      "scene_id": 11,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Months passed, then years. Newspapers followed the story, and the public watched for any sign of the party. Families waited for news. None came.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Empty old wooden jetty on a brown jungle river at dusk, a single lantern glowing, mist",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 8,
+      "image_generated": false
+    },
+    {
+      "scene_id": 12,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Over the following decades, the mystery produced a long chain of searches and rumors. The timeline of those efforts shows how little each one actually established.",
+      "visual_type": "TIMELINE",
+      "image_prompt": "Dim study with a large blank wall and one desk lamp, dust in the air",
+      "visual_spec": {
+        "events": [
+          {
+            "date": "1906",
+            "label": "Fawcett begins surveying for the RGS"
+          },
+          {
+            "date": "1925",
+            "label": "Last dispatch from Dead Horse Camp"
+          },
+          {
+            "date": "1928",
+            "label": "George Dyott expedition"
+          },
+          {
+            "date": "1951",
+            "label": "Villas-Boas reports Kalapalo account"
+          },
+          {
+            "date": "2009",
+            "label": "David Grann publishes his book"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 13,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The Fawcett party had vanished into one of the least known regions on earth. Anyone who followed would face the same risks: disease, hunger, rivers and unfamiliar peoples.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Wide shot of a narrow canoe on a dark jungle river under tall trees, silhouettes of two paddlers, mist",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 14,
+      "chapter": "THE INVESTIGATION",
+      "narration": "In nineteen twenty-eight, explorer George Dyott led an expedition to trace Fawcett's route. Other expeditions followed. Several of the people who went looking for Fawcett died or disappeared themselves.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Line of silhouetted men with packs walking single file along a narrow jungle path, backs to the viewer, green light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 15,
+      "chapter": "THE INVESTIGATION",
+      "narration": "No one found proof of what happened. Each search produced rumors from villages and river traders, but nothing that could be verified, and no object that could be tied to the missing men.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a jungle village clearing with thatched roofs and cooking smoke, hazy afternoon",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 16,
+      "chapter": "THE INVESTIGATION",
+      "narration": "In nineteen fifty-one, Orlando Villas-Boas reported that Kalapalo people said Fawcett's party had been killed. A set of bones was handed over to be examined.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of a small bundle of pale bone fragments wrapped in cloth on a wooden table, side light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 8,
+      "image_generated": false
+    },
+    {
+      "scene_id": 17,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Tests concluded that the bones were not Fawcett's. The identification was rejected. The Kalapalo account stayed what it had been: a story that could not be independently confirmed.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Quiet laboratory bench with a microscope and a tray of small samples, cold light, no people",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 18,
+      "chapter": "THE INVESTIGATION",
+      "narration": "In two thousand nine, journalist David Grann published a book about Fawcett and traveled to the region. He recorded Kalapalo oral history saying that the party was killed by another group after leaving the Kalapalo village.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a quiet river bend with a small wooden boat at the bank, jungle behind, golden light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 19,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Oral history is a serious source, but it cannot be independently confirmed. Researchers treat Grann's account as one possible version of events, not a settled one.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Silhouette of an elder speaking to a seated listener beside an evening fire, side view, warm light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 20,
+      "chapter": "THE EVIDENCE",
+      "narration": "The first piece of evidence is the last dispatch. It places Fawcett at Dead Horse Camp at the end of May nineteen twenty-five, heading into unexplored territory. It tells us where he was going, not where he ended up.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of a folded blank paper held in a muddy hand, damp light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 21,
+      "chapter": "THE EVIDENCE",
+      "narration": "The second is Manuscript 512. It does describe ruins in the interior, but it does not prove that a city existed where Fawcett thought it did.",
+      "visual_type": "ARCHIVAL_DOCUMENT",
+      "image_prompt": "Old brown blank parchment sheets in a leather folder on a library table, soft lamp light",
+      "visual_spec": "",
+      "archive_query": "Manuscript 512 Biblioteca Nacional Brasil documento 1753 ruinas",
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 22,
+      "chapter": "THE EVIDENCE",
+      "narration": "The third is the set of bones handed over in nineteen fifty-one. They were tested and rejected, which means they were not Fawcett's. It was a false lead.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of a single bone fragment on a white lab tray under bright light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 23,
+      "chapter": "THE EVIDENCE",
+      "narration": "The fourth is the oral history. Kalapalo accounts describe the party's death, but they cannot be independently verified. They show that people remember the event, not how it happened.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Distant silhouettes of villagers sitting in a circle around a low fire at dusk, wide shot",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 24,
+      "chapter": "THE EVIDENCE",
+      "narration": "The fifth is what archaeologists have found. Since the two thousands, Michael Heckenberger and others have documented networks of planned settlements, roads and earthworks in the upper Xingu, dated roughly to between one thousand and fifteen hundred AD.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Aerial view of a long straight earthen causeway and circular clearing in green forest, bright daylight",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 25,
+      "chapter": "THE EVIDENCE",
+      "narration": "That is strongly supported. But it does not prove that Fawcett's city Z existed. It shows that the region held complex societies, not that Fawcett found the one he was looking for.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a fragment of old orange pottery half buried in dark soil, a brush beside it, soft light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 26,
+      "chapter": "THE THEORIES",
+      "narration": "The first theory is that Fawcett and his companions were killed by Indigenous people they encountered. It rests on oral history, including the Kalapalo account. Its weakness is that those accounts cannot be confirmed, and no physical evidence supports it.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Silhouettes of three men with packs standing at the edge of a jungle clearing, seen from behind, dusk",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 27,
+      "chapter": "THE THEORIES",
+      "narration": "The second theory is that the party died of disease, hunger or accident in the jungle. It fits the dangers of the region and the absence of any recovered body. But it too is speculation, with no direct evidence.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a flooded jungle river bank with fallen trees and heavy rain, grey light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 28,
+      "chapter": "THE THEORIES",
+      "narration": "The third is that the party survived and chose to remain. Some retellings have suggested this, but no evidence has ever supported it.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a rusted old tin cup hanging on a branch in dense forest, dim green light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 8,
+      "image_generated": false
+    },
+    {
+      "scene_id": 29,
+      "chapter": "THE THEORIES",
+      "narration": "None of these explanations can be proven. The best that can be said is that the party met one of the many dangers of the region, and that some accounts say Indigenous people killed them.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Wide shot of a misty jungle river at dawn with an empty canoe drifting at the bank",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 30,
+      "chapter": "THE THEORIES",
+      "narration": "The question of Z is separate. Fawcett's lost city has never been found. But archaeologists have shown that large settlements once existed in the Xingu, and that the forest was less empty than many believed.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Aerial view of a forest clearing with faint straight lines in the ground among tall trees, morning light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 31,
+      "chapter": "THE THEORIES",
+      "narration": "In that sense, Fawcett may have been right about the region and wrong about the city. The settlements found so far differ from the single great lost city that he had in mind.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Over-the-shoulder shot of a lean middle-aged British explorer in a wide-brimmed hat and khaki jacket, boots and canvas pack looking across a broad river valley at dawn, mist over trees",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 32,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is settled: Percy Fawcett, his son Jack and Raleigh Rimell left Cuiabá in nineteen twenty-five, sent a last dispatch at the end of May, and were never seen again. Fawcett had told others not to send a rescue.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a worn leather satchel and a brass compass resting on a dark wooden table, lamp light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 33,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is strongly supported: the Xingu region held large, organized settlements between roughly one thousand and fifteen hundred AD. That finding rests on archaeological work, not on Fawcett's claims.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide aerial shot of a green forest with a faint circular earthwork ring visible among trees, bright sun",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 34,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is unresolved: how the three men died, where their remains lie, and whether Fawcett's city Z was ever real. The oral histories remain unconfirmed, and the jungle has kept its silence.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Dense jungle wall at dusk with a faint overgrown path disappearing between trunks, green gloom",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 35,
+      "chapter": "THE CONCLUSION",
+      "narration": "Fawcett set out to find a lost city and became a mystery himself. His last message promised a discovery. What it delivered instead was a century of speculation and a story that will not end.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Silhouette of a lean middle-aged British explorer in a wide-brimmed hat and khaki jacket, boots and canvas pack standing at the end of a jungle trail at sunset, back to the viewer",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 36,
+      "chapter": "THE CONCLUSION",
+      "narration": "The forest he vanished into has since revealed more about its past than he ever knew. His own fate, however, is still hidden somewhere in the Brazilian interior.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide aerial view of rainforest canopy under a golden sunrise, a river glinting through the trees",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null,
+  "captions_generated": false
+}
