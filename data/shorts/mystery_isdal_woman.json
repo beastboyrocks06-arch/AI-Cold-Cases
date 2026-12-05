@@ -1,0 +1,107 @@
+{
+  "video_id": "mystery_isdal_woman",
+  "title": "The Woman With No Name in Isdalen",
+  "description": "In 1970 a burned body was found in a Norwegian valley with the labels cut from her clothes. She had used several false names, and her real identity is still unknown.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "Her body was found burned in a Norwegian valley, every label cut from her clothes.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide low-angle shot of a narrow rocky valley in Norway in late autumn, bare birch trees, grey scree slope, thin mist hanging over the ground, overcast cold light",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "It was November nineteen seventy, in Isdalen, outside Bergen. A hiker found her.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of a dark fjord coastline in western Norway with steep forested hills and a small city on the shore, overcast morning",
+      "visual_spec": {
+        "highlight": [
+          "Norway"
+        ],
+        "markers": [
+          {
+            "label": "Bergen",
+            "lat": 60.39,
+            "lon": 5.32
+          }
+        ],
+        "route": null
+      },
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "An autopsy found sleeping pills in her body. Police first suspected suicide.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of a few small white pills scattered on dark wet rock and moss, cold blue light, shallow depth of field",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "Her luggage was in a locker at Bergen's train station. Inside were wigs and glasses.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of an open worn brown suitcase on a station bench, two wigs and a pair of glasses resting on folded clothes, soft overhead station light",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "Hotel staff knew her by several different names, as she travelled through Europe that year.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Medium shot from behind of a woman in a long coat and headscarf standing at a hotel reception desk, key rack blurred behind her, warm lamp light, 1970s mood",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "narration": "Later tests on her teeth suggested she grew up in central Europe.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of a gloved hand holding a small clear sample vial against a plain laboratory bench, cold clinical light",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "narration": "Theories ranged from suicide to espionage. Investigators never confirmed either.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Low shot of a lonely hiking trail winding up a misty Norwegian hillside at dusk, wet stones, a single dark pine, muted colours",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "narration": "Her real name is still unknown. No one ever reported her missing.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of an empty dark wooden bench in a quiet train station at night, one dim lamp above, long shadow",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null
+}

@@ -1,0 +1,121 @@
+{
+  "video_id": "mystery_percy_fawcett",
+  "title": "The Explorer Who Vanished Hunting 'Z'",
+  "description": "In 1925 British explorer Percy Fawcett entered Brazil's Mato Grosso with his son and a friend, searching for a lost city he called Z. None of them were seen again.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [
+    {
+      "name": "Fawcett party",
+      "description": "three men in khaki shirts, wide-brimmed hats and high boots, rucksacks on their backs, one older and two younger, seen only from far behind"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "He walked into the Amazon to find a lost city called Z, and vanished.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide aerial view of an endless dark green rainforest canopy cut by a brown winding river, low morning mist, warm golden light on the treetops",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "Percy Fawcett was a British explorer. In nineteen twenty-five he entered Brazil's Mato Grosso.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of a vast Brazilian savanna and forest edge with a distant river, hazy sunlight",
+      "visual_spec": {
+        "highlight": [
+          "Brazil"
+        ],
+        "markers": [
+          {
+            "label": "Mato Grosso",
+            "lat": -15.6,
+            "lon": -56.1
+          }
+        ],
+        "route": null
+      },
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "With him went his son Jack, and Jack's friend Raleigh Rimell.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Wide shot of three men in khaki shirts, wide-brimmed hats and high boots, rucksacks on their backs, one older and two younger, seen only from far behind, walking in single file along a muddy jungle trail, green mist, early morning light",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "He was convinced a lost civilisation lay hidden in the jungle. He called it the city of Z.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a brass explorer's pocket telescope and a rolled canvas bundle on a rough wooden table, warm lamp light",
+      "visual_spec": null,
+      "duration": 7,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "His last letter to his wife said he had no fear of failure. Then, silence.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of a blank sheet of aged folded paper beside a pencil stub and a dried leaf, amber lamp light",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "narration": "Search parties went in for decades. Many reportedly never returned.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Low shot of a narrow brown jungle river at dusk, overhanging vines, a lone empty canoe drifting, thick mist",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "narration": "In nineteen fifty-one, bones were presented as his. Later analysis ruled them out.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a small weathered wooden chest with its lid ajar, empty and dusty, on a plain table, side light",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "narration": "Archaeologists have since found large ancient settlements in the Xingu region of Brazil.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Aerial view of a circular cleared area with faint earthen ridges inside dense Amazon forest, early light",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "narration": "His fate remains unknown. Did he find something, or did the jungle take him first?",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Distant wide shot of three men in khaki shirts, wide-brimmed hats and high boots, rucksacks on their backs, one older and two younger, seen only from far behind, small figures disappearing into thick jungle fog, cool green light",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null
+}

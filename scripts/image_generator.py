@@ -154,6 +154,9 @@ def main(video_type=None):
             if data.get("slides_generated"):
                 continue
 
+            if data.get("video_id") != "documentary_070_flight_19":
+                continue
+
             pending_scenes = [
                 scene for scene in data.get("scenes", [])
                 if not scene.get("image_generated")

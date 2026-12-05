@@ -1,7 +1,7 @@
 ﻿[Script Info]
 Title: Cold Case Captions
 ; ColdCaseCaptionFormat: steady-karaoke-v5
-; DataFingerprint: 3dccdb50f916d284
+; DataFingerprint: b6650734df7e23b3
 ScriptType: v4.00+
 PlayResX: 1080
 PlayResY: 1920
@@ -14,39 +14,39 @@ Style: Caption,Bangers,180,&H00FFFFFF,&H00FBA018,&H000A0705,&H80000000,0,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.00,0:00:01.88,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k14}IN{\k42}1997,
-Dialogue: 0,0:00:00.00,0:00:01.88,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k56} {\k70}UNDERWATER{\k63}LISTENING
-Dialogue: 0,0:00:01.88,0:00:03.49,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k56}STATIONS
-Dialogue: 0,0:00:01.88,0:00:03.49,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k56} {\k56}DETECTED{\k14}A{\k35}SOUND
-Dialogue: 0,0:00:03.49,0:00:05.16,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k42}UNLIKE
-Dialogue: 0,0:00:03.49,0:00:05.16,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k42} {\k56}ANYTHING{\k28}MOST{\k42}PEOPLE
-Dialogue: 0,0:00:05.16,0:00:06.07,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k21}HAD{\k70}HEARD.
-Dialogue: 0,0:00:06.07,0:00:07.46,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k21}THE{\k42}SIGNAL
-Dialogue: 0,0:00:06.07,0:00:07.46,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k63} {\k21}WAS{\k56}POWERFUL
-Dialogue: 0,0:00:07.46,0:00:08.72,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k42}ENOUGH{\k14}TO{\k14}BE
+Dialogue: 0,0:00:00.00,0:00:01.88,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k14}IN{\k0} {\k42}1997,
+Dialogue: 0,0:00:00.00,0:00:01.88,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k56} {\k70}UNDERWATER{\k0} {\k63}LISTENING
+Dialogue: 0,0:00:01.88,0:00:03.49,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k56}STATIONS
+Dialogue: 0,0:00:01.88,0:00:03.49,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k56} {\k56}DETECTED{\k0} {\k14}A{\k0} {\k35}SOUND
+Dialogue: 0,0:00:03.49,0:00:05.16,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k42}UNLIKE
+Dialogue: 0,0:00:03.49,0:00:05.16,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k42} {\k56}ANYTHING{\k0} {\k28}MOST{\k0} {\k42}PEOPLE
+Dialogue: 0,0:00:05.16,0:00:06.07,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k0} {\k21}HAD{\k0} {\k70}HEARD.
+Dialogue: 0,0:00:06.07,0:00:07.46,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k21}THE{\k0} {\k42}SIGNAL
+Dialogue: 0,0:00:06.07,0:00:07.46,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k63} {\k21}WAS{\k0} {\k56}POWERFUL
+Dialogue: 0,0:00:07.46,0:00:08.72,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k42}ENOUGH{\k0} {\k14}TO{\k0} {\k14}BE
 Dialogue: 0,0:00:07.46,0:00:08.72,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k70} {\k56}DETECTED
-Dialogue: 0,0:00:08.72,0:00:10.11,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k14}BY{\k49}SENSORS
-Dialogue: 0,0:00:08.72,0:00:10.11,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k63} {\k63}THOUSANDS{\k14}OF
-Dialogue: 0,0:00:10.11,0:00:11.16,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k35}MILES{\k70}APART.
-Dialogue: 0,0:00:11.16,0:00:12.20,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k14}IT{\k42}BECAME
-Dialogue: 0,0:00:11.16,0:00:12.20,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k56} {\k35}KNOWN{\k14}AS
-Dialogue: 0,0:00:12.20,0:00:14.09,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k21}THE{\k49}BLOOP,
-Dialogue: 0,0:00:12.20,0:00:14.09,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k70} {\k63}INSPIRING{\k56}THEORIES
-Dialogue: 0,0:00:14.09,0:00:15.62,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k35}ABOUT{\k14}AN
-Dialogue: 0,0:00:14.09,0:00:15.62,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k49} {\k56}ENORMOUS{\k49}UNKNOWN
-Dialogue: 0,0:00:15.62,0:00:16.74,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k21}SEA
+Dialogue: 0,0:00:08.72,0:00:10.11,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k14}BY{\k0} {\k49}SENSORS
+Dialogue: 0,0:00:08.72,0:00:10.11,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k63} {\k63}THOUSANDS{\k0} {\k14}OF
+Dialogue: 0,0:00:10.11,0:00:11.16,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k0} {\k35}MILES{\k0} {\k70}APART.
+Dialogue: 0,0:00:11.16,0:00:12.20,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k14}IT{\k0} {\k42}BECAME
+Dialogue: 0,0:00:11.16,0:00:12.20,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k56} {\k35}KNOWN{\k0} {\k14}AS
+Dialogue: 0,0:00:12.20,0:00:14.09,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k21}THE{\k0} {\k49}BLOOP,
+Dialogue: 0,0:00:12.20,0:00:14.09,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k70} {\k63}INSPIRING{\k0} {\k56}THEORIES
+Dialogue: 0,0:00:14.09,0:00:15.62,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k35}ABOUT{\k0} {\k14}AN
+Dialogue: 0,0:00:14.09,0:00:15.62,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k49} {\k56}ENORMOUS{\k0} {\k49}UNKNOWN
+Dialogue: 0,0:00:15.62,0:00:16.74,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k21}SEA
 Dialogue: 0,0:00:15.62,0:00:16.74,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k21} {\k91}CREATURE.
-Dialogue: 0,0:00:16.74,0:00:18.06,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k21}FOR{\k49}YEARS,
-Dialogue: 0,0:00:16.74,0:00:18.06,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k70} {\k21}THE{\k42}SOURCE
-Dialogue: 0,0:00:18.06,0:00:19.39,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k56}REMAINED{\k14}A
-Dialogue: 0,0:00:18.06,0:00:19.39,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k70} {\k49}SUBJECT{\k14}OF
-Dialogue: 0,0:00:19.39,0:00:21.13,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k77}FASCINATION
-Dialogue: 0,0:00:19.39,0:00:21.13,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k77} {\k21}AND{\k77}DEBATE.
-Dialogue: 0,0:00:21.13,0:00:22.39,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k28}NOAA{\k35}LATER
-Dialogue: 0,0:00:21.13,0:00:22.39,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k63} {\k42}LINKED{\k21}THE
-Dialogue: 0,0:00:22.39,0:00:24.27,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k35}SOUND{\k14}TO
-Dialogue: 0,0:00:22.39,0:00:24.27,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k49} {\k70}ICE-RELATED{\k70}ACTIVITY,
-Dialogue: 0,0:00:24.27,0:00:25.94,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k49}SHOWING{\k21}HOW
-Dialogue: 0,0:00:24.27,0:00:25.94,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k70} {\k49}STRANGE{\k49}NATURAL
-Dialogue: 0,0:00:25.94,0:00:27.96,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k42}EVENTS{\k21}CAN
-Dialogue: 0,0:00:25.94,0:00:27.96,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k63} {\k35}SOUND{\k104}MYSTERIOUS.
+Dialogue: 0,0:00:16.74,0:00:18.06,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k21}FOR{\k0} {\k49}YEARS,
+Dialogue: 0,0:00:16.74,0:00:18.06,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k70} {\k21}THE{\k0} {\k42}SOURCE
+Dialogue: 0,0:00:18.06,0:00:19.39,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k56}REMAINED{\k0} {\k14}A
+Dialogue: 0,0:00:18.06,0:00:19.39,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k70} {\k49}SUBJECT{\k0} {\k14}OF
+Dialogue: 0,0:00:19.39,0:00:21.13,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k77}FASCINATION
+Dialogue: 0,0:00:19.39,0:00:21.13,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k77} {\k21}AND{\k0} {\k77}DEBATE.
+Dialogue: 0,0:00:21.13,0:00:22.39,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k28}NOAA{\k0} {\k35}LATER
+Dialogue: 0,0:00:21.13,0:00:22.39,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k63} {\k42}LINKED{\k0} {\k21}THE
+Dialogue: 0,0:00:22.39,0:00:24.27,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k35}SOUND{\k0} {\k14}TO
+Dialogue: 0,0:00:22.39,0:00:24.27,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k49} {\k70}ICE-RELATED{\k0} {\k70}ACTIVITY,
+Dialogue: 0,0:00:24.27,0:00:25.94,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k49}SHOWING{\k0} {\k21}HOW
+Dialogue: 0,0:00:24.27,0:00:25.94,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k70} {\k49}STRANGE{\k0} {\k49}NATURAL
+Dialogue: 0,0:00:25.94,0:00:27.96,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k42}EVENTS{\k0} {\k21}CAN
+Dialogue: 0,0:00:25.94,0:00:27.96,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k63} {\k35}SOUND{\k0} {\k104}MYSTERIOUS.

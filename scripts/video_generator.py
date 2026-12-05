@@ -497,9 +497,9 @@ def generate_ass_file(caption_data, ass_path, width, height):
                     w_end = max(w_start + 0.02, w["end"])
 
                     gap_cs = max(0, round((w_start - line_cursor) * 100))
-                    if gap_cs > 0:
-                        karaoke_parts.append(f"{{\\k{gap_cs}}} ")
 
+                    # Always preserve a visible space between consecutive words
+                    karaoke_parts.append(f"{{\\k{gap_cs}}} ")
                     dur_cs = max(1, round((w_end - w_start) * 100))
                     escaped = escape_ass_text(w["text"])
                     karaoke_parts.append(f"{{\\k{dur_cs}}}{escaped}")

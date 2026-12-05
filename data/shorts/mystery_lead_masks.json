@@ -1,0 +1,116 @@
+{
+  "video_id": "mystery_lead_masks",
+  "title": "Two Men, Lead Masks, and a Note on a Hill",
+  "description": "In 1966 two men were found dead on Vintém Hill in Niterói, Brazil, wearing lead eye masks, with a note about a set time and place. The cause of death was never established.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "Two men were found dead on a Brazilian hill, both wearing lead eye masks.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Extreme close-up of a dull grey metal eye mask with two narrow slits resting on dry grass, hard afternoon sun",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "It was August nineteen sixty-six, on Vintém Hill in Niterói, near Rio de Janeiro.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of a green hill rising beside a bay and a coastal city in Brazil, hazy afternoon light",
+      "visual_spec": {
+        "highlight": [
+          "Brazil"
+        ],
+        "markers": [
+          {
+            "label": "Niterói",
+            "lat": -22.88,
+            "lon": -43.1
+          }
+        ],
+        "route": null
+      },
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "Boys flying kites found them lying side by side, in suits and raincoats.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Low-angle shot of two boys in silhouette running across a grassy hilltop, a kite high above them, late afternoon sun",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "Manoel Pereira da Cruz and Miguel José Viana showed no signs of a struggle.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of a quiet grassy hillside, two flattened patches of grass side by side, wind moving the weeds, dusk",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "Nearby lay two empty water bottles and a notebook. A note mentioned a set time and place.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of a small blank notebook lying beside two empty plastic water bottles on dry grass, pale evening light",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "narration": "It also spoke of swallowing capsules, and then waiting for a signal.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Low-angle shot of an empty twilight sky above a hilltop, a single faint first star, deep blue gradient",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "narration": "The autopsy could not establish a cause of death.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of two dull grey lead eye masks side by side on a plain wooden table, clinical overhead light",
+      "visual_spec": null,
+      "duration": 3,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "narration": "Theories include a cult, a secret experiment, even aliens. None has ever been proven.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of a dark night sky above a quiet hill, one faint glowing light low on the horizon, deep shadows",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "narration": "What were they waiting for, on that hill, wearing lead? The note never said.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Distant shot of two silhouetted men in suits standing side by side on a hilltop at night, backs to camera, looking up at the stars",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null
+}

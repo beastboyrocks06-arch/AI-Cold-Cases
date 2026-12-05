@@ -1,0 +1,531 @@
+{
+  "video_id": "documentary_voynich_manuscript",
+  "title": "The Voynich Manuscript: The Book No One Can Read",
+  "description": "The Voynich Manuscript is a medieval book written in an unknown script, with plants that match no known species. Radiocarbon dating placed its vellum in the early 1400s, and its meaning remains unsolved.",
+  "category": "documentary",
+  "aspect_ratio": "16:9",
+  "target_duration_minutes": 10,
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [
+    {
+      "name": "The manuscript",
+      "description": "a thick medieval codex bound in worn brown leather with a faded cloth strap, rough cream vellum pages, no markings"
+    }
+  ],
+  "research_summary": {
+    "mystery_type": "HISTORICAL_MYSTERY",
+    "central_question": "What is the Voynich Manuscript: a lost language, a cipher, or an elaborate hoax?",
+    "confirmed_facts": [
+      "Held at Yale's Beinecke Library, the manuscript has about 240 pages of vellum written in an unknown script with botanical, astronomical, bathing and pharmaceutical sections",
+      "Wilfrid Voynich bought it in 1912 from a Jesuit college near Rome; it was donated to Yale in 1969",
+      "A 17th-century letter linked it to Emperor Rudolf II and Roger Bacon",
+      "University of Arizona radiocarbon dating (2009) placed the vellum between 1404 and 1438",
+      "William Friedman and wartime codebreaker study groups failed to decipher it",
+      "Statistical studies show language-like patterns alongside unusual features such as repeated words"
+    ],
+    "disputed_or_speculative": [
+      "Real language, cipher, constructed language, hoax and private-writing theories",
+      "Published claims of decipherment (Hebrew, Latin, proto-Romance) that specialists have not accepted",
+      "Gordon Rugg's 2004 demonstration of a hoax technique"
+    ],
+    "unresolved_questions": [
+      "Author, language and meaning of the text",
+      "Whether the text carries any meaning at all"
+    ],
+    "sources": [
+      "Yale University Beinecke Library, MS 408 catalogue and digital images",
+      "University of Arizona radiocarbon dating report (2009)",
+      "William Friedman and Voynich study group records",
+      "NOTE: compiled without a supplied fact sheet; verify against primary sources before production"
+    ]
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "chapter": "THE HOOK",
+      "narration": "In a library at Yale University sits a handwritten book of about two hundred and forty pages. Its words flow smoothly across the vellum, line after line, with hardly a correction. And no one has ever shown how to read a single sentence.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Quiet reading room of an old university library, one wooden table under a green-shaded lamp, tall dark bookshelves, warm light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 17,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "chapter": "THE HOOK",
+      "narration": "Its pages are filled with plants that match no known species, circular star charts, and women bathing in green pools. It was made in the early fourteen hundreds. And it is still unread.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of faded green and red ink on rough cream vellum, delicate plant stems drawn in fine ink lines, raking light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "chapter": "THE HOOK",
+      "narration": "This is the Voynich Manuscript. It has no violence and no villain, only one stubborn question: is it a lost language, a cipher, or an elaborate hoax?",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a thick medieval codex bound in worn brown leather with a faded cloth strap, rough cream vellum pages, no markings, lying closed on a dark wooden table, soft amber lamp light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "chapter": "THE BACKGROUND",
+      "narration": "The manuscript is named after Wilfrid Voynich, a Polish-born book dealer who bought it in nineteen twelve from a Jesuit college near Rome. After his death it passed through other hands, and in nineteen sixty-nine it was donated to Yale.",
+      "visual_type": "HISTORICAL_PHOTOGRAPH",
+      "image_prompt": "Period-style reconstruction of a cluttered antiquarian bookshop interior, tall shelves of old books, a single man in a long coat seen from behind, dusty light",
+      "visual_spec": null,
+      "archive_query": "Wilfrid Voynich portrait photograph Voynich manuscript 1912",
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "chapter": "THE BACKGROUND",
+      "narration": "The college was the Villa Mondragone, in the hills outside Rome. Before that, the trail runs north to Prague, where an earlier owner was an alchemist named Georg Baresch.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of terracotta rooftops and church domes of an old European city at dusk, warm haze",
+      "visual_spec": {
+        "highlight": [
+          "Italy",
+          "Czechia"
+        ],
+        "markers": [
+          {
+            "label": "Rome",
+            "lat": 41.9,
+            "lon": 12.5
+          },
+          {
+            "label": "Prague",
+            "lat": 50.08,
+            "lon": 14.43
+          }
+        ],
+        "route": [
+          [
+            50.08,
+            14.43
+          ],
+          [
+            41.9,
+            12.5
+          ]
+        ]
+      },
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "chapter": "THE BACKGROUND",
+      "narration": "A letter that traveled with the book in the sixteen hundreds claimed that Emperor Rudolf the Second had bought it for six hundred gold ducats, believing it to be the work of the medieval scholar Roger Bacon.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Medium shot from behind of a robed scholar at a candle-lit desk in a vaulted stone room, turning a heavy vellum page",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "chapter": "THE BACKGROUND",
+      "narration": "Voynich himself championed the Bacon idea. But Bacon died in the thirteenth century, and modern dating places the manuscript's vellum more than a century later.",
+      "visual_type": "COMPARISON_GRAPHIC",
+      "image_prompt": "Quiet bare wooden table beside a stone window, a thin shaft of morning light on the wood, dust in the air",
+      "visual_spec": {
+        "items": [
+          {
+            "label": "Roger Bacon died",
+            "value": "about 1292"
+          },
+          {
+            "label": "Vellum dated",
+            "value": "1404 to 1438"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "chapter": "WHAT IT CONTAINS",
+      "narration": "The book is divided into sections that scholars name after their pictures. First come the plants, drawn in careful detail, but most cannot be matched with confidence to any real species.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of a hand-drawn leafy green plant with a tangled red root on cream vellum, soft window light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "chapter": "WHAT IT CONTAINS",
+      "narration": "Next come circular diagrams of stars and zodiac signs. Then come pages of women bathing in pools linked by pipes and tubes, which scholars call the balneological section.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Wide shot of a clear night sky filled with stars above a quiet stone tower, soft blue light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 10,
+      "chapter": "WHAT IT CONTAINS",
+      "narration": "Another section shows jars and bottles beside sprigs of herbs, like a pharmacist's guide. The final pages are mostly text, in short paragraphs marked by stars in the margin.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of three old glazed ceramic apothecary jars with plain cork stoppers beside a sprig of dried herbs, warm window light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 11,
+      "chapter": "WHAT IT CONTAINS",
+      "narration": "The writing itself is the strangest part. It uses a script of roughly twenty-five to thirty distinct characters, written fluently with hardly a correction, as if by someone who knew exactly what it said.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Extreme close-up of a sharpened goose quill dipped in a small pot of dark ink, a single glossy drop forming, candle glow",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 12,
+      "chapter": "WHAT IT CONTAINS",
+      "narration": "Statistical studies show the text has patterns found in real languages: some words are common, many are rare, and words cluster in particular sections. But it also has quirks, such as many repeated words, that real languages seldom show.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Clean wooden desk with a lamp, a pencil and a stack of blank squared sheets, cool light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 13,
+      "chapter": "WHAT IT CONTAINS",
+      "narration": "The vellum is calfskin, and in two thousand nine researchers at the University of Arizona radiocarbon dated it to between fourteen oh four and fourteen thirty-eight.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of a small square sample of cream vellum clamped in a metal laboratory holder, cold light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 14,
+      "chapter": "WHAT IT CONTAINS",
+      "narration": "That date cannot show when the ink was applied. But later analysis of the inks and pigments found them consistent with the period, which makes a modern forgery unlikely.",
+      "visual_type": "TIMELINE",
+      "image_prompt": "Dim stone archive room with a single lamp over a long empty table, warm pool of light",
+      "visual_spec": {
+        "events": [
+          {
+            "date": "1404",
+            "label": "Earliest vellum date"
+          },
+          {
+            "date": "1438",
+            "label": "Latest vellum date"
+          },
+          {
+            "date": "1912",
+            "label": "Voynich buys the book"
+          },
+          {
+            "date": "2009",
+            "label": "Arizona radiocarbon dating"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 15,
+      "chapter": "THE INVESTIGATION",
+      "narration": "In the sixteen hundreds, the Prague alchemist Georg Baresch wrote to the scholar Athanasius Kircher, one of the era's great decoders, asking for help. Kircher is not known to have solved it.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Medium shot from behind of a robed alchemist in a cluttered stone workshop, glass retorts and jars on shelves, candle light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 16,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Then the trail goes quiet for generations. When Voynich found the book, he sent photographs to scholars across the world, and some offered translations, none of which survived scrutiny.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Interior of a quiet old stone monastery library at dusk, one tall arched window, dust in a shaft of light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 17,
+      "chapter": "THE INVESTIGATION",
+      "narration": "During the Second World War, codebreakers who had cracked Japanese and German ciphers tried their skills on it. William Friedman, the famous American cryptologist, formed study groups to attack it. They did not succeed.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Over-the-shoulder shot of a man at a wartime desk surrounded by stacks of blank paper under a hanging lamp, back to the viewer",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 18,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Friedman concluded that the manuscript was probably not a simple cipher, and suggested it might be an early attempt at an invented language. That idea has been argued over ever since.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a hand-turned brass crank on a vintage calculating machine with blank keys, lamp light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 19,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Computer scientists have since tried again and again. Some claimed to recognize Hebrew, others Latin or an old Romance language. None of those readings has been accepted by specialists.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Wide shot of a dark university computer room with one glowing blue screen casting light on empty chairs",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 20,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Every few years, a new announcement says the code has been broken. So far, none has held up. A claimed solution has to produce readable, consistent text across the whole book, and none has.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Quiet reading room desk with a lone magnifying glass and a white cotton glove beside a closed old book, soft light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 21,
+      "chapter": "THE EVIDENCE",
+      "narration": "The first piece of evidence is the age. Radiocarbon dating places the vellum in the early fourteen hundreds. That rules out Roger Bacon and makes a modern forgery unlikely, but it does not reveal who wrote it.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Extreme close-up of the rough torn edge of cream vellum, fibers and pores visible, cold side light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 22,
+      "chapter": "THE EVIDENCE",
+      "narration": "Second, the plants. Some drawings resemble real herbs, but most cannot be matched to known species with confidence. That suggests invented plants, deliberately distorted ones, or a code for something else.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of a hand-drawn blue flower with a spiral root on cream vellum, warm light, shallow depth of field",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 23,
+      "chapter": "THE EVIDENCE",
+      "narration": "Third, the text structure. Real languages show statistical patterns, and so does this text. A random scribble would not. That makes meaningless nonsense harder to defend, but it does not prove that the text carries a message.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Quiet desk with a lamp and a single blank sheet beside a pair of round spectacles, cool light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 24,
+      "chapter": "THE EVIDENCE",
+      "narration": "Fourth, the writing. It is steady and confident, with few corrections. A scribe copying a meaningless text might look the same, so this evidence cannot settle whether the text is meaningful.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a steady hand holding a quill above vellum, ink drop at the tip, warm candle light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 25,
+      "chapter": "THE EVIDENCE",
+      "narration": "Fifth, the missing history. No contemporary record names the author or describes the book's purpose. All we have is a seventeenth-century letter and a chain of owners, with long gaps.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a long empty stone corridor in an old library, dim light at the far end, dust in the air",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 26,
+      "chapter": "THE EVIDENCE",
+      "narration": "Finally, the images of women and pools, star charts and jars all fit medieval traditions of medicine and astrology. That suggests, but does not prove, a practical or scholarly purpose.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a bronze astrolabe-style disk with plain unmarked rings on a dark wooden table, warm light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 27,
+      "chapter": "THE THEORIES",
+      "narration": "The first theory is that the text is a real language, written in an invented alphabet. Its statistical patterns support this, and some linguists find it plausible. The difficulty is that no known language matches.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Wide shot of a lone figure in a long robe walking through an old stone cloister toward a lit doorway, back to the viewer, dusk",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 28,
+      "chapter": "THE THEORIES",
+      "narration": "A second theory is a cipher: a real language, scrambled by a secret method. This was the favorite of codebreakers for decades. But the text's regularities, such as repeated words, do not look like most known medieval ciphers.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a small brass padlock locking a plain leather strap, warm side light, shallow depth of field",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 29,
+      "chapter": "THE THEORIES",
+      "narration": "A third theory is an invented language, built to be logical rather than natural. Philosophers did experiment with such systems, mostly in later centuries. That would make a book of this size and date unusual.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a sunlit scholar's study with a globe and shelves of plain leather volumes, no people, warm light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 30,
+      "chapter": "THE THEORIES",
+      "narration": "A fourth theory is a hoax: meaningless text designed to look meaningful, perhaps to sell to a rich collector. In two thousand four, researcher Gordon Rugg showed that a simple card technique could produce text with similar patterns.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Over-the-shoulder shot of a man at a table arranging small blank square cards in a grid under a lamp, back to the viewer",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 31,
+      "chapter": "THE THEORIES",
+      "narration": "Critics reply that the hoax idea struggles to explain the book's scale, its careful drawings, and the cost of the vellum. A forger would have had to invest a great deal for an uncertain reward.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of fine, patient pen strokes forming a delicate plant leaf on cream vellum, warm light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 32,
+      "chapter": "THE THEORIES",
+      "narration": "A fifth idea is that the text is a kind of private or automatic writing, with meaning only to its author. That would make the book unreadable by design. It is also very hard to test.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Medium shot of a seated figure bent over a desk by a single candle, silhouette only, writing in a pool of warm light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 33,
+      "chapter": "THE THEORIES",
+      "narration": "Which theory is most credible? None is proven. Many researchers lean toward a real language or a cipher, and others toward a hoax. The honest position is that the evidence supports several explanations at once.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a dim library with several tall windows and long shadows across a bare wooden floor",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 34,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is settled: the Voynich Manuscript is a genuine medieval object, made in the early fourteen hundreds, and written in a consistent script. Yale holds it, and digital images are available to everyone.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a thick medieval codex bound in worn brown leather with a faded cloth strap, rough cream vellum pages, no markings, resting on a pale foam cradle in a quiet museum reading room, soft light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 35,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is strongly supported: the book follows the conventions of medieval herbals, astrological texts and bathing manuals. Its design suggests a purpose, even though we cannot say what that purpose was.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of delicate gold-brown ink lines forming a circular pattern on cream vellum, side light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 36,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is unresolved is almost everything else: the author, the language, the meaning of the text, and whether there is any meaning to find at all. Six centuries on, the manuscript has kept all of it.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a dark archive vault door slightly open, a thin line of warm light across a stone floor",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 37,
+      "chapter": "THE CONCLUSION",
+      "narration": "The Voynich Manuscript has outlasted emperors, alchemists and the best codebreakers of the twentieth century. It has no villain and no crime, only a page that does not answer when we ask it.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Silhouette of a lone scholar standing at a tall window in a stone room at dusk, back to the viewer, one candle on the sill",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 38,
+      "chapter": "THE CONCLUSION",
+      "narration": "It may be a language, a cipher, or a hoax. Until a full page can be read and verified by others, the manuscript remains exactly what it has always been: a beautiful book that keeps its secret.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a thick medieval codex bound in worn brown leather with a faded cloth strap, rough cream vellum pages, no markings, its clasp strap fastened, resting on a dark table in the last light of evening",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null,
+  "captions_generated": false
+}

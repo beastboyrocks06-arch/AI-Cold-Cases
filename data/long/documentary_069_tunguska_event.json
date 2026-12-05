@@ -224,7 +224,7 @@
   ],
   "voiceover_generated": true,
   "slides_generated": true,
-  "video_generated": true,
+  "video_generated": false,
   "uploaded": false,
   "youtube_id": null,
   "video_url": null,

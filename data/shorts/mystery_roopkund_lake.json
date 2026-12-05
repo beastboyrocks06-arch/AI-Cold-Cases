@@ -1,0 +1,134 @@
+{
+  "video_id": "mystery_roopkund_lake",
+  "title": "The Himalayan Lake of Hundreds of Skeletons",
+  "description": "Hundreds of skeletons lie around Roopkund Lake in Uttarakhand, India. A 2019 DNA study showed they came from different groups and different centuries.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "A frozen Himalayan lake holds hundreds of skeletons, and they did not die together.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Aerial view of a small dark glacial lake ringed by snow and bare grey rock high in the Himalayas, thin cold light",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "Roopkund Lake sits in Uttarakhand, India, at about five thousand meters.",
+      "visual_type": "MAP",
+      "image_prompt": "Wide shot of snow-covered Himalayan peaks above a bare ridge, crisp blue sky, long shadows",
+      "visual_spec": {
+        "highlight": [
+          "India"
+        ],
+        "markers": [
+          {
+            "label": "Roopkund",
+            "lat": 30.26,
+            "lon": 79.73
+          }
+        ],
+        "route": null
+      },
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "In nineteen forty-two, a forest guard found hundreds of skeletons around its edge.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Low-angle shot of a rocky snow-dusted lakeshore with scattered pale stones, thin mountain air, overcast",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "First came a guess of soldiers. Then a legend: a royal pilgrimage caught in a storm.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Distant wide shot of a long line of small dark silhouettes in period robes trudging through a whiteout blizzard along a ridge",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "Skull fractures hinted at blows from above, possibly giant hail.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of large ice hailstones scattered on dark wet rock, frost crystals, cold light",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "narration": "Then in twenty nineteen, researchers analysed DNA from thirty-eight of the skeletons.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a rack of small clear test tubes in a laboratory, cold blue light, shallow depth of field",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "narration": "Most had South Asian ancestry. But some had Mediterranean roots, and one came from Southeast Asia.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of a deep blue Mediterranean coastline with white cliffs and a calm bay, clear bright light, a lone small boat",
+      "visual_spec": {
+        "highlight": [
+          "India",
+          "Greece"
+        ],
+        "markers": [
+          {
+            "label": "Roopkund",
+            "lat": 30.26,
+            "lon": 79.73
+          },
+          {
+            "label": "Crete",
+            "lat": 35.24,
+            "lon": 24.81
+          }
+        ],
+        "route": null
+      },
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "narration": "They died in separate events, roughly a thousand years apart. The one-disaster story collapsed.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of a frozen mountain lake at dusk, long shadows, snow on the far shore, still air",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "narration": "Why did travellers from distant lands cross that remote Himalayan pass? No one knows.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Distant shot of a lone silhouetted traveller with a walking staff on a snowy ridge at dawn, back to camera",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null
+}

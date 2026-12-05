@@ -1,0 +1,265 @@
+﻿[Script Info]
+Title: Cold Case Captions
+; ColdCaseCaptionFormat: steady-karaoke-v5
+; DataFingerprint: 47de505ec60ea8f2
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Lato,46,&H00F4F4F4,&H008ED9F5,&H000A0705,&H80000000,0,0,0,0,100,85,0,0,1,3,2,1,120,360,85,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.90,Caption,,0,0,0,,{\k13}On{\k0} {\k53}December{\k0} {\k46}fifth,{\k0} {\k53}nineteen{\k0} {\k72}forty-five,{\k0} {\k26}five{\k0} {\k26}Navy
+Dialogue: 0,0:00:02.90,0:00:04.80,Caption,,0,0,0,,{\k46}bombers{\k0} {\k26}took{\k0} {\k20}off{\k0} {\k26}from{\k0} {\k46}Florida{\k0} {\k13}on{\k0} {\k13}a
+Dialogue: 0,0:00:04.80,0:00:06.52,Caption,,0,0,0,,{\k46}routine{\k0} {\k53}training{\k0} {\k72}flight.
+Dialogue: 0,0:00:06.52,0:00:07.77,Caption,,0,0,0,,{\k20}Not{\k0} {\k20}one{\k0} {\k26}came{\k0} {\k59}back.
+Dialogue: 0,0:00:07.77,0:00:09.74,Caption,,0,0,0,,{\k46}Neither{\k0} {\k20}did{\k0} {\k20}the{\k0} {\k40}rescue{\k0} {\k33}plane{\k0} {\k26}sent{\k0} {\k13}to
+Dialogue: 0,0:00:09.74,0:00:10.60,Caption,,0,0,0,,{\k26}find{\k0} {\k59}them.
+Dialogue: 0,0:00:10.60,0:00:12.97,Caption,,0,0,0,,{\k72}Twenty-seven{\k0} {\k20}men{\k0} {\k53}vanished{\k0} {\k26}that{\k0} {\k66}night.
+Dialogue: 0,0:00:12.97,0:00:13.82,Caption,,0,0,0,,{\k13}No{\k0} {\k72}bodies.
+Dialogue: 0,0:00:13.82,0:00:14.81,Caption,,0,0,0,,{\k13}No{\k0} {\k86}wreckage.
+Dialogue: 0,0:00:14.81,0:00:17.05,Caption,,0,0,0,,{\k26}Only{\k0} {\k59}fragments{\k0} {\k13}of{\k0} {\k33}radio{\k0} {\k59}chatter,{\k0} {\k20}and{\k0} {\k13}a
+Dialogue: 0,0:00:17.05,0:00:19.48,Caption,,0,0,0,,{\k53}question{\k0} {\k26}that{\k0} {\k20}has{\k0} {\k39}lasted{\k0} {\k59}eighty-one{\k0} {\k46}years:
+Dialogue: 0,0:00:19.48,0:00:21.66,Caption,,0,0,0,,{\k26}what{\k0} {\k53}happened{\k0} {\k13}to{\k0} {\k40}Flight{\k0} {\k86}Nineteen?
+Dialogue: 0,0:00:21.66,0:00:24.68,Caption,,0,0,0,,{\k39}Legend{\k0} {\k26}says{\k0} {\k20}the{\k0} {\k46}Bermuda{\k0} {\k53}Triangle{\k0} {\k59}swallowed{\k0} {\k59}them.
+Dialogue: 0,0:00:24.68,0:00:26.86,Caption,,0,0,0,,{\k20}The{\k0} {\k33}Navy's{\k0} {\k20}own{\k0} {\k46}records{\k0} {\k26}tell{\k0} {\k13}a{\k0} {\k59}different
+Dialogue: 0,0:00:26.86,0:00:28.83,Caption,,0,0,0,,{\k46}story,{\k0} {\k20}one{\k0} {\k26}that{\k0} {\k13}is{\k0} {\k53}stranger{\k0} {\k13}in{\k0} {\k27}some
+Dialogue: 0,0:00:28.83,0:00:30.67,Caption,,0,0,0,,{\k39}ways,{\k0} {\k20}and{\k0} {\k39}sadder{\k0} {\k13}in{\k0} {\k72}others.
+Dialogue: 0,0:00:30.67,0:00:33.70,Caption,,0,0,0,,{\k40}Flight{\k0} {\k53}Nineteen{\k0} {\k20}was{\k0} {\k13}a{\k0} {\k53}training{\k0} {\k59}mission,{\k0} {\k66}officially
+Dialogue: 0,0:00:33.70,0:00:36.14,Caption,,0,0,0,,{\k40}called{\k0} {\k66}Navigation{\k0} {\k46}Problem{\k0} {\k39}Number{\k0} {\k53}One.
+Dialogue: 0,0:00:36.14,0:00:38.44,Caption,,0,0,0,,{\k13}It{\k0} {\k26}left{\k0} {\k33}Naval{\k0} {\k20}Air{\k0} {\k46}Station{\k0} {\k26}Fort{\k0} {\k66}Lauderdale
+Dialogue: 0,0:00:38.44,0:00:40.22,Caption,,0,0,0,,{\k13}at{\k0} {\k20}two{\k0} {\k20}ten{\k0} {\k13}in{\k0} {\k20}the{\k0} {\k92}afternoon.
+Dialogue: 0,0:00:40.22,0:00:42.65,Caption,,0,0,0,,{\k20}The{\k0} {\k40}flight{\k0} {\k20}was{\k0} {\k26}five{\k0} {\k46}Grumman{\k0} {\k46}Avenger{\k0} {\k46}torpedo
+Dialogue: 0,0:00:42.65,0:00:44.50,Caption,,0,0,0,,{\k46}bombers{\k0} {\k53}carrying{\k0} {\k53}fourteen{\k0} {\k33}men:
+Dialogue: 0,0:00:44.50,0:00:46.74,Caption,,0,0,0,,{\k20}six{\k0} {\k26}from{\k0} {\k20}the{\k0} {\k26}Navy{\k0} {\k20}and{\k0} {\k33}eight{\k0} {\k79}Marines.
+Dialogue: 0,0:00:46.74,0:00:48.58,Caption,,0,0,0,,{\k20}The{\k0} {\k33}route{\k0} {\k20}was{\k0} {\k13}a{\k0} {\k53}triangle{\k0} {\k27}over{\k0} {\k20}the
+Dialogue: 0,0:00:48.58,0:00:51.01,Caption,,0,0,0,,{\k59}Bahamas,{\k0} {\k33}about{\k0} {\k20}two{\k0} {\k33}hours{\k0} {\k20}and{\k0} {\k33}forty{\k0} {\k46}minutes
+Dialogue: 0,0:00:51.01,0:00:51.61,Caption,,0,0,0,,{\k59}long.
+Dialogue: 0,0:00:51.61,0:00:53.25,Caption,,0,0,0,,{\k26}They{\k0} {\k33}would{\k0} {\k20}fly{\k0} {\k26}east{\k0} {\k13}to{\k0} {\k26}Hens{\k0} {\k20}and
+Dialogue: 0,0:00:53.25,0:00:56.21,Caption,,0,0,0,,{\k53}Chickens{\k0} {\k40}Shoals{\k0} {\k20}and{\k0} {\k53}practice{\k0} {\k53}low-level{\k0} {\k79}bombing.
+Dialogue: 0,0:00:56.21,0:00:58.58,Caption,,0,0,0,,{\k26}Then{\k0} {\k26}they{\k0} {\k33}would{\k0} {\k53}continue{\k0} {\k39}east,{\k0} {\k26}turn{\k0} {\k33}north
+Dialogue: 0,0:00:58.58,0:01:00.62,Caption,,0,0,0,,{\k39}across{\k0} {\k33}Grand{\k0} {\k53}Bahama,{\k0} {\k20}and{\k0} {\k20}fly{\k0} {\k26}home{\k0} {\k13}to
+Dialogue: 0,0:01:00.62,0:01:01.88,Caption,,0,0,0,,{\k26}Fort{\k0} {\k99}Lauderdale.
+Dialogue: 0,0:01:01.88,0:01:05.17,Caption,,0,0,0,,{\k20}The{\k0} {\k39}leader{\k0} {\k20}was{\k0} {\k66}Lieutenant{\k0} {\k46}Charles{\k0} {\k53}Taylor,{\k0} {\k85}twenty-eight,
+Dialogue: 0,0:01:05.17,0:01:07.60,Caption,,0,0,0,,{\k13}a{\k0} {\k39}combat{\k0} {\k46}veteran{\k0} {\k26}with{\k0} {\k26}more{\k0} {\k26}than{\k0} {\k66}twenty-five
+Dialogue: 0,0:01:07.60,0:01:09.12,Caption,,0,0,0,,{\k46}hundred{\k0} {\k39}flying{\k0} {\k66}hours.
+Dialogue: 0,0:01:09.12,0:01:10.89,Caption,,0,0,0,,{\k20}But{\k0} {\k13}it{\k0} {\k20}was{\k0} {\k20}his{\k0} {\k33}first{\k0} {\k26}time{\k0} {\k46}leading
+Dialogue: 0,0:01:10.89,0:01:12.47,Caption,,0,0,0,,{\k26}this{\k0} {\k66}particular{\k0} {\k66}route.
+Dialogue: 0,0:01:12.47,0:01:14.91,Caption,,0,0,0,,{\k20}The{\k0} {\k26}four{\k0} {\k46}student{\k0} {\k39}pilots{\k0} {\k53}averaged{\k0} {\k26}only{\k0} {\k33}about
+Dialogue: 0,0:01:14.91,0:01:16.62,Caption,,0,0,0,,{\k33}three{\k0} {\k46}hundred{\k0} {\k33}hours{\k0} {\k59}each.
+Dialogue: 0,0:01:16.62,0:01:18.73,Caption,,0,0,0,,{\k20}And{\k0} {\k20}all{\k0} {\k26}five{\k0} {\k39}planes{\k0} {\k26}were{\k0} {\k46}missing{\k0} {\k33}their
+Dialogue: 0,0:01:18.73,0:01:21.36,Caption,,0,0,0,,{\k46}cockpit{\k0} {\k53}clocks,{\k0} {\k13}a{\k0} {\k53}commonly{\k0} {\k39}stolen{\k0} {\k59}item.
+Dialogue: 0,0:01:21.36,0:01:24.06,Caption,,0,0,0,,{\k39}Pilots{\k0} {\k26}were{\k0} {\k53}expected{\k0} {\k13}to{\k0} {\k26}wear{\k0} {\k112}wristwatches.
+Dialogue: 0,0:01:24.06,0:01:26.69,Caption,,0,0,0,,{\k39}Before{\k0} {\k59}takeoff,{\k0} {\k39}Taylor{\k0} {\k33}asked{\k0} {\k20}the{\k0} {\k26}duty{\k0} {\k46}officer
+Dialogue: 0,0:01:26.69,0:01:28.80,Caption,,0,0,0,,{\k13}to{\k0} {\k26}find{\k0} {\k46}another{\k0} {\k66}instructor{\k0} {\k13}to{\k0} {\k26}lead{\k0} {\k20}the
+Dialogue: 0,0:01:28.80,0:01:29.52,Caption,,0,0,0,,{\k72}flight.
+Dialogue: 0,0:01:29.52,0:01:30.77,Caption,,0,0,0,,{\k13}He{\k0} {\k26}gave{\k0} {\k13}no{\k0} {\k72}reason.
+Dialogue: 0,0:01:30.77,0:01:33.14,Caption,,0,0,0,,{\k13}No{\k0} {\k33}other{\k0} {\k66}instructor{\k0} {\k20}was{\k0} {\k72}available,{\k0} {\k13}so{\k0} {\k20}the
+Dialogue: 0,0:01:33.14,0:01:34.52,Caption,,0,0,0,,{\k46}request{\k0} {\k20}was{\k0} {\k72}denied.
+Dialogue: 0,0:01:34.52,0:01:37.09,Caption,,0,0,0,,{\k20}The{\k0} {\k46}weather{\k0} {\k20}was{\k0} {\k46}briefed{\k0} {\k13}as{\k0} {\k72}favorable,{\k0} {\k39}though
+Dialogue: 0,0:01:37.09,0:01:39.00,Caption,,0,0,0,,{\k20}the{\k0} {\k20}sea{\k0} {\k20}was{\k0} {\k53}moderate{\k0} {\k13}to{\k0} {\k66}rough.
+Dialogue: 0,0:01:39.00,0:01:41.37,Caption,,0,0,0,,{\k20}All{\k0} {\k26}five{\k0} {\k40}planes{\k0} {\k46}carried{\k0} {\k26}full{\k0} {\k39}fuel,{\k0} {\k40}enough
+Dialogue: 0,0:01:41.37,0:01:43.08,Caption,,0,0,0,,{\k20}for{\k0} {\k33}about{\k0} {\k26}five{\k0} {\k20}and{\k0} {\k13}a{\k0} {\k26}half{\k0} {\k33}hours
+Dialogue: 0,0:01:43.08,0:01:43.94,Caption,,0,0,0,,{\k13}in{\k0} {\k20}the{\k0} {\k53}air.
+Dialogue: 0,0:01:43.94,0:01:46.37,Caption,,0,0,0,,{\k13}At{\k0} {\k46}first,{\k0} {\k66}everything{\k0} {\k39}seemed{\k0} {\k79}routine.
+Dialogue: 0,0:01:46.37,0:01:48.74,Caption,,0,0,0,,{\k20}The{\k0} {\k33}tower{\k0} {\k33}heard{\k0} {\k20}the{\k0} {\k39}pilots{\k0} {\k59}finishing{\k0} {\k33}their
+Dialogue: 0,0:01:48.74,0:01:50.06,Caption,,0,0,0,,{\k46}bombing{\k0} {\k86}practice.
+Dialogue: 0,0:01:50.06,0:01:53.15,Caption,,0,0,0,,{\k39}Then,{\k0} {\k40}around{\k0} {\k33}three{\k0} {\k46}forty,{\k0} {\k59}something{\k0} {\k26}went{\k0} {\k66}wrong.
+Dialogue: 0,0:01:53.15,0:01:56.05,Caption,,0,0,0,,{\k66}Lieutenant{\k0} {\k39}Robert{\k0} {\k33}Cox,{\k0} {\k13}a{\k0} {\k40}senior{\k0} {\k79}instructor,{\k0} {\k20}was
+Dialogue: 0,0:01:56.05,0:01:58.16,Caption,,0,0,0,,{\k53}airborne{\k0} {\k40}nearby{\k0} {\k26}when{\k0} {\k13}he{\k0} {\k33}heard{\k0} {\k13}a{\k0} {\k33}voice
+Dialogue: 0,0:01:58.16,0:02:00.59,Caption,,0,0,0,,{\k39}asking{\k0} {\k13}a{\k0} {\k33}pilot{\k0} {\k20}for{\k0} {\k13}a{\k0} {\k46}compass{\k0} {\k79}reading.
+Dialogue: 0,0:02:00.59,0:02:02.43,Caption,,0,0,0,,{\k20}The{\k0} {\k33}pilot{\k0} {\k53}answered{\k0} {\k27}that{\k0} {\k13}he{\k0} {\k20}did{\k0} {\k20}not
+Dialogue: 0,0:02:02.43,0:02:03.88,Caption,,0,0,0,,{\k26}know{\k0} {\k33}where{\k0} {\k26}they{\k0} {\k59}were.
+Dialogue: 0,0:02:03.88,0:02:05.33,Caption,,0,0,0,,{\k20}Cox{\k0} {\k40}raised{\k0} {\k20}the{\k0} {\k66}voice.
+Dialogue: 0,0:02:05.33,0:02:06.38,Caption,,0,0,0,,{\k13}It{\k0} {\k20}was{\k0} {\k72}Taylor.
+Dialogue: 0,0:02:06.38,0:02:08.42,Caption,,0,0,0,,{\k13}He{\k0} {\k26}said{\k0} {\k26}both{\k0} {\k59}compasses{\k0} {\k26}were{\k0} {\k53}out.
+Dialogue: 0,0:02:08.42,0:02:10.33,Caption,,0,0,0,,{\k13}He{\k0} {\k20}was{\k0} {\k26}over{\k0} {\k40}broken{\k0} {\k40}land,{\k0} {\k13}he{\k0} {\k40}said,
+Dialogue: 0,0:02:10.33,0:02:12.31,Caption,,0,0,0,,{\k20}and{\k0} {\k53}believed{\k0} {\k13}he{\k0} {\k20}was{\k0} {\k59}somewhere{\k0} {\k13}in{\k0} {\k20}the
+Dialogue: 0,0:02:12.31,0:02:13.36,Caption,,0,0,0,,{\k46}Florida{\k0} {\k59}Keys.
+Dialogue: 0,0:02:13.36,0:02:15.07,Caption,,0,0,0,,{\k20}But{\k0} {\k20}the{\k0} {\k40}timing{\k0} {\k20}did{\k0} {\k20}not{\k0} {\k53}fit.
+Dialogue: 0,0:02:15.07,0:02:17.51,Caption,,0,0,0,,{\k40}Flying{\k0} {\k20}the{\k0} {\k33}route{\k0} {\k72}correctly,{\k0} {\k26}they{\k0} {\k33}could{\k0} {\k20}not
+Dialogue: 0,0:02:17.51,0:02:19.02,Caption,,0,0,0,,{\k26}have{\k0} {\k46}reached{\k0} {\k20}the{\k0} {\k59}Keys.
+Dialogue: 0,0:02:19.02,0:02:21.39,Caption,,0,0,0,,{\k72}Controllers{\k0} {\k13}on{\k0} {\k20}the{\k0} {\k40}ground{\k0} {\k33}began{\k0} {\k13}to{\k0} {\k46}suspect
+Dialogue: 0,0:02:21.39,0:02:23.96,Caption,,0,0,0,,{\k20}the{\k0} {\k40}flight{\k0} {\k20}was{\k0} {\k53}actually{\k0} {\k26}over{\k0} {\k20}the{\k0} {\k79}Bahamas.
+Dialogue: 0,0:02:23.96,0:02:26.26,Caption,,0,0,0,,{\k72}Controllers{\k0} {\k26}told{\k0} {\k20}him{\k0} {\k13}to{\k0} {\k20}fly{\k0} {\k39}west,{\k0} {\k40}toward
+Dialogue: 0,0:02:26.26,0:02:26.99,Caption,,0,0,0,,{\k20}the{\k0} {\k53}sun.
+Dialogue: 0,0:02:26.99,0:02:29.09,Caption,,0,0,0,,{\k40}Taylor{\k0} {\k26}said{\k0} {\k13}he{\k0} {\k33}would{\k0} {\k20}fly{\k0} {\k59}northeast{\k0} {\k20}for
+Dialogue: 0,0:02:29.09,0:02:31.20,Caption,,0,0,0,,{\k59}forty-five{\k0} {\k46}minutes{\k0} {\k13}to{\k0} {\k26}rule{\k0} {\k20}out{\k0} {\k20}the{\k0} {\k26}Gulf
+Dialogue: 0,0:02:31.20,0:02:32.06,Caption,,0,0,0,,{\k13}of{\k0} {\k72}Mexico.
+Dialogue: 0,0:02:32.06,0:02:34.89,Caption,,0,0,0,,{\k33}Seven{\k0} {\k46}minutes{\k0} {\k46}later,{\k0} {\k13}he{\k0} {\k40}turned{\k0} {\k26}east{\k0} {\k79}instead.
+Dialogue: 0,0:02:34.89,0:02:36.66,Caption,,0,0,0,,{\k13}On{\k0} {\k20}the{\k0} {\k46}radio,{\k0} {\k20}two{\k0} {\k13}of{\k0} {\k20}the{\k0} {\k46}student
+Dialogue: 0,0:02:36.66,0:02:38.84,Caption,,0,0,0,,{\k39}pilots{\k0} {\k33}could{\k0} {\k13}be{\k0} {\k33}heard{\k0} {\k39}urging{\k0} {\k20}the{\k0} {\k40}flight
+Dialogue: 0,0:02:38.84,0:02:39.82,Caption,,0,0,0,,{\k13}to{\k0} {\k26}head{\k0} {\k59}west.
+Dialogue: 0,0:02:39.82,0:02:41.60,Caption,,0,0,0,,{\k13}If{\k0} {\k26}they{\k0} {\k33}could{\k0} {\k26}just{\k0} {\k20}fly{\k0} {\k39}west,{\k0} {\k20}one
+Dialogue: 0,0:02:41.60,0:02:43.38,Caption,,0,0,0,,{\k40}said,{\k0} {\k26}they{\k0} {\k33}would{\k0} {\k20}get{\k0} {\k59}home.
+Dialogue: 0,0:02:43.38,0:02:45.29,Caption,,0,0,0,,{\k39}Taylor{\k0} {\k26}also{\k0} {\k53}declined{\k0} {\k13}to{\k0} {\k26}move{\k0} {\k13}to{\k0} {\k20}the
+Dialogue: 0,0:02:45.29,0:02:47.19,Caption,,0,0,0,,{\k59}emergency{\k0} {\k40}rescue{\k0} {\k92}frequency.
+Dialogue: 0,0:02:47.19,0:02:48.71,Caption,,0,0,0,,{\k13}He{\k0} {\k26}said{\k0} {\k13}he{\k0} {\k39}needed{\k0} {\k13}to{\k0} {\k26}keep{\k0} {\k20}the
+Dialogue: 0,0:02:48.71,0:02:50.16,Caption,,0,0,0,,{\k59}formation{\k0} {\k86}together.
+Dialogue: 0,0:02:50.16,0:02:52.13,Caption,,0,0,0,,{\k20}The{\k0} {\k39}flight{\k0} {\k40}stayed{\k0} {\k13}on{\k0} {\k13}a{\k0} {\k46}channel{\k0} {\k26}full
+Dialogue: 0,0:02:52.13,0:02:53.97,Caption,,0,0,0,,{\k13}of{\k0} {\k39}static{\k0} {\k20}and{\k0} {\k112}interference.
+Dialogue: 0,0:02:53.97,0:02:55.95,Caption,,0,0,0,,{\k13}A{\k0} {\k46}weather{\k0} {\k33}front{\k0} {\k20}was{\k0} {\k40}moving{\k0} {\k46}in.
+Dialogue: 0,0:02:55.95,0:02:58.58,Caption,,0,0,0,,{\k40}Ground{\k0} {\k53}stations{\k0} {\k26}took{\k0} {\k53}bearings{\k0} {\k13}on{\k0} {\k46}Taylor's{\k0} {\k33}radio
+Dialogue: 0,0:02:58.58,0:03:00.62,Caption,,0,0,0,,{\k39}signal{\k0} {\k20}and{\k0} {\k39}placed{\k0} {\k20}the{\k0} {\k40}flight{\k0} {\k33}north{\k0} {\k13}of
+Dialogue: 0,0:03:00.62,0:03:02.93,Caption,,0,0,0,,{\k20}the{\k0} {\k59}Bahamas,{\k0} {\k26}east{\k0} {\k13}of{\k0} {\k59}Florida,{\k0} {\k39}within{\k0} {\k13}a
+Dialogue: 0,0:03:02.93,0:03:04.90,Caption,,0,0,0,,{\k40}circle{\k0} {\k20}one{\k0} {\k46}hundred{\k0} {\k33}miles{\k0} {\k59}wide.
+Dialogue: 0,0:03:04.90,0:03:06.61,Caption,,0,0,0,,{\k13}No{\k0} {\k20}one{\k0} {\k59}broadcast{\k0} {\k26}that{\k0} {\k20}fix{\k0} {\k13}to{\k0} {\k20}the
+Dialogue: 0,0:03:06.61,0:03:07.34,Caption,,0,0,0,,{\k72}pilots.
+Dialogue: 0,0:03:07.34,0:03:09.64,Caption,,0,0,0,,{\k13}By{\k0} {\k20}six{\k0} {\k53}twenty,{\k0} {\k20}the{\k0} {\k26}last{\k0} {\k46}garbled{\k0} {\k53}messages
+Dialogue: 0,0:03:09.64,0:03:10.69,Caption,,0,0,0,,{\k26}came{\k0} {\k79}through.
+Dialogue: 0,0:03:10.69,0:03:12.54,Caption,,0,0,0,,{\k39}Taylor{\k0} {\k26}told{\k0} {\k20}the{\k0} {\k39}others{\k0} {\k13}to{\k0} {\k33}close{\k0} {\k13}up
+Dialogue: 0,0:03:12.54,0:03:14.31,Caption,,0,0,0,,{\k46}tight,{\k0} {\k20}and{\k0} {\k26}said{\k0} {\k26}that{\k0} {\k13}if{\k0} {\k26}they{\k0} {\k20}had
+Dialogue: 0,0:03:14.31,0:03:16.09,Caption,,0,0,0,,{\k13}to{\k0} {\k46}ditch,{\k0} {\k26}they{\k0} {\k33}would{\k0} {\k20}all{\k0} {\k13}go{\k0} {\k26}down
+Dialogue: 0,0:03:16.09,0:03:18.53,Caption,,0,0,0,,{\k53}together{\k0} {\k26}when{\k0} {\k20}the{\k0} {\k33}first{\k0} {\k33}plane{\k0} {\k46}dropped{\k0} {\k33}below
+Dialogue: 0,0:03:18.53,0:03:19.51,Caption,,0,0,0,,{\k20}ten{\k0} {\k79}gallons.
+Dialogue: 0,0:03:19.51,0:03:21.36,Caption,,0,0,0,,{\k33}Night{\k0} {\k26}fell{\k0} {\k26}over{\k0} {\k13}a{\k0} {\k33}rough{\k0} {\k20}sea{\k0} {\k33}under
+Dialogue: 0,0:03:21.36,0:03:24.06,Caption,,0,0,0,,{\k33}heavy{\k0} {\k66}overcast,{\k0} {\k26}with{\k0} {\k20}the{\k0} {\k26}fuel{\k0} {\k39}almost{\k0} {\k59}gone.
+Dialogue: 0,0:03:24.06,0:03:26.29,Caption,,0,0,0,,{\k33}After{\k0} {\k39}that,{\k0} {\k20}the{\k0} {\k33}radio{\k0} {\k26}went{\k0} {\k72}silent.
+Dialogue: 0,0:03:26.29,0:03:28.99,Caption,,0,0,0,,{\k39}Flight{\k0} {\k53}Nineteen{\k0} {\k20}was{\k0} {\k33}never{\k0} {\k33}heard{\k0} {\k26}from{\k0} {\k66}again.
+Dialogue: 0,0:03:28.99,0:03:31.36,Caption,,0,0,0,,{\k40}Search{\k0} {\k53}aircraft{\k0} {\k26}took{\k0} {\k20}off{\k0} {\k26}from{\k0} {\k39}fields{\k0} {\k33}along
+Dialogue: 0,0:03:31.36,0:03:32.68,Caption,,0,0,0,,{\k20}the{\k0} {\k46}Florida{\k0} {\k66}coast.
+Dialogue: 0,0:03:32.68,0:03:34.98,Caption,,0,0,0,,{\k33}Among{\k0} {\k26}them{\k0} {\k26}were{\k0} {\k20}two{\k0} {\k39}Martin{\k0} {\k46}Mariner{\k0} {\k40}flying
+Dialogue: 0,0:03:34.98,0:03:37.42,Caption,,0,0,0,,{\k33}boats{\k0} {\k26}from{\k0} {\k33}Naval{\k0} {\k20}Air{\k0} {\k46}Station{\k0} {\k40}Banana{\k0} {\k46}River,
+Dialogue: 0,0:03:37.42,0:03:39.53,Caption,,0,0,0,,{\k26}sent{\k0} {\k13}to{\k0} {\k20}the{\k0} {\k26}area{\k0} {\k33}where{\k0} {\k40}Flight{\k0} {\k53}Nineteen
+Dialogue: 0,0:03:39.53,0:03:40.78,Caption,,0,0,0,,{\k20}was{\k0} {\k46}thought{\k0} {\k13}to{\k0} {\k46}be.
+Dialogue: 0,0:03:40.78,0:03:43.74,Caption,,0,0,0,,{\k20}One{\k0} {\k13}of{\k0} {\k40}them,{\k0} {\k53}Training{\k0} {\k72}Forty-Nine,{\k0} {\k46}carried{\k0} {\k53}thirteen
+Dialogue: 0,0:03:43.74,0:03:44.26,Caption,,0,0,0,,{\k53}men.
+Dialogue: 0,0:03:44.26,0:03:45.84,Caption,,0,0,0,,{\k13}It{\k0} {\k26}made{\k0} {\k20}its{\k0} {\k26}last{\k0} {\k33}radio{\k0} {\k26}call{\k0} {\k13}at
+Dialogue: 0,0:03:45.84,0:03:47.03,Caption,,0,0,0,,{\k33}seven{\k0} {\k39}thirty{\k0} {\k46}p.m.
+Dialogue: 0,0:03:47.03,0:03:49.00,Caption,,0,0,0,,{\k20}and{\k0} {\k20}was{\k0} {\k33}never{\k0} {\k33}heard{\k0} {\k26}from{\k0} {\k66}again.
+Dialogue: 0,0:03:49.00,0:03:51.24,Caption,,0,0,0,,{\k13}At{\k0} {\k33}seven{\k0} {\k46}fifty,{\k0} {\k20}the{\k0} {\k40}tanker{\k0} {\k40}Gaines{\k0} {\k33}Mills
+Dialogue: 0,0:03:51.24,0:03:53.35,Caption,,0,0,0,,{\k53}reported{\k0} {\k13}a{\k0} {\k33}burst{\k0} {\k13}of{\k0} {\k40}flames{\k0} {\k13}a{\k0} {\k46}hundred
+Dialogue: 0,0:03:53.35,0:03:55.98,Caption,,0,0,0,,{\k26}feet{\k0} {\k40}high,{\k0} {\k46}burning{\k0} {\k20}for{\k0} {\k33}about{\k0} {\k20}ten{\k0} {\k79}minutes.
+Dialogue: 0,0:03:55.98,0:03:57.82,Caption,,0,0,0,,{\k20}The{\k0} {\k26}crew{\k0} {\k39}passed{\k0} {\k46}through{\k0} {\k13}a{\k0} {\k26}pool{\k0} {\k13}of
+Dialogue: 0,0:03:57.82,0:04:00.52,Caption,,0,0,0,,{\k33}oil,{\k0} {\k53}searched{\k0} {\k26}with{\k0} {\k92}searchlights,{\k0} {\k20}and{\k0} {\k33}found{\k0} {\k13}no
+Dialogue: 0,0:04:00.52,0:04:01.44,Caption,,0,0,0,,{\k92}survivors.
+Dialogue: 0,0:04:01.44,0:04:04.47,Caption,,0,0,0,,{\k20}The{\k0} {\k40}escort{\k0} {\k46}carrier{\k0} {\k66}Solomons,{\k0} {\k53}tracking{\k0} {\k26}both{\k0} {\k53}Mariners
+Dialogue: 0,0:04:04.47,0:04:06.51,Caption,,0,0,0,,{\k13}on{\k0} {\k46}radar,{\k0} {\k20}saw{\k0} {\k20}one{\k0} {\k59}disappear{\k0} {\k26}from{\k0} {\k20}the
+Dialogue: 0,0:04:06.51,0:04:08.36,Caption,,0,0,0,,{\k40}screen{\k0} {\k13}at{\k0} {\k20}the{\k0} {\k26}same{\k0} {\k86}position.
+Dialogue: 0,0:04:08.36,0:04:11.25,Caption,,0,0,0,,{\k53}Mariners{\k0} {\k26}were{\k0} {\k59}nicknamed{\k0} {\k39}flying{\k0} {\k20}gas{\k0} {\k46}tanks,{\k0} {\k46}because
+Dialogue: 0,0:04:11.25,0:04:13.23,Caption,,0,0,0,,{\k26}fuel{\k0} {\k33}vapor{\k0} {\k33}could{\k0} {\k33}build{\k0} {\k13}up{\k0} {\k40}inside{\k0} {\k20}the
+Dialogue: 0,0:04:13.23,0:04:13.82,Caption,,0,0,0,,{\k59}hull.
+Dialogue: 0,0:04:13.82,0:04:15.53,Caption,,0,0,0,,{\k26}Over{\k0} {\k20}the{\k0} {\k26}next{\k0} {\k26}five{\k0} {\k39}days,{\k0} {\k20}one{\k0} {\k13}of
+Dialogue: 0,0:04:15.53,0:04:17.44,Caption,,0,0,0,,{\k20}the{\k0} {\k46}largest{\k0} {\k20}air{\k0} {\k20}and{\k0} {\k20}sea{\k0} {\k53}searches{\k0} {\k13}in
+Dialogue: 0,0:04:17.44,0:04:19.75,Caption,,0,0,0,,{\k46}history{\k0} {\k46}covered{\k0} {\k20}the{\k0} {\k33}ocean{\k0} {\k20}and{\k0} {\k20}the{\k0} {\k46}Florida
+Dialogue: 0,0:04:19.75,0:04:20.40,Caption,,0,0,0,,{\k66}coast.
+Dialogue: 0,0:04:20.40,0:04:22.97,Caption,,0,0,0,,{\k20}Old{\k0} {\k39}wrecks{\k0} {\k20}and{\k0} {\k53}floating{\k0} {\k40}debris{\k0} {\k40}turned{\k0} {\k46}up.
+Dialogue: 0,0:04:22.97,0:04:25.73,Caption,,0,0,0,,{\k46}Nothing{\k0} {\k20}was{\k0} {\k59}confirmed{\k0} {\k13}as{\k0} {\k20}the{\k0} {\k46}missing{\k0} {\k72}planes.
+Dialogue: 0,0:04:25.73,0:04:28.17,Caption,,0,0,0,,{\k13}A{\k0} {\k26}Navy{\k0} {\k33}board{\k0} {\k13}of{\k0} {\k86}investigation{\k0} {\k53}reviewed{\k0} {\k20}the
+Dialogue: 0,0:04:28.17,0:04:30.08,Caption,,0,0,0,,{\k33}radio{\k0} {\k26}logs{\k0} {\k20}and{\k0} {\k20}the{\k0} {\k92}testimony.
+Dialogue: 0,0:04:30.08,0:04:31.59,Caption,,0,0,0,,{\k20}Its{\k0} {\k66}conclusion{\k0} {\k20}was{\k0} {\k46}blunt:
+Dialogue: 0,0:04:31.59,0:04:33.17,Caption,,0,0,0,,{\k13}it{\k0} {\k33}could{\k0} {\k20}not{\k0} {\k26}even{\k0} {\k26}make{\k0} {\k13}a{\k0} {\k26}good
+Dialogue: 0,0:04:33.17,0:04:35.15,Caption,,0,0,0,,{\k33}guess{\k0} {\k33}about{\k0} {\k26}what{\k0} {\k20}had{\k0} {\k86}happened.
+Dialogue: 0,0:04:35.15,0:04:36.00,Caption,,0,0,0,,{\k53}Evidence{\k0} {\k33}one:
+Dialogue: 0,0:04:36.00,0:04:37.58,Caption,,0,0,0,,{\k20}the{\k0} {\k33}radio{\k0} {\k105}transcripts.
+Dialogue: 0,0:04:37.58,0:04:40.35,Caption,,0,0,0,,{\k26}They{\k0} {\k26}show{\k0} {\k73}confusion,{\k0} {\k20}not{\k0} {\k13}a{\k0} {\k46}mystery{\k0} {\k72}signal.
+Dialogue: 0,0:04:40.35,0:04:42.78,Caption,,0,0,0,,{\k40}Taylor{\k0} {\k66}repeatedly{\k0} {\k33}asked{\k0} {\k20}the{\k0} {\k39}others{\k0} {\k20}how{\k0} {\k26}long
+Dialogue: 0,0:04:42.78,0:04:44.76,Caption,,0,0,0,,{\k26}they{\k0} {\k20}had{\k0} {\k33}flown{\k0} {\k13}on{\k0} {\k26}each{\k0} {\k79}heading.
+Dialogue: 0,0:04:44.76,0:04:46.34,Caption,,0,0,0,,{\k13}He{\k0} {\k20}may{\k0} {\k26}have{\k0} {\k20}had{\k0} {\k13}no{\k0} {\k46}watch,{\k0} {\k20}and
+Dialogue: 0,0:04:46.34,0:04:47.98,Caption,,0,0,0,,{\k20}the{\k0} {\k39}planes{\k0} {\k20}had{\k0} {\k13}no{\k0} {\k72}clocks.
+Dialogue: 0,0:04:47.98,0:04:49.04,Caption,,0,0,0,,{\k26}What{\k0} {\k26}this{\k0} {\k53}proves:
+Dialogue: 0,0:04:49.04,0:04:51.47,Caption,,0,0,0,,{\k20}the{\k0} {\k39}leader{\k0} {\k20}was{\k0} {\k86}disoriented,{\k0} {\k20}and{\k0} {\k20}the{\k0} {\k39}flight
+Dialogue: 0,0:04:51.47,0:04:52.26,Caption,,0,0,0,,{\k20}was{\k0} {\k59}lost.
+Dialogue: 0,0:04:52.26,0:04:54.04,Caption,,0,0,0,,{\k26}What{\k0} {\k13}it{\k0} {\k39}cannot{\k0} {\k33}prove{\k0} {\k13}is{\k0} {\k53}why.
+Dialogue: 0,0:04:54.04,0:04:56.47,Caption,,0,0,0,,{\k13}A{\k0} {\k39}single{\k0} {\k46}compass{\k0} {\k46}failure{\k0} {\k13}is{\k0} {\k86}possible.
+Dialogue: 0,0:04:56.47,0:04:58.32,Caption,,0,0,0,,{\k20}Two{\k0} {\k13}is{\k0} {\k39}harder{\k0} {\k13}to{\k0} {\k59}explain,{\k0} {\k20}and{\k0} {\k20}the
+Dialogue: 0,0:04:58.32,0:05:00.75,Caption,,0,0,0,,{\k39}planes{\k0} {\k26}were{\k0} {\k33}never{\k0} {\k33}found{\k0} {\k13}to{\k0} {\k13}be{\k0} {\k86}examined.
+Dialogue: 0,0:05:00.75,0:05:01.61,Caption,,0,0,0,,{\k53}Evidence{\k0} {\k33}two:
+Dialogue: 0,0:05:01.61,0:05:02.60,Caption,,0,0,0,,{\k20}the{\k0} {\k79}weather.
+Dialogue: 0,0:05:02.60,0:05:04.44,Caption,,0,0,0,,{\k13}A{\k0} {\k33}front{\k0} {\k20}was{\k0} {\k46}closing{\k0} {\k13}in{\k0} {\k26}with{\k0} {\k33}rough
+Dialogue: 0,0:05:04.44,0:05:06.48,Caption,,0,0,0,,{\k26}seas{\k0} {\k20}and{\k0} {\k40}strong{\k0} {\k46}winds,{\k0} {\k20}and{\k0} {\k13}a{\k0} {\k39}tanker
+Dialogue: 0,0:05:06.48,0:05:08.65,Caption,,0,0,0,,{\k40}nearby{\k0} {\k53}reported{\k0} {\k66}tremendous{\k0} {\k59}seas.
+Dialogue: 0,0:05:08.65,0:05:11.15,Caption,,0,0,0,,{\k13}In{\k0} {\k33}those{\k0} {\k79}conditions,{\k0} {\k53}ditching{\k0} {\k13}an{\k0} {\k46}Avenger{\k0} {\k13}at
+Dialogue: 0,0:05:11.15,0:05:13.98,Caption,,0,0,0,,{\k33}night{\k0} {\k33}would{\k0} {\k40}almost{\k0} {\k59}certainly{\k0} {\k26}have{\k0} {\k26}been{\k0} {\k66}fatal.
+Dialogue: 0,0:05:13.98,0:05:14.97,Caption,,0,0,0,,{\k53}Evidence{\k0} {\k46}three:
+Dialogue: 0,0:05:14.97,0:05:16.15,Caption,,0,0,0,,{\k39}Taylor{\k0} {\k79}himself.
+Dialogue: 0,0:05:16.15,0:05:18.00,Caption,,0,0,0,,{\k20}His{\k0} {\k39}record{\k0} {\k39}showed{\k0} {\k13}he{\k0} {\k20}had{\k0} {\k26}been{\k0} {\k26}lost
+Dialogue: 0,0:05:18.00,0:05:20.37,Caption,,0,0,0,,{\k13}on{\k0} {\k33}three{\k0} {\k46}earlier{\k0} {\k59}flights,{\k0} {\k53}ditching{\k0} {\k13}at{\k0} {\k20}sea
+Dialogue: 0,0:05:20.37,0:05:21.03,Caption,,0,0,0,,{\k66}twice.
+Dialogue: 0,0:05:21.03,0:05:22.48,Caption,,0,0,0,,{\k13}He{\k0} {\k20}had{\k0} {\k33}asked{\k0} {\k20}not{\k0} {\k13}to{\k0} {\k20}fly{\k0} {\k26}that
+Dialogue: 0,0:05:22.48,0:05:23.00,Caption,,0,0,0,,{\k53}day.
+Dialogue: 0,0:05:23.00,0:05:25.44,Caption,,0,0,0,,{\k40}Rumors{\k0} {\k13}of{\k0} {\k53}drinking{\k0} {\k13}or{\k0} {\k53}personal{\k0} {\k46}trouble{\k0} {\k26}were
+Dialogue: 0,0:05:25.44,0:05:26.49,Caption,,0,0,0,,{\k33}never{\k0} {\k72}proven.
+Dialogue: 0,0:05:26.49,0:05:28.66,Caption,,0,0,0,,{\k39}Theory{\k0} {\k33}one,{\k0} {\k20}the{\k0} {\k33}Navy's{\k0} {\k33}first{\k0} {\k59}finding:
+Dialogue: 0,0:05:28.66,0:05:29.65,Caption,,0,0,0,,{\k33}pilot{\k0} {\k66}error.
+Dialogue: 0,0:05:29.65,0:05:31.89,Caption,,0,0,0,,{\k20}The{\k0} {\k33}board{\k0} {\k26}said{\k0} {\k39}Taylor{\k0} {\k39}became{\k0} {\k13}so{\k0} {\k53}confused
+Dialogue: 0,0:05:31.89,0:05:34.19,Caption,,0,0,0,,{\k26}that{\k0} {\k13}he{\k0} {\k53}suffered{\k0} {\k59}something{\k0} {\k26}akin{\k0} {\k13}to{\k0} {\k39}mental
+Dialogue: 0,0:05:34.19,0:05:35.18,Caption,,0,0,0,,{\k99}aberration.
+Dialogue: 0,0:05:35.18,0:05:36.43,Caption,,0,0,0,,{\k20}His{\k0} {\k40}mother{\k0} {\k66}objected:
+Dialogue: 0,0:05:36.43,0:05:38.40,Caption,,0,0,0,,{\k33}there{\k0} {\k26}were{\k0} {\k13}no{\k0} {\k53}bodies,{\k0} {\k13}no{\k0} {\k40}planes{\k0} {\k20}and
+Dialogue: 0,0:05:38.40,0:05:39.39,Caption,,0,0,0,,{\k13}no{\k0} {\k86}evidence.
+Dialogue: 0,0:05:39.39,0:05:41.83,Caption,,0,0,0,,{\k26}With{\k0} {\k13}an{\k0} {\k66}attorney,{\k0} {\k20}she{\k0} {\k66}petitioned{\k0} {\k20}the{\k0} {\k33}Board
+Dialogue: 0,0:05:41.83,0:05:44.39,Caption,,0,0,0,,{\k20}for{\k0} {\k66}Correction{\k0} {\k13}of{\k0} {\k33}Naval{\k0} {\k59}Records,{\k0} {\k33}which{\k0} {\k33}found
+Dialogue: 0,0:05:44.39,0:05:46.17,Caption,,0,0,0,,{\k13}an{\k0} {\k59}injustice{\k0} {\k13}in{\k0} {\k20}his{\k0} {\k72}record.
+Dialogue: 0,0:05:46.17,0:05:47.95,Caption,,0,0,0,,{\k20}His{\k0} {\k26}file{\k0} {\k20}was{\k0} {\k46}changed{\k0} {\k13}to{\k0} {\k26}read{\k0} {\k26}that
+Dialogue: 0,0:05:47.95,0:05:50.58,Caption,,0,0,0,,{\k20}the{\k0} {\k33}cause{\k0} {\k13}of{\k0} {\k20}the{\k0} {\k53}accident{\k0} {\k46}remains{\k0} {\k79}unknown.
+Dialogue: 0,0:05:50.58,0:05:51.31,Caption,,0,0,0,,{\k39}Theory{\k0} {\k33}two:
+Dialogue: 0,0:05:51.31,0:05:52.56,Caption,,0,0,0,,{\k46}weather{\k0} {\k20}and{\k0} {\k59}fuel.
+Dialogue: 0,0:05:52.56,0:05:54.66,Caption,,0,0,0,,{\k26}This{\k0} {\k13}is{\k0} {\k20}the{\k0} {\k46}leading{\k0} {\k105}explanation.
+Dialogue: 0,0:05:54.66,0:05:56.51,Caption,,0,0,0,,{\k26}Lost{\k0} {\k26}over{\k0} {\k20}the{\k0} {\k53}Atlantic{\k0} {\k13}as{\k0} {\k13}a{\k0} {\k33}front
+Dialogue: 0,0:05:56.51,0:05:58.61,Caption,,0,0,0,,{\k39}closed{\k0} {\k26}in,{\k0} {\k20}the{\k0} {\k39}planes{\k0} {\k26}most{\k0} {\k39}likely{\k0} {\k20}ran
+Dialogue: 0,0:05:58.61,0:06:00.72,Caption,,0,0,0,,{\k20}out{\k0} {\k13}of{\k0} {\k26}fuel{\k0} {\k20}and{\k0} {\k46}ditched{\k0} {\k53}together{\k0} {\k33}north
+Dialogue: 0,0:06:00.72,0:06:02.69,Caption,,0,0,0,,{\k13}of{\k0} {\k20}the{\k0} {\k59}Bahamas,{\k0} {\k13}at{\k0} {\k46}night,{\k0} {\k13}in{\k0} {\k33}heavy
+Dialogue: 0,0:06:02.69,0:06:03.29,Caption,,0,0,0,,{\k59}seas.
+Dialogue: 0,0:06:03.29,0:06:04.14,Caption,,0,0,0,,{\k40}Theory{\k0} {\k46}three:
+Dialogue: 0,0:06:04.14,0:06:05.65,Caption,,0,0,0,,{\k20}the{\k0} {\k46}Bermuda{\k0} {\k85}Triangle.
+Dialogue: 0,0:06:05.65,0:06:07.76,Caption,,0,0,0,,{\k27}That{\k0} {\k26}name{\k0} {\k20}did{\k0} {\k20}not{\k0} {\k33}exist{\k0} {\k33}until{\k0} {\k53}nineteen
+Dialogue: 0,0:06:07.76,0:06:10.40,Caption,,0,0,0,,{\k73}sixty-four,{\k0} {\k26}when{\k0} {\k39}writer{\k0} {\k46}Vincent{\k0} {\k39}Gaddis{\k0} {\k26}used{\k0} {\k13}it
+Dialogue: 0,0:06:10.40,0:06:11.98,Caption,,0,0,0,,{\k13}in{\k0} {\k13}a{\k0} {\k53}magazine{\k0} {\k79}article.
+Dialogue: 0,0:06:11.98,0:06:15.13,Caption,,0,0,0,,{\k13}In{\k0} {\k53}nineteen{\k0} {\k85}seventy-four,{\k0} {\k46}Charles{\k0} {\k53}Berlitz's{\k0} {\k66}bestseller
+Dialogue: 0,0:06:15.13,0:06:16.58,Caption,,0,0,0,,{\k39}spread{\k0} {\k13}it{\k0} {\k92}worldwide.
+Dialogue: 0,0:06:16.58,0:06:19.35,Caption,,0,0,0,,{\k66}Researcher{\k0} {\k33}Larry{\k0} {\k39}Kusche{\k0} {\k33}later{\k0} {\k46}checked{\k0} {\k20}the{\k0} {\k40}claims
+Dialogue: 0,0:06:19.35,0:06:21.12,Caption,,0,0,0,,{\k46}against{\k0} {\k53}original{\k0} {\k79}records.
+Dialogue: 0,0:06:21.12,0:06:23.23,Caption,,0,0,0,,{\k26}Many{\k0} {\k46}stories{\k0} {\k26}left{\k0} {\k20}out{\k0} {\k20}key{\k0} {\k46}facts,{\k0} {\k27}like
+Dialogue: 0,0:06:23.23,0:06:26.06,Caption,,0,0,0,,{\k85}inexperienced{\k0} {\k53}pilots,{\k0} {\k20}bad{\k0} {\k59}weather,{\k0} {\k20}and{\k0} {\k46}missing
+Dialogue: 0,0:06:26.06,0:06:26.79,Caption,,0,0,0,,{\k72}clocks.
+Dialogue: 0,0:06:26.79,0:06:28.76,Caption,,0,0,0,,{\k20}The{\k0} {\k33}Coast{\k0} {\k33}Guard{\k0} {\k20}and{\k0} {\k39}Lloyd's{\k0} {\k13}of{\k0} {\k40}London
+Dialogue: 0,0:06:28.76,0:06:31.39,Caption,,0,0,0,,{\k33}found{\k0} {\k46}nothing{\k0} {\k46}unusual{\k0} {\k33}about{\k0} {\k40}losses{\k0} {\k66}there.
+Dialogue: 0,0:06:31.39,0:06:32.18,Caption,,0,0,0,,{\k40}Theory{\k0} {\k40}four:
+Dialogue: 0,0:06:32.18,0:06:32.91,Caption,,0,0,0,,{\k72}aliens.
+Dialogue: 0,0:06:32.91,0:06:35.80,Caption,,0,0,0,,{\k20}The{\k0} {\k53}nineteen{\k0} {\k79}seventy-seven{\k0} {\k26}film{\k0} {\k33}Close{\k0} {\k66}Encounters{\k0} {\k13}of
+Dialogue: 0,0:06:35.80,0:06:38.11,Caption,,0,0,0,,{\k20}the{\k0} {\k33}Third{\k0} {\k26}Kind{\k0} {\k39}showed{\k0} {\k20}the{\k0} {\k46}missing{\k0} {\k46}bombers
+Dialogue: 0,0:06:38.11,0:06:39.95,Caption,,0,0,0,,{\k53}returned{\k0} {\k13}by{\k0} {\k39}flying{\k0} {\k79}saucers.
+Dialogue: 0,0:06:39.95,0:06:41.53,Caption,,0,0,0,,{\k26}That{\k0} {\k13}is{\k0} {\k118}entertainment.
+Dialogue: 0,0:06:41.53,0:06:43.31,Caption,,0,0,0,,{\k33}There{\k0} {\k13}is{\k0} {\k13}no{\k0} {\k53}evidence{\k0} {\k20}for{\k0} {\k46}it.
+Dialogue: 0,0:06:43.31,0:06:46.20,Caption,,0,0,0,,{\k13}In{\k0} {\k53}nineteen{\k0} {\k72}ninety-one,{\k0} {\k53}treasure{\k0} {\k46}hunters{\k0} {\k33}found{\k0} {\k20}the
+Dialogue: 0,0:06:46.20,0:06:48.77,Caption,,0,0,0,,{\k39}wrecks{\k0} {\k13}of{\k0} {\k26}five{\k0} {\k53}Avengers{\k0} {\k20}off{\k0} {\k27}Fort{\k0} {\k79}Lauderdale,
+Dialogue: 0,0:06:48.77,0:06:49.89,Caption,,0,0,0,,{\k20}and{\k0} {\k33}hopes{\k0} {\k59}rose.
+Dialogue: 0,0:06:49.89,0:06:52.13,Caption,,0,0,0,,{\k33}Later{\k0} {\k39}checks{\k0} {\k40}showed{\k0} {\k26}they{\k0} {\k26}were{\k0} {\k20}not{\k0} {\k39}Flight
+Dialogue: 0,0:06:52.13,0:06:52.98,Caption,,0,0,0,,{\k86}Nineteen.
+Dialogue: 0,0:06:52.98,0:06:54.50,Caption,,0,0,0,,{\k13}So{\k0} {\k26}here{\k0} {\k13}is{\k0} {\k26}what{\k0} {\k13}we{\k0} {\k59}know.
+Dialogue: 0,0:06:54.50,0:06:56.01,Caption,,0,0,0,,{\k13}A{\k0} {\k40}flight{\k0} {\k26}lost{\k0} {\k20}its{\k0} {\k53}way.
+Dialogue: 0,0:06:56.01,0:06:58.71,Caption,,0,0,0,,{\k20}Its{\k0} {\k39}leader{\k0} {\k26}grew{\k0} {\k86}disoriented,{\k0} {\k20}and{\k0} {\k59}compasses{\k0} {\k20}may
+Dialogue: 0,0:06:58.71,0:06:59.70,Caption,,0,0,0,,{\k26}have{\k0} {\k72}failed.
+Dialogue: 0,0:06:59.70,0:07:02.00,Caption,,0,0,0,,{\k20}The{\k0} {\k46}weather{\k0} {\k66}worsened,{\k0} {\k20}the{\k0} {\k26}fuel{\k0} {\k20}ran{\k0} {\k33}low,
+Dialogue: 0,0:07:02.00,0:07:04.31,Caption,,0,0,0,,{\k20}and{\k0} {\k20}the{\k0} {\k39}planes{\k0} {\k40}almost{\k0} {\k59}certainly{\k0} {\k26}went{\k0} {\k26}down
+Dialogue: 0,0:07:04.31,0:07:04.96,Caption,,0,0,0,,{\k13}at{\k0} {\k53}sea.
+Dialogue: 0,0:07:04.96,0:07:07.27,Caption,,0,0,0,,{\k20}The{\k0} {\k46}Mariner{\k0} {\k39}likely{\k0} {\k53}suffered{\k0} {\k13}a{\k0} {\k59}fire.
+Dialogue: 0,0:07:07.27,0:07:08.58,Caption,,0,0,0,,{\k26}What{\k0} {\k13}we{\k0} {\k13}do{\k0} {\k20}not{\k0} {\k26}know{\k0} {\k13}is{\k0} {\k20}why
+Dialogue: 0,0:07:08.58,0:07:11.02,Caption,,0,0,0,,{\k20}the{\k0} {\k59}compasses{\k0} {\k53}failed,{\k0} {\k20}why{\k0} {\k20}the{\k0} {\k39}flight{\k0} {\k33}never
+Dialogue: 0,0:07:11.02,0:07:13.65,Caption,,0,0,0,,{\k46}reached{\k0} {\k13}a{\k0} {\k40}rescue{\k0} {\k72}frequency,{\k0} {\k13}or{\k0} {\k33}where{\k0} {\k46}exactly
+Dialogue: 0,0:07:13.65,0:07:15.10,Caption,,0,0,0,,{\k20}the{\k0} {\k40}planes{\k0} {\k26}came{\k0} {\k59}down.
+Dialogue: 0,0:07:15.10,0:07:17.21,Caption,,0,0,0,,{\k20}The{\k0} {\k39}search{\k0} {\k26}area{\k0} {\k20}was{\k0} {\k39}vast,{\k0} {\k20}and{\k0} {\k46}nothing
+Dialogue: 0,0:07:17.21,0:07:18.59,Caption,,0,0,0,,{\k20}has{\k0} {\k26}been{\k0} {\k92}confirmed.
+Dialogue: 0,0:07:18.59,0:07:20.76,Caption,,0,0,0,,{\k72}Twenty-seven{\k0} {\k20}men{\k0} {\k26}were{\k0} {\k26}lost{\k0} {\k26}that{\k0} {\k46}night:
+Dialogue: 0,0:07:20.76,0:07:23.66,Caption,,0,0,0,,{\k53}fourteen{\k0} {\k40}aboard{\k0} {\k26}five{\k0} {\k59}bombers,{\k0} {\k20}and{\k0} {\k53}thirteen{\k0} {\k40}aboard
+Dialogue: 0,0:07:23.66,0:07:25.44,Caption,,0,0,0,,{\k20}the{\k0} {\k33}plane{\k0} {\k26}sent{\k0} {\k13}to{\k0} {\k26}find{\k0} {\k59}them.
+Dialogue: 0,0:07:25.44,0:07:27.87,Caption,,0,0,0,,{\k13}In{\k0} {\k20}two{\k0} {\k53}thousand{\k0} {\k39}five,{\k0} {\k53}Congress{\k0} {\k46}honored{\k0} {\k20}all
+Dialogue: 0,0:07:27.87,0:07:30.18,Caption,,0,0,0,,{\k13}of{\k0} {\k26}them{\k0} {\k13}on{\k0} {\k20}the{\k0} {\k53}sixtieth{\k0} {\k105}anniversary.
+Dialogue: 0,0:07:30.18,0:07:32.15,Caption,,0,0,0,,{\k20}The{\k0} {\k26}real{\k0} {\k33}story{\k0} {\k33}needs{\k0} {\k13}no{\k0} {\k72}ghosts.
+Dialogue: 0,0:07:32.15,0:07:33.73,Caption,,0,0,0,,{\k13}It{\k0} {\k13}is{\k0} {\k33}about{\k0} {\k13}a{\k0} {\k39}leader{\k0} {\k20}who{\k0} {\k26}lost
+Dialogue: 0,0:07:33.73,0:07:35.97,Caption,,0,0,0,,{\k20}his{\k0} {\k66}bearings,{\k0} {\k13}a{\k0} {\k33}storm{\k0} {\k26}that{\k0} {\k39}closed{\k0} {\k26}in,
+Dialogue: 0,0:07:35.97,0:07:37.68,Caption,,0,0,0,,{\k20}and{\k0} {\k13}a{\k0} {\k39}rescue{\k0} {\k26}crew{\k0} {\k20}who{\k0} {\k26}flew{\k0} {\k26}into
+Dialogue: 0,0:07:37.68,0:07:38.86,Caption,,0,0,0,,{\k20}the{\k0} {\k26}dark{\k0} {\k13}to{\k0} {\k59}help.
+Dialogue: 0,0:07:38.86,0:07:40.64,Caption,,0,0,0,,{\k26}That{\k0} {\k13}is{\k0} {\k39}harder{\k0} {\k13}to{\k0} {\k39}forget{\k0} {\k26}than{\k0} {\k20}any
+Dialogue: 0,0:07:40.64,0:07:41.37,Caption,,0,0,0,,{\k72}legend.
+Dialogue: 0,0:07:41.37,0:07:43.67,Caption,,0,0,0,,{\k59}Eighty-one{\k0} {\k33}years{\k0} {\k26}on,{\k0} {\k20}the{\k0} {\k20}sea{\k0} {\k20}has{\k0} {\k53}returned
+Dialogue: 0,0:07:43.67,0:07:46.10,Caption,,0,0,0,,{\k13}no{\k0} {\k59}confirmed{\k0} {\k33}trace{\k0} {\k13}of{\k0} {\k40}Flight{\k0} {\k85}Nineteen.
+Dialogue: 0,0:07:46.10,0:07:48.14,Caption,,0,0,0,,{\k20}The{\k0} {\k39}legend{\k0} {\k39}filled{\k0} {\k26}that{\k0} {\k79}silence.
+Dialogue: 0,0:07:48.14,0:07:51.30,Caption,,0,0,0,,{\k20}The{\k0} {\k59}records,{\k0} {\k26}read{\k0} {\k72}carefully,{\k0} {\k20}say{\k0} {\k59}something{\k0} {\k59}simpler,
+Dialogue: 0,0:07:51.30,0:07:52.23,Caption,,0,0,0,,{\k20}and{\k0} {\k72}sadder.

@@ -1,0 +1,531 @@
+{
+  "video_id": "documentary_dyatlov_pass",
+  "title": "Dyatlov Pass: What the Evidence Says About the Nine Hikers",
+  "description": "In February 1959 nine hikers died on a mountain slope in Russia's northern Urals after leaving their tent in a hurry. A 2021 avalanche study offers a physical explanation, but it is still contested.",
+  "category": "documentary",
+  "aspect_ratio": "16:9",
+  "target_duration_minutes": 10,
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [
+    {
+      "name": "The hikers",
+      "description": "young hikers in wool sweaters, padded jackets, felt boots and wool hats, with backpacks and wooden skis, seen only from behind or in silhouette"
+    },
+    {
+      "name": "The tent",
+      "description": "a grey-brown canvas expedition tent, half collapsed on a snowy slope, with a long slit along one side"
+    }
+  ],
+  "research_summary": {
+    "mystery_type": "UNSOLVED_CRIME",
+    "central_question": "What forced nine experienced hikers to cut their way out of their tent and flee into the cold, and does the avalanche explanation answer it?",
+    "confirmed_facts": [
+      "Ten hikers from the Ural Polytechnic Institute led by Igor Dyatlov began a ski expedition in January 1959; Yuri Yudin turned back on 28 January",
+      "The tent was found on 26 February on the slope of Kholat Syakhl, cut open from inside, with footprints leading toward the forest",
+      "Five bodies were found near the forest and the last four in May, three with severe trauma injuries and six dead of hypothermia",
+      "The 1959 inquiry cited a compelling natural force and the area was closed to hikers for three years",
+      "Russian prosecutors reopened the case in 2019 and later cited avalanche as the likely cause",
+      "A 2021 study by Johan Gaume and Alexander Puzrin modelled a delayed slab avalanche"
+    ],
+    "disputed_or_speculative": [
+      "Avalanche explanation versus gentle slope and lack of debris",
+      "Wind theory",
+      "Military test, attack and extraordinary claims",
+      "Radiation traces on clothing"
+    ],
+    "unresolved_questions": [
+      "Exactly what happened in the first minutes",
+      "The cause of the severe injuries",
+      "Why the group left without proper clothing"
+    ],
+    "sources": [
+      "Soviet criminal case file (1959)",
+      "Russian prosecutor general's office review (2019 and 2020)",
+      "Gaume and Puzrin, Communications Earth and Environment (2021)",
+      "NOTE: compiled without a supplied fact sheet; verify against primary sources before production"
+    ]
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "chapter": "THE HOOK",
+      "narration": "In February nineteen fifty-nine, searchers in Russia's northern Urals found a tent pitched on a snowy mountain slope. It had been slashed open from the inside. Boots, coats and supplies were still in it. Nine young hikers were missing.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Wide shot of a grey-brown canvas expedition tent, half collapsed on a snowy slope, with a long slit along one side, on a windswept mountain slope, grey winter light, drifting snow, no people",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "chapter": "THE HOOK",
+      "narration": "Tracks led away from the tent, down toward a forest more than a mile away. Some of the hikers had little more than socks on their feet. By the time searchers found them, all nine were dead.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Low-angle shot of a line of faint footprints in deep snow leading down a mountain slope toward a dark pine forest, pale light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "chapter": "THE HOOK",
+      "narration": "The official inquiry named no cause beyond a compelling natural force. More than sixty years later, scientists and investigators still argue about what that force was, and whether it has finally been found.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a worn wooden ski pole standing upright in deep snow, wind-blown powder streaming past, cold blue light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "chapter": "THE BACKGROUND",
+      "narration": "The group was a party of ten hikers from the Ural Polytechnic Institute in Sverdlovsk, now called Yekaterinburg. They set out in late January nineteen fifty-nine on a ski expedition into the northern Urals.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of snow-covered forested ridges in the northern Ural Mountains, low winter sun, long shadows",
+      "visual_spec": {
+        "highlight": [
+          "Russia: Sverdlovsk Oblast"
+        ],
+        "markers": [
+          {
+            "label": "Yekaterinburg",
+            "lat": 56.84,
+            "lon": 60.61
+          },
+          {
+            "label": "Dyatlov Pass",
+            "lat": 61.75,
+            "lon": 59.45
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "chapter": "THE BACKGROUND",
+      "narration": "Their leader was Igor Dyatlov, a fifth-year radio engineering student. Most of the group were experienced skiers, and the trip was meant to earn them a demanding certificate for winter hiking.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Medium shot from behind of a few young hikers in wool sweaters, padded jackets, felt boots and wool hats, with backpacks and wooden skis, seen only from behind or in silhouette, walking in single file across a snowy plain, hazy morning light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "chapter": "THE BACKGROUND",
+      "narration": "On January twenty-eighth, one hiker, Yuri Yudin, turned back because of joint pain and illness. He never saw his friends again, and he lived for decades as the only member of the party who survived.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Silhouette of a lone man with a backpack trudging back along a snowy forest track, one figure only, pale afternoon light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "chapter": "THE BACKGROUND",
+      "narration": "The group planned to reach a nearby peak, then return and send a telegram to their sports club by the twelfth of February. When no message came, relatives and friends began raising the alarm several days later.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of snowy forested ridges in the northern Urals under a heavy grey sky, still air",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "chapter": "WHAT HAPPENED",
+      "narration": "On the first of February, the nine hikers climbed toward the slope of a mountain called Kholat Syakhl. Instead of continuing into the shelter of the forest, they set up camp on the open slope.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Wide shot of young hikers in wool sweaters, padded jackets, felt boots and wool hats, with backpacks and wooden skis, seen only from behind or in silhouette, climbing in single file up a bare white mountain slope, low sun, long shadows, wind-blown snow",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Their last photographs show them digging into the slope to level a place for the tent. It was cold, and the wind was strong. After that, the record stops. Nothing more is known of that night from the hikers themselves.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Medium shot from behind of three of young hikers in wool sweaters, padded jackets, felt boots and wool hats, with backpacks and wooden skis, seen only from behind or in silhouette, shoveling snow into a slope to level a platform at dusk, long shadows",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 10,
+      "chapter": "WHAT HAPPENED",
+      "narration": "When they did not send the planned telegram, a search began. Volunteers, then soldiers and aircraft, joined. On February twenty-sixth, searchers found the tent. The last four bodies were found in May.",
+      "visual_type": "TIMELINE",
+      "image_prompt": "Quiet snow-covered wooden cabin at the edge of a forest, one lit window, dusk",
+      "visual_spec": {
+        "events": [
+          {
+            "date": "1959-01-28",
+            "label": "Yudin turns back"
+          },
+          {
+            "date": "1959-02-01",
+            "label": "Group camps on the slope"
+          },
+          {
+            "date": "1959-02-12",
+            "label": "Planned telegram date"
+          },
+          {
+            "date": "1959-02-26",
+            "label": "Tent found"
+          },
+          {
+            "date": "1959-05",
+            "label": "Last four found"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 11,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The tent was half-collapsed and torn open from inside. The hikers' boots, warm clothes and food were still there. Their tracks led from the tent in a line, down the slope toward the trees.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Medium shot of a grey-brown canvas expedition tent, half collapsed on a snowy slope, with a long slit along one side, boots just visible inside through the slit, flat grey winter light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 12,
+      "chapter": "WHAT HAPPENED",
+      "narration": "At the edge of the forest, beneath a large cedar, searchers found the first two bodies, near the remains of a small fire. They were dressed only in underwear. Between the cedar and the tent, three more were found.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Low-angle shot of a tall lone cedar at the edge of a dark pine forest in deep snow, a small scorched ring on the snow beneath it, pale grey light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 13,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The other four were not found until May, when the snow began to melt. They lay in a ravine, buried under several meters of snow, some wearing clothing that had been taken from those who died first.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Aerial view of a narrow wooded ravine filled with deep snow melting at the edges, early spring, grey sky",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 14,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Three of the last four had severe internal injuries, such as broken ribs and fractured skulls, without any external wounds. One doctor compared the force to a car crash. The other six died of hypothermia.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of a snapped frozen pine branch under snow, cold blue light, shallow depth of field",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 15,
+      "chapter": "THE INVESTIGATION",
+      "narration": "A Soviet prosecutor in Ivdel opened a criminal case. Investigators questioned the local Mansi people, who were suspected at first, but found no sign of an attack. No other footprints were found near the tent.",
+      "visual_type": "HISTORICAL_PHOTOGRAPH",
+      "image_prompt": "Period-style reconstruction of a Soviet-era provincial office with a wooden desk and a lamp, a man in a heavy coat seen from behind, dim light",
+      "visual_spec": null,
+      "archive_query": "Dyatlov Pass incident 1959 investigation photographs Ivdel prosecutor archive",
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 16,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Searchers noted that the tent had been cut from the inside, as if the hikers had needed to escape quickly. They also recovered the group's cameras, diaries and film, which gave investigators a last glimpse of the trip.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of an old film camera with a leather strap resting on a bank of snow, cold blue light, shallow depth of field",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 17,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Tests found low levels of radioactive contamination on the clothing of some of the dead. Investigators did not agree about what that meant. The levels were not considered dangerous, and the source was never fully explained.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of a fold of coarse grey wool fabric under a cold laboratory lamp, a clear glass dish beside it, shallow depth of field",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 18,
+      "chapter": "THE INVESTIGATION",
+      "narration": "In May nineteen fifty-nine, the investigation closed. Its final report said the hikers died because of a compelling natural force that they were unable to overcome. The area was closed to hikers for three years.",
+      "visual_type": "ARCHIVAL_DOCUMENT",
+      "image_prompt": "Period-style open folder holding a few blank grey-cream sheets on a dark wooden desk, lamp glow, no writing",
+      "visual_spec": null,
+      "archive_query": "Dyatlov Pass case file closure 1959 Sverdlovsk prosecutor report",
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 19,
+      "chapter": "THE INVESTIGATION",
+      "narration": "The wording was vague, and for decades the case stayed in a drawer while rumors multiplied. Books, documentaries and websites offered everything from secret weapons tests to attacks by wild creatures.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a locked wooden cabinet in a dim government archive, thin dust in the lamp light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 20,
+      "chapter": "THE INVESTIGATION",
+      "narration": "In two thousand nineteen, Russian prosecutors reopened the case, and they later said that an avalanche was the most likely explanation. In two thousand twenty-one, Swiss researchers published a study that gave that explanation a physical basis.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Wide shot of a smooth white slab of snow cracking and starting to slide down a gentle mountain slope at dusk, blue light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 21,
+      "chapter": "THE EVIDENCE",
+      "narration": "First, the tent. It was pitched on an open slope, not in the forest nearby, and it was cut open from within. That shows the hikers left in a hurry, but it does not show what made them leave.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide low shot of a grey-brown canvas expedition tent, half collapsed on a snowy slope, with a long slit along one side, isolated on an open snowy slope, a dark forest line far below, pale light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 22,
+      "chapter": "THE EVIDENCE",
+      "narration": "Second, the footprints. They show people walking down the slope together, not scattering in panic. Some wore only socks, some had a single boot. That suggests urgency without any visible attacker.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of a single sock-clad footprint pressed into deep snow, blue shadows inside the print",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 23,
+      "chapter": "THE EVIDENCE",
+      "narration": "Third, the injuries. Hypothermia explains six deaths. The severe trauma in three of the others is the hardest detail. It points to a heavy impact, but investigators found no external wounds and no sign of a fight.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Wide shot of a deep snow-covered slope with a smooth ridge line and a pale sky, still air",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 24,
+      "chapter": "THE EVIDENCE",
+      "narration": "Fourth, the radiation. Low traces on some clothing might come from lantern mantles hikers sometimes carried, as some have suggested. Without a clear source, it supports no strong conclusion.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of an old hanging lantern with a fabric mantle glowing faintly in a dark tent, warm light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 25,
+      "chapter": "THE EVIDENCE",
+      "narration": "Fifth, the last photographs and diary notes. They show a cheerful, well-organized group, not hikers in conflict. They do not mention fear, illness or any threat. That narrows the possibilities, but cannot reveal what happened next.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a small metal film canister on a rough wooden table, soft window light, shallow depth of field",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 26,
+      "chapter": "THE EVIDENCE",
+      "narration": "Sixth, the terrain. The slope is only about twenty-three degrees, which many experts consider shallow for an avalanche. Yet researchers say a specific kind of snow slab could still release, in the right conditions.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Aerial view of a gentle bare snow slope below a rounded ridge, long wind-carved ripples, pale low sun",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 27,
+      "chapter": "THE THEORIES",
+      "narration": "The avalanche theory holds that a slab of snow broke away above the tent, perhaps hours after the group cut into the slope. Some of them were hurt, the others cut their way out, and everyone fled into the dark.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Medium shot of a grey-brown canvas expedition tent, half collapsed on a snowy slope, with a long slit along one side, with a thin wave of loose white snow sliding across it, blue dusk, spray of powder",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 28,
+      "chapter": "THE THEORIES",
+      "narration": "A study by Johan Gaume and Alexander Puzrin, published in two thousand twenty-one, used computer simulation to test the idea. It found that a small, delayed slab avalanche could have fallen, and could cause injuries like those found.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Dim quiet desk with a blank computer monitor glowing softly in a dark room, cold light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 29,
+      "chapter": "THE THEORIES",
+      "narration": "Critics, including many Russian researchers, reject it. They argue that the slope is too gentle, that searchers saw no clear avalanche debris, and that the tracks leaving the tent were calm, not frantic.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a flat white mountain plateau with undisturbed snow stretching to a pale horizon, no marks",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 30,
+      "chapter": "THE THEORIES",
+      "narration": "A second theory blames wind. Strong winds blowing down mountain slopes can be violent in that area. Some say they or related effects could have forced the hikers out, but there is little direct evidence.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Low shot of wind-driven snow streaming across a bare ridge, a small dark shape of a tent in the far distance, dusk",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 31,
+      "chapter": "THE THEORIES",
+      "narration": "Other theories point to a secret military test, or to an attack by locals or escaped prisoners. None has documentary support, and the lack of other footprints or any sign of a fight argues against them.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a rusted barbed-wire fence post half buried in snow at dusk, cold light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 32,
+      "chapter": "THE THEORIES",
+      "narration": "The most extreme claims, such as yetis, aliens and glowing spheres, rest on rumor and a few unverified sightings. They do not explain the tracks, the injuries or the tent, and they have no place in a serious account.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a dark pine forest at night with a faint hazy glow between the trunks, deep snow, cold blue light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 33,
+      "chapter": "THE THEORIES",
+      "narration": "Many researchers consider the avalanche explanation the most plausible, though still unproven. The wind theory is possible. The rest sit far lower on the scale of evidence.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a snowy valley at first light, mist among the pines, a single thin line of footprints crossing it",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 34,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is settled: nine hikers died on the slopes of Kholat Syakhl in early February nineteen fifty-nine, after leaving their tent in a hurry and without proper clothing. The deaths were caused by hypothermia and traumatic injury.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a bleak mountain ridge under a heavy winter sky, thin blowing snow, no people",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 35,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is plausible: that a snow slab, or a combination of wind and snow, forced them out, and that the cold and darkness did the rest. The Swiss study gives this a physical mechanism, and Russian prosecutors have accepted an avalanche as likely.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Medium shot of young hikers in wool sweaters, padded jackets, felt boots and wool hats, with backpacks and wooden skis, seen only from behind or in silhouette, a few figures hurrying down a slope in blowing snow at night, silhouettes, cold blue light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 17,
+      "image_generated": false
+    },
+    {
+      "scene_id": 36,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is unresolved: exactly what happened in the first minutes, why three of the hikers suffered such severe injuries, and why a group so experienced chose to leave without boots. Experts still disagree on each.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of a pair of felt boots standing side by side on a wooden floor, snow melting off them, soft light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 37,
+      "chapter": "THE CONCLUSION",
+      "narration": "The Dyatlov Pass story has become a legend, but it began as a tragedy among friends. Nine young people were doing something they loved, and the mountain turned on them in a single night.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Distant silhouette of young hikers in wool sweaters, padded jackets, felt boots and wool hats, with backpacks and wooden skis, seen only from behind or in silhouette, small figures crossing a vast white landscape toward a pale horizon, soft dawn light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 38,
+      "chapter": "THE CONCLUSION",
+      "narration": "Their names were Igor Dyatlov, Zinaida Kolmogorova, Lyudmila Dubinina, Alexander Kolevatov, Rustem Slobodin, Georgy Krivonischenko, Yuri Doroshenko, Nikolai Thibeaux-Brignolles and Semyon Zolotaryov. They deserve to be remembered as people, not as a puzzle.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a single small candle burning on a snow-covered rock at dusk, soft glow, shallow depth of field",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 39,
+      "chapter": "THE CONCLUSION",
+      "narration": "Whatever the final answer, the real mystery is smaller than the legend, and harder: what a group of skilled people felt or heard that made them leave warmth for the dark. We may never fully know.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of an empty snowy mountain slope at first light, soft pink sky, a small dark spot far away",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null,
+  "captions_generated": false
+}

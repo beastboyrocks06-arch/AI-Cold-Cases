@@ -1,0 +1,494 @@
+{
+  "video_id": "documentary_flannan_isles",
+  "title": "The Flannan Isles Keepers: What the Records Say vs the Legend",
+  "description": "In December 1900 three lighthouse keepers vanished from a remote Scottish island and the relief ship found the station empty. This film compares the official reports with the legends that grew around them.",
+  "category": "documentary",
+  "aspect_ratio": "16:9",
+  "target_duration_minutes": 10,
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [
+    {
+      "name": "The lighthouse keepers",
+      "description": "three men in long dark oilskin coats and peaked caps, thick boots, seen only in silhouette or from behind"
+    }
+  ],
+  "research_summary": {
+    "mystery_type": "DISAPPEARANCE",
+    "central_question": "What happened to the three keepers of the Flannan Isles lighthouse, and which popular details of the story are actually in the records?",
+    "confirmed_facts": [
+      "Flannan Isles lighthouse was first lit in December 1899 and run by the Northern Lighthouse Board",
+      "James Ducat, Thomas Marshall and Donald MacArthur were the keepers on duty in December 1900",
+      "The steamer Archtor reported the light dark on 15 December; relief ship Hesperus reached the island on 26 December",
+      "Relief keeper Joseph Moore found the station empty with doors closed",
+      "Superintendent Robert Muirhead found damage at the west landing and concluded a large wave swept the men away",
+      "The half-eaten meal and overturned chair details do not appear in the official reports and are associated with later retellings and a 1912 poem"
+    ],
+    "disputed_or_speculative": [
+      "Exact timing and sequence of events on the island",
+      "Murder, ghost ship, sea monster and foreign vessel theories",
+      "Details such as the stopped clock"
+    ],
+    "unresolved_questions": [
+      "Exactly when and how the three men were lost",
+      "Why one keeper left without his coat"
+    ],
+    "sources": [
+      "Northern Lighthouse Board report by Superintendent Robert Muirhead (1900)",
+      "Wilfrid Wilson Gibson, poem Flannan Isle (1912)",
+      "NOTE: compiled without a supplied fact sheet; verify against primary sources before production"
+    ]
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "chapter": "THE HOOK",
+      "narration": "In December nineteen hundred, a relief ship reached a lonely Scottish lighthouse and found no one there. Three keepers had vanished. The doors were closed. The lamp had been tended. And the island was silent.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a stark white lighthouse tower on a grassy island plateau above steep sea cliffs, heavy grey sky, storm swell below",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "chapter": "THE HOOK",
+      "narration": "Over time, the story grew. A half-eaten meal, an overturned chair, a clock that had stopped. People still repeat those details today. But in the official reports, most of them are missing.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a wooden dining chair lying on its side on a bare stone floor, a plain plate and cup on a table behind, dim window light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "chapter": "THE HOOK",
+      "narration": "This film follows the records: what the Northern Lighthouse Board's superintendent actually found, and what the evidence says happened to keepers James Ducat, Thomas Marshall and Donald MacArthur.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a weathered brass lighthouse lamp lens catching pale daylight, salt crust on the metal, shallow depth of field",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "chapter": "THE BACKGROUND",
+      "narration": "The Flannan Isles are a small group of rocky islands about twenty miles west of the Isle of Lewis, in Scotland's Outer Hebrides. The largest, Eilean Mor, is a few acres of grass above steep cliffs.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of a rugged green island with steep cliffs rising from a rough Atlantic sea, white surf, overcast light",
+      "visual_spec": {
+        "highlight": [
+          "United Kingdom: Scotland"
+        ],
+        "markers": [
+          {
+            "label": "Flannan Isles",
+            "lat": 58.29,
+            "lon": -7.59
+          },
+          {
+            "label": "Isle of Lewis",
+            "lat": 58.2,
+            "lon": -6.4
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "chapter": "THE BACKGROUND",
+      "narration": "The lighthouse there was lit for the first time in December eighteen ninety-nine, to guide ships around some of the most exposed waters in Britain. It was built and run by the Northern Lighthouse Board.",
+      "visual_type": "HISTORICAL_PHOTOGRAPH",
+      "image_prompt": "Period-style reconstruction of a stone lighthouse and keepers' cottage on a grassy cliff top, grey sky, a simple rope fence",
+      "visual_spec": null,
+      "archive_query": "Flannan Isles lighthouse Eilean Mor early 1900s photograph Northern Lighthouse Board",
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "chapter": "THE BACKGROUND",
+      "narration": "Four men were assigned to the station, but only three were on the island at a time while the fourth rested ashore. In December nineteen hundred, the men on duty were James Ducat, Thomas Marshall and Donald MacArthur.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Medium shot of three men in long dark oilskin coats and peaked caps, thick boots, seen only in silhouette or from behind, standing at the foot of a white lighthouse tower, grey light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "chapter": "THE BACKGROUND",
+      "narration": "Their days followed a routine of trimming the lamp, watching the sea, and recording each day in a station log. The last entries in that log are among the final traces the three men left.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a closed worn leather-bound ledger on a rough wooden table, warm oil lamp glow",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "chapter": "WHAT HAPPENED",
+      "narration": "On the fifteenth of December, the captain of a steamer called the Archtor passed the Flannans after dark and noticed that the lighthouse was not shining. When he reached port, he reported it.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a dark rocky island silhouette under a stormy night sky, no light on its summit, white spray around the base",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The relief ship Hesperus was due, but heavy weather delayed it. It did not reach the island until the twenty-sixth, eleven days later, with the relief keeper, Joseph Moore, aboard.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Wide shot of a small steam supply ship rolling through grey heavy seas, side view, spray over the bow, low overcast",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 10,
+      "chapter": "WHAT HAPPENED",
+      "narration": "No one came to meet the boat. Moore climbed to the station alone. The gate and the main door were closed, the beds were unmade, and there was no sign of the keepers.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Medium shot from behind of a lone man in an oilskin coat climbing a steep stone path toward a white lighthouse on a cliff top, windy grey light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 11,
+      "chapter": "WHAT HAPPENED",
+      "narration": "A telegram soon reached the Northern Lighthouse Board in Edinburgh: a dreadful accident had happened at the Flannans, and the three keepers had disappeared from the island entirely.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Low-angle shot of a tall wooden telegraph pole with sagging wires against a stormy sky, grey light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 12,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Robert Muirhead, a superintendent of the Board, arrived days later to examine the station. He reportedly found that the lamp had been cleaned and filled, and that the kitchen utensils were clean.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a polished brass oil lamp and a pair of clean tin cups on a bare wooden table, grey window light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 13,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Of the three men's oilskin coats, two were missing, and one remained on its hook. That suggested two keepers had gone out in foul weather, and one had gone out without his coat.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a single dark oilskin coat hanging from a hook on a stone wall, a bare empty hook beside it, dim light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 14,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The last written records are dated mid-December, showing the routine of any other day. After those entries, the station falls silent, and the keepers are never seen again.",
+      "visual_type": "TIMELINE",
+      "image_prompt": "Quiet wooden desk by a window overlooking a grey sea, an unlit oil lamp, soft cold light",
+      "visual_spec": {
+        "events": [
+          {
+            "date": "1899-12",
+            "label": "Lighthouse first lit"
+          },
+          {
+            "date": "1900-12-15",
+            "label": "Archtor reports light out"
+          },
+          {
+            "date": "1900-12-26",
+            "label": "Hesperus reaches the island"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 15,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Muirhead walked the island. At the west landing, a steep ledge where supplies were hauled up from boats, he found damage that could not be missed: ropes scattered across the rocks, a storage box broken open, and iron railings bent.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a steep rocky landing ledge with a bent iron railing and scattered coils of rope on wet stone, crashing waves below, grey light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 16,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Some of the damage lay well over one hundred feet above the sea. A heavy rock had been shifted. Something very large and very powerful had struck that side of the island.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Low-angle shot of a huge wave breaking against a tall cliff face, spray rising high into a grey sky",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 17,
+      "chapter": "THE INVESTIGATION",
+      "narration": "From that evidence, Muirhead reached a conclusion. On the afternoon of the fifteenth, he believed, two keepers went down to secure equipment at the west landing, and a huge wave swept them away. The third followed to help, and was lost too.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Wide shot of a lone superintendent in a dark coat standing on a windswept cliff edge looking down at heaving water, back to the viewer",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 18,
+      "chapter": "THE INVESTIGATION",
+      "narration": "The Board accepted this account. It was an informed judgment from a man who had seen the island, not a proof, and it rested on physical evidence rather than eyewitnesses. No one saw what happened.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a pair of weathered binoculars resting on a stone windowsill, sea haze beyond, cold light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 19,
+      "chapter": "THE INVESTIGATION",
+      "narration": "New keepers were sent, and the light was relit within days. But in the years that followed, the Flannan Isles became a place of rumor, and the rumors grew far beyond the records.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a lighthouse beam sweeping across dark heaving water at night, white tower in silhouette",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 20,
+      "chapter": "THE EVIDENCE",
+      "narration": "The first evidence is the physical damage. Bent railings, a broken box and a moved rock at the west landing show that a powerful wave struck there, but they cannot prove that it took the men.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of a bent iron railing with rust and salt crust, grey cliffs blurred behind, overcast light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 21,
+      "chapter": "THE EVIDENCE",
+      "narration": "The second is the oilskins. Two coats were missing, and one remained. That fits men leaving in rough weather, one of them in haste. It does not show why they went out.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Low shot of a stone-walled lighthouse porch with wet boot prints on the flagstones and a hanging lantern, dim light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 22,
+      "chapter": "THE EVIDENCE",
+      "narration": "Third, the station itself. The lamp was ready, the kitchen was in order, and the door was shut. There was no sign of a fight, a fire or a struggle.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Interior shot of a small stone keepers' kitchen, a neat wooden table with a bowl and a kettle, cold window light, no people",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 23,
+      "chapter": "THE EVIDENCE",
+      "narration": "Fourth, what the reports leave out. They do not mention a half-eaten meal, an overturned chair or a stopped clock. Those details, now repeated everywhere, appear in later retellings, including a famous poem from nineteen twelve.",
+      "visual_type": "ARCHIVAL_DOCUMENT",
+      "image_prompt": "Period-style open book with blank pages on a wooden table beside a candle, warm light",
+      "visual_spec": null,
+      "archive_query": "Wilfrid Wilson Gibson Flannan Isle poem 1912",
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 24,
+      "chapter": "THE EVIDENCE",
+      "narration": "Fifth, the weather. Reports from the region describe heavy storms around that time. That makes a sudden, massive wave a realistic danger, although the exact hour cannot be pinned down.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Aerial view of enormous grey waves rolling toward a rocky coast under dark clouds, white foam",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 25,
+      "chapter": "THE EVIDENCE",
+      "narration": "Finally, the absence of any witness. No keeper's body was ever found, and there was no note and no wreckage. That is why the explanation stays a reasoned inference, not a certainty.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a coil of weathered rope lying on wet black rock, spray droplets, grey light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 26,
+      "chapter": "THE THEORIES",
+      "narration": "The best-supported theory is the one Muirhead reached: a freak wave. Atlantic storms can produce waves far larger than average, and the west landing faced the open ocean. Most researchers consider it the most likely.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Wide shot of a towering dark wave rising over a rocky ledge, spray hanging in the air, heavy grey sky",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 27,
+      "chapter": "THE THEORIES",
+      "narration": "Some have suggested a variation, in which the men were not hurrying to a task but sheltering near the landing when the sea rose. In both versions, the sea is the cause. What differs is why they were there.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Distant shot of three men in long dark oilskin coats and peaked caps, thick boots, seen only in silhouette or from behind, huddled close together on a rocky ledge in strong wind, pale stormy sky",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 28,
+      "chapter": "THE THEORIES",
+      "narration": "Others proposed that a keeper lost his reason and attacked the others before leaving the island. The Board's investigation found no sign of a struggle, and there is no evidence of violence at the station.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Interior shot of an empty stone corridor in a lighthouse, a single lantern glowing at the far end, deep shadows",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 29,
+      "chapter": "THE THEORIES",
+      "narration": "The wilder claims came later: a phantom ship, a sea monster, a foreign raiding vessel. These stories appear in books and on the internet, but they have no support in the official reports.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a tarnished old brass spyglass lying on a weathered wooden table, candle light, shallow depth of field",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 30,
+      "chapter": "THE THEORIES",
+      "narration": "What the legends do show is how a gap in evidence gets filled. The Flannan story was retold, embroidered and printed, until the invented details felt older than the facts.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of a stack of aged unmarked paper sheets beside a single candle flame, dark room",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 31,
+      "chapter": "THE THEORIES",
+      "narration": "Modern oceanographers record rogue waves in the Atlantic, and waves have damaged lighthouses at great heights around Britain and Ireland. That gives the official explanation real-world support.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Wide shot of a tall lighthouse standing on a rocky islet with a huge wave breaking over its base, storm light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 32,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is settled: three keepers, James Ducat, Thomas Marshall and Donald MacArthur, vanished from the Flannan Isles lighthouse in mid-December nineteen hundred. The station was found in order, with the light out.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of three empty wooden pegs on a stone wall in a dim lighthouse hallway, soft light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 33,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is strongly supported: a wave struck the west landing with great force. The physical damage and the missing coats fit that story better than any other, and no rival explanation has matching evidence.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of splintered wood from a broken storage crate caught between wet black rocks, grey light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 34,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is unresolved is small and human: exactly when it happened, who went out first, and what each man did in his last minutes. Nobody saw it, so nobody can say.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Distant silhouette of three men in long dark oilskin coats and peaked caps, thick boots, seen only in silhouette or from behind, on a cliff edge against a pale stormy sky",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 35,
+      "chapter": "THE CONCLUSION",
+      "narration": "The Flannan Isles story is often retold as a puzzle with a supernatural answer. The records tell it as an accident on an exposed rock, in a place where the sea could reach very high.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide dawn shot of a white lighthouse on a green island plateau after a storm, calm grey sea, soft pink light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 36,
+      "chapter": "THE CONCLUSION",
+      "narration": "The half-eaten meal belongs to legend. The truth was quieter: a tidy station, an empty island, a lamp ready to be lit, and three men the sea took without witnesses.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a plain empty wooden table in a stone room with a lit lamp on it, quiet window light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 37,
+      "chapter": "THE CONCLUSION",
+      "narration": "That is harder to tell as a ghost story. But it is the one the evidence supports, and it keeps the keepers' names attached to what really happened to them.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Low shot of calm dark water lapping at wet black rocks below a distant cliff-top lighthouse, last blue twilight, still air",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null,
+  "captions_generated": false
+}

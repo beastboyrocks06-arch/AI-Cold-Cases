@@ -1,0 +1,766 @@
+{
+  "video_id": "documentary_070_flight_19",
+  "title": "Flight 19: What the Navy Records Really Say",
+  "description": "On 5 December 1945, five Navy Avenger bombers and a Mariner rescue plane vanished off Florida with 27 men. The official record shows a lost flight leader, worsening weather and failing fuel, not a supernatural mystery.",
+  "category": "documentary",
+  "aspect_ratio": "16:9",
+  "target_duration_minutes": 10,
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [
+    {
+      "name": "Lt. Charles Taylor (flight leader)",
+      "description": "naval aviator in his late twenties, khaki winter flight jacket, leather flying helmet with goggles pushed up, headset, seen only from behind or in silhouette, never a clear face"
+    }
+  ],
+  "recurring_elements": [
+    {
+      "name": "TBM Avenger",
+      "description": "Grumman TBM Avenger torpedo bomber, 1945 US Navy dark blue-gray paint, white star-and-bar insignia, large rounded fuselage, folding wings, glasshouse canopy, single radial engine"
+    },
+    {
+      "name": "PBM Mariner",
+      "description": "Martin PBM Mariner patrol flying boat, gray-blue paint, high gull-shaped wing, twin tail fins, two radial engines, long hull"
+    }
+  ],
+  "research_summary": {
+    "mystery_type": "DISAPPEARANCE",
+    "central_question": "What happened to Flight 19 and the Mariner sent to search for it, and how much of the Bermuda Triangle legend is supported by the record?",
+    "confirmed_facts": [
+      "Five TBM Avengers carrying 14 men took off from NAS Fort Lauderdale at 14:10 on 5 Dec 1945 for Navigation Problem No. 1",
+      "Lt. Charles C. Taylor had about 2,509 flying hours, 606 in the Avenger; the four student pilots averaged about 300 hours",
+      "All five aircraft lacked cockpit clocks; fuel was full, about 5.5 hours",
+      "Taylor reported both compasses out and believed he was over the Florida Keys",
+      "PBM-5 Mariner Training 49 with 13 men made its last radio call at about 19:30; the tanker Gaines Mills reported flames at 19:50",
+      "No confirmed wreckage of any of the six aircraft has been found",
+      "The Navy board first blamed Taylor, then the Board for Correction of Naval Records changed the finding to cause unknown",
+      "The term Bermuda Triangle was coined by Vincent Gaddis in 1964"
+    ],
+    "disputed_or_speculative": [
+      "Exact reason for Taylor's disorientation",
+      "Exact cause of the Mariner loss (probable fuel vapor fire)",
+      "Location where the Avengers ditched"
+    ],
+    "unresolved_questions": [
+      "Why both compasses apparently failed",
+      "Why the flight did not switch to the rescue frequency",
+      "Where the aircraft came down"
+    ],
+    "sources": [
+      "Naval History and Heritage Command, H-Gram 057-4: The Disappearance of Flight 19 and Training 49 (Samuel J. Cox, January 2021)",
+      "Smithsonian Magazine, How the Disappearance of Flight 19 Fueled the Legend of the Bermuda Triangle",
+      "National Geographic, The mystery behind the Bermuda Triangle",
+      "HISTORY.com, The Mysterious Disappearance of Flight 19",
+      "Congressional Record, H. Res. 500 (2005), 60th anniversary of Flight 19",
+      "Larry Kusche, The Bermuda Triangle Mystery: Solved (1975)"
+    ]
+  },
+  "scenes": [
+    {
+      "chapter": "THE HOOK",
+      "narration": "On December fifth, nineteen forty-five, five Navy bombers took off from Florida on a routine training flight. Not one came back. Neither did the rescue plane sent to find them.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Aerial view from high altitude of a vast empty Atlantic Ocean at dusk off Florida, a band of dark storm cloud advancing from the east, a thin gold line of sunset on the western horizon, pale whitecaps scattered across slate-grey water, no aircraft visible, a feeling of enormous emptiness",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 1,
+      "duration": 12,
+      "image_generated": true
+    },
+    {
+      "chapter": "THE HOOK",
+      "narration": "Twenty-seven men vanished that night. No bodies. No wreckage. Only fragments of radio chatter, and a question that has lasted eighty-one years: what happened to Flight Nineteen?",
+      "visual_type": "OBJECT",
+      "image_prompt": "Tight close-up of a 1940s Navy aircraft radio headset hanging on a metal hook inside a dim empty ready room, worn leather earpieces, a single shaft of cold light across it, dust in the air, shallow depth of field, a wall of pegs with other flight gear blurred behind",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 2,
+      "duration": 12,
+      "image_generated": true
+    },
+    {
+      "chapter": "THE HOOK",
+      "narration": "Legend says the Bermuda Triangle swallowed them. The Navy's own records tell a different story, one that is stranger in some ways, and sadder in others.",
+      "visual_type": "MAP",
+      "image_prompt": "Clean unlabeled documentary map of the western Atlantic showing Florida, the Bahamas, Puerto Rico and Bermuda, a large translucent triangle connecting Miami, Bermuda and Puerto Rico, a small red dot inside the triangle off the Florida coast, muted vintage cartography colors, no lettering",
+      "visual_spec": {
+        "highlight": [
+          "Florida",
+          "The Bahamas",
+          "Bermuda",
+          "Puerto Rico"
+        ],
+        "markers": [
+          {
+            "label": "Miami",
+            "lat": 25.76,
+            "lon": -80.19
+          },
+          {
+            "label": "Bermuda",
+            "lat": 32.3,
+            "lon": -64.78
+          },
+          {
+            "label": "San Juan",
+            "lat": 18.47,
+            "lon": -66.11
+          }
+        ],
+        "route": [
+          [
+            25.76,
+            -80.19
+          ],
+          [
+            32.3,
+            -64.78
+          ],
+          [
+            18.47,
+            -66.11
+          ],
+          [
+            25.76,
+            -80.19
+          ]
+        ]
+      },
+      "archive_query": null,
+      "scene_id": 3,
+      "duration": 10,
+      "image_generated": true
+    },
+    {
+      "chapter": "THE BACKGROUND",
+      "narration": "Flight Nineteen was a training mission, officially called Navigation Problem Number One. It left Naval Air Station Fort Lauderdale at two ten in the afternoon.",
+      "visual_type": "HISTORICAL_PHOTOGRAPH",
+      "image_prompt": "Black-and-white 1940s style aerial photograph look of a wartime naval air station in Florida, long concrete runways, rows of parked single-engine aircraft, hangars and palm trees, flat midday light, slight film grain, no visible text",
+      "visual_spec": null,
+      "archive_query": "Naval Air Station Fort Lauderdale 1945 aerial photograph",
+      "scene_id": 4,
+      "duration": 10,
+      "image_generated": true
+    },
+    {
+      "chapter": "THE BACKGROUND",
+      "narration": "The flight was five Grumman Avenger torpedo bombers carrying fourteen men: six from the Navy and eight Marines. The route was a triangle over the Bahamas, about two hours and forty minutes long.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Low three-quarter front view of a Grumman TBM Avenger torpedo bomber, 1945 US Navy dark blue-gray paint, white star-and-bar insignia, large rounded fuselage, folding wings, glasshouse canopy, single radial engine parked on a Florida ramp in afternoon sun, ground crew in coveralls walking away, long shadows, the aircraft filling the frame, crisp period-accurate detail",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 5,
+      "duration": 13,
+      "image_generated": true
+    },
+    {
+      "chapter": "THE BACKGROUND",
+      "narration": "They would fly east to Hens and Chickens Shoals and practice low-level bombing. Then they would continue east, turn north across Grand Bahama, and fly home to Fort Lauderdale.",
+      "visual_type": "MAP",
+      "image_prompt": "Clean unlabeled navigation-chart style map of southeast Florida and the northern Bahamas with a dashed triangular flight path leaving the Florida coast eastward, turning north over Grand Bahama, then returning southwest, tiny aircraft icons along the path, muted blue and cream colors, no lettering",
+      "visual_spec": {
+        "highlight": [
+          "Florida east coast",
+          "Grand Bahama"
+        ],
+        "markers": [
+          {
+            "label": "NAS Fort Lauderdale",
+            "lat": 26.12,
+            "lon": -80.14
+          },
+          {
+            "label": "Hens and Chickens Shoals (approx.)",
+            "lat": 26.1,
+            "lon": -79.1
+          },
+          {
+            "label": "Grand Bahama",
+            "lat": 26.66,
+            "lon": -78.52
+          }
+        ],
+        "route": [
+          [
+            26.12,
+            -80.14
+          ],
+          [
+            26.1,
+            -79.1
+          ],
+          [
+            26.1,
+            -77.9
+          ],
+          [
+            27.3,
+            -78.2
+          ],
+          [
+            26.12,
+            -80.14
+          ]
+        ]
+      },
+      "archive_query": null,
+      "scene_id": 6,
+      "duration": 12,
+      "image_generated": true
+    },
+    {
+      "chapter": "THE BACKGROUND",
+      "narration": "The leader was Lieutenant Charles Taylor, twenty-eight, a combat veteran with more than twenty-five hundred flying hours. But it was his first time leading this particular route.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Medium shot of a naval aviator in his late twenties, khaki winter flight jacket, leather flying helmet with goggles pushed up, headset, seen only from behind or in silhouette, never a clear face, standing on a 1945 airfield apron with his back to camera, studying a folded chart in his gloved hands, five Avengers lined up in soft focus beyond him, late-morning haze",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 7,
+      "duration": 12,
+      "image_generated": true
+    },
+    {
+      "chapter": "THE BACKGROUND",
+      "narration": "The four student pilots averaged only about three hundred hours each. And all five planes were missing their cockpit clocks, a commonly stolen item. Pilots were expected to wear wristwatches.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Extreme close-up of a 1940s aircraft instrument panel with an empty round mounting hole where a cockpit clock should be, bare metal rim and four screw holes visible, surrounded by dimly lit dials and gauges, cold directional light, no readable numbers",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 8,
+      "duration": 12,
+      "image_generated": true
+    },
+    {
+      "chapter": "THE BACKGROUND",
+      "narration": "Before takeoff, Taylor asked the duty officer to find another instructor to lead the flight. He gave no reason. No other instructor was available, so the request was denied.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Interior of a 1945 naval air station briefing room, wooden desk with a telephone and a clipboard, a rack of chairs, a lone officer in khakis seen from behind standing at the doorway looking out toward the airfield, afternoon light through blinds",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 9,
+      "duration": 12,
+      "image_generated": true
+    },
+    {
+      "chapter": "WHAT HAPPENED",
+      "narration": "The weather was briefed as favorable, though the sea was moderate to rough. All five planes carried full fuel, enough for about five and a half hours in the air.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of a fuel quantity gauge on a 1940s Navy bomber instrument panel, needle resting at full, brass bezel, scratched glass reflecting a bright window, shallow focus, numbers blurred and not readable",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 10,
+      "duration": 12,
+      "image_generated": true
+    },
+    {
+      "chapter": "WHAT HAPPENED",
+      "narration": "At first, everything seemed routine. The tower heard the pilots finishing their bombing practice. Then, around three forty, something went wrong.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Low aerial view of five Grumman TBM Avenger torpedo bomber, 1945 US Navy dark blue-gray paint, white star-and-bar insignia, large rounded fuselage, folding wings, glasshouse canopy, single radial engines in a loose V formation flying very low over bright turquoise shallow water and pale sandbars in the Bahamas, afternoon sun glinting off the canopies, wake of spray from the lead aircraft",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 11,
+      "duration": 8,
+      "image_generated": true
+    },
+    {
+      "chapter": "WHAT HAPPENED",
+      "narration": "Lieutenant Robert Cox, a senior instructor, was airborne nearby when he heard a voice asking a pilot for a compass reading. The pilot answered that he did not know where they were.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Over-the-shoulder view inside the cockpit of a 1945 Navy aircraft, a pilot's gloved hand gripping the radio mic against his chin, a glowing instrument panel, wide empty sky and distant clouds through the canopy, tense hushed mood, face not visible",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 12,
+      "duration": 13,
+      "image_generated": true
+    },
+    {
+      "chapter": "WHAT HAPPENED",
+      "narration": "Cox raised the voice. It was Taylor. He said both compasses were out. He was over broken land, he said, and believed he was somewhere in the Florida Keys.",
+      "visual_type": "MAP",
+      "image_prompt": "Clean unlabeled map of South Florida, the Florida Keys and the northern Bahamas, two glowing markers: one over the Keys, one far northeast over the Bahamas, a faint dotted line between them, muted vintage cartography, no lettering",
+      "visual_spec": {
+        "highlight": [
+          "Florida Keys",
+          "The Bahamas"
+        ],
+        "markers": [
+          {
+            "label": "Where Taylor believed he was: the Keys",
+            "lat": 24.7,
+            "lon": -81.0
+          },
+          {
+            "label": "NAS Fort Lauderdale",
+            "lat": 26.12,
+            "lon": -80.14
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "scene_id": 13,
+      "duration": 12,
+      "image_generated": true
+    },
+    {
+      "chapter": "WHAT HAPPENED",
+      "narration": "But the timing did not fit. Flying the route correctly, they could not have reached the Keys. Controllers on the ground began to suspect the flight was actually over the Bahamas.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Clear educational top-down diagram of a navigation error: a planned triangular flight path in solid blue, a second path in dashed red drifting northeast away from the planned track, tiny aircraft icons, distance rings, a compass rose, clean flat colors on a pale chart background, no lettering or numbers",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 14,
+      "duration": 12,
+      "image_generated": true
+    },
+    {
+      "chapter": "WHAT HAPPENED",
+      "narration": "Controllers told him to fly west, toward the sun. Taylor said he would fly northeast for forty-five minutes to rule out the Gulf of Mexico. Seven minutes later, he turned east instead.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Macro close-up of a vintage liquid-filled magnetic aircraft compass in a bracket, the card swinging slightly, amber instrument lighting, glass edge reflection, fingerprint smudge on the glass, background fully out of focus, no readable numerals",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 15,
+      "duration": 13,
+      "image_generated": true
+    },
+    {
+      "chapter": "WHAT HAPPENED",
+      "narration": "On the radio, two of the student pilots could be heard urging the flight to head west. If they could just fly west, one said, they would get home.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Side view from outside of two Grumman TBM Avenger torpedo bomber, 1945 US Navy dark blue-gray paint, white star-and-bar insignia, large rounded fuselage, folding wings, glasshouse canopy, single radial engines flying wingtip to wingtip over open ocean at late afternoon, the formation seen from slightly below, long gold light on the fuselages, heavy grey clouds building behind, one aircraft turning slightly away",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 16,
+      "duration": 12,
+      "image_generated": true
+    },
+    {
+      "chapter": "WHAT HAPPENED",
+      "narration": "Taylor also declined to move to the emergency rescue frequency. He said he needed to keep the formation together. The flight stayed on a channel full of static and interference.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of a vintage aircraft radio receiver dial and tuning knob in a dim cockpit, needle between stations, a faint glow behind frosted glass, scratched metal panel, a pilot's gloved finger hovering near the knob, no readable text",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 17,
+      "duration": 12,
+      "image_generated": true
+    },
+    {
+      "chapter": "WHAT HAPPENED",
+      "narration": "A weather front was moving in. Ground stations took bearings on Taylor's radio signal and placed the flight north of the Bahamas, east of Florida, within a circle one hundred miles wide. No one broadcast that fix to the pilots.",
+      "visual_type": "MAP",
+      "image_prompt": "Clean unlabeled map of the western Atlantic showing Florida's east coast and the Bahamas, a large faint translucent circle over the open ocean northeast of Florida suggesting an uncertain search zone, thin radio-bearing lines converging on it from several points on the coast, muted blue and cream tones, no lettering",
+      "visual_spec": {
+        "highlight": [
+          "Florida east coast",
+          "The Bahamas"
+        ],
+        "markers": [
+          {
+            "label": "NAS Fort Lauderdale",
+            "lat": 26.12,
+            "lon": -80.14
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "scene_id": 18,
+      "duration": 16,
+      "image_generated": true
+    },
+    {
+      "chapter": "WHAT HAPPENED",
+      "narration": "By six twenty, the last garbled messages came through. Taylor told the others to close up tight, and said that if they had to ditch, they would all go down together when the first plane dropped below ten gallons.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Five Grumman TBM Avenger torpedo bomber, 1945 US Navy dark blue-gray paint, white star-and-bar insignia, large rounded fuselage, folding wings, glasshouse canopy, single radial engines in tight formation silhouetted against the last orange glow of sunset, a massive black storm front rolling in beneath them over a rough sea, low and dramatic wide shot, rain veils trailing from the clouds",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 19,
+      "duration": 16,
+      "image_generated": true
+    },
+    {
+      "chapter": "WHAT HAPPENED",
+      "narration": "Night fell over a rough sea under heavy overcast, with the fuel almost gone. After that, the radio went silent. Flight Nineteen was never heard from again.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Empty dark ocean at night seen from a low angle, big rolling swells with foam streaks lit by faint moonlight through a tear in the clouds, no aircraft, no ships, a heavy sense of silence and distance",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 20,
+      "duration": 11,
+      "image_generated": true
+    },
+    {
+      "chapter": "THE INVESTIGATION",
+      "narration": "Search aircraft took off from fields along the Florida coast. Among them were two Martin Mariner flying boats from Naval Air Station Banana River, sent to the area where Flight Nineteen was thought to be.",
+      "visual_type": "MAP",
+      "image_prompt": "Clean unlabeled map of the Florida east coast from Fort Lauderdale to Cape Canaveral with two small arrows heading out over the Atlantic toward the northeast, a seaplane base marker on the coast, muted vintage cartography colors, no lettering",
+      "visual_spec": {
+        "highlight": [
+          "Florida east coast"
+        ],
+        "markers": [
+          {
+            "label": "NAS Banana River",
+            "lat": 28.23,
+            "lon": -80.6
+          },
+          {
+            "label": "NAS Fort Lauderdale",
+            "lat": 26.12,
+            "lon": -80.14
+          }
+        ],
+        "route": [
+          [
+            28.23,
+            -80.6
+          ],
+          [
+            29.0,
+            -78.6
+          ]
+        ]
+      },
+      "archive_query": null,
+      "scene_id": 21,
+      "duration": 14,
+      "image_generated": true
+    },
+    {
+      "chapter": "THE INVESTIGATION",
+      "narration": "One of them, Training Forty-Nine, carried thirteen men. It made its last radio call at seven thirty p.m. and was never heard from again.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Wide low-angle view of a Martin PBM Mariner patrol flying boat, gray-blue paint, high gull-shaped wing, twin tail fins, two radial engines, long hull sitting on a concrete seaplane ramp at twilight, hull streaming water, crew in flight suits climbing in through a hatch with backs to camera, floodlights on, evening sky deepening to blue",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 22,
+      "duration": 10,
+      "image_generated": true
+    },
+    {
+      "chapter": "THE INVESTIGATION",
+      "narration": "At seven fifty, the tanker Gaines Mills reported a burst of flames a hundred feet high, burning for about ten minutes. The crew passed through a pool of oil, searched with searchlights, and found no survivors.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "View from the bridge wing of a 1940s tanker at night looking across heavy black seas toward a distant column of orange flame low on the horizon, a searchlight beam sweeping the water, sheen of oil on the waves, non-graphic, no aircraft or people visible in the fire",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 23,
+      "duration": 14,
+      "image_generated": true
+    },
+    {
+      "chapter": "THE INVESTIGATION",
+      "narration": "The escort carrier Solomons, tracking both Mariners on radar, saw one disappear from the screen at the same position. Mariners were nicknamed flying gas tanks, because fuel vapor could build up inside the hull.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Educational cutaway side illustration of a Martin PBM Mariner patrol flying boat, gray-blue paint, high gull-shaped wing, twin tail fins, two radial engines, long hull showing the interior hull, fuel tanks in the wing, and a pale vapor haze collecting in the lower bilge area with small arrows indicating flow, clean technical illustration style on a light background, no lettering",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 24,
+      "duration": 14,
+      "image_generated": true
+    },
+    {
+      "chapter": "THE INVESTIGATION",
+      "narration": "Over the next five days, one of the largest air and sea searches in history covered the ocean and the Florida coast. Old wrecks and floating debris turned up. Nothing was confirmed as the missing planes.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Aerial view over rough grey-green Atlantic water at dawn, a patrol aircraft's wing in the corner of the frame, scattered flotsam on the swell, a distant Coast Guard cutter small on the horizon, thin low sunlight breaking through cloud",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 25,
+      "duration": 14,
+      "image_generated": true
+    },
+    {
+      "chapter": "THE INVESTIGATION",
+      "narration": "A Navy board of investigation reviewed the radio logs and the testimony. Its conclusion was blunt: it could not even make a good guess about what had happened.",
+      "visual_type": "ARCHIVAL_DOCUMENT",
+      "image_prompt": "Top-down view of a large stack of 1940s typed government report pages and a manila folder on a worn wooden desk, a fountain pen and a lit desk lamp, paper edges curled, text on the pages only as blurred grey lines, nothing readable",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 26,
+      "duration": 11,
+      "image_generated": true
+    },
+    {
+      "chapter": "THE EVIDENCE",
+      "narration": "Evidence one: the radio transcripts. They show confusion, not a mystery signal. Taylor repeatedly asked the others how long they had flown on each heading. He may have had no watch, and the planes had no clocks.",
+      "visual_type": "TIMELINE",
+      "image_prompt": "Clean horizontal timeline graphic on a dark navy background with five glowing nodes connected by a thin line, a small aircraft icon traveling along it, minimal flat design, no lettering or numbers",
+      "visual_spec": {
+        "events": [
+          {
+            "date": "14:10",
+            "label": "Flight 19 takes off"
+          },
+          {
+            "date": "15:40",
+            "label": "First sign of trouble"
+          },
+          {
+            "date": "16:00",
+            "label": "Taylor reports 10-12 mile visibility"
+          },
+          {
+            "date": "18:04",
+            "label": "Taylor turns back east"
+          },
+          {
+            "date": "18:20",
+            "label": "Last messages received"
+          }
+        ]
+      },
+      "archive_query": null,
+      "scene_id": 27,
+      "duration": 15,
+      "image_generated": true
+    },
+    {
+      "chapter": "THE EVIDENCE",
+      "narration": "What this proves: the leader was disoriented, and the flight was lost. What it cannot prove is why. A single compass failure is possible. Two is harder to explain, and the planes were never found to be examined.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Extreme close-up of two vintage aircraft compasses side by side in a metal panel, both cards pointing in slightly different directions, cracked glass on one, amber light, deep shadow around them, no readable numerals",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 28,
+      "duration": 15,
+      "image_generated": true
+    },
+    {
+      "chapter": "THE EVIDENCE",
+      "narration": "Evidence two: the weather. A front was closing in with rough seas and strong winds, and a tanker nearby reported tremendous seas. In those conditions, ditching an Avenger at night would almost certainly have been fatal.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Violent December Atlantic at dusk seen from sea level, tall breaking waves with streaming white spray, thick low cloud ceiling, rain curtains, a few streaks of cold light on the water, nothing man-made in view",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 29,
+      "duration": 14,
+      "image_generated": true
+    },
+    {
+      "chapter": "THE EVIDENCE",
+      "narration": "Evidence three: Taylor himself. His record showed he had been lost on three earlier flights, ditching at sea twice. He had asked not to fly that day. Rumors of drinking or personal trouble were never proven.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Closed worn leather pilot's logbook with a brass-tipped pencil resting on top, on a metal desk beside a folded flight chart, a single desk lamp casting warm light, cover blank with no lettering, shallow depth of field",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 30,
+      "duration": 14,
+      "image_generated": true
+    },
+    {
+      "chapter": "THE THEORIES",
+      "narration": "Theory one, the Navy's first finding: pilot error. The board said Taylor became so confused that he suffered something akin to mental aberration. His mother objected: there were no bodies, no planes and no evidence.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Medium shot from behind of an elderly woman in a 1940s house dress seated at a kitchen table, holding a small framed photograph of a young officer close to her chest, a folded telegram and a cold cup of tea in front of her, warm window light, her face turned away from the camera",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 31,
+      "duration": 14,
+      "image_generated": true
+    },
+    {
+      "chapter": "THE THEORIES",
+      "narration": "With an attorney, she petitioned the Board for Correction of Naval Records, which found an injustice in his record. His file was changed to read that the cause of the accident remains unknown.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of an official rubber stamp pressing down onto a sheet of heavy paper on a government desk, ink pad nearby, the stamped area an indistinct dark rectangle with no readable letters, soft office light, shallow depth of field",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 32,
+      "duration": 13,
+      "image_generated": true
+    },
+    {
+      "chapter": "THE THEORIES",
+      "narration": "Theory two: weather and fuel. This is the leading explanation. Lost over the Atlantic as a front closed in, the planes most likely ran out of fuel and ditched together north of the Bahamas, at night, in heavy seas.",
+      "visual_type": "COMPARISON_GRAPHIC",
+      "image_prompt": "Minimal infographic style image: two horizontal bars on a dark background, a long amber bar representing fuel endurance and a shorter teal bar representing time aloft at the last radio message, a small aircraft icon at the end of the shorter bar, clean flat design, no lettering or numbers",
+      "visual_spec": {
+        "items": [
+          {
+            "label": "Fuel endurance",
+            "value": "about 5.5 hours"
+          },
+          {
+            "label": "Time aloft at last message",
+            "value": "about 4 hours 10 minutes"
+          }
+        ]
+      },
+      "archive_query": null,
+      "scene_id": 33,
+      "duration": 16,
+      "image_generated": true
+    },
+    {
+      "chapter": "THE THEORIES",
+      "narration": "Theory three: the Bermuda Triangle. That name did not exist until nineteen sixty-four, when writer Vincent Gaddis used it in a magazine article. In nineteen seventy-four, Charles Berlitz's bestseller spread it worldwide.",
+      "visual_type": "HISTORICAL_PHOTOGRAPH",
+      "image_prompt": "A stack of 1960s pulp adventure magazines on a newsstand rack, the top cover showing an illustrated stormy sea and a ship caught inside a dark triangular cloud, lettering absent or abstract blur, warm retro color print texture",
+      "visual_spec": null,
+      "archive_query": "Argosy magazine February 1964 Deadly Bermuda Triangle cover",
+      "scene_id": 34,
+      "duration": 14,
+      "image_generated": true
+    },
+    {
+      "chapter": "THE THEORIES",
+      "narration": "Researcher Larry Kusche later checked the claims against original records. Many stories left out key facts, like inexperienced pilots, bad weather, and missing clocks. The Coast Guard and Lloyd's of London found nothing unusual about losses there.",
+      "visual_type": "COMPARISON_GRAPHIC",
+      "image_prompt": "Split-screen style graphic: left half shows a stylized swirling dark vortex over the sea in fantasy-poster style, right half shows a plain neat stack of paper records and a barometer, divided by a thin vertical line, flat clean colors, no lettering",
+      "visual_spec": {
+        "items": [
+          {
+            "label": "The legend",
+            "value": "Mysterious forces"
+          },
+          {
+            "label": "The records",
+            "value": "Weather, fuel, navigation error"
+          }
+        ]
+      },
+      "archive_query": null,
+      "scene_id": 35,
+      "duration": 15,
+      "image_generated": true
+    },
+    {
+      "chapter": "THE THEORIES",
+      "narration": "Theory four: aliens. The nineteen seventy-seven film Close Encounters of the Third Kind showed the missing bombers returned by flying saucers. That is entertainment. There is no evidence for it.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Five Grumman TBM Avenger torpedo bomber, 1945 US Navy dark blue-gray paint, white star-and-bar insignia, large rounded fuselage, folding wings, glasshouse canopy, single radial engines sitting in a neat row on a flat sunbaked desert plain at dawn, dust drifting, long shadows, an empty cracked dry lakebed stretching to distant mountains, eerie stillness, no people and no spacecraft",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 36,
+      "duration": 12,
+      "image_generated": true
+    },
+    {
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "In nineteen ninety-one, treasure hunters found the wrecks of five Avengers off Fort Lauderdale, and hopes rose. Later checks showed they were not Flight Nineteen.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Underwater view of a rusted, coral-encrusted Grumman TBM Avenger torpedo bomber, 1945 US Navy dark blue-gray paint, white star-and-bar insignia, large rounded fuselage, folding wings, glasshouse canopy, single radial engine wreck resting on pale sand in blue-green water, a diver's torch beam crossing the fuselage, schools of small fish, shafts of surface light overhead",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 37,
+      "duration": 10,
+      "image_generated": true
+    },
+    {
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "So here is what we know. A flight lost its way. Its leader grew disoriented, and compasses may have failed. The weather worsened, the fuel ran low, and the planes almost certainly went down at sea. The Mariner likely suffered a fire.",
+      "visual_type": "TIMELINE",
+      "image_prompt": "Clean vertical timeline graphic on a dark slate background, six softly glowing nodes linked by a thin line, a small aircraft icon at the top and a small flame icon near the bottom, minimal flat design, no lettering or numbers",
+      "visual_spec": {
+        "events": [
+          {
+            "date": "14:10",
+            "label": "Takeoff from Fort Lauderdale"
+          },
+          {
+            "date": "15:40",
+            "label": "Flight leader reports compass trouble"
+          },
+          {
+            "date": "18:20",
+            "label": "Last garbled messages"
+          },
+          {
+            "date": "19:27",
+            "label": "Two Mariners airborne"
+          },
+          {
+            "date": "19:30",
+            "label": "Training 49 last radio call"
+          },
+          {
+            "date": "19:50",
+            "label": "Tanker reports flames"
+          }
+        ]
+      },
+      "archive_query": null,
+      "scene_id": 38,
+      "duration": 17,
+      "image_generated": true
+    },
+    {
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What we do not know is why the compasses failed, why the flight never reached a rescue frequency, or where exactly the planes came down. The search area was vast, and nothing has been confirmed.",
+      "visual_type": "MAP",
+      "image_prompt": "Clean unlabeled map of the Atlantic off Florida and the Bahamas, a large soft translucent grey patch over the open ocean marking an uncertain zone, a pale question-mark-free glow, two small markers on the coast, muted vintage cartography colors, no lettering",
+      "visual_spec": {
+        "highlight": [
+          "Atlantic Ocean off Florida",
+          "The Bahamas"
+        ],
+        "markers": [
+          {
+            "label": "Gaines Mills sighting position",
+            "lat": 28.98,
+            "lon": -80.42
+          },
+          {
+            "label": "NAS Fort Lauderdale",
+            "lat": 26.12,
+            "lon": -80.14
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "scene_id": 39,
+      "duration": 14,
+      "image_generated": true
+    },
+    {
+      "chapter": "THE CONCLUSION",
+      "narration": "Twenty-seven men were lost that night: fourteen aboard five bombers, and thirteen aboard the plane sent to find them. In two thousand five, Congress honored all of them on the sixtieth anniversary.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Weathered bronze memorial plaque mounted on a low concrete wall beside an old seaplane ramp at golden hour, sea behind, the plaque surface blank and smooth with no lettering, a small bouquet of flowers at its base, soft wind",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 40,
+      "duration": 13,
+      "image_generated": true
+    },
+    {
+      "chapter": "THE CONCLUSION",
+      "narration": "The real story needs no ghosts. It is about a leader who lost his bearings, a storm that closed in, and a rescue crew who flew into the dark to help. That is harder to forget than any legend.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide aerial view of a calm Atlantic at first light, a single pale sun disc low on the horizon, thin pink and blue cloud bands, the water smooth and silvery, a lone patrol seaplane very small in the far distance, serene and solemn mood",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 41,
+      "duration": 16,
+      "image_generated": true
+    },
+    {
+      "chapter": "THE CONCLUSION",
+      "narration": "Eighty-one years on, the sea has returned no confirmed trace of Flight Nineteen. The legend filled that silence. The records, read carefully, say something simpler, and sadder.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Overhead shot of five small toy-scale model Avenger aircraft laid in a neat row on a dark nautical chart, one empty gap in the row where a sixth aircraft would be, a brass compass resting at the end, soft lamplight, shallow depth of field, chart without readable text",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 42,
+      "duration": 11,
+      "image_generated": true
+    }
+  ],
+  "voiceover_generated": true,
+  "slides_generated": true,
+  "video_generated": true,
+  "uploaded": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null,
+  "captions_generated": true
+}

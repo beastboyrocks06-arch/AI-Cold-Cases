@@ -1,0 +1,116 @@
+{
+  "video_id": "mystery_wow_signal",
+  "title": "The 72-Second Signal From Deep Space",
+  "description": "In 1977 Ohio State University's Big Ear radio telescope recorded a strong 72-second radio signal. It has never been detected again.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "A telescope heard something for seventy-two seconds, and the sky has never repeated it.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide low-angle shot of a giant flat radio telescope reflector in an Ohio field at night, stars overhead, faint glow on the horizon",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "It was August nineteen seventy-seven. The Big Ear telescope at Ohio State University was scanning the sky.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of flat green Ohio farmland and woods at dusk, a long straight country road, hazy light",
+      "visual_spec": {
+        "highlight": [
+          "Ohio"
+        ],
+        "markers": [
+          {
+            "label": "Big Ear",
+            "lat": 40.25,
+            "lon": -83.05
+          }
+        ],
+        "route": null
+      },
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "It listened for signals from space, one narrow strip of sky at a time.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a stack of blank continuous green-striped computer printout paper on a metal desk, fluorescent light",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "Days later, astronomer Jerry Ehman reviewed the printout and saw a burst of unusually strong signal.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Over-the-shoulder shot of a man at a cluttered 1970s desk examining a long paper printout, paper out of focus, warm lamp light, back turned",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "He circled it in red and wrote one word beside it: Wow.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of a hand-drawn red ink ellipse on blank green-striped paper, a red pen tip beside it, shallow depth of field",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "narration": "It lasted seventy-two seconds, the full time the beam could watch that patch of sky.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of a dark star-filled sky above low hills, a faint band of the Milky Way, still air",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "narration": "It sat close to the frequency of hydrogen, the universe's most common element.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a glowing pink gas discharge tube on a dark laboratory bench, soft glow, shallow depth of field",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "narration": "Searches since have found nothing. Some blame a comet, others dispute it.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of a faint comet with a thin tail above a dark ridgeline at night, deep blue sky",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "narration": "The telescope was torn down in nineteen ninety-eight. Was it a message, or a fluke?",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a golf flagstick standing in short green grass at dawn, soft mist, low sun",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null
+}

@@ -1,0 +1,497 @@
+{
+  "video_id": "documentary_somerton_man",
+  "title": "The Somerton Man: The Body, the Code and the Scrap Marked Tamam Shud",
+  "description": "In December 1948 an unidentified man was found dead on a beach in Adelaide with a scrap of the Rubaiyat in his pocket and a code nobody has cracked. A 2022 DNA identification has been announced but remains debated.",
+  "category": "documentary",
+  "aspect_ratio": "16:9",
+  "target_duration_minutes": 10,
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [
+    {
+      "name": "The Somerton man",
+      "description": "a man in his early forties, short light-brown hair, grey-brown wool suit, white shirt and tie, brown polished shoes, no hat, seen only in silhouette or from behind"
+    }
+  ],
+  "research_summary": {
+    "mystery_type": "UNSOLVED_CRIME",
+    "central_question": "Who was the Somerton Man, how did he die, and what do the scrap and the code mean?",
+    "confirmed_facts": [
+      "A man was found dead on Somerton Park beach, Adelaide, on 1 December 1948, with no identification and labels removed from his clothing",
+      "A rolled scrap printed with the words Tamam Shud, from the Rubaiyat, was found in a hidden trouser pocket",
+      "A copy of the Rubaiyat with the matching page torn out carried a phone number and five lines of letters",
+      "A suitcase at Adelaide railway station held items including orange thread matching a repair in his trousers",
+      "The cause of death was never determined and no poison was identified",
+      "In 2022 a University of Adelaide team announced the identification as Carl Webb using DNA from hair in a plaster cast"
+    ],
+    "disputed_or_speculative": [
+      "Espionage, romance and suicide theories",
+      "Details of the nurse's relationship to him",
+      "The strength of the 2022 genealogy-based identification",
+      "Whether the code is solvable at all"
+    ],
+    "unresolved_questions": [
+      "Cause of death",
+      "The meaning of the code",
+      "Why he was on the beach"
+    ],
+    "sources": [
+      "Coroner's inquest records (South Australia)",
+      "South Australia Police case file reporting",
+      "University of Adelaide team announcement (2022)",
+      "NOTE: compiled without a supplied fact sheet; verify against primary sources before production"
+    ]
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "chapter": "THE HOOK",
+      "narration": "On the morning of December first, nineteen forty-eight, a well-dressed man was found on a beach in Adelaide, South Australia. He carried no identification. The labels had been removed from his clothes. And no one came forward to claim him.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of an empty Australian suburban beach at dawn, a low concrete sea wall running along the sand, pale gold light, calm water",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "chapter": "THE HOOK",
+      "narration": "Months later, investigators found a tiny scrap of paper rolled inside a hidden pocket of his trousers. It carried just two printed words: Tamam Shud, a Persian phrase meaning ended, or finished.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of a tiny curled scrap of blank aged paper held in steel tweezers, cold side light, shallow depth of field",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "chapter": "THE HOOK",
+      "narration": "That scrap led to a book, a telephone number and a code that has resisted every attempt to break it. In twenty twenty-two, researchers announced a name. Whether that answer holds, and what it does and does not explain, is where the story ends.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Low-angle shot of a man in his early forties, short light-brown hair, grey-brown wool suit, white shirt and tie, brown polished shoes, no hat, seen only in silhouette or from behind, walking along a long empty beach at dusk, back to the viewer, long shadow on the sand",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 17,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "chapter": "THE BACKGROUND",
+      "narration": "Somerton Park is a seaside suburb of Adelaide. In the late nineteen forties it was a quiet place of beach houses and bathers, and the city was still adjusting to life after the Second World War.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of a calm sandy suburban coastline with low houses behind the dunes, soft afternoon light",
+      "visual_spec": {
+        "highlight": [
+          "Australia: South Australia"
+        ],
+        "markers": [
+          {
+            "label": "Adelaide",
+            "lat": -34.93,
+            "lon": 138.6
+          },
+          {
+            "label": "Somerton Park",
+            "lat": -34.99,
+            "lon": 138.52
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "chapter": "THE BACKGROUND",
+      "narration": "The Cold War was beginning, and fear of spies was in the air. That atmosphere would shape how people at the time, and for decades afterward, read the strange details of this case.",
+      "visual_type": "HISTORICAL_PHOTOGRAPH",
+      "image_prompt": "Period-style reconstruction of a nineteen forties Australian seaside promenade, a few strollers in hats in the distance, pale sky",
+      "visual_spec": null,
+      "archive_query": "Somerton Park beach Adelaide 1948 photograph State Library of South Australia",
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "chapter": "THE BACKGROUND",
+      "narration": "Witnesses later said they had noticed a man resting against the sea wall the evening before. They assumed he was asleep. By morning, he was dead.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a concrete sea wall on a beach at dusk, one set of footprints in the sand leading to it, warm fading light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "chapter": "WHAT HAPPENED",
+      "narration": "He was found sitting against the sea wall with his legs stretched out, in a tidy suit and tie but without a hat, which was unusual for a man of that era. A cigarette was reportedly resting on his collar.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a neatly folded grey-brown wool suit jacket and a white shirt on a plain wooden bench, soft light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "chapter": "WHAT HAPPENED",
+      "narration": "His pockets held a bus ticket, a train ticket, a comb, chewing gum and cigarettes. There was no wallet and no papers. The labels on his clothes had been removed, leaving police with nothing that named him.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of a pocket comb, a stick of chewing gum and two small paper tickets laid on a dark cloth, soft overhead light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "chapter": "WHAT HAPPENED",
+      "narration": "A post-mortem found his organs congested, and doctors suspected poison. But no poison was ever identified, and the coroner could not determine the cause of death.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of a glass laboratory vial on a steel tray under cold light, blurred instruments behind",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 10,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Weeks later, police traced a suitcase left in the cloakroom at Adelaide railway station. Inside were clothes with the labels removed, a stencil brush, scissors, and a spool of unusual orange thread.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of an open worn brown suitcase on a station bench, a spool of orange thread and a pair of scissors on top, dim light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 11,
+      "chapter": "WHAT HAPPENED",
+      "narration": "With no name, police published his photograph. Many people came forward, but none could be proved to know him. His body was embalmed, a plaster cast was made of his head and shoulders, and he was buried.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Medium shot from behind of a plaster-dusted sculptor's worktable in a dim room, a pale rough plaster form on a stand, lamp light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 12,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Some months later, an examination of his clothes found a tiny rolled scrap of paper inside a hidden fob pocket in the waistband of his trousers. The printed words read Tamam Shud.",
+      "visual_type": "NEWSPAPER_ARCHIVE",
+      "image_prompt": "Period-style close-up of a pair of grey wool trousers laid flat on a pathologist's steel table, waistband turned out, cold clinical light",
+      "visual_spec": null,
+      "archive_query": "Tamam Shud scrap paper Somerton Man fob pocket 1949",
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 13,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Police appealed to the public for the book the scrap came from. The phrase belonged to the Rubaiyat of Omar Khayyam, a collection of Persian poems, in a popular English translation by Edward FitzGerald.",
+      "visual_type": "NEWSPAPER_ARCHIVE",
+      "image_prompt": "Period-style stack of blank folded newsprint sheets tied with twine on a market stall, morning light",
+      "visual_spec": null,
+      "archive_query": "Somerton Man Tamam Shud appeal newspaper 1949 Trove",
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 14,
+      "chapter": "THE INVESTIGATION",
+      "narration": "A man then came forward. He had found a copy of the Rubaiyat thrown into the back of his parked car, near where the body was found. The final page had been torn out, and the missing piece matched the scrap.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a worn hardback book with a plain blank cloth binding lying on the back seat of a vintage car, afternoon light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 15,
+      "chapter": "THE INVESTIGATION",
+      "narration": "On the back of the book, in faint pencil, were five lines of capital letters, and a telephone number. The letters looked like a code. Analysts, including military cryptanalysts, could not crack it.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of faint pencil strokes on cream paper beside a sharpened pencil tip, raking light, abstract marks only",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 16,
+      "chapter": "THE INVESTIGATION",
+      "narration": "The phone number belonged to a nurse who lived near the beach. She told police she had given a copy of the book to a man she knew, who still had it, with its final page intact.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Medium shot from behind of a woman in a white nurse's uniform and cap standing at the door of a small beachside house at dusk",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 17,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Detectives reportedly believed she knew more than she said, but she denied recognizing the dead man, and nothing could be proved. The trail ran out at her front door.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a quiet nineteen forties Australian street of small brick houses at dusk, warm lights in the windows, empty pavement",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 18,
+      "chapter": "THE INVESTIGATION",
+      "narration": "The coroner's inquest ended without a cause of death or a name. The file stayed open for decades, and his grave in Adelaide became a place amateur detectives visited.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Low-angle shot of a plain stone grave marker in a quiet old cemetery at dusk, long grass, soft golden light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 19,
+      "chapter": "THE EVIDENCE",
+      "narration": "The first clue is the clothing. The labels were removed, but orange thread on the trousers matched the thread in the suitcase. That ties the bag to the man. It does not tell us who he was.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of a single strand of bright orange thread lying across grey wool fabric, raking light, shallow depth of field",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 20,
+      "chapter": "THE EVIDENCE",
+      "narration": "The second clue is the body. A pathologist noted unusually developed calf muscles, which one expert linked to dancing. But that is an inference, and it fits many occupations.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a pair of polished brown leather dress shoes on a wooden floor, soft side light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 21,
+      "chapter": "THE EVIDENCE",
+      "narration": "The third clue is the tiny scrap. It proves a link between the man and a particular edition of the poems. It does not prove why he carried it, or what the phrase meant to him.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Extreme close-up of the torn edge of a page, fibers visible, held against a dark background, cold light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 22,
+      "chapter": "THE EVIDENCE",
+      "narration": "The fourth clue is the code. It is only a few dozen letters long, which makes it very hard to analyze. Researchers have suggested it uses the first letters of words, but no solution has been accepted.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Overhead flat-lay of a pencil and a blank sheet of squared paper on a dark desk, warm lamp light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 23,
+      "chapter": "THE EVIDENCE",
+      "narration": "The fifth clue is the cause of death. The pathologist found signs consistent with poisoning, but the poison was never named. Without that, even the question of whether he was killed or took his own life stays open.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a small unmarked brown glass bottle with a cork stopper on a stone shelf, cold light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 24,
+      "chapter": "THE EVIDENCE",
+      "narration": "The sixth is the phone number. It points to a woman who lived near the beach, and to a man she said she had given a book. It shows a connection, but not what the connection meant.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Warm-lit window of a small beach house at night, curtains drawn, quiet street, soft glow on the pavement",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 25,
+      "chapter": "THE THEORIES",
+      "narration": "The most popular theory is espionage. In the Cold War, a man with no identity, a possible poison and a coded note looks like a spy. But no document or witness confirms it, and no link to a known agent was found.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Silhouette of a man in his early forties, short light-brown hair, grey-brown wool suit, white shirt and tie, brown polished shoes, no hat, seen only in silhouette or from behind, standing under a streetlamp on a foggy dock at night, back to the viewer",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 26,
+      "chapter": "THE THEORIES",
+      "narration": "Another theory is a love story. Some investigators suspected a relationship with the nurse. But nothing in the record shows what, if anything, existed between them.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Over-the-shoulder shot of a woman seated at a small table by a window holding a plain closed book, dusk light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 27,
+      "chapter": "THE THEORIES",
+      "narration": "A third theory is that he took his own life. A man alone, carrying a phrase meaning ended, fits that reading. But there was no note, and no poison was ever found to support it.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide low shot of a calm tidal flat beneath a pale evening sky, a thin line of wet sand reflecting the last light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 28,
+      "chapter": "THE THEORIES",
+      "narration": "A fourth view is that he was an ordinary man in an unusual situation. Many details look strange in hindsight, but each might have a dull explanation. The danger in this case is linking coincidences into a pattern.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Aerial view of Adelaide suburbs at dusk with the coastline beyond, soft haze, warm window lights",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 29,
+      "chapter": "THE THEORIES",
+      "narration": "Then, in twenty twenty-two, a University of Adelaide team led by Derek Abbott announced a name: Carl Webb, an electrical engineer born in Victoria in nineteen oh five. They used DNA from hair preserved in the plaster cast.",
+      "visual_type": "TIMELINE",
+      "image_prompt": "Dim laboratory bench with a microscope under a single lamp, cold light, shallow depth of field",
+      "visual_spec": {
+        "events": [
+          {
+            "date": "1948-12-01",
+            "label": "Man found on Somerton Park beach"
+          },
+          {
+            "date": "1949",
+            "label": "Scrap and book discovered"
+          },
+          {
+            "date": "2022",
+            "label": "Carl Webb identification announced"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 30,
+      "chapter": "THE THEORIES",
+      "narration": "The researchers say the match is strong. Others dispute parts of the family-tree work, and point out that a name, even a correct one, does not explain his death, the code, or why he went to that beach.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a rack of sealed glass sample tubes in a laboratory freezer, frost on the glass, cold light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 31,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is settled: a man died on Somerton Park beach in December nineteen forty-eight, with no identification and a scrap of the Rubaiyat in his pocket. His clothing, suitcase and book are documented.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a quiet beach at first light, a long sea wall and flat grey water, soft pink sky",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 32,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is plausible, and still debated: that he was Carl Webb. The research behind it is serious, but its critics argue that key links are unproven.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a single sheet of blank cream paper beside a magnifying glass on a wooden desk, lamp light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 33,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What remains unresolved: how he died, which poison, if any, he took, what the code says, and why he carried a phrase meaning finished. A correct name would not answer those questions.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of a dark empty pencil outline on cream paper, soft side light, shallow depth of field",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 34,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "So the case has moved from a man without a name to a name without a story. The identity may be nearly settled, but the reasons are not.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Wide shot of a man in his early forties, short light-brown hair, grey-brown wool suit, white shirt and tie, brown polished shoes, no hat, seen only in silhouette or from behind, standing alone at the edge of calm shallow water at twilight, back to the viewer",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 35,
+      "chapter": "THE CONCLUSION",
+      "narration": "If the name is right, it gives him a family and a past. It does not give back his last day, or whatever he meant to say with a scrap of paper in a hidden pocket.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide low shot of long evening shadows across an empty sandy beach, a lone sea wall, warm amber light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 36,
+      "chapter": "THE CONCLUSION",
+      "narration": "In a way, the phrase on that scrap was the only message he left. It says ended, but the story it belongs to has never ended.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Extreme close-up of a small curled scrap of blank aged paper resting on dark sand, low sun",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 37,
+      "chapter": "THE CONCLUSION",
+      "narration": "Whatever the truth is, a name may have been recovered after more than seventy years. The rest still belongs to a sea wall, a rolled scrap, and a code no one has read.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide dawn shot of a pale empty beach with a sea wall receding into mist, calm sea, silent mood",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null,
+  "captions_generated": false
+}

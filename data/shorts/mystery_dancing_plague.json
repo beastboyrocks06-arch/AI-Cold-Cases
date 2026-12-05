@@ -1,0 +1,116 @@
+{
+  "video_id": "mystery_dancing_plague",
+  "title": "The Town That Could Not Stop Dancing",
+  "description": "In July 1518 a woman began dancing in the streets of Strasbourg and hundreds reportedly joined. City records show how the authorities responded.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "A woman began dancing in a Strasbourg street, and she could not stop for days.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Medium shot from behind of a woman in a long medieval dress dancing alone on a cobbled street, skirt swirling, townhouses blurred, warm afternoon light",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "It was July fifteen eighteen. Her name was Frau Troffea, and within a week, dozens had joined her.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of a medieval walled town with a tall cathedral spire beside a river, soft morning haze",
+      "visual_spec": {
+        "highlight": [
+          "France"
+        ],
+        "markers": [
+          {
+            "label": "Strasbourg",
+            "lat": 48.58,
+            "lon": 7.75
+          }
+        ],
+        "route": null
+      },
+      "duration": 7,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "Within a month, hundreds were reportedly dancing in the streets, day and night.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of a medieval market square at dusk crowded with blurred motion figures, long exposure swirl, torch light",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "Chronicles say people collapsed from exhaustion, and some reportedly died.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of worn-out leather shoe soles, scuffed and cracked, lying on dusty cobblestones, low side light",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "City officials decided the cure was more dancing, and hired musicians.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of an old wooden lute resting on a plank stage, warm torchlight, shallow depth of field",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "narration": "They even cleared guild halls and built a wooden stage.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Medium shot of carpenters with their backs turned building a plank stage inside a stone hall, lantern light, dust in the air",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "narration": "It backfired. Soon they banned music and sent dancers to a shrine in the hills.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of a small stone chapel on a forested hillside in morning mist, a winding path leading up to it",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "narration": "Theories include mass stress during famine, or poisoned grain. None is certain.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of rye ears with dark purple-black grains among golden stalks, soft backlight, shallow depth of field",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "narration": "Records show it happened. No one has proven why they could not stop.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Empty cobbled medieval street at dawn, a single worn shoe lying on the stones, long soft shadows",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null
+}

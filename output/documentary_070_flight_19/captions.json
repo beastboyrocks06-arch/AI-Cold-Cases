@@ -1,0 +1,8482 @@
+{
+  "video_id": "documentary_070_flight_19",
+  "width": 1920,
+  "height": 1080,
+  "style_name": "cinematic_documentary",
+  "font": {
+    "filename": "Lato-Bold.ttf",
+    "path": "D:\\Project\\AI-Cold-Cases\\fonts\\Lato-Bold.ttf"
+  },
+  "style": {
+    "mode": "long",
+    "base_font_size": 52,
+    "uppercase": false,
+    "base_color": "#F4F4F4",
+    "highlight_color": "#F5D98E",
+    "outline_color": "#0A0C10",
+    "outline_width": 3,
+    "shadow": 2,
+    "bold": false,
+    "italic": false,
+    "pop_effect": false,
+    "position": "lower_third",
+    "font_size": 46
+  },
+  "fingerprint": "5d2cf89a9d35cf09",
+  "caption_count": 249,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 2.665,
+      "text": "On December fifth, nineteen forty-five, five Navy",
+      "words": [
+        {
+          "text": "On",
+          "start": 0.0,
+          "end": 0.121
+        },
+        {
+          "text": "December",
+          "start": 0.121,
+          "end": 0.606
+        },
+        {
+          "text": "fifth,",
+          "start": 0.606,
+          "end": 1.029
+        },
+        {
+          "text": "nineteen",
+          "start": 1.029,
+          "end": 1.514
+        },
+        {
+          "text": "forty-five,",
+          "start": 1.514,
+          "end": 2.18
+        },
+        {
+          "text": "five",
+          "start": 2.18,
+          "end": 2.422
+        },
+        {
+          "text": "Navy",
+          "start": 2.422,
+          "end": 2.665
+        }
+      ]
+    },
+    {
+      "start": 2.665,
+      "end": 4.421,
+      "text": "bombers took off from Florida on a",
+      "words": [
+        {
+          "text": "bombers",
+          "start": 2.665,
+          "end": 3.088
+        },
+        {
+          "text": "took",
+          "start": 3.088,
+          "end": 3.331
+        },
+        {
+          "text": "off",
+          "start": 3.331,
+          "end": 3.512
+        },
+        {
+          "text": "from",
+          "start": 3.512,
+          "end": 3.755
+        },
+        {
+          "text": "Florida",
+          "start": 3.755,
+          "end": 4.179
+        },
+        {
+          "text": "on",
+          "start": 4.179,
+          "end": 4.3
+        },
+        {
+          "text": "a",
+          "start": 4.3,
+          "end": 4.421
+        }
+      ]
+    },
+    {
+      "start": 4.421,
+      "end": 5.995,
+      "text": "routine training flight.",
+      "words": [
+        {
+          "text": "routine",
+          "start": 4.421,
+          "end": 4.845
+        },
+        {
+          "text": "training",
+          "start": 4.845,
+          "end": 5.329
+        },
+        {
+          "text": "flight.",
+          "start": 5.329,
+          "end": 5.995
+        }
+      ]
+    },
+    {
+      "start": 5.995,
+      "end": 7.146,
+      "text": "Not one came back.",
+      "words": [
+        {
+          "text": "Not",
+          "start": 5.995,
+          "end": 6.177
+        },
+        {
+          "text": "one",
+          "start": 6.177,
+          "end": 6.359
+        },
+        {
+          "text": "came",
+          "start": 6.359,
+          "end": 6.601
+        },
+        {
+          "text": "back.",
+          "start": 6.601,
+          "end": 7.146
+        }
+      ]
+    },
+    {
+      "start": 7.146,
+      "end": 8.963,
+      "text": "Neither did the rescue plane sent to",
+      "words": [
+        {
+          "text": "Neither",
+          "start": 7.146,
+          "end": 7.57
+        },
+        {
+          "text": "did",
+          "start": 7.57,
+          "end": 7.752
+        },
+        {
+          "text": "the",
+          "start": 7.752,
+          "end": 7.933
+        },
+        {
+          "text": "rescue",
+          "start": 7.933,
+          "end": 8.297
+        },
+        {
+          "text": "plane",
+          "start": 8.297,
+          "end": 8.599
+        },
+        {
+          "text": "sent",
+          "start": 8.599,
+          "end": 8.842
+        },
+        {
+          "text": "to",
+          "start": 8.842,
+          "end": 8.963
+        }
+      ]
+    },
+    {
+      "start": 8.963,
+      "end": 9.75,
+      "text": "find them.",
+      "words": [
+        {
+          "text": "find",
+          "start": 8.963,
+          "end": 9.205
+        },
+        {
+          "text": "them.",
+          "start": 9.205,
+          "end": 9.75
+        }
+      ]
+    },
+    {
+      "start": 9.75,
+      "end": 11.93,
+      "text": "Twenty-seven men vanished that night.",
+      "words": [
+        {
+          "text": "Twenty-seven",
+          "start": 9.75,
+          "end": 10.416
+        },
+        {
+          "text": "men",
+          "start": 10.416,
+          "end": 10.598
+        },
+        {
+          "text": "vanished",
+          "start": 10.598,
+          "end": 11.082
+        },
+        {
+          "text": "that",
+          "start": 11.082,
+          "end": 11.324
+        },
+        {
+          "text": "night.",
+          "start": 11.324,
+          "end": 11.93
+        }
+      ]
+    },
+    {
+      "start": 11.93,
+      "end": 12.717,
+      "text": "No bodies.",
+      "words": [
+        {
+          "text": "No",
+          "start": 11.93,
+          "end": 12.051
+        },
+        {
+          "text": "bodies.",
+          "start": 12.051,
+          "end": 12.717
+        }
+      ]
+    },
+    {
+      "start": 12.717,
+      "end": 13.626,
+      "text": "No wreckage.",
+      "words": [
+        {
+          "text": "No",
+          "start": 12.717,
+          "end": 12.838
+        },
+        {
+          "text": "wreckage.",
+          "start": 12.838,
+          "end": 13.626
+        }
+      ]
+    },
+    {
+      "start": 13.626,
+      "end": 15.685,
+      "text": "Only fragments of radio chatter, and a",
+      "words": [
+        {
+          "text": "Only",
+          "start": 13.626,
+          "end": 13.868
+        },
+        {
+          "text": "fragments",
+          "start": 13.868,
+          "end": 14.413
+        },
+        {
+          "text": "of",
+          "start": 14.413,
+          "end": 14.534
+        },
+        {
+          "text": "radio",
+          "start": 14.534,
+          "end": 14.837
+        },
+        {
+          "text": "chatter,",
+          "start": 14.837,
+          "end": 15.382
+        },
+        {
+          "text": "and",
+          "start": 15.382,
+          "end": 15.564
+        },
+        {
+          "text": "a",
+          "start": 15.564,
+          "end": 15.685
+        }
+      ]
+    },
+    {
+      "start": 15.685,
+      "end": 17.925,
+      "text": "question that has lasted eighty-one years:",
+      "words": [
+        {
+          "text": "question",
+          "start": 15.685,
+          "end": 16.169
+        },
+        {
+          "text": "that",
+          "start": 16.169,
+          "end": 16.411
+        },
+        {
+          "text": "has",
+          "start": 16.411,
+          "end": 16.593
+        },
+        {
+          "text": "lasted",
+          "start": 16.593,
+          "end": 16.956
+        },
+        {
+          "text": "eighty-one",
+          "start": 16.956,
+          "end": 17.501
+        },
+        {
+          "text": "years:",
+          "start": 17.501,
+          "end": 17.925
+        }
+      ]
+    },
+    {
+      "start": 17.925,
+      "end": 19.924,
+      "text": "what happened to Flight Nineteen?",
+      "words": [
+        {
+          "text": "what",
+          "start": 17.925,
+          "end": 18.168
+        },
+        {
+          "text": "happened",
+          "start": 18.168,
+          "end": 18.652
+        },
+        {
+          "text": "to",
+          "start": 18.652,
+          "end": 18.773
+        },
+        {
+          "text": "Flight",
+          "start": 18.773,
+          "end": 19.137
+        },
+        {
+          "text": "Nineteen?",
+          "start": 19.137,
+          "end": 19.924
+        }
+      ]
+    },
+    {
+      "start": 19.924,
+      "end": 22.71,
+      "text": "Legend says the Bermuda Triangle swallowed them.",
+      "words": [
+        {
+          "text": "Legend",
+          "start": 19.924,
+          "end": 20.287
+        },
+        {
+          "text": "says",
+          "start": 20.287,
+          "end": 20.529
+        },
+        {
+          "text": "the",
+          "start": 20.529,
+          "end": 20.711
+        },
+        {
+          "text": "Bermuda",
+          "start": 20.711,
+          "end": 21.135
+        },
+        {
+          "text": "Triangle",
+          "start": 21.135,
+          "end": 21.619
+        },
+        {
+          "text": "swallowed",
+          "start": 21.619,
+          "end": 22.164
+        },
+        {
+          "text": "them.",
+          "start": 22.164,
+          "end": 22.71
+        }
+      ]
+    },
+    {
+      "start": 22.71,
+      "end": 24.708,
+      "text": "The Navy's own records tell a different",
+      "words": [
+        {
+          "text": "The",
+          "start": 22.71,
+          "end": 22.891
+        },
+        {
+          "text": "Navy's",
+          "start": 22.891,
+          "end": 23.194
+        },
+        {
+          "text": "own",
+          "start": 23.194,
+          "end": 23.376
+        },
+        {
+          "text": "records",
+          "start": 23.376,
+          "end": 23.8
+        },
+        {
+          "text": "tell",
+          "start": 23.8,
+          "end": 24.042
+        },
+        {
+          "text": "a",
+          "start": 24.042,
+          "end": 24.163
+        },
+        {
+          "text": "different",
+          "start": 24.163,
+          "end": 24.708
+        }
+      ]
+    },
+    {
+      "start": 24.708,
+      "end": 26.525,
+      "text": "story, one that is stranger in some",
+      "words": [
+        {
+          "text": "story,",
+          "start": 24.708,
+          "end": 25.132
+        },
+        {
+          "text": "one",
+          "start": 25.132,
+          "end": 25.314
+        },
+        {
+          "text": "that",
+          "start": 25.314,
+          "end": 25.556
+        },
+        {
+          "text": "is",
+          "start": 25.556,
+          "end": 25.677
+        },
+        {
+          "text": "stranger",
+          "start": 25.677,
+          "end": 26.161
+        },
+        {
+          "text": "in",
+          "start": 26.161,
+          "end": 26.282
+        },
+        {
+          "text": "some",
+          "start": 26.282,
+          "end": 26.525
+        }
+      ]
+    },
+    {
+      "start": 26.525,
+      "end": 28.22,
+      "text": "ways, and sadder in others.",
+      "words": [
+        {
+          "text": "ways,",
+          "start": 26.525,
+          "end": 26.888
+        },
+        {
+          "text": "and",
+          "start": 26.888,
+          "end": 27.07
+        },
+        {
+          "text": "sadder",
+          "start": 27.07,
+          "end": 27.433
+        },
+        {
+          "text": "in",
+          "start": 27.433,
+          "end": 27.554
+        },
+        {
+          "text": "others.",
+          "start": 27.554,
+          "end": 28.22
+        }
+      ]
+    },
+    {
+      "start": 28.22,
+      "end": 31.006,
+      "text": "Flight Nineteen was a training mission, officially",
+      "words": [
+        {
+          "text": "Flight",
+          "start": 28.22,
+          "end": 28.584
+        },
+        {
+          "text": "Nineteen",
+          "start": 28.584,
+          "end": 29.068
+        },
+        {
+          "text": "was",
+          "start": 29.068,
+          "end": 29.25
+        },
+        {
+          "text": "a",
+          "start": 29.25,
+          "end": 29.371
+        },
+        {
+          "text": "training",
+          "start": 29.371,
+          "end": 29.855
+        },
+        {
+          "text": "mission,",
+          "start": 29.855,
+          "end": 30.4
+        },
+        {
+          "text": "officially",
+          "start": 30.4,
+          "end": 31.006
+        }
+      ]
+    },
+    {
+      "start": 31.006,
+      "end": 33.247,
+      "text": "called Navigation Problem Number One.",
+      "words": [
+        {
+          "text": "called",
+          "start": 31.006,
+          "end": 31.369
+        },
+        {
+          "text": "Navigation",
+          "start": 31.369,
+          "end": 31.975
+        },
+        {
+          "text": "Problem",
+          "start": 31.975,
+          "end": 32.399
+        },
+        {
+          "text": "Number",
+          "start": 32.399,
+          "end": 32.762
+        },
+        {
+          "text": "One.",
+          "start": 32.762,
+          "end": 33.247
+        }
+      ]
+    },
+    {
+      "start": 33.247,
+      "end": 35.366,
+      "text": "It left Naval Air Station Fort Lauderdale",
+      "words": [
+        {
+          "text": "It",
+          "start": 33.247,
+          "end": 33.368
+        },
+        {
+          "text": "left",
+          "start": 33.368,
+          "end": 33.61
+        },
+        {
+          "text": "Naval",
+          "start": 33.61,
+          "end": 33.913
+        },
+        {
+          "text": "Air",
+          "start": 33.913,
+          "end": 34.095
+        },
+        {
+          "text": "Station",
+          "start": 34.095,
+          "end": 34.518
+        },
+        {
+          "text": "Fort",
+          "start": 34.518,
+          "end": 34.761
+        },
+        {
+          "text": "Lauderdale",
+          "start": 34.761,
+          "end": 35.366
+        }
+      ]
+    },
+    {
+      "start": 35.366,
+      "end": 37.001,
+      "text": "at two ten in the afternoon.",
+      "words": [
+        {
+          "text": "at",
+          "start": 35.366,
+          "end": 35.487
+        },
+        {
+          "text": "two",
+          "start": 35.487,
+          "end": 35.669
+        },
+        {
+          "text": "ten",
+          "start": 35.669,
+          "end": 35.851
+        },
+        {
+          "text": "in",
+          "start": 35.851,
+          "end": 35.972
+        },
+        {
+          "text": "the",
+          "start": 35.972,
+          "end": 36.154
+        },
+        {
+          "text": "afternoon.",
+          "start": 36.154,
+          "end": 37.001
+        }
+      ]
+    },
+    {
+      "start": 37.001,
+      "end": 39.242,
+      "text": "The flight was five Grumman Avenger torpedo",
+      "words": [
+        {
+          "text": "The",
+          "start": 37.001,
+          "end": 37.183
+        },
+        {
+          "text": "flight",
+          "start": 37.183,
+          "end": 37.546
+        },
+        {
+          "text": "was",
+          "start": 37.546,
+          "end": 37.728
+        },
+        {
+          "text": "five",
+          "start": 37.728,
+          "end": 37.97
+        },
+        {
+          "text": "Grumman",
+          "start": 37.97,
+          "end": 38.394
+        },
+        {
+          "text": "Avenger",
+          "start": 38.394,
+          "end": 38.818
+        },
+        {
+          "text": "torpedo",
+          "start": 38.818,
+          "end": 39.242
+        }
+      ]
+    },
+    {
+      "start": 39.242,
+      "end": 40.938,
+      "text": "bombers carrying fourteen men:",
+      "words": [
+        {
+          "text": "bombers",
+          "start": 39.242,
+          "end": 39.666
+        },
+        {
+          "text": "carrying",
+          "start": 39.666,
+          "end": 40.15
+        },
+        {
+          "text": "fourteen",
+          "start": 40.15,
+          "end": 40.635
+        },
+        {
+          "text": "men:",
+          "start": 40.635,
+          "end": 40.938
+        }
+      ]
+    },
+    {
+      "start": 40.938,
+      "end": 42.997,
+      "text": "six from the Navy and eight Marines.",
+      "words": [
+        {
+          "text": "six",
+          "start": 40.938,
+          "end": 41.119
+        },
+        {
+          "text": "from",
+          "start": 41.119,
+          "end": 41.362
+        },
+        {
+          "text": "the",
+          "start": 41.362,
+          "end": 41.543
+        },
+        {
+          "text": "Navy",
+          "start": 41.543,
+          "end": 41.785
+        },
+        {
+          "text": "and",
+          "start": 41.785,
+          "end": 41.967
+        },
+        {
+          "text": "eight",
+          "start": 41.967,
+          "end": 42.27
+        },
+        {
+          "text": "Marines.",
+          "start": 42.27,
+          "end": 42.997
+        }
+      ]
+    },
+    {
+      "start": 42.997,
+      "end": 44.692,
+      "text": "The route was a triangle over the",
+      "words": [
+        {
+          "text": "The",
+          "start": 42.997,
+          "end": 43.178
+        },
+        {
+          "text": "route",
+          "start": 43.178,
+          "end": 43.481
+        },
+        {
+          "text": "was",
+          "start": 43.481,
+          "end": 43.663
+        },
+        {
+          "text": "a",
+          "start": 43.663,
+          "end": 43.784
+        },
+        {
+          "text": "triangle",
+          "start": 43.784,
+          "end": 44.268
+        },
+        {
+          "text": "over",
+          "start": 44.268,
+          "end": 44.511
+        },
+        {
+          "text": "the",
+          "start": 44.511,
+          "end": 44.692
+        }
+      ]
+    },
+    {
+      "start": 44.692,
+      "end": 46.933,
+      "text": "Bahamas, about two hours and forty minutes",
+      "words": [
+        {
+          "text": "Bahamas,",
+          "start": 44.692,
+          "end": 45.237
+        },
+        {
+          "text": "about",
+          "start": 45.237,
+          "end": 45.54
+        },
+        {
+          "text": "two",
+          "start": 45.54,
+          "end": 45.722
+        },
+        {
+          "text": "hours",
+          "start": 45.722,
+          "end": 46.025
+        },
+        {
+          "text": "and",
+          "start": 46.025,
+          "end": 46.206
+        },
+        {
+          "text": "forty",
+          "start": 46.206,
+          "end": 46.509
+        },
+        {
+          "text": "minutes",
+          "start": 46.509,
+          "end": 46.933
+        }
+      ]
+    },
+    {
+      "start": 46.933,
+      "end": 47.478,
+      "text": "long.",
+      "words": [
+        {
+          "text": "long.",
+          "start": 46.933,
+          "end": 47.478
+        }
+      ]
+    },
+    {
+      "start": 47.478,
+      "end": 48.992,
+      "text": "They would fly east to Hens and",
+      "words": [
+        {
+          "text": "They",
+          "start": 47.478,
+          "end": 47.72
+        },
+        {
+          "text": "would",
+          "start": 47.72,
+          "end": 48.023
+        },
+        {
+          "text": "fly",
+          "start": 48.023,
+          "end": 48.205
+        },
+        {
+          "text": "east",
+          "start": 48.205,
+          "end": 48.447
+        },
+        {
+          "text": "to",
+          "start": 48.447,
+          "end": 48.568
+        },
+        {
+          "text": "Hens",
+          "start": 48.568,
+          "end": 48.81
+        },
+        {
+          "text": "and",
+          "start": 48.81,
+          "end": 48.992
+        }
+      ]
+    },
+    {
+      "start": 48.992,
+      "end": 51.717,
+      "text": "Chickens Shoals and practice low-level bombing.",
+      "words": [
+        {
+          "text": "Chickens",
+          "start": 48.992,
+          "end": 49.476
+        },
+        {
+          "text": "Shoals",
+          "start": 49.476,
+          "end": 49.84
+        },
+        {
+          "text": "and",
+          "start": 49.84,
+          "end": 50.021
+        },
+        {
+          "text": "practice",
+          "start": 50.021,
+          "end": 50.506
+        },
+        {
+          "text": "low-level",
+          "start": 50.506,
+          "end": 50.99
+        },
+        {
+          "text": "bombing.",
+          "start": 50.99,
+          "end": 51.717
+        }
+      ]
+    },
+    {
+      "start": 51.717,
+      "end": 53.897,
+      "text": "Then they would continue east, turn north",
+      "words": [
+        {
+          "text": "Then",
+          "start": 51.717,
+          "end": 51.959
+        },
+        {
+          "text": "they",
+          "start": 51.959,
+          "end": 52.202
+        },
+        {
+          "text": "would",
+          "start": 52.202,
+          "end": 52.504
+        },
+        {
+          "text": "continue",
+          "start": 52.504,
+          "end": 52.989
+        },
+        {
+          "text": "east,",
+          "start": 52.989,
+          "end": 53.352
+        },
+        {
+          "text": "turn",
+          "start": 53.352,
+          "end": 53.594
+        },
+        {
+          "text": "north",
+          "start": 53.594,
+          "end": 53.897
+        }
+      ]
+    },
+    {
+      "start": 53.897,
+      "end": 55.775,
+      "text": "across Grand Bahama, and fly home to",
+      "words": [
+        {
+          "text": "across",
+          "start": 53.897,
+          "end": 54.261
+        },
+        {
+          "text": "Grand",
+          "start": 54.261,
+          "end": 54.563
+        },
+        {
+          "text": "Bahama,",
+          "start": 54.563,
+          "end": 55.048
+        },
+        {
+          "text": "and",
+          "start": 55.048,
+          "end": 55.23
+        },
+        {
+          "text": "fly",
+          "start": 55.23,
+          "end": 55.411
+        },
+        {
+          "text": "home",
+          "start": 55.411,
+          "end": 55.653
+        },
+        {
+          "text": "to",
+          "start": 55.653,
+          "end": 55.775
+        }
+      ]
+    },
+    {
+      "start": 55.775,
+      "end": 56.925,
+      "text": "Fort Lauderdale.",
+      "words": [
+        {
+          "text": "Fort",
+          "start": 55.775,
+          "end": 56.017
+        },
+        {
+          "text": "Lauderdale.",
+          "start": 56.017,
+          "end": 56.925
+        }
+      ]
+    },
+    {
+      "start": 56.925,
+      "end": 59.953,
+      "text": "The leader was Lieutenant Charles Taylor, twenty-eight,",
+      "words": [
+        {
+          "text": "The",
+          "start": 56.925,
+          "end": 57.107
+        },
+        {
+          "text": "leader",
+          "start": 57.107,
+          "end": 57.47
+        },
+        {
+          "text": "was",
+          "start": 57.47,
+          "end": 57.652
+        },
+        {
+          "text": "Lieutenant",
+          "start": 57.652,
+          "end": 58.257
+        },
+        {
+          "text": "Charles",
+          "start": 58.257,
+          "end": 58.681
+        },
+        {
+          "text": "Taylor,",
+          "start": 58.681,
+          "end": 59.166
+        },
+        {
+          "text": "twenty-eight,",
+          "start": 59.166,
+          "end": 59.953
+        }
+      ]
+    },
+    {
+      "start": 59.953,
+      "end": 62.194,
+      "text": "a combat veteran with more than twenty-five",
+      "words": [
+        {
+          "text": "a",
+          "start": 59.953,
+          "end": 60.074
+        },
+        {
+          "text": "combat",
+          "start": 60.074,
+          "end": 60.438
+        },
+        {
+          "text": "veteran",
+          "start": 60.438,
+          "end": 60.861
+        },
+        {
+          "text": "with",
+          "start": 60.861,
+          "end": 61.104
+        },
+        {
+          "text": "more",
+          "start": 61.104,
+          "end": 61.346
+        },
+        {
+          "text": "than",
+          "start": 61.346,
+          "end": 61.588
+        },
+        {
+          "text": "twenty-five",
+          "start": 61.588,
+          "end": 62.194
+        }
+      ]
+    },
+    {
+      "start": 62.194,
+      "end": 63.587,
+      "text": "hundred flying hours.",
+      "words": [
+        {
+          "text": "hundred",
+          "start": 62.194,
+          "end": 62.618
+        },
+        {
+          "text": "flying",
+          "start": 62.618,
+          "end": 62.981
+        },
+        {
+          "text": "hours.",
+          "start": 62.981,
+          "end": 63.587
+        }
+      ]
+    },
+    {
+      "start": 63.587,
+      "end": 65.222,
+      "text": "But it was his first time leading",
+      "words": [
+        {
+          "text": "But",
+          "start": 63.587,
+          "end": 63.768
+        },
+        {
+          "text": "it",
+          "start": 63.768,
+          "end": 63.889
+        },
+        {
+          "text": "was",
+          "start": 63.889,
+          "end": 64.071
+        },
+        {
+          "text": "his",
+          "start": 64.071,
+          "end": 64.253
+        },
+        {
+          "text": "first",
+          "start": 64.253,
+          "end": 64.556
+        },
+        {
+          "text": "time",
+          "start": 64.556,
+          "end": 64.798
+        },
+        {
+          "text": "leading",
+          "start": 64.798,
+          "end": 65.222
+        }
+      ]
+    },
+    {
+      "start": 65.222,
+      "end": 66.675,
+      "text": "this particular route.",
+      "words": [
+        {
+          "text": "this",
+          "start": 65.222,
+          "end": 65.464
+        },
+        {
+          "text": "particular",
+          "start": 65.464,
+          "end": 66.07
+        },
+        {
+          "text": "route.",
+          "start": 66.07,
+          "end": 66.675
+        }
+      ]
+    },
+    {
+      "start": 66.675,
+      "end": 68.916,
+      "text": "The four student pilots averaged only about",
+      "words": [
+        {
+          "text": "The",
+          "start": 66.675,
+          "end": 66.857
+        },
+        {
+          "text": "four",
+          "start": 66.857,
+          "end": 67.099
+        },
+        {
+          "text": "student",
+          "start": 67.099,
+          "end": 67.523
+        },
+        {
+          "text": "pilots",
+          "start": 67.523,
+          "end": 67.886
+        },
+        {
+          "text": "averaged",
+          "start": 67.886,
+          "end": 68.371
+        },
+        {
+          "text": "only",
+          "start": 68.371,
+          "end": 68.613
+        },
+        {
+          "text": "about",
+          "start": 68.613,
+          "end": 68.916
+        }
+      ]
+    },
+    {
+      "start": 68.916,
+      "end": 70.49,
+      "text": "three hundred hours each.",
+      "words": [
+        {
+          "text": "three",
+          "start": 68.916,
+          "end": 69.219
+        },
+        {
+          "text": "hundred",
+          "start": 69.219,
+          "end": 69.642
+        },
+        {
+          "text": "hours",
+          "start": 69.642,
+          "end": 69.945
+        },
+        {
+          "text": "each.",
+          "start": 69.945,
+          "end": 70.49
+        }
+      ]
+    },
+    {
+      "start": 70.49,
+      "end": 72.428,
+      "text": "And all five planes were missing their",
+      "words": [
+        {
+          "text": "And",
+          "start": 70.49,
+          "end": 70.672
+        },
+        {
+          "text": "all",
+          "start": 70.672,
+          "end": 70.854
+        },
+        {
+          "text": "five",
+          "start": 70.854,
+          "end": 71.096
+        },
+        {
+          "text": "planes",
+          "start": 71.096,
+          "end": 71.459
+        },
+        {
+          "text": "were",
+          "start": 71.459,
+          "end": 71.701
+        },
+        {
+          "text": "missing",
+          "start": 71.701,
+          "end": 72.125
+        },
+        {
+          "text": "their",
+          "start": 72.125,
+          "end": 72.428
+        }
+      ]
+    },
+    {
+      "start": 72.428,
+      "end": 74.851,
+      "text": "cockpit clocks, a commonly stolen item.",
+      "words": [
+        {
+          "text": "cockpit",
+          "start": 72.428,
+          "end": 72.852
+        },
+        {
+          "text": "clocks,",
+          "start": 72.852,
+          "end": 73.337
+        },
+        {
+          "text": "a",
+          "start": 73.337,
+          "end": 73.458
+        },
+        {
+          "text": "commonly",
+          "start": 73.458,
+          "end": 73.942
+        },
+        {
+          "text": "stolen",
+          "start": 73.942,
+          "end": 74.306
+        },
+        {
+          "text": "item.",
+          "start": 74.306,
+          "end": 74.851
+        }
+      ]
+    },
+    {
+      "start": 74.851,
+      "end": 77.333,
+      "text": "Pilots were expected to wear wristwatches.",
+      "words": [
+        {
+          "text": "Pilots",
+          "start": 74.851,
+          "end": 75.214
+        },
+        {
+          "text": "were",
+          "start": 75.214,
+          "end": 75.456
+        },
+        {
+          "text": "expected",
+          "start": 75.456,
+          "end": 75.941
+        },
+        {
+          "text": "to",
+          "start": 75.941,
+          "end": 76.062
+        },
+        {
+          "text": "wear",
+          "start": 76.062,
+          "end": 76.304
+        },
+        {
+          "text": "wristwatches.",
+          "start": 76.304,
+          "end": 77.333
+        }
+      ]
+    },
+    {
+      "start": 77.333,
+      "end": 79.756,
+      "text": "Before takeoff, Taylor asked the duty officer",
+      "words": [
+        {
+          "text": "Before",
+          "start": 77.333,
+          "end": 77.697
+        },
+        {
+          "text": "takeoff,",
+          "start": 77.697,
+          "end": 78.242
+        },
+        {
+          "text": "Taylor",
+          "start": 78.242,
+          "end": 78.605
+        },
+        {
+          "text": "asked",
+          "start": 78.605,
+          "end": 78.908
+        },
+        {
+          "text": "the",
+          "start": 78.908,
+          "end": 79.09
+        },
+        {
+          "text": "duty",
+          "start": 79.09,
+          "end": 79.332
+        },
+        {
+          "text": "officer",
+          "start": 79.332,
+          "end": 79.756
+        }
+      ]
+    },
+    {
+      "start": 79.756,
+      "end": 81.694,
+      "text": "to find another instructor to lead the",
+      "words": [
+        {
+          "text": "to",
+          "start": 79.756,
+          "end": 79.877
+        },
+        {
+          "text": "find",
+          "start": 79.877,
+          "end": 80.119
+        },
+        {
+          "text": "another",
+          "start": 80.119,
+          "end": 80.543
+        },
+        {
+          "text": "instructor",
+          "start": 80.543,
+          "end": 81.149
+        },
+        {
+          "text": "to",
+          "start": 81.149,
+          "end": 81.27
+        },
+        {
+          "text": "lead",
+          "start": 81.27,
+          "end": 81.512
+        },
+        {
+          "text": "the",
+          "start": 81.512,
+          "end": 81.694
+        }
+      ]
+    },
+    {
+      "start": 81.694,
+      "end": 82.36,
+      "text": "flight.",
+      "words": [
+        {
+          "text": "flight.",
+          "start": 81.694,
+          "end": 82.36
+        }
+      ]
+    },
+    {
+      "start": 82.36,
+      "end": 83.51,
+      "text": "He gave no reason.",
+      "words": [
+        {
+          "text": "He",
+          "start": 82.36,
+          "end": 82.481
+        },
+        {
+          "text": "gave",
+          "start": 82.481,
+          "end": 82.723
+        },
+        {
+          "text": "no",
+          "start": 82.723,
+          "end": 82.844
+        },
+        {
+          "text": "reason.",
+          "start": 82.844,
+          "end": 83.51
+        }
+      ]
+    },
+    {
+      "start": 83.51,
+      "end": 85.691,
+      "text": "No other instructor was available, so the",
+      "words": [
+        {
+          "text": "No",
+          "start": 83.51,
+          "end": 83.632
+        },
+        {
+          "text": "other",
+          "start": 83.632,
+          "end": 83.934
+        },
+        {
+          "text": "instructor",
+          "start": 83.934,
+          "end": 84.54
+        },
+        {
+          "text": "was",
+          "start": 84.54,
+          "end": 84.722
+        },
+        {
+          "text": "available,",
+          "start": 84.722,
+          "end": 85.388
+        },
+        {
+          "text": "so",
+          "start": 85.388,
+          "end": 85.509
+        },
+        {
+          "text": "the",
+          "start": 85.509,
+          "end": 85.691
+        }
+      ]
+    },
+    {
+      "start": 85.691,
+      "end": 86.962,
+      "text": "request was denied.",
+      "words": [
+        {
+          "text": "request",
+          "start": 85.691,
+          "end": 86.114
+        },
+        {
+          "text": "was",
+          "start": 86.114,
+          "end": 86.296
+        },
+        {
+          "text": "denied.",
+          "start": 86.296,
+          "end": 86.962
+        }
+      ]
+    },
+    {
+      "start": 86.962,
+      "end": 89.324,
+      "text": "The weather was briefed as favorable, though",
+      "words": [
+        {
+          "text": "The",
+          "start": 86.962,
+          "end": 87.144
+        },
+        {
+          "text": "weather",
+          "start": 87.144,
+          "end": 87.568
+        },
+        {
+          "text": "was",
+          "start": 87.568,
+          "end": 87.75
+        },
+        {
+          "text": "briefed",
+          "start": 87.75,
+          "end": 88.173
+        },
+        {
+          "text": "as",
+          "start": 88.173,
+          "end": 88.295
+        },
+        {
+          "text": "favorable,",
+          "start": 88.295,
+          "end": 88.961
+        },
+        {
+          "text": "though",
+          "start": 88.961,
+          "end": 89.324
+        }
+      ]
+    },
+    {
+      "start": 89.324,
+      "end": 91.08,
+      "text": "the sea was moderate to rough.",
+      "words": [
+        {
+          "text": "the",
+          "start": 89.324,
+          "end": 89.506
+        },
+        {
+          "text": "sea",
+          "start": 89.506,
+          "end": 89.687
+        },
+        {
+          "text": "was",
+          "start": 89.687,
+          "end": 89.869
+        },
+        {
+          "text": "moderate",
+          "start": 89.869,
+          "end": 90.354
+        },
+        {
+          "text": "to",
+          "start": 90.354,
+          "end": 90.475
+        },
+        {
+          "text": "rough.",
+          "start": 90.475,
+          "end": 91.08
+        }
+      ]
+    },
+    {
+      "start": 91.08,
+      "end": 93.26,
+      "text": "All five planes carried full fuel, enough",
+      "words": [
+        {
+          "text": "All",
+          "start": 91.08,
+          "end": 91.262
+        },
+        {
+          "text": "five",
+          "start": 91.262,
+          "end": 91.504
+        },
+        {
+          "text": "planes",
+          "start": 91.504,
+          "end": 91.868
+        },
+        {
+          "text": "carried",
+          "start": 91.868,
+          "end": 92.291
+        },
+        {
+          "text": "full",
+          "start": 92.291,
+          "end": 92.534
+        },
+        {
+          "text": "fuel,",
+          "start": 92.534,
+          "end": 92.897
+        },
+        {
+          "text": "enough",
+          "start": 92.897,
+          "end": 93.26
+        }
+      ]
+    },
+    {
+      "start": 93.26,
+      "end": 94.835,
+      "text": "for about five and a half hours",
+      "words": [
+        {
+          "text": "for",
+          "start": 93.26,
+          "end": 93.442
+        },
+        {
+          "text": "about",
+          "start": 93.442,
+          "end": 93.745
+        },
+        {
+          "text": "five",
+          "start": 93.745,
+          "end": 93.987
+        },
+        {
+          "text": "and",
+          "start": 93.987,
+          "end": 94.169
+        },
+        {
+          "text": "a",
+          "start": 94.169,
+          "end": 94.29
+        },
+        {
+          "text": "half",
+          "start": 94.29,
+          "end": 94.532
+        },
+        {
+          "text": "hours",
+          "start": 94.532,
+          "end": 94.835
+        }
+      ]
+    },
+    {
+      "start": 94.835,
+      "end": 95.622,
+      "text": "in the air.",
+      "words": [
+        {
+          "text": "in",
+          "start": 94.835,
+          "end": 94.956
+        },
+        {
+          "text": "the",
+          "start": 94.956,
+          "end": 95.138
+        },
+        {
+          "text": "air.",
+          "start": 95.138,
+          "end": 95.622
+        }
+      ]
+    },
+    {
+      "start": 95.622,
+      "end": 97.863,
+      "text": "At first, everything seemed routine.",
+      "words": [
+        {
+          "text": "At",
+          "start": 95.622,
+          "end": 95.743
+        },
+        {
+          "text": "first,",
+          "start": 95.743,
+          "end": 96.167
+        },
+        {
+          "text": "everything",
+          "start": 96.167,
+          "end": 96.773
+        },
+        {
+          "text": "seemed",
+          "start": 96.773,
+          "end": 97.136
+        },
+        {
+          "text": "routine.",
+          "start": 97.136,
+          "end": 97.863
+        }
+      ]
+    },
+    {
+      "start": 97.863,
+      "end": 100.043,
+      "text": "The tower heard the pilots finishing their",
+      "words": [
+        {
+          "text": "The",
+          "start": 97.863,
+          "end": 98.045
+        },
+        {
+          "text": "tower",
+          "start": 98.045,
+          "end": 98.347
+        },
+        {
+          "text": "heard",
+          "start": 98.347,
+          "end": 98.65
+        },
+        {
+          "text": "the",
+          "start": 98.65,
+          "end": 98.832
+        },
+        {
+          "text": "pilots",
+          "start": 98.832,
+          "end": 99.195
+        },
+        {
+          "text": "finishing",
+          "start": 99.195,
+          "end": 99.74
+        },
+        {
+          "text": "their",
+          "start": 99.74,
+          "end": 100.043
+        }
+      ]
+    },
+    {
+      "start": 100.043,
+      "end": 101.254,
+      "text": "bombing practice.",
+      "words": [
+        {
+          "text": "bombing",
+          "start": 100.043,
+          "end": 100.467
+        },
+        {
+          "text": "practice.",
+          "start": 100.467,
+          "end": 101.254
+        }
+      ]
+    },
+    {
+      "start": 101.254,
+      "end": 104.1,
+      "text": "Then, around three forty, something went wrong.",
+      "words": [
+        {
+          "text": "Then,",
+          "start": 101.254,
+          "end": 101.617
+        },
+        {
+          "text": "around",
+          "start": 101.617,
+          "end": 101.981
+        },
+        {
+          "text": "three",
+          "start": 101.981,
+          "end": 102.284
+        },
+        {
+          "text": "forty,",
+          "start": 102.284,
+          "end": 102.708
+        },
+        {
+          "text": "something",
+          "start": 102.708,
+          "end": 103.253
+        },
+        {
+          "text": "went",
+          "start": 103.253,
+          "end": 103.495
+        },
+        {
+          "text": "wrong.",
+          "start": 103.495,
+          "end": 104.1
+        }
+      ]
+    },
+    {
+      "start": 104.1,
+      "end": 106.765,
+      "text": "Lieutenant Robert Cox, a senior instructor, was",
+      "words": [
+        {
+          "text": "Lieutenant",
+          "start": 104.1,
+          "end": 104.706
+        },
+        {
+          "text": "Robert",
+          "start": 104.706,
+          "end": 105.069
+        },
+        {
+          "text": "Cox,",
+          "start": 105.069,
+          "end": 105.372
+        },
+        {
+          "text": "a",
+          "start": 105.372,
+          "end": 105.493
+        },
+        {
+          "text": "senior",
+          "start": 105.493,
+          "end": 105.857
+        },
+        {
+          "text": "instructor,",
+          "start": 105.857,
+          "end": 106.583
+        },
+        {
+          "text": "was",
+          "start": 106.583,
+          "end": 106.765
+        }
+      ]
+    },
+    {
+      "start": 106.765,
+      "end": 108.703,
+      "text": "airborne nearby when he heard a voice",
+      "words": [
+        {
+          "text": "airborne",
+          "start": 106.765,
+          "end": 107.249
+        },
+        {
+          "text": "nearby",
+          "start": 107.249,
+          "end": 107.613
+        },
+        {
+          "text": "when",
+          "start": 107.613,
+          "end": 107.855
+        },
+        {
+          "text": "he",
+          "start": 107.855,
+          "end": 107.976
+        },
+        {
+          "text": "heard",
+          "start": 107.976,
+          "end": 108.279
+        },
+        {
+          "text": "a",
+          "start": 108.279,
+          "end": 108.4
+        },
+        {
+          "text": "voice",
+          "start": 108.4,
+          "end": 108.703
+        }
+      ]
+    },
+    {
+      "start": 108.703,
+      "end": 110.944,
+      "text": "asking a pilot for a compass reading.",
+      "words": [
+        {
+          "text": "asking",
+          "start": 108.703,
+          "end": 109.066
+        },
+        {
+          "text": "a",
+          "start": 109.066,
+          "end": 109.187
+        },
+        {
+          "text": "pilot",
+          "start": 109.187,
+          "end": 109.49
+        },
+        {
+          "text": "for",
+          "start": 109.49,
+          "end": 109.672
+        },
+        {
+          "text": "a",
+          "start": 109.672,
+          "end": 109.793
+        },
+        {
+          "text": "compass",
+          "start": 109.793,
+          "end": 110.217
+        },
+        {
+          "text": "reading.",
+          "start": 110.217,
+          "end": 110.944
+        }
+      ]
+    },
+    {
+      "start": 110.944,
+      "end": 112.639,
+      "text": "The pilot answered that he did not",
+      "words": [
+        {
+          "text": "The",
+          "start": 110.944,
+          "end": 111.125
+        },
+        {
+          "text": "pilot",
+          "start": 111.125,
+          "end": 111.428
+        },
+        {
+          "text": "answered",
+          "start": 111.428,
+          "end": 111.912
+        },
+        {
+          "text": "that",
+          "start": 111.912,
+          "end": 112.155
+        },
+        {
+          "text": "he",
+          "start": 112.155,
+          "end": 112.276
+        },
+        {
+          "text": "did",
+          "start": 112.276,
+          "end": 112.457
+        },
+        {
+          "text": "not",
+          "start": 112.457,
+          "end": 112.639
+        }
+      ]
+    },
+    {
+      "start": 112.639,
+      "end": 113.971,
+      "text": "know where they were.",
+      "words": [
+        {
+          "text": "know",
+          "start": 112.639,
+          "end": 112.881
+        },
+        {
+          "text": "where",
+          "start": 112.881,
+          "end": 113.184
+        },
+        {
+          "text": "they",
+          "start": 113.184,
+          "end": 113.426
+        },
+        {
+          "text": "were.",
+          "start": 113.426,
+          "end": 113.971
+        }
+      ]
+    },
+    {
+      "start": 113.971,
+      "end": 115.304,
+      "text": "Cox raised the voice.",
+      "words": [
+        {
+          "text": "Cox",
+          "start": 113.971,
+          "end": 114.153
+        },
+        {
+          "text": "raised",
+          "start": 114.153,
+          "end": 114.516
+        },
+        {
+          "text": "the",
+          "start": 114.516,
+          "end": 114.698
+        },
+        {
+          "text": "voice.",
+          "start": 114.698,
+          "end": 115.304
+        }
+      ]
+    },
+    {
+      "start": 115.304,
+      "end": 116.273,
+      "text": "It was Taylor.",
+      "words": [
+        {
+          "text": "It",
+          "start": 115.304,
+          "end": 115.425
+        },
+        {
+          "text": "was",
+          "start": 115.425,
+          "end": 115.607
+        },
+        {
+          "text": "Taylor.",
+          "start": 115.607,
+          "end": 116.273
+        }
+      ]
+    },
+    {
+      "start": 116.273,
+      "end": 118.15,
+      "text": "He said both compasses were out.",
+      "words": [
+        {
+          "text": "He",
+          "start": 116.273,
+          "end": 116.394
+        },
+        {
+          "text": "said",
+          "start": 116.394,
+          "end": 116.636
+        },
+        {
+          "text": "both",
+          "start": 116.636,
+          "end": 116.878
+        },
+        {
+          "text": "compasses",
+          "start": 116.878,
+          "end": 117.423
+        },
+        {
+          "text": "were",
+          "start": 117.423,
+          "end": 117.666
+        },
+        {
+          "text": "out.",
+          "start": 117.666,
+          "end": 118.15
+        }
+      ]
+    },
+    {
+      "start": 118.15,
+      "end": 119.906,
+      "text": "He was over broken land, he said,",
+      "words": [
+        {
+          "text": "He",
+          "start": 118.15,
+          "end": 118.271
+        },
+        {
+          "text": "was",
+          "start": 118.271,
+          "end": 118.453
+        },
+        {
+          "text": "over",
+          "start": 118.453,
+          "end": 118.695
+        },
+        {
+          "text": "broken",
+          "start": 118.695,
+          "end": 119.058
+        },
+        {
+          "text": "land,",
+          "start": 119.058,
+          "end": 119.422
+        },
+        {
+          "text": "he",
+          "start": 119.422,
+          "end": 119.543
+        },
+        {
+          "text": "said,",
+          "start": 119.543,
+          "end": 119.906
+        }
+      ]
+    },
+    {
+      "start": 119.906,
+      "end": 121.723,
+      "text": "and believed he was somewhere in the",
+      "words": [
+        {
+          "text": "and",
+          "start": 119.906,
+          "end": 120.088
+        },
+        {
+          "text": "believed",
+          "start": 120.088,
+          "end": 120.572
+        },
+        {
+          "text": "he",
+          "start": 120.572,
+          "end": 120.693
+        },
+        {
+          "text": "was",
+          "start": 120.693,
+          "end": 120.875
+        },
+        {
+          "text": "somewhere",
+          "start": 120.875,
+          "end": 121.42
+        },
+        {
+          "text": "in",
+          "start": 121.42,
+          "end": 121.541
+        },
+        {
+          "text": "the",
+          "start": 121.541,
+          "end": 121.723
+        }
+      ]
+    },
+    {
+      "start": 121.723,
+      "end": 122.692,
+      "text": "Florida Keys.",
+      "words": [
+        {
+          "text": "Florida",
+          "start": 121.723,
+          "end": 122.147
+        },
+        {
+          "text": "Keys.",
+          "start": 122.147,
+          "end": 122.692
+        }
+      ]
+    },
+    {
+      "start": 122.692,
+      "end": 124.266,
+      "text": "But the timing did not fit.",
+      "words": [
+        {
+          "text": "But",
+          "start": 122.692,
+          "end": 122.874
+        },
+        {
+          "text": "the",
+          "start": 122.874,
+          "end": 123.055
+        },
+        {
+          "text": "timing",
+          "start": 123.055,
+          "end": 123.419
+        },
+        {
+          "text": "did",
+          "start": 123.419,
+          "end": 123.6
+        },
+        {
+          "text": "not",
+          "start": 123.6,
+          "end": 123.782
+        },
+        {
+          "text": "fit.",
+          "start": 123.782,
+          "end": 124.266
+        }
+      ]
+    },
+    {
+      "start": 124.266,
+      "end": 126.507,
+      "text": "Flying the route correctly, they could not",
+      "words": [
+        {
+          "text": "Flying",
+          "start": 124.266,
+          "end": 124.63
+        },
+        {
+          "text": "the",
+          "start": 124.63,
+          "end": 124.811
+        },
+        {
+          "text": "route",
+          "start": 124.811,
+          "end": 125.114
+        },
+        {
+          "text": "correctly,",
+          "start": 125.114,
+          "end": 125.78
+        },
+        {
+          "text": "they",
+          "start": 125.78,
+          "end": 126.023
+        },
+        {
+          "text": "could",
+          "start": 126.023,
+          "end": 126.325
+        },
+        {
+          "text": "not",
+          "start": 126.325,
+          "end": 126.507
+        }
+      ]
+    },
+    {
+      "start": 126.507,
+      "end": 127.9,
+      "text": "have reached the Keys.",
+      "words": [
+        {
+          "text": "have",
+          "start": 126.507,
+          "end": 126.749
+        },
+        {
+          "text": "reached",
+          "start": 126.749,
+          "end": 127.173
+        },
+        {
+          "text": "the",
+          "start": 127.173,
+          "end": 127.355
+        },
+        {
+          "text": "Keys.",
+          "start": 127.355,
+          "end": 127.9
+        }
+      ]
+    },
+    {
+      "start": 127.9,
+      "end": 130.08,
+      "text": "Controllers on the ground began to suspect",
+      "words": [
+        {
+          "text": "Controllers",
+          "start": 127.9,
+          "end": 128.566
+        },
+        {
+          "text": "on",
+          "start": 128.566,
+          "end": 128.687
+        },
+        {
+          "text": "the",
+          "start": 128.687,
+          "end": 128.869
+        },
+        {
+          "text": "ground",
+          "start": 128.869,
+          "end": 129.232
+        },
+        {
+          "text": "began",
+          "start": 129.232,
+          "end": 129.535
+        },
+        {
+          "text": "to",
+          "start": 129.535,
+          "end": 129.656
+        },
+        {
+          "text": "suspect",
+          "start": 129.656,
+          "end": 130.08
+        }
+      ]
+    },
+    {
+      "start": 130.08,
+      "end": 132.442,
+      "text": "the flight was actually over the Bahamas.",
+      "words": [
+        {
+          "text": "the",
+          "start": 130.08,
+          "end": 130.262
+        },
+        {
+          "text": "flight",
+          "start": 130.262,
+          "end": 130.625
+        },
+        {
+          "text": "was",
+          "start": 130.625,
+          "end": 130.807
+        },
+        {
+          "text": "actually",
+          "start": 130.807,
+          "end": 131.291
+        },
+        {
+          "text": "over",
+          "start": 131.291,
+          "end": 131.533
+        },
+        {
+          "text": "the",
+          "start": 131.533,
+          "end": 131.715
+        },
+        {
+          "text": "Bahamas.",
+          "start": 131.715,
+          "end": 132.442
+        }
+      ]
+    },
+    {
+      "start": 132.442,
+      "end": 134.561,
+      "text": "Controllers told him to fly west, toward",
+      "words": [
+        {
+          "text": "Controllers",
+          "start": 132.442,
+          "end": 133.108
+        },
+        {
+          "text": "told",
+          "start": 133.108,
+          "end": 133.35
+        },
+        {
+          "text": "him",
+          "start": 133.35,
+          "end": 133.532
+        },
+        {
+          "text": "to",
+          "start": 133.532,
+          "end": 133.653
+        },
+        {
+          "text": "fly",
+          "start": 133.653,
+          "end": 133.835
+        },
+        {
+          "text": "west,",
+          "start": 133.835,
+          "end": 134.198
+        },
+        {
+          "text": "toward",
+          "start": 134.198,
+          "end": 134.561
+        }
+      ]
+    },
+    {
+      "start": 134.561,
+      "end": 135.228,
+      "text": "the sun.",
+      "words": [
+        {
+          "text": "the",
+          "start": 134.561,
+          "end": 134.743
+        },
+        {
+          "text": "sun.",
+          "start": 134.743,
+          "end": 135.228
+        }
+      ]
+    },
+    {
+      "start": 135.228,
+      "end": 137.165,
+      "text": "Taylor said he would fly northeast for",
+      "words": [
+        {
+          "text": "Taylor",
+          "start": 135.228,
+          "end": 135.591
+        },
+        {
+          "text": "said",
+          "start": 135.591,
+          "end": 135.833
+        },
+        {
+          "text": "he",
+          "start": 135.833,
+          "end": 135.954
+        },
+        {
+          "text": "would",
+          "start": 135.954,
+          "end": 136.257
+        },
+        {
+          "text": "fly",
+          "start": 136.257,
+          "end": 136.439
+        },
+        {
+          "text": "northeast",
+          "start": 136.439,
+          "end": 136.984
+        },
+        {
+          "text": "for",
+          "start": 136.984,
+          "end": 137.165
+        }
+      ]
+    },
+    {
+      "start": 137.165,
+      "end": 139.103,
+      "text": "forty-five minutes to rule out the Gulf",
+      "words": [
+        {
+          "text": "forty-five",
+          "start": 137.165,
+          "end": 137.71
+        },
+        {
+          "text": "minutes",
+          "start": 137.71,
+          "end": 138.134
+        },
+        {
+          "text": "to",
+          "start": 138.134,
+          "end": 138.255
+        },
+        {
+          "text": "rule",
+          "start": 138.255,
+          "end": 138.498
+        },
+        {
+          "text": "out",
+          "start": 138.498,
+          "end": 138.679
+        },
+        {
+          "text": "the",
+          "start": 138.679,
+          "end": 138.861
+        },
+        {
+          "text": "Gulf",
+          "start": 138.861,
+          "end": 139.103
+        }
+      ]
+    },
+    {
+      "start": 139.103,
+      "end": 139.891,
+      "text": "of Mexico.",
+      "words": [
+        {
+          "text": "of",
+          "start": 139.103,
+          "end": 139.224
+        },
+        {
+          "text": "Mexico.",
+          "start": 139.224,
+          "end": 139.891
+        }
+      ]
+    },
+    {
+      "start": 139.891,
+      "end": 142.495,
+      "text": "Seven minutes later, he turned east instead.",
+      "words": [
+        {
+          "text": "Seven",
+          "start": 139.891,
+          "end": 140.193
+        },
+        {
+          "text": "minutes",
+          "start": 140.193,
+          "end": 140.617
+        },
+        {
+          "text": "later,",
+          "start": 140.617,
+          "end": 141.041
+        },
+        {
+          "text": "he",
+          "start": 141.041,
+          "end": 141.162
+        },
+        {
+          "text": "turned",
+          "start": 141.162,
+          "end": 141.526
+        },
+        {
+          "text": "east",
+          "start": 141.526,
+          "end": 141.768
+        },
+        {
+          "text": "instead.",
+          "start": 141.768,
+          "end": 142.495
+        }
+      ]
+    },
+    {
+      "start": 142.495,
+      "end": 144.13,
+      "text": "On the radio, two of the student",
+      "words": [
+        {
+          "text": "On",
+          "start": 142.495,
+          "end": 142.616
+        },
+        {
+          "text": "the",
+          "start": 142.616,
+          "end": 142.797
+        },
+        {
+          "text": "radio,",
+          "start": 142.797,
+          "end": 143.221
+        },
+        {
+          "text": "two",
+          "start": 143.221,
+          "end": 143.403
+        },
+        {
+          "text": "of",
+          "start": 143.403,
+          "end": 143.524
+        },
+        {
+          "text": "the",
+          "start": 143.524,
+          "end": 143.706
+        },
+        {
+          "text": "student",
+          "start": 143.706,
+          "end": 144.13
+        }
+      ]
+    },
+    {
+      "start": 144.13,
+      "end": 146.128,
+      "text": "pilots could be heard urging the flight",
+      "words": [
+        {
+          "text": "pilots",
+          "start": 144.13,
+          "end": 144.493
+        },
+        {
+          "text": "could",
+          "start": 144.493,
+          "end": 144.796
+        },
+        {
+          "text": "be",
+          "start": 144.796,
+          "end": 144.917
+        },
+        {
+          "text": "heard",
+          "start": 144.917,
+          "end": 145.22
+        },
+        {
+          "text": "urging",
+          "start": 145.22,
+          "end": 145.583
+        },
+        {
+          "text": "the",
+          "start": 145.583,
+          "end": 145.765
+        },
+        {
+          "text": "flight",
+          "start": 145.765,
+          "end": 146.128
+        }
+      ]
+    },
+    {
+      "start": 146.128,
+      "end": 147.036,
+      "text": "to head west.",
+      "words": [
+        {
+          "text": "to",
+          "start": 146.128,
+          "end": 146.249
+        },
+        {
+          "text": "head",
+          "start": 146.249,
+          "end": 146.491
+        },
+        {
+          "text": "west.",
+          "start": 146.491,
+          "end": 147.036
+        }
+      ]
+    },
+    {
+      "start": 147.036,
+      "end": 148.672,
+      "text": "If they could just fly west, one",
+      "words": [
+        {
+          "text": "If",
+          "start": 147.036,
+          "end": 147.158
+        },
+        {
+          "text": "they",
+          "start": 147.158,
+          "end": 147.4
+        },
+        {
+          "text": "could",
+          "start": 147.4,
+          "end": 147.703
+        },
+        {
+          "text": "just",
+          "start": 147.703,
+          "end": 147.945
+        },
+        {
+          "text": "fly",
+          "start": 147.945,
+          "end": 148.127
+        },
+        {
+          "text": "west,",
+          "start": 148.127,
+          "end": 148.49
+        },
+        {
+          "text": "one",
+          "start": 148.49,
+          "end": 148.672
+        }
+      ]
+    },
+    {
+      "start": 148.672,
+      "end": 150.307,
+      "text": "said, they would get home.",
+      "words": [
+        {
+          "text": "said,",
+          "start": 148.672,
+          "end": 149.035
+        },
+        {
+          "text": "they",
+          "start": 149.035,
+          "end": 149.277
+        },
+        {
+          "text": "would",
+          "start": 149.277,
+          "end": 149.58
+        },
+        {
+          "text": "get",
+          "start": 149.58,
+          "end": 149.762
+        },
+        {
+          "text": "home.",
+          "start": 149.762,
+          "end": 150.307
+        }
+      ]
+    },
+    {
+      "start": 150.307,
+      "end": 152.063,
+      "text": "Taylor also declined to move to the",
+      "words": [
+        {
+          "text": "Taylor",
+          "start": 150.307,
+          "end": 150.67
+        },
+        {
+          "text": "also",
+          "start": 150.67,
+          "end": 150.912
+        },
+        {
+          "text": "declined",
+          "start": 150.912,
+          "end": 151.397
+        },
+        {
+          "text": "to",
+          "start": 151.397,
+          "end": 151.518
+        },
+        {
+          "text": "move",
+          "start": 151.518,
+          "end": 151.76
+        },
+        {
+          "text": "to",
+          "start": 151.76,
+          "end": 151.881
+        },
+        {
+          "text": "the",
+          "start": 151.881,
+          "end": 152.063
+        }
+      ]
+    },
+    {
+      "start": 152.063,
+      "end": 153.819,
+      "text": "emergency rescue frequency.",
+      "words": [
+        {
+          "text": "emergency",
+          "start": 152.063,
+          "end": 152.608
+        },
+        {
+          "text": "rescue",
+          "start": 152.608,
+          "end": 152.971
+        },
+        {
+          "text": "frequency.",
+          "start": 152.971,
+          "end": 153.819
+        }
+      ]
+    },
+    {
+      "start": 153.819,
+      "end": 155.212,
+      "text": "He said he needed to keep the",
+      "words": [
+        {
+          "text": "He",
+          "start": 153.819,
+          "end": 153.94
+        },
+        {
+          "text": "said",
+          "start": 153.94,
+          "end": 154.182
+        },
+        {
+          "text": "he",
+          "start": 154.182,
+          "end": 154.304
+        },
+        {
+          "text": "needed",
+          "start": 154.304,
+          "end": 154.667
+        },
+        {
+          "text": "to",
+          "start": 154.667,
+          "end": 154.788
+        },
+        {
+          "text": "keep",
+          "start": 154.788,
+          "end": 155.03
+        },
+        {
+          "text": "the",
+          "start": 155.03,
+          "end": 155.212
+        }
+      ]
+    },
+    {
+      "start": 155.212,
+      "end": 156.544,
+      "text": "formation together.",
+      "words": [
+        {
+          "text": "formation",
+          "start": 155.212,
+          "end": 155.757
+        },
+        {
+          "text": "together.",
+          "start": 155.757,
+          "end": 156.544
+        }
+      ]
+    },
+    {
+      "start": 156.544,
+      "end": 158.361,
+      "text": "The flight stayed on a channel full",
+      "words": [
+        {
+          "text": "The",
+          "start": 156.544,
+          "end": 156.726
+        },
+        {
+          "text": "flight",
+          "start": 156.726,
+          "end": 157.089
+        },
+        {
+          "text": "stayed",
+          "start": 157.089,
+          "end": 157.453
+        },
+        {
+          "text": "on",
+          "start": 157.453,
+          "end": 157.574
+        },
+        {
+          "text": "a",
+          "start": 157.574,
+          "end": 157.695
+        },
+        {
+          "text": "channel",
+          "start": 157.695,
+          "end": 158.119
+        },
+        {
+          "text": "full",
+          "start": 158.119,
+          "end": 158.361
+        }
+      ]
+    },
+    {
+      "start": 158.361,
+      "end": 160.057,
+      "text": "of static and interference.",
+      "words": [
+        {
+          "text": "of",
+          "start": 158.361,
+          "end": 158.482
+        },
+        {
+          "text": "static",
+          "start": 158.482,
+          "end": 158.845
+        },
+        {
+          "text": "and",
+          "start": 158.845,
+          "end": 159.027
+        },
+        {
+          "text": "interference.",
+          "start": 159.027,
+          "end": 160.057
+        }
+      ]
+    },
+    {
+      "start": 160.057,
+      "end": 161.873,
+      "text": "A weather front was moving in.",
+      "words": [
+        {
+          "text": "A",
+          "start": 160.057,
+          "end": 160.178
+        },
+        {
+          "text": "weather",
+          "start": 160.178,
+          "end": 160.602
+        },
+        {
+          "text": "front",
+          "start": 160.602,
+          "end": 160.904
+        },
+        {
+          "text": "was",
+          "start": 160.904,
+          "end": 161.086
+        },
+        {
+          "text": "moving",
+          "start": 161.086,
+          "end": 161.449
+        },
+        {
+          "text": "in.",
+          "start": 161.449,
+          "end": 161.873
+        }
+      ]
+    },
+    {
+      "start": 161.873,
+      "end": 164.296,
+      "text": "Ground stations took bearings on Taylor's radio",
+      "words": [
+        {
+          "text": "Ground",
+          "start": 161.873,
+          "end": 162.237
+        },
+        {
+          "text": "stations",
+          "start": 162.237,
+          "end": 162.721
+        },
+        {
+          "text": "took",
+          "start": 162.721,
+          "end": 162.963
+        },
+        {
+          "text": "bearings",
+          "start": 162.963,
+          "end": 163.448
+        },
+        {
+          "text": "on",
+          "start": 163.448,
+          "end": 163.569
+        },
+        {
+          "text": "Taylor's",
+          "start": 163.569,
+          "end": 163.993
+        },
+        {
+          "text": "radio",
+          "start": 163.993,
+          "end": 164.296
+        }
+      ]
+    },
+    {
+      "start": 164.296,
+      "end": 166.173,
+      "text": "signal and placed the flight north of",
+      "words": [
+        {
+          "text": "signal",
+          "start": 164.296,
+          "end": 164.659
+        },
+        {
+          "text": "and",
+          "start": 164.659,
+          "end": 164.841
+        },
+        {
+          "text": "placed",
+          "start": 164.841,
+          "end": 165.204
+        },
+        {
+          "text": "the",
+          "start": 165.204,
+          "end": 165.386
+        },
+        {
+          "text": "flight",
+          "start": 165.386,
+          "end": 165.749
+        },
+        {
+          "text": "north",
+          "start": 165.749,
+          "end": 166.052
+        },
+        {
+          "text": "of",
+          "start": 166.052,
+          "end": 166.173
+        }
+      ]
+    },
+    {
+      "start": 166.173,
+      "end": 168.293,
+      "text": "the Bahamas, east of Florida, within a",
+      "words": [
+        {
+          "text": "the",
+          "start": 166.173,
+          "end": 166.355
+        },
+        {
+          "text": "Bahamas,",
+          "start": 166.355,
+          "end": 166.9
+        },
+        {
+          "text": "east",
+          "start": 166.9,
+          "end": 167.142
+        },
+        {
+          "text": "of",
+          "start": 167.142,
+          "end": 167.263
+        },
+        {
+          "text": "Florida,",
+          "start": 167.263,
+          "end": 167.808
+        },
+        {
+          "text": "within",
+          "start": 167.808,
+          "end": 168.171
+        },
+        {
+          "text": "a",
+          "start": 168.171,
+          "end": 168.293
+        }
+      ]
+    },
+    {
+      "start": 168.293,
+      "end": 170.109,
+      "text": "circle one hundred miles wide.",
+      "words": [
+        {
+          "text": "circle",
+          "start": 168.293,
+          "end": 168.656
+        },
+        {
+          "text": "one",
+          "start": 168.656,
+          "end": 168.838
+        },
+        {
+          "text": "hundred",
+          "start": 168.838,
+          "end": 169.262
+        },
+        {
+          "text": "miles",
+          "start": 169.262,
+          "end": 169.564
+        },
+        {
+          "text": "wide.",
+          "start": 169.564,
+          "end": 170.109
+        }
+      ]
+    },
+    {
+      "start": 170.109,
+      "end": 171.684,
+      "text": "No one broadcast that fix to the",
+      "words": [
+        {
+          "text": "No",
+          "start": 170.109,
+          "end": 170.23
+        },
+        {
+          "text": "one",
+          "start": 170.23,
+          "end": 170.412
+        },
+        {
+          "text": "broadcast",
+          "start": 170.412,
+          "end": 170.957
+        },
+        {
+          "text": "that",
+          "start": 170.957,
+          "end": 171.199
+        },
+        {
+          "text": "fix",
+          "start": 171.199,
+          "end": 171.381
+        },
+        {
+          "text": "to",
+          "start": 171.381,
+          "end": 171.502
+        },
+        {
+          "text": "the",
+          "start": 171.502,
+          "end": 171.684
+        }
+      ]
+    },
+    {
+      "start": 171.684,
+      "end": 172.35,
+      "text": "pilots.",
+      "words": [
+        {
+          "text": "pilots.",
+          "start": 171.684,
+          "end": 172.35
+        }
+      ]
+    },
+    {
+      "start": 172.35,
+      "end": 174.47,
+      "text": "By six twenty, the last garbled messages",
+      "words": [
+        {
+          "text": "By",
+          "start": 172.35,
+          "end": 172.471
+        },
+        {
+          "text": "six",
+          "start": 172.471,
+          "end": 172.653
+        },
+        {
+          "text": "twenty,",
+          "start": 172.653,
+          "end": 173.137
+        },
+        {
+          "text": "the",
+          "start": 173.137,
+          "end": 173.319
+        },
+        {
+          "text": "last",
+          "start": 173.319,
+          "end": 173.561
+        },
+        {
+          "text": "garbled",
+          "start": 173.561,
+          "end": 173.985
+        },
+        {
+          "text": "messages",
+          "start": 173.985,
+          "end": 174.47
+        }
+      ]
+    },
+    {
+      "start": 174.47,
+      "end": 175.439,
+      "text": "came through.",
+      "words": [
+        {
+          "text": "came",
+          "start": 174.47,
+          "end": 174.712
+        },
+        {
+          "text": "through.",
+          "start": 174.712,
+          "end": 175.439
+        }
+      ]
+    },
+    {
+      "start": 175.439,
+      "end": 177.134,
+      "text": "Taylor told the others to close up",
+      "words": [
+        {
+          "text": "Taylor",
+          "start": 175.439,
+          "end": 175.802
+        },
+        {
+          "text": "told",
+          "start": 175.802,
+          "end": 176.044
+        },
+        {
+          "text": "the",
+          "start": 176.044,
+          "end": 176.226
+        },
+        {
+          "text": "others",
+          "start": 176.226,
+          "end": 176.589
+        },
+        {
+          "text": "to",
+          "start": 176.589,
+          "end": 176.71
+        },
+        {
+          "text": "close",
+          "start": 176.71,
+          "end": 177.013
+        },
+        {
+          "text": "up",
+          "start": 177.013,
+          "end": 177.134
+        }
+      ]
+    },
+    {
+      "start": 177.134,
+      "end": 178.769,
+      "text": "tight, and said that if they had",
+      "words": [
+        {
+          "text": "tight,",
+          "start": 177.134,
+          "end": 177.558
+        },
+        {
+          "text": "and",
+          "start": 177.558,
+          "end": 177.74
+        },
+        {
+          "text": "said",
+          "start": 177.74,
+          "end": 177.982
+        },
+        {
+          "text": "that",
+          "start": 177.982,
+          "end": 178.224
+        },
+        {
+          "text": "if",
+          "start": 178.224,
+          "end": 178.345
+        },
+        {
+          "text": "they",
+          "start": 178.345,
+          "end": 178.588
+        },
+        {
+          "text": "had",
+          "start": 178.588,
+          "end": 178.769
+        }
+      ]
+    },
+    {
+      "start": 178.769,
+      "end": 180.404,
+      "text": "to ditch, they would all go down",
+      "words": [
+        {
+          "text": "to",
+          "start": 178.769,
+          "end": 178.89
+        },
+        {
+          "text": "ditch,",
+          "start": 178.89,
+          "end": 179.314
+        },
+        {
+          "text": "they",
+          "start": 179.314,
+          "end": 179.556
+        },
+        {
+          "text": "would",
+          "start": 179.556,
+          "end": 179.859
+        },
+        {
+          "text": "all",
+          "start": 179.859,
+          "end": 180.041
+        },
+        {
+          "text": "go",
+          "start": 180.041,
+          "end": 180.162
+        },
+        {
+          "text": "down",
+          "start": 180.162,
+          "end": 180.404
+        }
+      ]
+    },
+    {
+      "start": 180.404,
+      "end": 182.645,
+      "text": "together when the first plane dropped below",
+      "words": [
+        {
+          "text": "together",
+          "start": 180.404,
+          "end": 180.889
+        },
+        {
+          "text": "when",
+          "start": 180.889,
+          "end": 181.131
+        },
+        {
+          "text": "the",
+          "start": 181.131,
+          "end": 181.313
+        },
+        {
+          "text": "first",
+          "start": 181.313,
+          "end": 181.615
+        },
+        {
+          "text": "plane",
+          "start": 181.615,
+          "end": 181.918
+        },
+        {
+          "text": "dropped",
+          "start": 181.918,
+          "end": 182.342
+        },
+        {
+          "text": "below",
+          "start": 182.342,
+          "end": 182.645
+        }
+      ]
+    },
+    {
+      "start": 182.645,
+      "end": 183.553,
+      "text": "ten gallons.",
+      "words": [
+        {
+          "text": "ten",
+          "start": 182.645,
+          "end": 182.827
+        },
+        {
+          "text": "gallons.",
+          "start": 182.827,
+          "end": 183.553
+        }
+      ]
+    },
+    {
+      "start": 183.553,
+      "end": 185.249,
+      "text": "Night fell over a rough sea under",
+      "words": [
+        {
+          "text": "Night",
+          "start": 183.553,
+          "end": 183.856
+        },
+        {
+          "text": "fell",
+          "start": 183.856,
+          "end": 184.098
+        },
+        {
+          "text": "over",
+          "start": 184.098,
+          "end": 184.341
+        },
+        {
+          "text": "a",
+          "start": 184.341,
+          "end": 184.462
+        },
+        {
+          "text": "rough",
+          "start": 184.462,
+          "end": 184.765
+        },
+        {
+          "text": "sea",
+          "start": 184.765,
+          "end": 184.946
+        },
+        {
+          "text": "under",
+          "start": 184.946,
+          "end": 185.249
+        }
+      ]
+    },
+    {
+      "start": 185.249,
+      "end": 187.732,
+      "text": "heavy overcast, with the fuel almost gone.",
+      "words": [
+        {
+          "text": "heavy",
+          "start": 185.249,
+          "end": 185.552
+        },
+        {
+          "text": "overcast,",
+          "start": 185.552,
+          "end": 186.157
+        },
+        {
+          "text": "with",
+          "start": 186.157,
+          "end": 186.4
+        },
+        {
+          "text": "the",
+          "start": 186.4,
+          "end": 186.581
+        },
+        {
+          "text": "fuel",
+          "start": 186.581,
+          "end": 186.824
+        },
+        {
+          "text": "almost",
+          "start": 186.824,
+          "end": 187.187
+        },
+        {
+          "text": "gone.",
+          "start": 187.187,
+          "end": 187.732
+        }
+      ]
+    },
+    {
+      "start": 187.732,
+      "end": 189.791,
+      "text": "After that, the radio went silent.",
+      "words": [
+        {
+          "text": "After",
+          "start": 187.732,
+          "end": 188.035
+        },
+        {
+          "text": "that,",
+          "start": 188.035,
+          "end": 188.398
+        },
+        {
+          "text": "the",
+          "start": 188.398,
+          "end": 188.58
+        },
+        {
+          "text": "radio",
+          "start": 188.58,
+          "end": 188.883
+        },
+        {
+          "text": "went",
+          "start": 188.883,
+          "end": 189.125
+        },
+        {
+          "text": "silent.",
+          "start": 189.125,
+          "end": 189.791
+        }
+      ]
+    },
+    {
+      "start": 189.791,
+      "end": 192.274,
+      "text": "Flight Nineteen was never heard from again.",
+      "words": [
+        {
+          "text": "Flight",
+          "start": 189.791,
+          "end": 190.154
+        },
+        {
+          "text": "Nineteen",
+          "start": 190.154,
+          "end": 190.639
+        },
+        {
+          "text": "was",
+          "start": 190.639,
+          "end": 190.82
+        },
+        {
+          "text": "never",
+          "start": 190.82,
+          "end": 191.123
+        },
+        {
+          "text": "heard",
+          "start": 191.123,
+          "end": 191.426
+        },
+        {
+          "text": "from",
+          "start": 191.426,
+          "end": 191.668
+        },
+        {
+          "text": "again.",
+          "start": 191.668,
+          "end": 192.274
+        }
+      ]
+    },
+    {
+      "start": 192.274,
+      "end": 194.454,
+      "text": "Search aircraft took off from fields along",
+      "words": [
+        {
+          "text": "Search",
+          "start": 192.274,
+          "end": 192.637
+        },
+        {
+          "text": "aircraft",
+          "start": 192.637,
+          "end": 193.122
+        },
+        {
+          "text": "took",
+          "start": 193.122,
+          "end": 193.364
+        },
+        {
+          "text": "off",
+          "start": 193.364,
+          "end": 193.546
+        },
+        {
+          "text": "from",
+          "start": 193.546,
+          "end": 193.788
+        },
+        {
+          "text": "fields",
+          "start": 193.788,
+          "end": 194.151
+        },
+        {
+          "text": "along",
+          "start": 194.151,
+          "end": 194.454
+        }
+      ]
+    },
+    {
+      "start": 194.454,
+      "end": 195.665,
+      "text": "the Florida coast.",
+      "words": [
+        {
+          "text": "the",
+          "start": 194.454,
+          "end": 194.636
+        },
+        {
+          "text": "Florida",
+          "start": 194.636,
+          "end": 195.06
+        },
+        {
+          "text": "coast.",
+          "start": 195.06,
+          "end": 195.665
+        }
+      ]
+    },
+    {
+      "start": 195.665,
+      "end": 197.785,
+      "text": "Among them were two Martin Mariner flying",
+      "words": [
+        {
+          "text": "Among",
+          "start": 195.665,
+          "end": 195.968
+        },
+        {
+          "text": "them",
+          "start": 195.968,
+          "end": 196.21
+        },
+        {
+          "text": "were",
+          "start": 196.21,
+          "end": 196.452
+        },
+        {
+          "text": "two",
+          "start": 196.452,
+          "end": 196.634
+        },
+        {
+          "text": "Martin",
+          "start": 196.634,
+          "end": 196.997
+        },
+        {
+          "text": "Mariner",
+          "start": 196.997,
+          "end": 197.421
+        },
+        {
+          "text": "flying",
+          "start": 197.421,
+          "end": 197.785
+        }
+      ]
+    },
+    {
+      "start": 197.785,
+      "end": 200.025,
+      "text": "boats from Naval Air Station Banana River,",
+      "words": [
+        {
+          "text": "boats",
+          "start": 197.785,
+          "end": 198.087
+        },
+        {
+          "text": "from",
+          "start": 198.087,
+          "end": 198.33
+        },
+        {
+          "text": "Naval",
+          "start": 198.33,
+          "end": 198.632
+        },
+        {
+          "text": "Air",
+          "start": 198.632,
+          "end": 198.814
+        },
+        {
+          "text": "Station",
+          "start": 198.814,
+          "end": 199.238
+        },
+        {
+          "text": "Banana",
+          "start": 199.238,
+          "end": 199.601
+        },
+        {
+          "text": "River,",
+          "start": 199.601,
+          "end": 200.025
+        }
+      ]
+    },
+    {
+      "start": 200.025,
+      "end": 201.963,
+      "text": "sent to the area where Flight Nineteen",
+      "words": [
+        {
+          "text": "sent",
+          "start": 200.025,
+          "end": 200.268
+        },
+        {
+          "text": "to",
+          "start": 200.268,
+          "end": 200.389
+        },
+        {
+          "text": "the",
+          "start": 200.389,
+          "end": 200.57
+        },
+        {
+          "text": "area",
+          "start": 200.57,
+          "end": 200.813
+        },
+        {
+          "text": "where",
+          "start": 200.813,
+          "end": 201.115
+        },
+        {
+          "text": "Flight",
+          "start": 201.115,
+          "end": 201.479
+        },
+        {
+          "text": "Nineteen",
+          "start": 201.479,
+          "end": 201.963
+        }
+      ]
+    },
+    {
+      "start": 201.963,
+      "end": 203.114,
+      "text": "was thought to be.",
+      "words": [
+        {
+          "text": "was",
+          "start": 201.963,
+          "end": 202.145
+        },
+        {
+          "text": "thought",
+          "start": 202.145,
+          "end": 202.569
+        },
+        {
+          "text": "to",
+          "start": 202.569,
+          "end": 202.69
+        },
+        {
+          "text": "be.",
+          "start": 202.69,
+          "end": 203.114
+        }
+      ]
+    },
+    {
+      "start": 203.114,
+      "end": 205.839,
+      "text": "One of them, Training Forty-Nine, carried thirteen",
+      "words": [
+        {
+          "text": "One",
+          "start": 203.114,
+          "end": 203.296
+        },
+        {
+          "text": "of",
+          "start": 203.296,
+          "end": 203.417
+        },
+        {
+          "text": "them,",
+          "start": 203.417,
+          "end": 203.78
+        },
+        {
+          "text": "Training",
+          "start": 203.78,
+          "end": 204.264
+        },
+        {
+          "text": "Forty-Nine,",
+          "start": 204.264,
+          "end": 204.931
+        },
+        {
+          "text": "carried",
+          "start": 204.931,
+          "end": 205.354
+        },
+        {
+          "text": "thirteen",
+          "start": 205.354,
+          "end": 205.839
+        }
+      ]
+    },
+    {
+      "start": 205.839,
+      "end": 206.323,
+      "text": "men.",
+      "words": [
+        {
+          "text": "men.",
+          "start": 205.839,
+          "end": 206.323
+        }
+      ]
+    },
+    {
+      "start": 206.323,
+      "end": 207.777,
+      "text": "It made its last radio call at",
+      "words": [
+        {
+          "text": "It",
+          "start": 206.323,
+          "end": 206.445
+        },
+        {
+          "text": "made",
+          "start": 206.445,
+          "end": 206.687
+        },
+        {
+          "text": "its",
+          "start": 206.687,
+          "end": 206.868
+        },
+        {
+          "text": "last",
+          "start": 206.868,
+          "end": 207.111
+        },
+        {
+          "text": "radio",
+          "start": 207.111,
+          "end": 207.413
+        },
+        {
+          "text": "call",
+          "start": 207.413,
+          "end": 207.656
+        },
+        {
+          "text": "at",
+          "start": 207.656,
+          "end": 207.777
+        }
+      ]
+    },
+    {
+      "start": 207.777,
+      "end": 208.867,
+      "text": "seven thirty p.m.",
+      "words": [
+        {
+          "text": "seven",
+          "start": 207.777,
+          "end": 208.08
+        },
+        {
+          "text": "thirty",
+          "start": 208.08,
+          "end": 208.443
+        },
+        {
+          "text": "p.m.",
+          "start": 208.443,
+          "end": 208.867
+        }
+      ]
+    },
+    {
+      "start": 208.867,
+      "end": 210.684,
+      "text": "and was never heard from again.",
+      "words": [
+        {
+          "text": "and",
+          "start": 208.867,
+          "end": 209.049
+        },
+        {
+          "text": "was",
+          "start": 209.049,
+          "end": 209.23
+        },
+        {
+          "text": "never",
+          "start": 209.23,
+          "end": 209.533
+        },
+        {
+          "text": "heard",
+          "start": 209.533,
+          "end": 209.836
+        },
+        {
+          "text": "from",
+          "start": 209.836,
+          "end": 210.078
+        },
+        {
+          "text": "again.",
+          "start": 210.078,
+          "end": 210.684
+        }
+      ]
+    },
+    {
+      "start": 210.684,
+      "end": 212.743,
+      "text": "At seven fifty, the tanker Gaines Mills",
+      "words": [
+        {
+          "text": "At",
+          "start": 210.684,
+          "end": 210.805
+        },
+        {
+          "text": "seven",
+          "start": 210.805,
+          "end": 211.108
+        },
+        {
+          "text": "fifty,",
+          "start": 211.108,
+          "end": 211.531
+        },
+        {
+          "text": "the",
+          "start": 211.531,
+          "end": 211.713
+        },
+        {
+          "text": "tanker",
+          "start": 211.713,
+          "end": 212.077
+        },
+        {
+          "text": "Gaines",
+          "start": 212.077,
+          "end": 212.44
+        },
+        {
+          "text": "Mills",
+          "start": 212.44,
+          "end": 212.743
+        }
+      ]
+    },
+    {
+      "start": 212.743,
+      "end": 214.681,
+      "text": "reported a burst of flames a hundred",
+      "words": [
+        {
+          "text": "reported",
+          "start": 212.743,
+          "end": 213.227
+        },
+        {
+          "text": "a",
+          "start": 213.227,
+          "end": 213.348
+        },
+        {
+          "text": "burst",
+          "start": 213.348,
+          "end": 213.651
+        },
+        {
+          "text": "of",
+          "start": 213.651,
+          "end": 213.772
+        },
+        {
+          "text": "flames",
+          "start": 213.772,
+          "end": 214.136
+        },
+        {
+          "text": "a",
+          "start": 214.136,
+          "end": 214.257
+        },
+        {
+          "text": "hundred",
+          "start": 214.257,
+          "end": 214.681
+        }
+      ]
+    },
+    {
+      "start": 214.681,
+      "end": 217.103,
+      "text": "feet high, burning for about ten minutes.",
+      "words": [
+        {
+          "text": "feet",
+          "start": 214.681,
+          "end": 214.923
+        },
+        {
+          "text": "high,",
+          "start": 214.923,
+          "end": 215.286
+        },
+        {
+          "text": "burning",
+          "start": 215.286,
+          "end": 215.71
+        },
+        {
+          "text": "for",
+          "start": 215.71,
+          "end": 215.892
+        },
+        {
+          "text": "about",
+          "start": 215.892,
+          "end": 216.195
+        },
+        {
+          "text": "ten",
+          "start": 216.195,
+          "end": 216.376
+        },
+        {
+          "text": "minutes.",
+          "start": 216.376,
+          "end": 217.103
+        }
+      ]
+    },
+    {
+      "start": 217.103,
+      "end": 218.799,
+      "text": "The crew passed through a pool of",
+      "words": [
+        {
+          "text": "The",
+          "start": 217.103,
+          "end": 217.285
+        },
+        {
+          "text": "crew",
+          "start": 217.285,
+          "end": 217.527
+        },
+        {
+          "text": "passed",
+          "start": 217.527,
+          "end": 217.89
+        },
+        {
+          "text": "through",
+          "start": 217.89,
+          "end": 218.314
+        },
+        {
+          "text": "a",
+          "start": 218.314,
+          "end": 218.435
+        },
+        {
+          "text": "pool",
+          "start": 218.435,
+          "end": 218.677
+        },
+        {
+          "text": "of",
+          "start": 218.677,
+          "end": 218.799
+        }
+      ]
+    },
+    {
+      "start": 218.799,
+      "end": 221.281,
+      "text": "oil, searched with searchlights, and found no",
+      "words": [
+        {
+          "text": "oil,",
+          "start": 218.799,
+          "end": 219.101
+        },
+        {
+          "text": "searched",
+          "start": 219.101,
+          "end": 219.586
+        },
+        {
+          "text": "with",
+          "start": 219.586,
+          "end": 219.828
+        },
+        {
+          "text": "searchlights,",
+          "start": 219.828,
+          "end": 220.676
+        },
+        {
+          "text": "and",
+          "start": 220.676,
+          "end": 220.858
+        },
+        {
+          "text": "found",
+          "start": 220.858,
+          "end": 221.16
+        },
+        {
+          "text": "no",
+          "start": 221.16,
+          "end": 221.281
+        }
+      ]
+    },
+    {
+      "start": 221.281,
+      "end": 222.129,
+      "text": "survivors.",
+      "words": [
+        {
+          "text": "survivors.",
+          "start": 221.281,
+          "end": 222.129
+        }
+      ]
+    },
+    {
+      "start": 222.129,
+      "end": 224.915,
+      "text": "The escort carrier Solomons, tracking both Mariners",
+      "words": [
+        {
+          "text": "The",
+          "start": 222.129,
+          "end": 222.311
+        },
+        {
+          "text": "escort",
+          "start": 222.311,
+          "end": 222.674
+        },
+        {
+          "text": "carrier",
+          "start": 222.674,
+          "end": 223.098
+        },
+        {
+          "text": "Solomons,",
+          "start": 223.098,
+          "end": 223.704
+        },
+        {
+          "text": "tracking",
+          "start": 223.704,
+          "end": 224.188
+        },
+        {
+          "text": "both",
+          "start": 224.188,
+          "end": 224.43
+        },
+        {
+          "text": "Mariners",
+          "start": 224.43,
+          "end": 224.915
+        }
+      ]
+    },
+    {
+      "start": 224.915,
+      "end": 226.792,
+      "text": "on radar, saw one disappear from the",
+      "words": [
+        {
+          "text": "on",
+          "start": 224.915,
+          "end": 225.036
+        },
+        {
+          "text": "radar,",
+          "start": 225.036,
+          "end": 225.46
+        },
+        {
+          "text": "saw",
+          "start": 225.46,
+          "end": 225.642
+        },
+        {
+          "text": "one",
+          "start": 225.642,
+          "end": 225.823
+        },
+        {
+          "text": "disappear",
+          "start": 225.823,
+          "end": 226.368
+        },
+        {
+          "text": "from",
+          "start": 226.368,
+          "end": 226.611
+        },
+        {
+          "text": "the",
+          "start": 226.611,
+          "end": 226.792
+        }
+      ]
+    },
+    {
+      "start": 226.792,
+      "end": 228.488,
+      "text": "screen at the same position.",
+      "words": [
+        {
+          "text": "screen",
+          "start": 226.792,
+          "end": 227.156
+        },
+        {
+          "text": "at",
+          "start": 227.156,
+          "end": 227.277
+        },
+        {
+          "text": "the",
+          "start": 227.277,
+          "end": 227.458
+        },
+        {
+          "text": "same",
+          "start": 227.458,
+          "end": 227.701
+        },
+        {
+          "text": "position.",
+          "start": 227.701,
+          "end": 228.488
+        }
+      ]
+    },
+    {
+      "start": 228.488,
+      "end": 231.152,
+      "text": "Mariners were nicknamed flying gas tanks, because",
+      "words": [
+        {
+          "text": "Mariners",
+          "start": 228.488,
+          "end": 228.972
+        },
+        {
+          "text": "were",
+          "start": 228.972,
+          "end": 229.215
+        },
+        {
+          "text": "nicknamed",
+          "start": 229.215,
+          "end": 229.76
+        },
+        {
+          "text": "flying",
+          "start": 229.76,
+          "end": 230.123
+        },
+        {
+          "text": "gas",
+          "start": 230.123,
+          "end": 230.305
+        },
+        {
+          "text": "tanks,",
+          "start": 230.305,
+          "end": 230.729
+        },
+        {
+          "text": "because",
+          "start": 230.729,
+          "end": 231.152
+        }
+      ]
+    },
+    {
+      "start": 231.152,
+      "end": 232.969,
+      "text": "fuel vapor could build up inside the",
+      "words": [
+        {
+          "text": "fuel",
+          "start": 231.152,
+          "end": 231.395
+        },
+        {
+          "text": "vapor",
+          "start": 231.395,
+          "end": 231.698
+        },
+        {
+          "text": "could",
+          "start": 231.698,
+          "end": 232.0
+        },
+        {
+          "text": "build",
+          "start": 232.0,
+          "end": 232.303
+        },
+        {
+          "text": "up",
+          "start": 232.303,
+          "end": 232.424
+        },
+        {
+          "text": "inside",
+          "start": 232.424,
+          "end": 232.788
+        },
+        {
+          "text": "the",
+          "start": 232.788,
+          "end": 232.969
+        }
+      ]
+    },
+    {
+      "start": 232.969,
+      "end": 233.514,
+      "text": "hull.",
+      "words": [
+        {
+          "text": "hull.",
+          "start": 232.969,
+          "end": 233.514
+        }
+      ]
+    },
+    {
+      "start": 233.514,
+      "end": 235.089,
+      "text": "Over the next five days, one of",
+      "words": [
+        {
+          "text": "Over",
+          "start": 233.514,
+          "end": 233.757
+        },
+        {
+          "text": "the",
+          "start": 233.757,
+          "end": 233.938
+        },
+        {
+          "text": "next",
+          "start": 233.938,
+          "end": 234.18
+        },
+        {
+          "text": "five",
+          "start": 234.18,
+          "end": 234.423
+        },
+        {
+          "text": "days,",
+          "start": 234.423,
+          "end": 234.786
+        },
+        {
+          "text": "one",
+          "start": 234.786,
+          "end": 234.968
+        },
+        {
+          "text": "of",
+          "start": 234.968,
+          "end": 235.089
+        }
+      ]
+    },
+    {
+      "start": 235.089,
+      "end": 236.845,
+      "text": "the largest air and sea searches in",
+      "words": [
+        {
+          "text": "the",
+          "start": 235.089,
+          "end": 235.27
+        },
+        {
+          "text": "largest",
+          "start": 235.27,
+          "end": 235.694
+        },
+        {
+          "text": "air",
+          "start": 235.694,
+          "end": 235.876
+        },
+        {
+          "text": "and",
+          "start": 235.876,
+          "end": 236.058
+        },
+        {
+          "text": "sea",
+          "start": 236.058,
+          "end": 236.239
+        },
+        {
+          "text": "searches",
+          "start": 236.239,
+          "end": 236.724
+        },
+        {
+          "text": "in",
+          "start": 236.724,
+          "end": 236.845
+        }
+      ]
+    },
+    {
+      "start": 236.845,
+      "end": 238.965,
+      "text": "history covered the ocean and the Florida",
+      "words": [
+        {
+          "text": "history",
+          "start": 236.845,
+          "end": 237.269
+        },
+        {
+          "text": "covered",
+          "start": 237.269,
+          "end": 237.693
+        },
+        {
+          "text": "the",
+          "start": 237.693,
+          "end": 237.875
+        },
+        {
+          "text": "ocean",
+          "start": 237.875,
+          "end": 238.177
+        },
+        {
+          "text": "and",
+          "start": 238.177,
+          "end": 238.359
+        },
+        {
+          "text": "the",
+          "start": 238.359,
+          "end": 238.541
+        },
+        {
+          "text": "Florida",
+          "start": 238.541,
+          "end": 238.965
+        }
+      ]
+    },
+    {
+      "start": 238.965,
+      "end": 239.57,
+      "text": "coast.",
+      "words": [
+        {
+          "text": "coast.",
+          "start": 238.965,
+          "end": 239.57
+        }
+      ]
+    },
+    {
+      "start": 239.57,
+      "end": 241.932,
+      "text": "Old wrecks and floating debris turned up.",
+      "words": [
+        {
+          "text": "Old",
+          "start": 239.57,
+          "end": 239.752
+        },
+        {
+          "text": "wrecks",
+          "start": 239.752,
+          "end": 240.115
+        },
+        {
+          "text": "and",
+          "start": 240.115,
+          "end": 240.297
+        },
+        {
+          "text": "floating",
+          "start": 240.297,
+          "end": 240.781
+        },
+        {
+          "text": "debris",
+          "start": 240.781,
+          "end": 241.145
+        },
+        {
+          "text": "turned",
+          "start": 241.145,
+          "end": 241.508
+        },
+        {
+          "text": "up.",
+          "start": 241.508,
+          "end": 241.932
+        }
+      ]
+    },
+    {
+      "start": 241.932,
+      "end": 244.475,
+      "text": "Nothing was confirmed as the missing planes.",
+      "words": [
+        {
+          "text": "Nothing",
+          "start": 241.932,
+          "end": 242.356
+        },
+        {
+          "text": "was",
+          "start": 242.356,
+          "end": 242.538
+        },
+        {
+          "text": "confirmed",
+          "start": 242.538,
+          "end": 243.083
+        },
+        {
+          "text": "as",
+          "start": 243.083,
+          "end": 243.204
+        },
+        {
+          "text": "the",
+          "start": 243.204,
+          "end": 243.385
+        },
+        {
+          "text": "missing",
+          "start": 243.385,
+          "end": 243.809
+        },
+        {
+          "text": "planes.",
+          "start": 243.809,
+          "end": 244.475
+        }
+      ]
+    },
+    {
+      "start": 244.475,
+      "end": 246.716,
+      "text": "A Navy board of investigation reviewed the",
+      "words": [
+        {
+          "text": "A",
+          "start": 244.475,
+          "end": 244.597
+        },
+        {
+          "text": "Navy",
+          "start": 244.597,
+          "end": 244.839
+        },
+        {
+          "text": "board",
+          "start": 244.839,
+          "end": 245.142
+        },
+        {
+          "text": "of",
+          "start": 245.142,
+          "end": 245.263
+        },
+        {
+          "text": "investigation",
+          "start": 245.263,
+          "end": 246.05
+        },
+        {
+          "text": "reviewed",
+          "start": 246.05,
+          "end": 246.534
+        },
+        {
+          "text": "the",
+          "start": 246.534,
+          "end": 246.716
+        }
+      ]
+    },
+    {
+      "start": 246.716,
+      "end": 248.472,
+      "text": "radio logs and the testimony.",
+      "words": [
+        {
+          "text": "radio",
+          "start": 246.716,
+          "end": 247.019
+        },
+        {
+          "text": "logs",
+          "start": 247.019,
+          "end": 247.261
+        },
+        {
+          "text": "and",
+          "start": 247.261,
+          "end": 247.443
+        },
+        {
+          "text": "the",
+          "start": 247.443,
+          "end": 247.624
+        },
+        {
+          "text": "testimony.",
+          "start": 247.624,
+          "end": 248.472
+        }
+      ]
+    },
+    {
+      "start": 248.472,
+      "end": 249.865,
+      "text": "Its conclusion was blunt:",
+      "words": [
+        {
+          "text": "Its",
+          "start": 248.472,
+          "end": 248.654
+        },
+        {
+          "text": "conclusion",
+          "start": 248.654,
+          "end": 249.26
+        },
+        {
+          "text": "was",
+          "start": 249.26,
+          "end": 249.441
+        },
+        {
+          "text": "blunt:",
+          "start": 249.441,
+          "end": 249.865
+        }
+      ]
+    },
+    {
+      "start": 249.865,
+      "end": 251.319,
+      "text": "it could not even make a good",
+      "words": [
+        {
+          "text": "it",
+          "start": 249.865,
+          "end": 249.986
+        },
+        {
+          "text": "could",
+          "start": 249.986,
+          "end": 250.289
+        },
+        {
+          "text": "not",
+          "start": 250.289,
+          "end": 250.471
+        },
+        {
+          "text": "even",
+          "start": 250.471,
+          "end": 250.713
+        },
+        {
+          "text": "make",
+          "start": 250.713,
+          "end": 250.955
+        },
+        {
+          "text": "a",
+          "start": 250.955,
+          "end": 251.076
+        },
+        {
+          "text": "good",
+          "start": 251.076,
+          "end": 251.319
+        }
+      ]
+    },
+    {
+      "start": 251.319,
+      "end": 253.135,
+      "text": "guess about what had happened.",
+      "words": [
+        {
+          "text": "guess",
+          "start": 251.319,
+          "end": 251.621
+        },
+        {
+          "text": "about",
+          "start": 251.621,
+          "end": 251.924
+        },
+        {
+          "text": "what",
+          "start": 251.924,
+          "end": 252.166
+        },
+        {
+          "text": "had",
+          "start": 252.166,
+          "end": 252.348
+        },
+        {
+          "text": "happened.",
+          "start": 252.348,
+          "end": 253.135
+        }
+      ]
+    },
+    {
+      "start": 253.135,
+      "end": 253.923,
+      "text": "Evidence one:",
+      "words": [
+        {
+          "text": "Evidence",
+          "start": 253.135,
+          "end": 253.62
+        },
+        {
+          "text": "one:",
+          "start": 253.62,
+          "end": 253.923
+        }
+      ]
+    },
+    {
+      "start": 253.923,
+      "end": 255.376,
+      "text": "the radio transcripts.",
+      "words": [
+        {
+          "text": "the",
+          "start": 253.923,
+          "end": 254.104
+        },
+        {
+          "text": "radio",
+          "start": 254.104,
+          "end": 254.407
+        },
+        {
+          "text": "transcripts.",
+          "start": 254.407,
+          "end": 255.376
+        }
+      ]
+    },
+    {
+      "start": 255.376,
+      "end": 257.919,
+      "text": "They show confusion, not a mystery signal.",
+      "words": [
+        {
+          "text": "They",
+          "start": 255.376,
+          "end": 255.618
+        },
+        {
+          "text": "show",
+          "start": 255.618,
+          "end": 255.86
+        },
+        {
+          "text": "confusion,",
+          "start": 255.86,
+          "end": 256.527
+        },
+        {
+          "text": "not",
+          "start": 256.527,
+          "end": 256.708
+        },
+        {
+          "text": "a",
+          "start": 256.708,
+          "end": 256.829
+        },
+        {
+          "text": "mystery",
+          "start": 256.829,
+          "end": 257.253
+        },
+        {
+          "text": "signal.",
+          "start": 257.253,
+          "end": 257.919
+        }
+      ]
+    },
+    {
+      "start": 257.919,
+      "end": 260.16,
+      "text": "Taylor repeatedly asked the others how long",
+      "words": [
+        {
+          "text": "Taylor",
+          "start": 257.919,
+          "end": 258.283
+        },
+        {
+          "text": "repeatedly",
+          "start": 258.283,
+          "end": 258.888
+        },
+        {
+          "text": "asked",
+          "start": 258.888,
+          "end": 259.191
+        },
+        {
+          "text": "the",
+          "start": 259.191,
+          "end": 259.373
+        },
+        {
+          "text": "others",
+          "start": 259.373,
+          "end": 259.736
+        },
+        {
+          "text": "how",
+          "start": 259.736,
+          "end": 259.918
+        },
+        {
+          "text": "long",
+          "start": 259.918,
+          "end": 260.16
+        }
+      ]
+    },
+    {
+      "start": 260.16,
+      "end": 261.977,
+      "text": "they had flown on each heading.",
+      "words": [
+        {
+          "text": "they",
+          "start": 260.16,
+          "end": 260.402
+        },
+        {
+          "text": "had",
+          "start": 260.402,
+          "end": 260.584
+        },
+        {
+          "text": "flown",
+          "start": 260.584,
+          "end": 260.887
+        },
+        {
+          "text": "on",
+          "start": 260.887,
+          "end": 261.008
+        },
+        {
+          "text": "each",
+          "start": 261.008,
+          "end": 261.25
+        },
+        {
+          "text": "heading.",
+          "start": 261.25,
+          "end": 261.977
+        }
+      ]
+    },
+    {
+      "start": 261.977,
+      "end": 263.43,
+      "text": "He may have had no watch, and",
+      "words": [
+        {
+          "text": "He",
+          "start": 261.977,
+          "end": 262.098
+        },
+        {
+          "text": "may",
+          "start": 262.098,
+          "end": 262.28
+        },
+        {
+          "text": "have",
+          "start": 262.28,
+          "end": 262.522
+        },
+        {
+          "text": "had",
+          "start": 262.522,
+          "end": 262.704
+        },
+        {
+          "text": "no",
+          "start": 262.704,
+          "end": 262.825
+        },
+        {
+          "text": "watch,",
+          "start": 262.825,
+          "end": 263.249
+        },
+        {
+          "text": "and",
+          "start": 263.249,
+          "end": 263.43
+        }
+      ]
+    },
+    {
+      "start": 263.43,
+      "end": 264.944,
+      "text": "the planes had no clocks.",
+      "words": [
+        {
+          "text": "the",
+          "start": 263.43,
+          "end": 263.612
+        },
+        {
+          "text": "planes",
+          "start": 263.612,
+          "end": 263.975
+        },
+        {
+          "text": "had",
+          "start": 263.975,
+          "end": 264.157
+        },
+        {
+          "text": "no",
+          "start": 264.157,
+          "end": 264.278
+        },
+        {
+          "text": "clocks.",
+          "start": 264.278,
+          "end": 264.944
+        }
+      ]
+    },
+    {
+      "start": 264.944,
+      "end": 265.913,
+      "text": "What this proves:",
+      "words": [
+        {
+          "text": "What",
+          "start": 264.944,
+          "end": 265.186
+        },
+        {
+          "text": "this",
+          "start": 265.186,
+          "end": 265.429
+        },
+        {
+          "text": "proves:",
+          "start": 265.429,
+          "end": 265.913
+        }
+      ]
+    },
+    {
+      "start": 265.913,
+      "end": 268.154,
+      "text": "the leader was disoriented, and the flight",
+      "words": [
+        {
+          "text": "the",
+          "start": 265.913,
+          "end": 266.095
+        },
+        {
+          "text": "leader",
+          "start": 266.095,
+          "end": 266.458
+        },
+        {
+          "text": "was",
+          "start": 266.458,
+          "end": 266.64
+        },
+        {
+          "text": "disoriented,",
+          "start": 266.64,
+          "end": 267.427
+        },
+        {
+          "text": "and",
+          "start": 267.427,
+          "end": 267.609
+        },
+        {
+          "text": "the",
+          "start": 267.609,
+          "end": 267.791
+        },
+        {
+          "text": "flight",
+          "start": 267.791,
+          "end": 268.154
+        }
+      ]
+    },
+    {
+      "start": 268.154,
+      "end": 268.881,
+      "text": "was lost.",
+      "words": [
+        {
+          "text": "was",
+          "start": 268.154,
+          "end": 268.336
+        },
+        {
+          "text": "lost.",
+          "start": 268.336,
+          "end": 268.881
+        }
+      ]
+    },
+    {
+      "start": 268.881,
+      "end": 270.516,
+      "text": "What it cannot prove is why.",
+      "words": [
+        {
+          "text": "What",
+          "start": 268.881,
+          "end": 269.123
+        },
+        {
+          "text": "it",
+          "start": 269.123,
+          "end": 269.244
+        },
+        {
+          "text": "cannot",
+          "start": 269.244,
+          "end": 269.607
+        },
+        {
+          "text": "prove",
+          "start": 269.607,
+          "end": 269.91
+        },
+        {
+          "text": "is",
+          "start": 269.91,
+          "end": 270.031
+        },
+        {
+          "text": "why.",
+          "start": 270.031,
+          "end": 270.516
+        }
+      ]
+    },
+    {
+      "start": 270.516,
+      "end": 272.756,
+      "text": "A single compass failure is possible.",
+      "words": [
+        {
+          "text": "A",
+          "start": 270.516,
+          "end": 270.637
+        },
+        {
+          "text": "single",
+          "start": 270.637,
+          "end": 271.0
+        },
+        {
+          "text": "compass",
+          "start": 271.0,
+          "end": 271.424
+        },
+        {
+          "text": "failure",
+          "start": 271.424,
+          "end": 271.848
+        },
+        {
+          "text": "is",
+          "start": 271.848,
+          "end": 271.969
+        },
+        {
+          "text": "possible.",
+          "start": 271.969,
+          "end": 272.756
+        }
+      ]
+    },
+    {
+      "start": 272.756,
+      "end": 274.452,
+      "text": "Two is harder to explain, and the",
+      "words": [
+        {
+          "text": "Two",
+          "start": 272.756,
+          "end": 272.938
+        },
+        {
+          "text": "is",
+          "start": 272.938,
+          "end": 273.059
+        },
+        {
+          "text": "harder",
+          "start": 273.059,
+          "end": 273.422
+        },
+        {
+          "text": "to",
+          "start": 273.422,
+          "end": 273.544
+        },
+        {
+          "text": "explain,",
+          "start": 273.544,
+          "end": 274.089
+        },
+        {
+          "text": "and",
+          "start": 274.089,
+          "end": 274.27
+        },
+        {
+          "text": "the",
+          "start": 274.27,
+          "end": 274.452
+        }
+      ]
+    },
+    {
+      "start": 274.452,
+      "end": 276.693,
+      "text": "planes were never found to be examined.",
+      "words": [
+        {
+          "text": "planes",
+          "start": 274.452,
+          "end": 274.815
+        },
+        {
+          "text": "were",
+          "start": 274.815,
+          "end": 275.058
+        },
+        {
+          "text": "never",
+          "start": 275.058,
+          "end": 275.36
+        },
+        {
+          "text": "found",
+          "start": 275.36,
+          "end": 275.663
+        },
+        {
+          "text": "to",
+          "start": 275.663,
+          "end": 275.784
+        },
+        {
+          "text": "be",
+          "start": 275.784,
+          "end": 275.905
+        },
+        {
+          "text": "examined.",
+          "start": 275.905,
+          "end": 276.693
+        }
+      ]
+    },
+    {
+      "start": 276.693,
+      "end": 277.48,
+      "text": "Evidence two:",
+      "words": [
+        {
+          "text": "Evidence",
+          "start": 276.693,
+          "end": 277.177
+        },
+        {
+          "text": "two:",
+          "start": 277.177,
+          "end": 277.48
+        }
+      ]
+    },
+    {
+      "start": 277.48,
+      "end": 278.388,
+      "text": "the weather.",
+      "words": [
+        {
+          "text": "the",
+          "start": 277.48,
+          "end": 277.662
+        },
+        {
+          "text": "weather.",
+          "start": 277.662,
+          "end": 278.388
+        }
+      ]
+    },
+    {
+      "start": 278.388,
+      "end": 280.084,
+      "text": "A front was closing in with rough",
+      "words": [
+        {
+          "text": "A",
+          "start": 278.388,
+          "end": 278.509
+        },
+        {
+          "text": "front",
+          "start": 278.509,
+          "end": 278.812
+        },
+        {
+          "text": "was",
+          "start": 278.812,
+          "end": 278.994
+        },
+        {
+          "text": "closing",
+          "start": 278.994,
+          "end": 279.418
+        },
+        {
+          "text": "in",
+          "start": 279.418,
+          "end": 279.539
+        },
+        {
+          "text": "with",
+          "start": 279.539,
+          "end": 279.781
+        },
+        {
+          "text": "rough",
+          "start": 279.781,
+          "end": 280.084
+        }
+      ]
+    },
+    {
+      "start": 280.084,
+      "end": 281.961,
+      "text": "seas and strong winds, and a tanker",
+      "words": [
+        {
+          "text": "seas",
+          "start": 280.084,
+          "end": 280.326
+        },
+        {
+          "text": "and",
+          "start": 280.326,
+          "end": 280.508
+        },
+        {
+          "text": "strong",
+          "start": 280.508,
+          "end": 280.871
+        },
+        {
+          "text": "winds,",
+          "start": 280.871,
+          "end": 281.295
+        },
+        {
+          "text": "and",
+          "start": 281.295,
+          "end": 281.477
+        },
+        {
+          "text": "a",
+          "start": 281.477,
+          "end": 281.598
+        },
+        {
+          "text": "tanker",
+          "start": 281.598,
+          "end": 281.961
+        }
+      ]
+    },
+    {
+      "start": 281.961,
+      "end": 283.96,
+      "text": "nearby reported tremendous seas.",
+      "words": [
+        {
+          "text": "nearby",
+          "start": 281.961,
+          "end": 282.325
+        },
+        {
+          "text": "reported",
+          "start": 282.325,
+          "end": 282.809
+        },
+        {
+          "text": "tremendous",
+          "start": 282.809,
+          "end": 283.415
+        },
+        {
+          "text": "seas.",
+          "start": 283.415,
+          "end": 283.96
+        }
+      ]
+    },
+    {
+      "start": 283.96,
+      "end": 286.261,
+      "text": "In those conditions, ditching an Avenger at",
+      "words": [
+        {
+          "text": "In",
+          "start": 283.96,
+          "end": 284.081
+        },
+        {
+          "text": "those",
+          "start": 284.081,
+          "end": 284.384
+        },
+        {
+          "text": "conditions,",
+          "start": 284.384,
+          "end": 285.11
+        },
+        {
+          "text": "ditching",
+          "start": 285.11,
+          "end": 285.595
+        },
+        {
+          "text": "an",
+          "start": 285.595,
+          "end": 285.716
+        },
+        {
+          "text": "Avenger",
+          "start": 285.716,
+          "end": 286.14
+        },
+        {
+          "text": "at",
+          "start": 286.14,
+          "end": 286.261
+        }
+      ]
+    },
+    {
+      "start": 286.261,
+      "end": 288.865,
+      "text": "night would almost certainly have been fatal.",
+      "words": [
+        {
+          "text": "night",
+          "start": 286.261,
+          "end": 286.564
+        },
+        {
+          "text": "would",
+          "start": 286.564,
+          "end": 286.866
+        },
+        {
+          "text": "almost",
+          "start": 286.866,
+          "end": 287.23
+        },
+        {
+          "text": "certainly",
+          "start": 287.23,
+          "end": 287.775
+        },
+        {
+          "text": "have",
+          "start": 287.775,
+          "end": 288.017
+        },
+        {
+          "text": "been",
+          "start": 288.017,
+          "end": 288.259
+        },
+        {
+          "text": "fatal.",
+          "start": 288.259,
+          "end": 288.865
+        }
+      ]
+    },
+    {
+      "start": 288.865,
+      "end": 289.773,
+      "text": "Evidence three:",
+      "words": [
+        {
+          "text": "Evidence",
+          "start": 288.865,
+          "end": 289.349
+        },
+        {
+          "text": "three:",
+          "start": 289.349,
+          "end": 289.773
+        }
+      ]
+    },
+    {
+      "start": 289.773,
+      "end": 290.863,
+      "text": "Taylor himself.",
+      "words": [
+        {
+          "text": "Taylor",
+          "start": 289.773,
+          "end": 290.137
+        },
+        {
+          "text": "himself.",
+          "start": 290.137,
+          "end": 290.863
+        }
+      ]
+    },
+    {
+      "start": 290.863,
+      "end": 292.559,
+      "text": "His record showed he had been lost",
+      "words": [
+        {
+          "text": "His",
+          "start": 290.863,
+          "end": 291.045
+        },
+        {
+          "text": "record",
+          "start": 291.045,
+          "end": 291.408
+        },
+        {
+          "text": "showed",
+          "start": 291.408,
+          "end": 291.772
+        },
+        {
+          "text": "he",
+          "start": 291.772,
+          "end": 291.893
+        },
+        {
+          "text": "had",
+          "start": 291.893,
+          "end": 292.075
+        },
+        {
+          "text": "been",
+          "start": 292.075,
+          "end": 292.317
+        },
+        {
+          "text": "lost",
+          "start": 292.317,
+          "end": 292.559
+        }
+      ]
+    },
+    {
+      "start": 292.559,
+      "end": 294.739,
+      "text": "on three earlier flights, ditching at sea",
+      "words": [
+        {
+          "text": "on",
+          "start": 292.559,
+          "end": 292.68
+        },
+        {
+          "text": "three",
+          "start": 292.68,
+          "end": 292.983
+        },
+        {
+          "text": "earlier",
+          "start": 292.983,
+          "end": 293.407
+        },
+        {
+          "text": "flights,",
+          "start": 293.407,
+          "end": 293.952
+        },
+        {
+          "text": "ditching",
+          "start": 293.952,
+          "end": 294.436
+        },
+        {
+          "text": "at",
+          "start": 294.436,
+          "end": 294.557
+        },
+        {
+          "text": "sea",
+          "start": 294.557,
+          "end": 294.739
+        }
+      ]
+    },
+    {
+      "start": 294.739,
+      "end": 295.345,
+      "text": "twice.",
+      "words": [
+        {
+          "text": "twice.",
+          "start": 294.739,
+          "end": 295.345
+        }
+      ]
+    },
+    {
+      "start": 295.345,
+      "end": 296.677,
+      "text": "He had asked not to fly that",
+      "words": [
+        {
+          "text": "He",
+          "start": 295.345,
+          "end": 295.466
+        },
+        {
+          "text": "had",
+          "start": 295.466,
+          "end": 295.647
+        },
+        {
+          "text": "asked",
+          "start": 295.647,
+          "end": 295.95
+        },
+        {
+          "text": "not",
+          "start": 295.95,
+          "end": 296.132
+        },
+        {
+          "text": "to",
+          "start": 296.132,
+          "end": 296.253
+        },
+        {
+          "text": "fly",
+          "start": 296.253,
+          "end": 296.435
+        },
+        {
+          "text": "that",
+          "start": 296.435,
+          "end": 296.677
+        }
+      ]
+    },
+    {
+      "start": 296.677,
+      "end": 297.161,
+      "text": "day.",
+      "words": [
+        {
+          "text": "day.",
+          "start": 296.677,
+          "end": 297.161
+        }
+      ]
+    },
+    {
+      "start": 297.161,
+      "end": 299.402,
+      "text": "Rumors of drinking or personal trouble were",
+      "words": [
+        {
+          "text": "Rumors",
+          "start": 297.161,
+          "end": 297.525
+        },
+        {
+          "text": "of",
+          "start": 297.525,
+          "end": 297.646
+        },
+        {
+          "text": "drinking",
+          "start": 297.646,
+          "end": 298.13
+        },
+        {
+          "text": "or",
+          "start": 298.13,
+          "end": 298.252
+        },
+        {
+          "text": "personal",
+          "start": 298.252,
+          "end": 298.736
+        },
+        {
+          "text": "trouble",
+          "start": 298.736,
+          "end": 299.16
+        },
+        {
+          "text": "were",
+          "start": 299.16,
+          "end": 299.402
+        }
+      ]
+    },
+    {
+      "start": 299.402,
+      "end": 300.371,
+      "text": "never proven.",
+      "words": [
+        {
+          "text": "never",
+          "start": 299.402,
+          "end": 299.705
+        },
+        {
+          "text": "proven.",
+          "start": 299.705,
+          "end": 300.371
+        }
+      ]
+    },
+    {
+      "start": 300.371,
+      "end": 302.37,
+      "text": "Theory one, the Navy's first finding:",
+      "words": [
+        {
+          "text": "Theory",
+          "start": 300.371,
+          "end": 300.734
+        },
+        {
+          "text": "one,",
+          "start": 300.734,
+          "end": 301.037
+        },
+        {
+          "text": "the",
+          "start": 301.037,
+          "end": 301.219
+        },
+        {
+          "text": "Navy's",
+          "start": 301.219,
+          "end": 301.522
+        },
+        {
+          "text": "first",
+          "start": 301.522,
+          "end": 301.824
+        },
+        {
+          "text": "finding:",
+          "start": 301.824,
+          "end": 302.37
+        }
+      ]
+    },
+    {
+      "start": 302.37,
+      "end": 303.278,
+      "text": "pilot error.",
+      "words": [
+        {
+          "text": "pilot",
+          "start": 302.37,
+          "end": 302.672
+        },
+        {
+          "text": "error.",
+          "start": 302.672,
+          "end": 303.278
+        }
+      ]
+    },
+    {
+      "start": 303.278,
+      "end": 305.337,
+      "text": "The board said Taylor became so confused",
+      "words": [
+        {
+          "text": "The",
+          "start": 303.278,
+          "end": 303.46
+        },
+        {
+          "text": "board",
+          "start": 303.46,
+          "end": 303.762
+        },
+        {
+          "text": "said",
+          "start": 303.762,
+          "end": 304.005
+        },
+        {
+          "text": "Taylor",
+          "start": 304.005,
+          "end": 304.368
+        },
+        {
+          "text": "became",
+          "start": 304.368,
+          "end": 304.731
+        },
+        {
+          "text": "so",
+          "start": 304.731,
+          "end": 304.852
+        },
+        {
+          "text": "confused",
+          "start": 304.852,
+          "end": 305.337
+        }
+      ]
+    },
+    {
+      "start": 305.337,
+      "end": 307.456,
+      "text": "that he suffered something akin to mental",
+      "words": [
+        {
+          "text": "that",
+          "start": 305.337,
+          "end": 305.579
+        },
+        {
+          "text": "he",
+          "start": 305.579,
+          "end": 305.7
+        },
+        {
+          "text": "suffered",
+          "start": 305.7,
+          "end": 306.185
+        },
+        {
+          "text": "something",
+          "start": 306.185,
+          "end": 306.73
+        },
+        {
+          "text": "akin",
+          "start": 306.73,
+          "end": 306.972
+        },
+        {
+          "text": "to",
+          "start": 306.972,
+          "end": 307.093
+        },
+        {
+          "text": "mental",
+          "start": 307.093,
+          "end": 307.456
+        }
+      ]
+    },
+    {
+      "start": 307.456,
+      "end": 308.365,
+      "text": "aberration.",
+      "words": [
+        {
+          "text": "aberration.",
+          "start": 307.456,
+          "end": 308.365
+        }
+      ]
+    },
+    {
+      "start": 308.365,
+      "end": 309.515,
+      "text": "His mother objected:",
+      "words": [
+        {
+          "text": "His",
+          "start": 308.365,
+          "end": 308.546
+        },
+        {
+          "text": "mother",
+          "start": 308.546,
+          "end": 308.91
+        },
+        {
+          "text": "objected:",
+          "start": 308.91,
+          "end": 309.515
+        }
+      ]
+    },
+    {
+      "start": 309.515,
+      "end": 311.332,
+      "text": "there were no bodies, no planes and",
+      "words": [
+        {
+          "text": "there",
+          "start": 309.515,
+          "end": 309.818
+        },
+        {
+          "text": "were",
+          "start": 309.818,
+          "end": 310.06
+        },
+        {
+          "text": "no",
+          "start": 310.06,
+          "end": 310.182
+        },
+        {
+          "text": "bodies,",
+          "start": 310.182,
+          "end": 310.666
+        },
+        {
+          "text": "no",
+          "start": 310.666,
+          "end": 310.787
+        },
+        {
+          "text": "planes",
+          "start": 310.787,
+          "end": 311.151
+        },
+        {
+          "text": "and",
+          "start": 311.151,
+          "end": 311.332
+        }
+      ]
+    },
+    {
+      "start": 311.332,
+      "end": 312.241,
+      "text": "no evidence.",
+      "words": [
+        {
+          "text": "no",
+          "start": 311.332,
+          "end": 311.453
+        },
+        {
+          "text": "evidence.",
+          "start": 311.453,
+          "end": 312.241
+        }
+      ]
+    },
+    {
+      "start": 312.241,
+      "end": 314.481,
+      "text": "With an attorney, she petitioned the Board",
+      "words": [
+        {
+          "text": "With",
+          "start": 312.241,
+          "end": 312.483
+        },
+        {
+          "text": "an",
+          "start": 312.483,
+          "end": 312.604
+        },
+        {
+          "text": "attorney,",
+          "start": 312.604,
+          "end": 313.21
+        },
+        {
+          "text": "she",
+          "start": 313.21,
+          "end": 313.391
+        },
+        {
+          "text": "petitioned",
+          "start": 313.391,
+          "end": 313.997
+        },
+        {
+          "text": "the",
+          "start": 313.997,
+          "end": 314.178
+        },
+        {
+          "text": "Board",
+          "start": 314.178,
+          "end": 314.481
+        }
+      ]
+    },
+    {
+      "start": 314.481,
+      "end": 316.843,
+      "text": "for Correction of Naval Records, which found",
+      "words": [
+        {
+          "text": "for",
+          "start": 314.481,
+          "end": 314.663
+        },
+        {
+          "text": "Correction",
+          "start": 314.663,
+          "end": 315.269
+        },
+        {
+          "text": "of",
+          "start": 315.269,
+          "end": 315.39
+        },
+        {
+          "text": "Naval",
+          "start": 315.39,
+          "end": 315.692
+        },
+        {
+          "text": "Records,",
+          "start": 315.692,
+          "end": 316.237
+        },
+        {
+          "text": "which",
+          "start": 316.237,
+          "end": 316.54
+        },
+        {
+          "text": "found",
+          "start": 316.54,
+          "end": 316.843
+        }
+      ]
+    },
+    {
+      "start": 316.843,
+      "end": 318.478,
+      "text": "an injustice in his record.",
+      "words": [
+        {
+          "text": "an",
+          "start": 316.843,
+          "end": 316.964
+        },
+        {
+          "text": "injustice",
+          "start": 316.964,
+          "end": 317.509
+        },
+        {
+          "text": "in",
+          "start": 317.509,
+          "end": 317.63
+        },
+        {
+          "text": "his",
+          "start": 317.63,
+          "end": 317.812
+        },
+        {
+          "text": "record.",
+          "start": 317.812,
+          "end": 318.478
+        }
+      ]
+    },
+    {
+      "start": 318.478,
+      "end": 320.113,
+      "text": "His file was changed to read that",
+      "words": [
+        {
+          "text": "His",
+          "start": 318.478,
+          "end": 318.66
+        },
+        {
+          "text": "file",
+          "start": 318.66,
+          "end": 318.902
+        },
+        {
+          "text": "was",
+          "start": 318.902,
+          "end": 319.084
+        },
+        {
+          "text": "changed",
+          "start": 319.084,
+          "end": 319.508
+        },
+        {
+          "text": "to",
+          "start": 319.508,
+          "end": 319.629
+        },
+        {
+          "text": "read",
+          "start": 319.629,
+          "end": 319.871
+        },
+        {
+          "text": "that",
+          "start": 319.871,
+          "end": 320.113
+        }
+      ]
+    },
+    {
+      "start": 320.113,
+      "end": 322.536,
+      "text": "the cause of the accident remains unknown.",
+      "words": [
+        {
+          "text": "the",
+          "start": 320.113,
+          "end": 320.295
+        },
+        {
+          "text": "cause",
+          "start": 320.295,
+          "end": 320.598
+        },
+        {
+          "text": "of",
+          "start": 320.598,
+          "end": 320.719
+        },
+        {
+          "text": "the",
+          "start": 320.719,
+          "end": 320.9
+        },
+        {
+          "text": "accident",
+          "start": 320.9,
+          "end": 321.385
+        },
+        {
+          "text": "remains",
+          "start": 321.385,
+          "end": 321.809
+        },
+        {
+          "text": "unknown.",
+          "start": 321.809,
+          "end": 322.536
+        }
+      ]
+    },
+    {
+      "start": 322.536,
+      "end": 323.202,
+      "text": "Theory two:",
+      "words": [
+        {
+          "text": "Theory",
+          "start": 322.536,
+          "end": 322.899
+        },
+        {
+          "text": "two:",
+          "start": 322.899,
+          "end": 323.202
+        }
+      ]
+    },
+    {
+      "start": 323.202,
+      "end": 324.352,
+      "text": "weather and fuel.",
+      "words": [
+        {
+          "text": "weather",
+          "start": 323.202,
+          "end": 323.626
+        },
+        {
+          "text": "and",
+          "start": 323.626,
+          "end": 323.807
+        },
+        {
+          "text": "fuel.",
+          "start": 323.807,
+          "end": 324.352
+        }
+      ]
+    },
+    {
+      "start": 324.352,
+      "end": 326.29,
+      "text": "This is the leading explanation.",
+      "words": [
+        {
+          "text": "This",
+          "start": 324.352,
+          "end": 324.595
+        },
+        {
+          "text": "is",
+          "start": 324.595,
+          "end": 324.716
+        },
+        {
+          "text": "the",
+          "start": 324.716,
+          "end": 324.897
+        },
+        {
+          "text": "leading",
+          "start": 324.897,
+          "end": 325.321
+        },
+        {
+          "text": "explanation.",
+          "start": 325.321,
+          "end": 326.29
+        }
+      ]
+    },
+    {
+      "start": 326.29,
+      "end": 327.986,
+      "text": "Lost over the Atlantic as a front",
+      "words": [
+        {
+          "text": "Lost",
+          "start": 326.29,
+          "end": 326.532
+        },
+        {
+          "text": "over",
+          "start": 326.532,
+          "end": 326.775
+        },
+        {
+          "text": "the",
+          "start": 326.775,
+          "end": 326.956
+        },
+        {
+          "text": "Atlantic",
+          "start": 326.956,
+          "end": 327.441
+        },
+        {
+          "text": "as",
+          "start": 327.441,
+          "end": 327.562
+        },
+        {
+          "text": "a",
+          "start": 327.562,
+          "end": 327.683
+        },
+        {
+          "text": "front",
+          "start": 327.683,
+          "end": 327.986
+        }
+      ]
+    },
+    {
+      "start": 327.986,
+      "end": 329.924,
+      "text": "closed in, the planes most likely ran",
+      "words": [
+        {
+          "text": "closed",
+          "start": 327.986,
+          "end": 328.349
+        },
+        {
+          "text": "in,",
+          "start": 328.349,
+          "end": 328.591
+        },
+        {
+          "text": "the",
+          "start": 328.591,
+          "end": 328.773
+        },
+        {
+          "text": "planes",
+          "start": 328.773,
+          "end": 329.136
+        },
+        {
+          "text": "most",
+          "start": 329.136,
+          "end": 329.379
+        },
+        {
+          "text": "likely",
+          "start": 329.379,
+          "end": 329.742
+        },
+        {
+          "text": "ran",
+          "start": 329.742,
+          "end": 329.924
+        }
+      ]
+    },
+    {
+      "start": 329.924,
+      "end": 331.862,
+      "text": "out of fuel and ditched together north",
+      "words": [
+        {
+          "text": "out",
+          "start": 329.924,
+          "end": 330.105
+        },
+        {
+          "text": "of",
+          "start": 330.105,
+          "end": 330.227
+        },
+        {
+          "text": "fuel",
+          "start": 330.227,
+          "end": 330.469
+        },
+        {
+          "text": "and",
+          "start": 330.469,
+          "end": 330.65
+        },
+        {
+          "text": "ditched",
+          "start": 330.65,
+          "end": 331.074
+        },
+        {
+          "text": "together",
+          "start": 331.074,
+          "end": 331.559
+        },
+        {
+          "text": "north",
+          "start": 331.559,
+          "end": 331.862
+        }
+      ]
+    },
+    {
+      "start": 331.862,
+      "end": 333.678,
+      "text": "of the Bahamas, at night, in heavy",
+      "words": [
+        {
+          "text": "of",
+          "start": 331.862,
+          "end": 331.983
+        },
+        {
+          "text": "the",
+          "start": 331.983,
+          "end": 332.164
+        },
+        {
+          "text": "Bahamas,",
+          "start": 332.164,
+          "end": 332.709
+        },
+        {
+          "text": "at",
+          "start": 332.709,
+          "end": 332.831
+        },
+        {
+          "text": "night,",
+          "start": 332.831,
+          "end": 333.254
+        },
+        {
+          "text": "in",
+          "start": 333.254,
+          "end": 333.376
+        },
+        {
+          "text": "heavy",
+          "start": 333.376,
+          "end": 333.678
+        }
+      ]
+    },
+    {
+      "start": 333.678,
+      "end": 334.223,
+      "text": "seas.",
+      "words": [
+        {
+          "text": "seas.",
+          "start": 333.678,
+          "end": 334.223
+        }
+      ]
+    },
+    {
+      "start": 334.223,
+      "end": 335.011,
+      "text": "Theory three:",
+      "words": [
+        {
+          "text": "Theory",
+          "start": 334.223,
+          "end": 334.587
+        },
+        {
+          "text": "three:",
+          "start": 334.587,
+          "end": 335.011
+        }
+      ]
+    },
+    {
+      "start": 335.011,
+      "end": 336.403,
+      "text": "the Bermuda Triangle.",
+      "words": [
+        {
+          "text": "the",
+          "start": 335.011,
+          "end": 335.192
+        },
+        {
+          "text": "Bermuda",
+          "start": 335.192,
+          "end": 335.616
+        },
+        {
+          "text": "Triangle.",
+          "start": 335.616,
+          "end": 336.403
+        }
+      ]
+    },
+    {
+      "start": 336.403,
+      "end": 338.341,
+      "text": "That name did not exist until nineteen",
+      "words": [
+        {
+          "text": "That",
+          "start": 336.403,
+          "end": 336.646
+        },
+        {
+          "text": "name",
+          "start": 336.646,
+          "end": 336.888
+        },
+        {
+          "text": "did",
+          "start": 336.888,
+          "end": 337.07
+        },
+        {
+          "text": "not",
+          "start": 337.07,
+          "end": 337.251
+        },
+        {
+          "text": "exist",
+          "start": 337.251,
+          "end": 337.554
+        },
+        {
+          "text": "until",
+          "start": 337.554,
+          "end": 337.857
+        },
+        {
+          "text": "nineteen",
+          "start": 337.857,
+          "end": 338.341
+        }
+      ]
+    },
+    {
+      "start": 338.341,
+      "end": 340.764,
+      "text": "sixty-four, when writer Vincent Gaddis used it",
+      "words": [
+        {
+          "text": "sixty-four,",
+          "start": 338.341,
+          "end": 339.008
+        },
+        {
+          "text": "when",
+          "start": 339.008,
+          "end": 339.25
+        },
+        {
+          "text": "writer",
+          "start": 339.25,
+          "end": 339.613
+        },
+        {
+          "text": "Vincent",
+          "start": 339.613,
+          "end": 340.037
+        },
+        {
+          "text": "Gaddis",
+          "start": 340.037,
+          "end": 340.4
+        },
+        {
+          "text": "used",
+          "start": 340.4,
+          "end": 340.643
+        },
+        {
+          "text": "it",
+          "start": 340.643,
+          "end": 340.764
+        }
+      ]
+    },
+    {
+      "start": 340.764,
+      "end": 342.217,
+      "text": "in a magazine article.",
+      "words": [
+        {
+          "text": "in",
+          "start": 340.764,
+          "end": 340.885
+        },
+        {
+          "text": "a",
+          "start": 340.885,
+          "end": 341.006
+        },
+        {
+          "text": "magazine",
+          "start": 341.006,
+          "end": 341.49
+        },
+        {
+          "text": "article.",
+          "start": 341.49,
+          "end": 342.217
+        }
+      ]
+    },
+    {
+      "start": 342.217,
+      "end": 345.124,
+      "text": "In nineteen seventy-four, Charles Berlitz's bestseller",
+      "words": [
+        {
+          "text": "In",
+          "start": 342.217,
+          "end": 342.338
+        },
+        {
+          "text": "nineteen",
+          "start": 342.338,
+          "end": 342.823
+        },
+        {
+          "text": "seventy-four,",
+          "start": 342.823,
+          "end": 343.61
+        },
+        {
+          "text": "Charles",
+          "start": 343.61,
+          "end": 344.034
+        },
+        {
+          "text": "Berlitz's",
+          "start": 344.034,
+          "end": 344.518
+        },
+        {
+          "text": "bestseller",
+          "start": 344.518,
+          "end": 345.124
+        }
+      ]
+    },
+    {
+      "start": 345.124,
+      "end": 346.456,
+      "text": "spread it worldwide.",
+      "words": [
+        {
+          "text": "spread",
+          "start": 345.124,
+          "end": 345.487
+        },
+        {
+          "text": "it",
+          "start": 345.487,
+          "end": 345.608
+        },
+        {
+          "text": "worldwide.",
+          "start": 345.608,
+          "end": 346.456
+        }
+      ]
+    },
+    {
+      "start": 346.456,
+      "end": 349.0,
+      "text": "Researcher Larry Kusche later checked the claims",
+      "words": [
+        {
+          "text": "Researcher",
+          "start": 346.456,
+          "end": 347.062
+        },
+        {
+          "text": "Larry",
+          "start": 347.062,
+          "end": 347.365
+        },
+        {
+          "text": "Kusche",
+          "start": 347.365,
+          "end": 347.728
+        },
+        {
+          "text": "later",
+          "start": 347.728,
+          "end": 348.031
+        },
+        {
+          "text": "checked",
+          "start": 348.031,
+          "end": 348.455
+        },
+        {
+          "text": "the",
+          "start": 348.455,
+          "end": 348.636
+        },
+        {
+          "text": "claims",
+          "start": 348.636,
+          "end": 349.0
+        }
+      ]
+    },
+    {
+      "start": 349.0,
+      "end": 350.635,
+      "text": "against original records.",
+      "words": [
+        {
+          "text": "against",
+          "start": 349.0,
+          "end": 349.424
+        },
+        {
+          "text": "original",
+          "start": 349.424,
+          "end": 349.908
+        },
+        {
+          "text": "records.",
+          "start": 349.908,
+          "end": 350.635
+        }
+      ]
+    },
+    {
+      "start": 350.635,
+      "end": 352.573,
+      "text": "Many stories left out key facts, like",
+      "words": [
+        {
+          "text": "Many",
+          "start": 350.635,
+          "end": 350.877
+        },
+        {
+          "text": "stories",
+          "start": 350.877,
+          "end": 351.301
+        },
+        {
+          "text": "left",
+          "start": 351.301,
+          "end": 351.543
+        },
+        {
+          "text": "out",
+          "start": 351.543,
+          "end": 351.725
+        },
+        {
+          "text": "key",
+          "start": 351.725,
+          "end": 351.907
+        },
+        {
+          "text": "facts,",
+          "start": 351.907,
+          "end": 352.33
+        },
+        {
+          "text": "like",
+          "start": 352.33,
+          "end": 352.573
+        }
+      ]
+    },
+    {
+      "start": 352.573,
+      "end": 355.177,
+      "text": "inexperienced pilots, bad weather, and missing",
+      "words": [
+        {
+          "text": "inexperienced",
+          "start": 352.573,
+          "end": 353.36
+        },
+        {
+          "text": "pilots,",
+          "start": 353.36,
+          "end": 353.844
+        },
+        {
+          "text": "bad",
+          "start": 353.844,
+          "end": 354.026
+        },
+        {
+          "text": "weather,",
+          "start": 354.026,
+          "end": 354.571
+        },
+        {
+          "text": "and",
+          "start": 354.571,
+          "end": 354.753
+        },
+        {
+          "text": "missing",
+          "start": 354.753,
+          "end": 355.177
+        }
+      ]
+    },
+    {
+      "start": 355.177,
+      "end": 355.843,
+      "text": "clocks.",
+      "words": [
+        {
+          "text": "clocks.",
+          "start": 355.177,
+          "end": 355.843
+        }
+      ]
+    },
+    {
+      "start": 355.843,
+      "end": 357.66,
+      "text": "The Coast Guard and Lloyd's of London",
+      "words": [
+        {
+          "text": "The",
+          "start": 355.843,
+          "end": 356.025
+        },
+        {
+          "text": "Coast",
+          "start": 356.025,
+          "end": 356.327
+        },
+        {
+          "text": "Guard",
+          "start": 356.327,
+          "end": 356.63
+        },
+        {
+          "text": "and",
+          "start": 356.63,
+          "end": 356.812
+        },
+        {
+          "text": "Lloyd's",
+          "start": 356.812,
+          "end": 357.175
+        },
+        {
+          "text": "of",
+          "start": 357.175,
+          "end": 357.296
+        },
+        {
+          "text": "London",
+          "start": 357.296,
+          "end": 357.66
+        }
+      ]
+    },
+    {
+      "start": 357.66,
+      "end": 360.082,
+      "text": "found nothing unusual about losses there.",
+      "words": [
+        {
+          "text": "found",
+          "start": 357.66,
+          "end": 357.962
+        },
+        {
+          "text": "nothing",
+          "start": 357.962,
+          "end": 358.386
+        },
+        {
+          "text": "unusual",
+          "start": 358.386,
+          "end": 358.81
+        },
+        {
+          "text": "about",
+          "start": 358.81,
+          "end": 359.113
+        },
+        {
+          "text": "losses",
+          "start": 359.113,
+          "end": 359.476
+        },
+        {
+          "text": "there.",
+          "start": 359.476,
+          "end": 360.082
+        }
+      ]
+    },
+    {
+      "start": 360.082,
+      "end": 360.809,
+      "text": "Theory four:",
+      "words": [
+        {
+          "text": "Theory",
+          "start": 360.082,
+          "end": 360.445
+        },
+        {
+          "text": "four:",
+          "start": 360.445,
+          "end": 360.809
+        }
+      ]
+    },
+    {
+      "start": 360.809,
+      "end": 361.475,
+      "text": "aliens.",
+      "words": [
+        {
+          "text": "aliens.",
+          "start": 360.809,
+          "end": 361.475
+        }
+      ]
+    },
+    {
+      "start": 361.475,
+      "end": 364.139,
+      "text": "The nineteen seventy-seven film Close Encounters of",
+      "words": [
+        {
+          "text": "The",
+          "start": 361.475,
+          "end": 361.656
+        },
+        {
+          "text": "nineteen",
+          "start": 361.656,
+          "end": 362.141
+        },
+        {
+          "text": "seventy-seven",
+          "start": 362.141,
+          "end": 362.868
+        },
+        {
+          "text": "film",
+          "start": 362.868,
+          "end": 363.11
+        },
+        {
+          "text": "Close",
+          "start": 363.11,
+          "end": 363.413
+        },
+        {
+          "text": "Encounters",
+          "start": 363.413,
+          "end": 364.018
+        },
+        {
+          "text": "of",
+          "start": 364.018,
+          "end": 364.139
+        }
+      ]
+    },
+    {
+      "start": 364.139,
+      "end": 366.259,
+      "text": "the Third Kind showed the missing bombers",
+      "words": [
+        {
+          "text": "the",
+          "start": 364.139,
+          "end": 364.321
+        },
+        {
+          "text": "Third",
+          "start": 364.321,
+          "end": 364.624
+        },
+        {
+          "text": "Kind",
+          "start": 364.624,
+          "end": 364.866
+        },
+        {
+          "text": "showed",
+          "start": 364.866,
+          "end": 365.229
+        },
+        {
+          "text": "the",
+          "start": 365.229,
+          "end": 365.411
+        },
+        {
+          "text": "missing",
+          "start": 365.411,
+          "end": 365.835
+        },
+        {
+          "text": "bombers",
+          "start": 365.835,
+          "end": 366.259
+        }
+      ]
+    },
+    {
+      "start": 366.259,
+      "end": 367.955,
+      "text": "returned by flying saucers.",
+      "words": [
+        {
+          "text": "returned",
+          "start": 366.259,
+          "end": 366.743
+        },
+        {
+          "text": "by",
+          "start": 366.743,
+          "end": 366.865
+        },
+        {
+          "text": "flying",
+          "start": 366.865,
+          "end": 367.228
+        },
+        {
+          "text": "saucers.",
+          "start": 367.228,
+          "end": 367.955
+        }
+      ]
+    },
+    {
+      "start": 367.955,
+      "end": 369.408,
+      "text": "That is entertainment.",
+      "words": [
+        {
+          "text": "That",
+          "start": 367.955,
+          "end": 368.197
+        },
+        {
+          "text": "is",
+          "start": 368.197,
+          "end": 368.318
+        },
+        {
+          "text": "entertainment.",
+          "start": 368.318,
+          "end": 369.408
+        }
+      ]
+    },
+    {
+      "start": 369.408,
+      "end": 371.043,
+      "text": "There is no evidence for it.",
+      "words": [
+        {
+          "text": "There",
+          "start": 369.408,
+          "end": 369.711
+        },
+        {
+          "text": "is",
+          "start": 369.711,
+          "end": 369.832
+        },
+        {
+          "text": "no",
+          "start": 369.832,
+          "end": 369.953
+        },
+        {
+          "text": "evidence",
+          "start": 369.953,
+          "end": 370.437
+        },
+        {
+          "text": "for",
+          "start": 370.437,
+          "end": 370.619
+        },
+        {
+          "text": "it.",
+          "start": 370.619,
+          "end": 371.043
+        }
+      ]
+    },
+    {
+      "start": 371.043,
+      "end": 373.708,
+      "text": "In nineteen ninety-one, treasure hunters found the",
+      "words": [
+        {
+          "text": "In",
+          "start": 371.043,
+          "end": 371.164
+        },
+        {
+          "text": "nineteen",
+          "start": 371.164,
+          "end": 371.649
+        },
+        {
+          "text": "ninety-one,",
+          "start": 371.649,
+          "end": 372.315
+        },
+        {
+          "text": "treasure",
+          "start": 372.315,
+          "end": 372.799
+        },
+        {
+          "text": "hunters",
+          "start": 372.799,
+          "end": 373.223
+        },
+        {
+          "text": "found",
+          "start": 373.223,
+          "end": 373.526
+        },
+        {
+          "text": "the",
+          "start": 373.526,
+          "end": 373.708
+        }
+      ]
+    },
+    {
+      "start": 373.708,
+      "end": 376.069,
+      "text": "wrecks of five Avengers off Fort Lauderdale,",
+      "words": [
+        {
+          "text": "wrecks",
+          "start": 373.708,
+          "end": 374.071
+        },
+        {
+          "text": "of",
+          "start": 374.071,
+          "end": 374.192
+        },
+        {
+          "text": "five",
+          "start": 374.192,
+          "end": 374.434
+        },
+        {
+          "text": "Avengers",
+          "start": 374.434,
+          "end": 374.919
+        },
+        {
+          "text": "off",
+          "start": 374.919,
+          "end": 375.1
+        },
+        {
+          "text": "Fort",
+          "start": 375.1,
+          "end": 375.343
+        },
+        {
+          "text": "Lauderdale,",
+          "start": 375.343,
+          "end": 376.069
+        }
+      ]
+    },
+    {
+      "start": 376.069,
+      "end": 377.099,
+      "text": "and hopes rose.",
+      "words": [
+        {
+          "text": "and",
+          "start": 376.069,
+          "end": 376.251
+        },
+        {
+          "text": "hopes",
+          "start": 376.251,
+          "end": 376.554
+        },
+        {
+          "text": "rose.",
+          "start": 376.554,
+          "end": 377.099
+        }
+      ]
+    },
+    {
+      "start": 377.099,
+      "end": 379.158,
+      "text": "Later checks showed they were not Flight",
+      "words": [
+        {
+          "text": "Later",
+          "start": 377.099,
+          "end": 377.402
+        },
+        {
+          "text": "checks",
+          "start": 377.402,
+          "end": 377.765
+        },
+        {
+          "text": "showed",
+          "start": 377.765,
+          "end": 378.128
+        },
+        {
+          "text": "they",
+          "start": 378.128,
+          "end": 378.371
+        },
+        {
+          "text": "were",
+          "start": 378.371,
+          "end": 378.613
+        },
+        {
+          "text": "not",
+          "start": 378.613,
+          "end": 378.795
+        },
+        {
+          "text": "Flight",
+          "start": 378.795,
+          "end": 379.158
+        }
+      ]
+    },
+    {
+      "start": 379.158,
+      "end": 379.945,
+      "text": "Nineteen.",
+      "words": [
+        {
+          "text": "Nineteen.",
+          "start": 379.158,
+          "end": 379.945
+        }
+      ]
+    },
+    {
+      "start": 379.945,
+      "end": 381.338,
+      "text": "So here is what we know.",
+      "words": [
+        {
+          "text": "So",
+          "start": 379.945,
+          "end": 380.066
+        },
+        {
+          "text": "here",
+          "start": 380.066,
+          "end": 380.309
+        },
+        {
+          "text": "is",
+          "start": 380.309,
+          "end": 380.43
+        },
+        {
+          "text": "what",
+          "start": 380.43,
+          "end": 380.672
+        },
+        {
+          "text": "we",
+          "start": 380.672,
+          "end": 380.793
+        },
+        {
+          "text": "know.",
+          "start": 380.793,
+          "end": 381.338
+        }
+      ]
+    },
+    {
+      "start": 381.338,
+      "end": 382.731,
+      "text": "A flight lost its way.",
+      "words": [
+        {
+          "text": "A",
+          "start": 381.338,
+          "end": 381.459
+        },
+        {
+          "text": "flight",
+          "start": 381.459,
+          "end": 381.823
+        },
+        {
+          "text": "lost",
+          "start": 381.823,
+          "end": 382.065
+        },
+        {
+          "text": "its",
+          "start": 382.065,
+          "end": 382.246
+        },
+        {
+          "text": "way.",
+          "start": 382.246,
+          "end": 382.731
+        }
+      ]
+    },
+    {
+      "start": 382.731,
+      "end": 385.214,
+      "text": "Its leader grew disoriented, and compasses may",
+      "words": [
+        {
+          "text": "Its",
+          "start": 382.731,
+          "end": 382.913
+        },
+        {
+          "text": "leader",
+          "start": 382.913,
+          "end": 383.276
+        },
+        {
+          "text": "grew",
+          "start": 383.276,
+          "end": 383.518
+        },
+        {
+          "text": "disoriented,",
+          "start": 383.518,
+          "end": 384.305
+        },
+        {
+          "text": "and",
+          "start": 384.305,
+          "end": 384.487
+        },
+        {
+          "text": "compasses",
+          "start": 384.487,
+          "end": 385.032
+        },
+        {
+          "text": "may",
+          "start": 385.032,
+          "end": 385.214
+        }
+      ]
+    },
+    {
+      "start": 385.214,
+      "end": 386.122,
+      "text": "have failed.",
+      "words": [
+        {
+          "text": "have",
+          "start": 385.214,
+          "end": 385.456
+        },
+        {
+          "text": "failed.",
+          "start": 385.456,
+          "end": 386.122
+        }
+      ]
+    },
+    {
+      "start": 386.122,
+      "end": 388.242,
+      "text": "The weather worsened, the fuel ran low,",
+      "words": [
+        {
+          "text": "The",
+          "start": 386.122,
+          "end": 386.304
+        },
+        {
+          "text": "weather",
+          "start": 386.304,
+          "end": 386.728
+        },
+        {
+          "text": "worsened,",
+          "start": 386.728,
+          "end": 387.333
+        },
+        {
+          "text": "the",
+          "start": 387.333,
+          "end": 387.515
+        },
+        {
+          "text": "fuel",
+          "start": 387.515,
+          "end": 387.757
+        },
+        {
+          "text": "ran",
+          "start": 387.757,
+          "end": 387.939
+        },
+        {
+          "text": "low,",
+          "start": 387.939,
+          "end": 388.242
+        }
+      ]
+    },
+    {
+      "start": 388.242,
+      "end": 390.361,
+      "text": "and the planes almost certainly went down",
+      "words": [
+        {
+          "text": "and",
+          "start": 388.242,
+          "end": 388.423
+        },
+        {
+          "text": "the",
+          "start": 388.423,
+          "end": 388.605
+        },
+        {
+          "text": "planes",
+          "start": 388.605,
+          "end": 388.968
+        },
+        {
+          "text": "almost",
+          "start": 388.968,
+          "end": 389.332
+        },
+        {
+          "text": "certainly",
+          "start": 389.332,
+          "end": 389.877
+        },
+        {
+          "text": "went",
+          "start": 389.877,
+          "end": 390.119
+        },
+        {
+          "text": "down",
+          "start": 390.119,
+          "end": 390.361
+        }
+      ]
+    },
+    {
+      "start": 390.361,
+      "end": 390.967,
+      "text": "at sea.",
+      "words": [
+        {
+          "text": "at",
+          "start": 390.361,
+          "end": 390.482
+        },
+        {
+          "text": "sea.",
+          "start": 390.482,
+          "end": 390.967
+        }
+      ]
+    },
+    {
+      "start": 390.967,
+      "end": 393.086,
+      "text": "The Mariner likely suffered a fire.",
+      "words": [
+        {
+          "text": "The",
+          "start": 390.967,
+          "end": 391.149
+        },
+        {
+          "text": "Mariner",
+          "start": 391.149,
+          "end": 391.572
+        },
+        {
+          "text": "likely",
+          "start": 391.572,
+          "end": 391.936
+        },
+        {
+          "text": "suffered",
+          "start": 391.936,
+          "end": 392.42
+        },
+        {
+          "text": "a",
+          "start": 392.42,
+          "end": 392.541
+        },
+        {
+          "text": "fire.",
+          "start": 392.541,
+          "end": 393.086
+        }
+      ]
+    },
+    {
+      "start": 393.086,
+      "end": 394.298,
+      "text": "What we do not know is why",
+      "words": [
+        {
+          "text": "What",
+          "start": 393.086,
+          "end": 393.329
+        },
+        {
+          "text": "we",
+          "start": 393.329,
+          "end": 393.45
+        },
+        {
+          "text": "do",
+          "start": 393.45,
+          "end": 393.571
+        },
+        {
+          "text": "not",
+          "start": 393.571,
+          "end": 393.753
+        },
+        {
+          "text": "know",
+          "start": 393.753,
+          "end": 393.995
+        },
+        {
+          "text": "is",
+          "start": 393.995,
+          "end": 394.116
+        },
+        {
+          "text": "why",
+          "start": 394.116,
+          "end": 394.298
+        }
+      ]
+    },
+    {
+      "start": 394.298,
+      "end": 396.538,
+      "text": "the compasses failed, why the flight never",
+      "words": [
+        {
+          "text": "the",
+          "start": 394.298,
+          "end": 394.479
+        },
+        {
+          "text": "compasses",
+          "start": 394.479,
+          "end": 395.024
+        },
+        {
+          "text": "failed,",
+          "start": 395.024,
+          "end": 395.509
+        },
+        {
+          "text": "why",
+          "start": 395.509,
+          "end": 395.69
+        },
+        {
+          "text": "the",
+          "start": 395.69,
+          "end": 395.872
+        },
+        {
+          "text": "flight",
+          "start": 395.872,
+          "end": 396.235
+        },
+        {
+          "text": "never",
+          "start": 396.235,
+          "end": 396.538
+        }
+      ]
+    },
+    {
+      "start": 396.538,
+      "end": 398.961,
+      "text": "reached a rescue frequency, or where exactly",
+      "words": [
+        {
+          "text": "reached",
+          "start": 396.538,
+          "end": 396.962
+        },
+        {
+          "text": "a",
+          "start": 396.962,
+          "end": 397.083
+        },
+        {
+          "text": "rescue",
+          "start": 397.083,
+          "end": 397.447
+        },
+        {
+          "text": "frequency,",
+          "start": 397.447,
+          "end": 398.113
+        },
+        {
+          "text": "or",
+          "start": 398.113,
+          "end": 398.234
+        },
+        {
+          "text": "where",
+          "start": 398.234,
+          "end": 398.537
+        },
+        {
+          "text": "exactly",
+          "start": 398.537,
+          "end": 398.961
+        }
+      ]
+    },
+    {
+      "start": 398.961,
+      "end": 400.293,
+      "text": "the planes came down.",
+      "words": [
+        {
+          "text": "the",
+          "start": 398.961,
+          "end": 399.142
+        },
+        {
+          "text": "planes",
+          "start": 399.142,
+          "end": 399.506
+        },
+        {
+          "text": "came",
+          "start": 399.506,
+          "end": 399.748
+        },
+        {
+          "text": "down.",
+          "start": 399.748,
+          "end": 400.293
+        }
+      ]
+    },
+    {
+      "start": 400.293,
+      "end": 402.231,
+      "text": "The search area was vast, and nothing",
+      "words": [
+        {
+          "text": "The",
+          "start": 400.293,
+          "end": 400.475
+        },
+        {
+          "text": "search",
+          "start": 400.475,
+          "end": 400.838
+        },
+        {
+          "text": "area",
+          "start": 400.838,
+          "end": 401.08
+        },
+        {
+          "text": "was",
+          "start": 401.08,
+          "end": 401.262
+        },
+        {
+          "text": "vast,",
+          "start": 401.262,
+          "end": 401.625
+        },
+        {
+          "text": "and",
+          "start": 401.625,
+          "end": 401.807
+        },
+        {
+          "text": "nothing",
+          "start": 401.807,
+          "end": 402.231
+        }
+      ]
+    },
+    {
+      "start": 402.231,
+      "end": 403.503,
+      "text": "has been confirmed.",
+      "words": [
+        {
+          "text": "has",
+          "start": 402.231,
+          "end": 402.412
+        },
+        {
+          "text": "been",
+          "start": 402.412,
+          "end": 402.655
+        },
+        {
+          "text": "confirmed.",
+          "start": 402.655,
+          "end": 403.503
+        }
+      ]
+    },
+    {
+      "start": 403.503,
+      "end": 405.501,
+      "text": "Twenty-seven men were lost that night:",
+      "words": [
+        {
+          "text": "Twenty-seven",
+          "start": 403.503,
+          "end": 404.169
+        },
+        {
+          "text": "men",
+          "start": 404.169,
+          "end": 404.35
+        },
+        {
+          "text": "were",
+          "start": 404.35,
+          "end": 404.593
+        },
+        {
+          "text": "lost",
+          "start": 404.593,
+          "end": 404.835
+        },
+        {
+          "text": "that",
+          "start": 404.835,
+          "end": 405.077
+        },
+        {
+          "text": "night:",
+          "start": 405.077,
+          "end": 405.501
+        }
+      ]
+    },
+    {
+      "start": 405.501,
+      "end": 408.166,
+      "text": "fourteen aboard five bombers, and thirteen aboard",
+      "words": [
+        {
+          "text": "fourteen",
+          "start": 405.501,
+          "end": 405.985
+        },
+        {
+          "text": "aboard",
+          "start": 405.985,
+          "end": 406.349
+        },
+        {
+          "text": "five",
+          "start": 406.349,
+          "end": 406.591
+        },
+        {
+          "text": "bombers,",
+          "start": 406.591,
+          "end": 407.136
+        },
+        {
+          "text": "and",
+          "start": 407.136,
+          "end": 407.318
+        },
+        {
+          "text": "thirteen",
+          "start": 407.318,
+          "end": 407.802
+        },
+        {
+          "text": "aboard",
+          "start": 407.802,
+          "end": 408.166
+        }
+      ]
+    },
+    {
+      "start": 408.166,
+      "end": 409.801,
+      "text": "the plane sent to find them.",
+      "words": [
+        {
+          "text": "the",
+          "start": 408.166,
+          "end": 408.347
+        },
+        {
+          "text": "plane",
+          "start": 408.347,
+          "end": 408.65
+        },
+        {
+          "text": "sent",
+          "start": 408.65,
+          "end": 408.892
+        },
+        {
+          "text": "to",
+          "start": 408.892,
+          "end": 409.013
+        },
+        {
+          "text": "find",
+          "start": 409.013,
+          "end": 409.256
+        },
+        {
+          "text": "them.",
+          "start": 409.256,
+          "end": 409.801
+        }
+      ]
+    },
+    {
+      "start": 409.801,
+      "end": 412.041,
+      "text": "In two thousand five, Congress honored all",
+      "words": [
+        {
+          "text": "In",
+          "start": 409.801,
+          "end": 409.922
+        },
+        {
+          "text": "two",
+          "start": 409.922,
+          "end": 410.103
+        },
+        {
+          "text": "thousand",
+          "start": 410.103,
+          "end": 410.588
+        },
+        {
+          "text": "five,",
+          "start": 410.588,
+          "end": 410.951
+        },
+        {
+          "text": "Congress",
+          "start": 410.951,
+          "end": 411.436
+        },
+        {
+          "text": "honored",
+          "start": 411.436,
+          "end": 411.86
+        },
+        {
+          "text": "all",
+          "start": 411.86,
+          "end": 412.041
+        }
+      ]
+    },
+    {
+      "start": 412.041,
+      "end": 414.161,
+      "text": "of them on the sixtieth anniversary.",
+      "words": [
+        {
+          "text": "of",
+          "start": 412.041,
+          "end": 412.162
+        },
+        {
+          "text": "them",
+          "start": 412.162,
+          "end": 412.405
+        },
+        {
+          "text": "on",
+          "start": 412.405,
+          "end": 412.526
+        },
+        {
+          "text": "the",
+          "start": 412.526,
+          "end": 412.707
+        },
+        {
+          "text": "sixtieth",
+          "start": 412.707,
+          "end": 413.192
+        },
+        {
+          "text": "anniversary.",
+          "start": 413.192,
+          "end": 414.161
+        }
+      ]
+    },
+    {
+      "start": 414.161,
+      "end": 415.978,
+      "text": "The real story needs no ghosts.",
+      "words": [
+        {
+          "text": "The",
+          "start": 414.161,
+          "end": 414.343
+        },
+        {
+          "text": "real",
+          "start": 414.343,
+          "end": 414.585
+        },
+        {
+          "text": "story",
+          "start": 414.585,
+          "end": 414.888
+        },
+        {
+          "text": "needs",
+          "start": 414.888,
+          "end": 415.19
+        },
+        {
+          "text": "no",
+          "start": 415.19,
+          "end": 415.311
+        },
+        {
+          "text": "ghosts.",
+          "start": 415.311,
+          "end": 415.978
+        }
+      ]
+    },
+    {
+      "start": 415.978,
+      "end": 417.431,
+      "text": "It is about a leader who lost",
+      "words": [
+        {
+          "text": "It",
+          "start": 415.978,
+          "end": 416.099
+        },
+        {
+          "text": "is",
+          "start": 416.099,
+          "end": 416.22
+        },
+        {
+          "text": "about",
+          "start": 416.22,
+          "end": 416.523
+        },
+        {
+          "text": "a",
+          "start": 416.523,
+          "end": 416.644
+        },
+        {
+          "text": "leader",
+          "start": 416.644,
+          "end": 417.007
+        },
+        {
+          "text": "who",
+          "start": 417.007,
+          "end": 417.189
+        },
+        {
+          "text": "lost",
+          "start": 417.189,
+          "end": 417.431
+        }
+      ]
+    },
+    {
+      "start": 417.431,
+      "end": 419.49,
+      "text": "his bearings, a storm that closed in,",
+      "words": [
+        {
+          "text": "his",
+          "start": 417.431,
+          "end": 417.613
+        },
+        {
+          "text": "bearings,",
+          "start": 417.613,
+          "end": 418.218
+        },
+        {
+          "text": "a",
+          "start": 418.218,
+          "end": 418.339
+        },
+        {
+          "text": "storm",
+          "start": 418.339,
+          "end": 418.642
+        },
+        {
+          "text": "that",
+          "start": 418.642,
+          "end": 418.884
+        },
+        {
+          "text": "closed",
+          "start": 418.884,
+          "end": 419.248
+        },
+        {
+          "text": "in,",
+          "start": 419.248,
+          "end": 419.49
+        }
+      ]
+    },
+    {
+      "start": 419.49,
+      "end": 421.065,
+      "text": "and a rescue crew who flew into",
+      "words": [
+        {
+          "text": "and",
+          "start": 419.49,
+          "end": 419.672
+        },
+        {
+          "text": "a",
+          "start": 419.672,
+          "end": 419.793
+        },
+        {
+          "text": "rescue",
+          "start": 419.793,
+          "end": 420.156
+        },
+        {
+          "text": "crew",
+          "start": 420.156,
+          "end": 420.398
+        },
+        {
+          "text": "who",
+          "start": 420.398,
+          "end": 420.58
+        },
+        {
+          "text": "flew",
+          "start": 420.58,
+          "end": 420.822
+        },
+        {
+          "text": "into",
+          "start": 420.822,
+          "end": 421.065
+        }
+      ]
+    },
+    {
+      "start": 421.065,
+      "end": 422.155,
+      "text": "the dark to help.",
+      "words": [
+        {
+          "text": "the",
+          "start": 421.065,
+          "end": 421.246
+        },
+        {
+          "text": "dark",
+          "start": 421.246,
+          "end": 421.488
+        },
+        {
+          "text": "to",
+          "start": 421.488,
+          "end": 421.61
+        },
+        {
+          "text": "help.",
+          "start": 421.61,
+          "end": 422.155
+        }
+      ]
+    },
+    {
+      "start": 422.155,
+      "end": 423.79,
+      "text": "That is harder to forget than any",
+      "words": [
+        {
+          "text": "That",
+          "start": 422.155,
+          "end": 422.397
+        },
+        {
+          "text": "is",
+          "start": 422.397,
+          "end": 422.518
+        },
+        {
+          "text": "harder",
+          "start": 422.518,
+          "end": 422.881
+        },
+        {
+          "text": "to",
+          "start": 422.881,
+          "end": 423.002
+        },
+        {
+          "text": "forget",
+          "start": 423.002,
+          "end": 423.366
+        },
+        {
+          "text": "than",
+          "start": 423.366,
+          "end": 423.608
+        },
+        {
+          "text": "any",
+          "start": 423.608,
+          "end": 423.79
+        }
+      ]
+    },
+    {
+      "start": 423.79,
+      "end": 424.456,
+      "text": "legend.",
+      "words": [
+        {
+          "text": "legend.",
+          "start": 423.79,
+          "end": 424.456
+        }
+      ]
+    },
+    {
+      "start": 424.456,
+      "end": 426.575,
+      "text": "Eighty-one years on, the sea has returned",
+      "words": [
+        {
+          "text": "Eighty-one",
+          "start": 424.456,
+          "end": 425.001
+        },
+        {
+          "text": "years",
+          "start": 425.001,
+          "end": 425.304
+        },
+        {
+          "text": "on,",
+          "start": 425.304,
+          "end": 425.546
+        },
+        {
+          "text": "the",
+          "start": 425.546,
+          "end": 425.728
+        },
+        {
+          "text": "sea",
+          "start": 425.728,
+          "end": 425.909
+        },
+        {
+          "text": "has",
+          "start": 425.909,
+          "end": 426.091
+        },
+        {
+          "text": "returned",
+          "start": 426.091,
+          "end": 426.575
+        }
+      ]
+    },
+    {
+      "start": 426.575,
+      "end": 428.816,
+      "text": "no confirmed trace of Flight Nineteen.",
+      "words": [
+        {
+          "text": "no",
+          "start": 426.575,
+          "end": 426.696
+        },
+        {
+          "text": "confirmed",
+          "start": 426.696,
+          "end": 427.242
+        },
+        {
+          "text": "trace",
+          "start": 427.242,
+          "end": 427.544
+        },
+        {
+          "text": "of",
+          "start": 427.544,
+          "end": 427.665
+        },
+        {
+          "text": "Flight",
+          "start": 427.665,
+          "end": 428.029
+        },
+        {
+          "text": "Nineteen.",
+          "start": 428.029,
+          "end": 428.816
+        }
+      ]
+    },
+    {
+      "start": 428.816,
+      "end": 430.693,
+      "text": "The legend filled that silence.",
+      "words": [
+        {
+          "text": "The",
+          "start": 428.816,
+          "end": 428.998
+        },
+        {
+          "text": "legend",
+          "start": 428.998,
+          "end": 429.361
+        },
+        {
+          "text": "filled",
+          "start": 429.361,
+          "end": 429.724
+        },
+        {
+          "text": "that",
+          "start": 429.724,
+          "end": 429.967
+        },
+        {
+          "text": "silence.",
+          "start": 429.967,
+          "end": 430.693
+        }
+      ]
+    },
+    {
+      "start": 430.693,
+      "end": 433.6,
+      "text": "The records, read carefully, say something simpler,",
+      "words": [
+        {
+          "text": "The",
+          "start": 430.693,
+          "end": 430.875
+        },
+        {
+          "text": "records,",
+          "start": 430.875,
+          "end": 431.42
+        },
+        {
+          "text": "read",
+          "start": 431.42,
+          "end": 431.662
+        },
+        {
+          "text": "carefully,",
+          "start": 431.662,
+          "end": 432.328
+        },
+        {
+          "text": "say",
+          "start": 432.328,
+          "end": 432.51
+        },
+        {
+          "text": "something",
+          "start": 432.51,
+          "end": 433.055
+        },
+        {
+          "text": "simpler,",
+          "start": 433.055,
+          "end": 433.6
+        }
+      ]
+    },
+    {
+      "start": 433.6,
+      "end": 434.448,
+      "text": "and sadder.",
+      "words": [
+        {
+          "text": "and",
+          "start": 433.6,
+          "end": 433.782
+        },
+        {
+          "text": "sadder.",
+          "start": 433.782,
+          "end": 434.448
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "video_id": "mystery_antikythera",
+  "title": "The Ancient Machine That Predicted Eclipses",
+  "description": "Found in a Greek shipwreck in 1901, the Antikythera mechanism is an ancient bronze device that tracked astronomical cycles. Who built it remains unknown.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "A corroded lump from a shipwreck held gears that predicted eclipses two thousand years ago.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a corroded green-brown bronze lump with faint circular gear teeth emerging from the surface, dark background, raking side light",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "In nineteen oh-one, sponge divers recovered treasures from a wreck off the Greek island of Antikythera.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of a rocky Greek island with a turquoise sea and white surf at its cliffs, bright afternoon light",
+      "visual_spec": {
+        "highlight": [
+          "Greece"
+        ],
+        "markers": [
+          {
+            "label": "Antikythera",
+            "lat": 35.87,
+            "lon": 23.31
+          }
+        ],
+        "route": null
+      },
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "Among the statues and jewellery lay one corroded lump that looked like nothing.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Underwater wide shot of a weathered marble statue lying on a sandy seabed, small fish drifting past, blue-green light",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "X-rays and scans revealed at least thirty bronze gears hidden inside.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of tiny interlocking bronze gear teeth in a cross-section of corroded metal, cold grey light",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "A crank turned the gears, tracking the sun, the moon, and the timing of eclipses.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Medium shot of a small bronze clockwork box with a hand crank on its side, gears visible through an open panel, warm workshop light",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "narration": "It even tracked the four-year cycle of the ancient Olympic Games.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of an empty ancient stone running track and stands at dawn, warm low light, long shadows",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "narration": "Nothing this advanced is known again for more than a thousand years.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Silhouette of a robed craftsman hunched over a workbench, back to camera, an oil lamp and a small bronze gear in his hand",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "narration": "Researchers still don't know who built it, or whether it was the only one.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of a single tiny bronze gear with sharp triangular teeth lying on a pale grey surface, dust, soft light",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "narration": "Scholars are still reading its fragments. What else did the ancient world build?",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of a sunlit Greek coastline with stone ruins above a calm blue sea, late afternoon",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null
+}

@@ -1,0 +1,116 @@
+{
+  "video_id": "mystery_kryptos",
+  "title": "The CIA Sculpture Nobody Can Fully Crack",
+  "description": "Kryptos, a sculpture by Jim Sanborn installed at CIA headquarters in 1990, carries four coded sections. Three have been solved; the final 97 characters remain unbroken.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "At the CIA's headquarters stands a sculpture with a coded message no one has ever solved.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide low-angle shot of a tall curved weathered copper screen covered in tiny cut openings, standing in a leafy courtyard, soft daylight",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "It stands in Langley, Virginia. The artist, Jim Sanborn, installed it in nineteen ninety.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of a wooded Virginia suburb with a large modern office campus among the trees, hazy morning",
+      "visual_spec": {
+        "highlight": [
+          "Virginia"
+        ],
+        "markers": [
+          {
+            "label": "Langley",
+            "lat": 38.95,
+            "lon": -77.15
+          }
+        ],
+        "route": null
+      },
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "Its surface carries four coded sections. Three of them have been solved.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of an oxidised green and copper metal plate pierced with an abstract pattern of small openings, raking side light",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "The first answers came in the nineteen nineties, from a CIA analyst and a computer scientist.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Over-the-shoulder shot of a person at a desk under a green lamp, hands on blank sheets of paper, dim office, back to camera",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "But the final passage, just ninety-seven characters, has resisted every attempt since.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of tiny cut openings in weathered copper, moss in the corners, shallow depth of field",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "narration": "Sanborn has given a few clues, and has said one word hidden in it is Berlin.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a worn brass key lying on a dark wooden desk beside a closed leather notebook, warm lamp light",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "narration": "Amateurs and professionals alike have tried, for decades, and failed.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Overhead view of a cluttered desk covered in blank sheets of graph paper and pencils, harsh lamp light",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "narration": "The creator knows the answer. He has not given it away.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Silhouette of an older man with hands clasped behind his back standing before a tall copper screen at dusk, seen from behind",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "narration": "Ninety-seven characters, decades of failure, and one man who already knows the answer.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide dusk view of a leafy courtyard with a tall curved copper sculpture, lit windows of a large modern building behind",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null
+}

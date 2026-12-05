@@ -1,0 +1,589 @@
+{
+  "video_id": "documentary_071_somerton_man",
+  "title": "The Somerton Man: The Body, the Code and the Last Two Words",
+  "description": "In 1948 an unidentified man was found dead on an Adelaide beach with the tags cut from his clothes and a scrap of paper reading Tamam Shud. A 2022 DNA claim names him, but police have not verified it and the code remains unsolved.",
+  "category": "documentary",
+  "aspect_ratio": "16:9",
+  "target_duration_minutes": 10,
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [
+    {
+      "name": "The Somerton Man",
+      "description": "man in his mid-forties, 1940s double-breasted jacket and tie, seen only from behind or in silhouette"
+    }
+  ],
+  "recurring_elements": [],
+  "research_summary": {
+    "mystery_type": "UNSOLVED_CRIME",
+    "central_question": "Who was the man found dead on Somerton Beach in 1948, how did he die, and what does the coded text in the Rubaiyat mean?",
+    "confirmed_facts": [
+      "Body found on 1 Dec 1948 at Somerton Park beach, Adelaide; police called about 6:30 am",
+      "Clothing tags removed; no ID; fingerprints and dental records unmatched",
+      "Pathologist believed death was not natural and suspected an undetectable poison; coroner could not determine cause",
+      "Suitcase found 14 Jan 1949 at Adelaide station cloakroom, destroyed in 1986",
+      "Scrap reading Tamam Shud found in a hidden trouser pocket and matched to a 1941 New Zealand edition of the Rubaiyat",
+      "Five lines of capital letters indented in the book have never been deciphered",
+      "In 1994 a Victorian chief justice concluded digitalis was likely",
+      "On 26 July 2022 Derek Abbott and Colleen Fitzpatrick announced a DNA-based identification as Carl Charles Webb"
+    ],
+    "disputed_or_speculative": [
+      "Webb identification not verified by South Australia Police as of the sources reviewed",
+      "Spy theory",
+      "Romantic-link theory",
+      "Suicide versus homicide"
+    ],
+    "unresolved_questions": [
+      "What the coded text means",
+      "Why labels were removed",
+      "Whether anyone else was involved",
+      "Official confirmation of identity"
+    ],
+    "sources": [
+      "Wikipedia: Somerton Man (accessed 30 Nov 2026, citing Cleland inquest findings, South Australia Police statement of 27 July 2022, Trove newspaper archive)",
+      "Smithsonian Magazine: The Enduring Mystery of the Somerton Man",
+      "Smithsonian Magazine: Mystery of the Somerton Man Finally Solved?",
+      "CNN, ABC News (Australia) and The Guardian coverage of the 2022 identification"
+    ]
+  },
+  "scenes": [
+    {
+      "chapter": "THE HOOK",
+      "narration": "On the first of December, nineteen forty-eight, a well-dressed man was found dead on an Adelaide beach. No wallet. No name. The labels cut from his clothes.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "An empty sandy beach beside a concrete seawall at dawn, grey calm sea, pale sky, a faint mist, no people.",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 1,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "chapter": "THE HOOK",
+      "narration": "Nearly eighty years later, he may finally have a name. But even that has never been officially confirmed, and the strangest clue of all is still unsolved.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a worn 1940s men's jacket collar and tie laid on a dark wooden table, plain and unmarked, warm side light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 2,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "chapter": "THE HOOK",
+      "narration": "In his trouser pocket was a tiny scrap of paper. It carried two Persian words: Tamam Shud. They mean ended, or finished.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Extreme close-up of a tiny rolled scrap of old paper held in tweezers over a dark cloth, soft light, shallow focus.",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 3,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "chapter": "THE BACKGROUND",
+      "narration": "The beach was Somerton Park, a seaside suburb about eleven kilometers southwest of Adelaide, South Australia. The Cold War had just begun, and every unexplained stranger felt suspicious.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of a quiet Australian seaside suburb with a long sandy beach and calm blue sea, morning light.",
+      "visual_spec": {
+        "highlight": [
+          "South Australia"
+        ],
+        "markers": [
+          {
+            "label": "Adelaide",
+            "lat": -34.93,
+            "lon": 138.6
+          },
+          {
+            "label": "Somerton Park",
+            "lat": -34.99,
+            "lon": 138.52
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "scene_id": 4,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "chapter": "THE BACKGROUND",
+      "narration": "He lay against the seawall with his head back, legs stretched out and feet crossed, as if asleep. A half-smoked cigarette rested on his collar. Police were called at six thirty that morning.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A distant silhouette of a man sitting against a stone seawall on an empty beach at dusk, 1940s clothes, far from the camera, quiet mood.",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 5,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "chapter": "THE BACKGROUND",
+      "narration": "Witnesses said they had seen a man in the same spot the evening before. One couple saw him stretch out an arm around seven, then let it drop.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A beach promenade at dusk in the 1940s, street lamps just switching on, a seawall and empty sand beyond, warm light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 6,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "chapter": "THE BACKGROUND",
+      "narration": "He was about forty-five, five foot eleven, and in top physical condition. He wore a white shirt, a tie, brown trousers, and a smart double-breasted jacket. No hat, which was unusual for the time.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A 1940s brown felt hat missing from a coat rack, only a single empty wooden hook on a plain wall, soft light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 7,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "chapter": "THE BACKGROUND",
+      "narration": "His pockets held an unused train ticket to Henley Beach, a bus ticket, a comb, chewing gum, and cigarettes of a different brand than the packet they came in.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "A flat lay of a small comb, a packet of chewing gum and a cigarette packet on a grey table, overhead view, soft light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 8,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "chapter": "WHAT HAPPENED",
+      "narration": "The autopsy found heavy congestion in his organs, but no clear cause of death. The pathologist was convinced it could not have been natural, and suspected a poison no one could detect.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "A bare 1940s hospital morgue room with a tiled floor, a steel table covered by a white sheet, cold light from a window, no people.",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 9,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "chapter": "WHAT HAPPENED",
+      "narration": "His last meal was a pasty, eaten a few hours before he died. Tests found no foreign substance in his body. Fingerprints and dental records matched no one.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A simple baked meat pasty on a plain white plate on a wooden table, soft side light, close-up.",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 10,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "chapter": "WHAT HAPPENED",
+      "narration": "The case went worldwide. Police sent his details to the FBI and Scotland Yard, and got nothing. By nineteen fifty-three, they had received two hundred and fifty-one suggested identities.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A busy 1940s police station front desk, a clerk at a typewriter and a rack of wooden filing drawers, warm lamp light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 11,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "chapter": "WHAT HAPPENED",
+      "narration": "On the fourteenth of January, nineteen forty-nine, staff at Adelaide railway station found a brown suitcase. It had been left in the cloakroom on the day before the body was found. Its labels had been removed.",
+      "visual_type": "HISTORICAL_PHOTOGRAPH",
+      "image_prompt": "A single worn brown leather suitcase on a shelf in a 1940s railway cloakroom, dim light, rows of other luggage blurred behind.",
+      "visual_spec": null,
+      "archive_query": "Adelaide railway station 1940s cloakroom photograph",
+      "scene_id": 12,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "chapter": "WHAT HAPPENED",
+      "narration": "Inside were pajamas, slippers, and a few odd tools: a stencil brush like those used on cargo ships, a sharpened table knife, and scissors with sharpened points.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "A flat lay of small old tools on a dark cloth: a stencil brush, a cut-down knife and a pair of scissors, soft overhead light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 13,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "chapter": "WHAT HAPPENED",
+      "narration": "A spool of orange waxed thread matched the repairs on his trousers. It was an unusual type not sold in Australia. The name Keane appeared on a few items, but no missing person named Keane was ever found.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A spool of bright orange thread and a needle resting on a dark folded piece of cloth, close-up, shallow focus.",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 14,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "chapter": "THE INVESTIGATION",
+      "narration": "Months later, investigators found a tiny rolled scrap of paper sewn into a hidden pocket in his trousers. Library staff said the two words came from the final page of the Rubaiyat of Omar Khayyam.",
+      "visual_type": "OBJECT",
+      "image_prompt": "An old small poetry book lying open on a wooden desk with its final page torn away, worn cloth cover, warm lamp light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 15,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "chapter": "THE INVESTIGATION",
+      "narration": "Police appealed to the public. A man came forward with a copy of the book, a rare nineteen forty-one New Zealand edition, reportedly found in a car parked in Glenelg. The torn page matched.",
+      "visual_type": "MAP",
+      "image_prompt": "A 1940s open-top car parked on a seaside street at dusk, a quiet shopfront row, warm street light.",
+      "visual_spec": {
+        "highlight": [
+          "South Australia"
+        ],
+        "markers": [
+          {
+            "label": "Glenelg",
+            "lat": -34.98,
+            "lon": 138.51
+          },
+          {
+            "label": "Adelaide railway station",
+            "lat": -34.92,
+            "lon": 138.6
+          },
+          {
+            "label": "Henley Beach",
+            "lat": -34.92,
+            "lon": 138.49
+          }
+        ],
+        "route": [
+          [
+            -34.92,
+            138.6
+          ],
+          [
+            -34.98,
+            138.51
+          ]
+        ]
+      },
+      "archive_query": null,
+      "scene_id": 16,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "chapter": "THE INVESTIGATION",
+      "narration": "On the back cover, detectives found faint indentations. Five lines of capital letters, with one line struck out. It looked like a coded message.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of a dark leather surface with faint light grazing across it to reveal shallow pencil indentations, raking light, no markings.",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 17,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "chapter": "THE INVESTIGATION",
+      "narration": "Experts could not break it. In nineteen seventy-eight, Defence Department cryptographers said the text was too short to analyze. It might be a code, or it might be meaningless.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A 1970s government office desk with a stack of papers, a pencil and a desk lamp, a man in a shirt seen from behind, warm light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 18,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "chapter": "THE INVESTIGATION",
+      "narration": "The book also held a local phone number. It belonged to a young nurse who lived on Moseley Street in Glenelg, about four hundred meters from where the body was found.",
+      "visual_type": "OBJECT",
+      "image_prompt": "An old black rotary telephone on a small wooden table in a 1940s hallway, soft window light, close-up.",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 19,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "chapter": "THE INVESTIGATION",
+      "narration": "Shown a plaster cast of the dead man's head, she looked as though she might faint. Yet she told police she could not identify him. Her daughter later said she believed her mother knew who he was.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "A pale plaster bust of a man's head and shoulders on a table in a dim room, a woman's silhouette standing at the doorway, low light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 20,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "chapter": "THE INVESTIGATION",
+      "narration": "She said she had once given a copy of the Rubaiyat to an army lieutenant named Alf Boxall. Police suspected he was the dead man. But in July nineteen forty-nine, they found Boxall alive in Sydney, his copy of the book intact.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A 1940s man in a plain work shirt standing at a bus depot in Sydney, seen from behind, looking at a parked old city bus.",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 21,
+      "duration": 17,
+      "image_generated": false
+    },
+    {
+      "chapter": "THE EVIDENCE",
+      "narration": "Evidence one: the poison. At the inquest, the coroner said he would find that the man died from poison, and that it was not accidentally given. But he could not say whether it was self-administered.",
+      "visual_type": "TIMELINE",
+      "image_prompt": "A 1940s courtroom with wooden benches and a raised judge's bench, empty, afternoon light through tall windows.",
+      "visual_spec": {
+        "events": [
+          {
+            "date": "1948-11-30",
+            "label": "Man seen on the beach"
+          },
+          {
+            "date": "1948-12-01",
+            "label": "Body found"
+          },
+          {
+            "date": "1949-01-14",
+            "label": "Suitcase found"
+          },
+          {
+            "date": "1949-06",
+            "label": "Inquest"
+          },
+          {
+            "date": "1949-07",
+            "label": "Rubaiyat copy found"
+          }
+        ]
+      },
+      "archive_query": null,
+      "scene_id": 22,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "chapter": "THE EVIDENCE",
+      "narration": "A university professor told the inquest of drugs so toxic that a tiny dose could kill, and so hard to detect that tests would likely miss them. In nineteen ninety-four, a senior judge reviewing the case concluded digitalis was the likely cause.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "A 1940s university laboratory bench with glass flasks and a microscope, quiet, soft window light, no people.",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 23,
+      "duration": 17,
+      "image_generated": false
+    },
+    {
+      "chapter": "THE EVIDENCE",
+      "narration": "What this proves: poison is likely. What it cannot prove is who gave it. There was no sign of vomiting, which led the coroner to wonder if the man died elsewhere and was carried to the beach.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "A pair of clean polished brown leather men's shoes on a plain floor, close-up, soft light, no sand.",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 24,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "chapter": "THE EVIDENCE",
+      "narration": "Evidence two: the code. A two thousand fourteen computer analysis suggested the letters are probably initials of English words, but found no matching text. The original book was lost in the nineteen fifties.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Rows of old hardback books on a library shelf, a single gap where one book is missing, warm light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 25,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "chapter": "THE EVIDENCE",
+      "narration": "Evidence three: the evidence keeps disappearing. The suitcase was destroyed in nineteen eighty-six. Parts of the original autopsy reports and witness statements have vanished from the files.",
+      "visual_type": "ARCHIVAL_DOCUMENT",
+      "image_prompt": "An empty open filing drawer in a dim archive room, folders missing, dust in the air, cold light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 26,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "chapter": "THE EVIDENCE",
+      "narration": "Embalming made things worse. The formaldehyde destroyed much of the body's DNA, which is why a name had to wait for decades of improving technology.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A quiet old cemetery at dawn, rows of weathered headstones and a single bare tree, mist on the grass.",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 27,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "chapter": "THE THEORIES",
+      "narration": "Theory one: a spy. It was the early Cold War, with a uranium mine and a rocket test range nearby. A former police chief superintendent believed the man came from a Warsaw Pact country. But nothing has ever linked him to espionage.",
+      "visual_type": "MAP",
+      "image_prompt": "Wide dry Australian outback landscape with red earth and scrub under a hazy sky, a long empty road.",
+      "visual_spec": {
+        "highlight": [
+          "South Australia"
+        ],
+        "markers": [
+          {
+            "label": "Adelaide",
+            "lat": -34.93,
+            "lon": 138.6
+          },
+          {
+            "label": "Woomera",
+            "lat": -31.15,
+            "lon": 136.8
+          },
+          {
+            "label": "Radium Hill",
+            "lat": -32.48,
+            "lon": 140.65
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "scene_id": 28,
+      "duration": 17,
+      "image_generated": false
+    },
+    {
+      "chapter": "THE THEORIES",
+      "narration": "Theory two: a secret love. The nurse, the phone number, and the poem all point to something personal. Her son had a rare ear shape and missing teeth, like the dead man. But DNA later found no family link.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A woman in a 1940s dress seen from behind standing at a window of a small seaside house, looking at the sea, soft evening light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 29,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "chapter": "THE THEORIES",
+      "narration": "Theory three: suicide. Police first leaned this way, because he carried no identification. The poem he apparently tore from tells readers to live fully, and ends with a word for finished. But the inquest gave the scrap no weight.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A single closed old book on a small bedside table beside a lit candle, shadows on a plain wall, quiet.",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 30,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "In July twenty twenty-two, professor Derek Abbott and genealogist Colleen Fitzpatrick announced an identification. DNA from hairs caught in the plaster death mask pointed to Carl Charles Webb, a Melbourne electrical engineer, born in nineteen oh five.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A modern university laboratory with a microscope on a clean bench and a window with soft morning light, no people.",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 31,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "Webb had left his wife in April nineteen forty-seven, and no official record shows where he went next. The researchers think he may have travelled to Adelaide to find her. They believe he died by suicide.",
+      "visual_type": "MAP",
+      "image_prompt": "A suburban Melbourne street in the 1940s, brick houses and a tram line, overcast light, empty.",
+      "visual_spec": {
+        "highlight": [
+          "Victoria",
+          "South Australia"
+        ],
+        "markers": [
+          {
+            "label": "Melbourne",
+            "lat": -37.81,
+            "lon": 144.96
+          },
+          {
+            "label": "Adelaide",
+            "lat": -34.93,
+            "lon": 138.6
+          }
+        ],
+        "route": [
+          [
+            -37.81,
+            144.96
+          ],
+          [
+            -34.93,
+            138.6
+          ]
+        ]
+      },
+      "archive_query": null,
+      "scene_id": 32,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "South Australia Police said they were cautiously optimistic, but had not verified the result. Even if the name is right, many questions remain: why the tags were cut, who the nurse was to him, and what the code says.",
+      "visual_type": "COMPARISON_GRAPHIC",
+      "image_prompt": "A plain wooden desk with an empty chair and a closed folder, a single desk lamp glowing, quiet room.",
+      "visual_spec": {
+        "items": [
+          {
+            "label": "Claimed",
+            "value": "Carl Charles Webb, Melbourne engineer"
+          },
+          {
+            "label": "Still unverified",
+            "value": "Official police confirmation"
+          }
+        ]
+      },
+      "archive_query": null,
+      "scene_id": 33,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "So here is what we know. A man died on that beach. Poison is the most likely cause. He is probably Carl Webb. What we do not know is whether he acted alone, what the code means, and why the tags were cut.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A long empty beach at dusk with gentle waves, a concrete seawall on one side, soft pink sky, quiet.",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 34,
+      "duration": 17,
+      "image_generated": false
+    },
+    {
+      "chapter": "THE CONCLUSION",
+      "narration": "He was buried in Adelaide's West Terrace Cemetery in nineteen forty-nine. The Salvation Army held the service, and a bookmakers association paid for it. Years later, flowers began appearing on the grave.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A small bunch of fresh flowers resting on a plain flat headstone in an old cemetery, soft morning light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 35,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "chapter": "THE CONCLUSION",
+      "narration": "A name does not answer why. Tamam Shud means finished. Almost eighty years on, it is the one thing this case is not.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A calm grey sea at first light with a thin line of gold on the horizon, an empty beach in the foreground, quiet.",
+      "visual_spec": null,
+      "archive_query": null,
+      "scene_id": 36,
+      "duration": 9,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null,
+  "captions_generated": false
+}

@@ -1,0 +1,607 @@
+{
+  "video_id": "documentary_flight_19",
+  "title": "Flight 19: What the Navy Records Say vs the Bermuda Triangle Legend",
+  "description": "On 5 December 1945 five Navy bombers and a rescue flying boat vanished off Florida with 27 men. This film separates what the Navy records show from the Bermuda Triangle legend built on top of them.",
+  "category": "documentary",
+  "aspect_ratio": "16:9",
+  "target_duration_minutes": 10,
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [
+    {
+      "name": "Navy torpedo bomber",
+      "description": "a single-engine vintage World War II navy torpedo bomber, dark blue-grey paint, rounded engine cowling, large glass canopy, no markings"
+    },
+    {
+      "name": "Airman",
+      "description": "a young airman in a brown leather flight jacket and cloth flight helmet with goggles, seen only in silhouette or from behind"
+    },
+    {
+      "name": "Patrol flying boat",
+      "description": "a large vintage twin-engine navy patrol flying boat with a high gull-shaped wing, grey paint, no markings"
+    }
+  ],
+  "research_summary": {
+    "mystery_type": "DISAPPEARANCE",
+    "central_question": "What does the evidence say happened to Flight 19, and how did a navigation failure become the legend of the Bermuda Triangle?",
+    "confirmed_facts": [
+      "Five Navy torpedo bombers with 14 airmen left NAS Fort Lauderdale on 5 December 1945 on a navigation exercise led by Lt Charles Taylor",
+      "Taylor reported compass trouble and uncertainty about position; the Navy reconstruction placed the flight probably over the Bahamas while he believed it was near the Florida Keys",
+      "A patrol flying boat with 13 crew was launched to search and also disappeared; a tanker captain reported an explosion and oil slick",
+      "27 men were lost; large searches found no confirmed wreckage",
+      "The Navy board first blamed the flight leader's confusion, then recorded the cause as unknown after Taylor's mother challenged it",
+      "The Bermuda Triangle name was popularised by Vincent Gaddis (1964) and Charles Berlitz (1974); Larry Kusche (1975) found many cases exaggerated"
+    ],
+    "disputed_or_speculative": [
+      "Why Taylor's compasses appeared to fail",
+      "The cause of the flying boat's loss (fuel vapor explosion is the leading but unproven explanation)",
+      "Claims of perfect weather and supernatural events in popular books"
+    ],
+    "unresolved_questions": [
+      "Where the five bombers came down",
+      "What destroyed the flying boat"
+    ],
+    "sources": [
+      "US Navy board of investigation findings on Flight 19 (1946)",
+      "Vincent Gaddis, Argosy magazine article (1964)",
+      "Charles Berlitz, The Bermuda Triangle (1974)",
+      "Larry Kusche, The Bermuda Triangle Mystery: Solved (1975)",
+      "NOTE: compiled without a supplied fact sheet; verify against primary sources before production"
+    ]
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "chapter": "THE HOOK",
+      "narration": "On the afternoon of December fifth, nineteen forty-five, five Navy bombers took off from Florida on a routine training flight. By nightfall, all five had vanished, along with fourteen airmen. Then the plane sent to find them vanished too.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Wide low-angle shot of a single-engine vintage World War II navy torpedo bomber, dark blue-grey paint, rounded engine cowling, large glass canopy, no markings, three-quarter view, flying over a calm sunlit blue ocean, long shadow on the water, warm afternoon light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "chapter": "THE HOOK",
+      "narration": "In total, twenty-seven men were lost. No wreckage from either flight was ever confirmed, and the Navy's own board could not name a cause. That silence left room for a legend, and the legend grew far larger than the facts.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Aerial view of a dark empty ocean at dusk under heavy grey clouds, a faint orange line of light on the horizon, rough water",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "chapter": "THE HOOK",
+      "narration": "Flight Nineteen is remembered as proof of something strange. This film looks at what the Navy records actually say, and at how a navigation failure over open water became the most famous mystery in the Atlantic.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a worn brown leather flight helmet with goggles resting on a plain wooden table, soft window light, shallow depth of field",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "chapter": "THE BACKGROUND",
+      "narration": "Naval Air Station Fort Lauderdale trained airmen for the Pacific war. Though the war had just ended, training continued, and Flight Nineteen was a routine navigation exercise flown in Grumman Avenger torpedo bombers.",
+      "visual_type": "HISTORICAL_PHOTOGRAPH",
+      "image_prompt": "Period-style reconstruction of a quiet nineteen forties navy airfield at midday, a hangar in the distance and a single-engine vintage World War II navy torpedo bomber, dark blue-grey paint, rounded engine cowling, large glass canopy, no markings parked in side view, hazy sky",
+      "visual_spec": null,
+      "archive_query": "Naval Air Station Fort Lauderdale 1945 Avenger torpedo bombers photograph",
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "chapter": "THE BACKGROUND",
+      "narration": "The flight leader was Lieutenant Charles Taylor, whom the records describe as an experienced instructor. Four students flew the other planes, and fourteen airmen were aboard in all.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Medium shot from behind of a young airman in a brown leather flight jacket and cloth flight helmet with goggles, seen only in silhouette or from behind, walking across a sunlit airfield apron, a single parked plane blurred in the background, midday light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "chapter": "THE BACKGROUND",
+      "narration": "The route was a triangle over the Atlantic. East from Florida for about one hundred and sixty miles, north for about forty, then southwest for roughly one hundred and twenty miles back to base.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of a calm turquoise Atlantic coastline with white beaches and a few small green islands, bright midday light",
+      "visual_spec": {
+        "highlight": [
+          "United States: Florida",
+          "Bahamas"
+        ],
+        "markers": [
+          {
+            "label": "Fort Lauderdale",
+            "lat": 26.12,
+            "lon": -80.15
+          }
+        ],
+        "route": [
+          [
+            26.12,
+            -80.15
+          ],
+          [
+            26.12,
+            -77.55
+          ],
+          [
+            26.7,
+            -77.55
+          ],
+          [
+            26.12,
+            -80.15
+          ]
+        ]
+      },
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "chapter": "THE BACKGROUND",
+      "narration": "They took off shortly after two in the afternoon, in fair weather. Nothing in the Navy's records suggests that anyone on the ground or in the air expected trouble that day.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a Florida airfield runway under a clear blue sky with scattered white clouds, heat haze, palm trees at the edge",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "chapter": "WHAT HAPPENED",
+      "narration": "About an hour and a half into the flight, an instructor flying nearby heard Taylor on the radio. Taylor reported that his compasses were not working, and that he was unsure of the flight's position.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Close-up of a gloved hand gripping a control stick inside a cockpit, bright hazy sky seen through the glass canopy, tense mood",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "chapter": "WHAT HAPPENED",
+      "narration": "According to the Navy's reconstruction, Taylor believed the flight was over the Florida Keys, when it was probably over the Bahamas. Ground stations told him to fly west, but the flight kept changing heading.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of a chain of small green islands in shallow pale-blue water, scattered white clouds, bright light",
+      "visual_spec": {
+        "highlight": [
+          "United States: Florida",
+          "Bahamas"
+        ],
+        "markers": [
+          {
+            "label": "Florida Keys",
+            "lat": 24.7,
+            "lon": -81.0
+          },
+          {
+            "label": "Bahamas",
+            "lat": 24.4,
+            "lon": -77.9
+          },
+          {
+            "label": "Fort Lauderdale",
+            "lat": 26.12,
+            "lon": -80.15
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 10,
+      "chapter": "WHAT HAPPENED",
+      "narration": "As evening came, the weather worsened. Squalls rolled in, the seas rose and the light faded. Radio contact grew weaker, and the last faint transmissions from the flight were heard after seven in the evening.",
+      "visual_type": "TIMELINE",
+      "image_prompt": "Low shot of storm clouds gathering over a grey choppy ocean at dusk, shafts of fading light on the horizon",
+      "visual_spec": {
+        "events": [
+          {
+            "date": "1945-12-05",
+            "label": "About 2:10 pm: takeoff"
+          },
+          {
+            "date": "1945-12-05",
+            "label": "About 3:45 pm: compass trouble reported"
+          },
+          {
+            "date": "1945-12-05",
+            "label": "After 7 pm: last transmissions"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 11,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Then the Navy sent help. Two large flying boats were launched to search, built for long ocean patrols. One of them, carrying thirteen men, took off shortly before half past seven and never returned.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Wide shot of a large vintage twin-engine navy patrol flying boat with a high gull-shaped wing, grey paint, no markings, three-quarter view, on a harbor ramp at dusk, spray around the engines, warm low light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 12,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Around that time, the captain of a tanker in the area reported seeing an explosion in the dark and, later, an oil slick. The Navy could not confirm what had burned.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Wide view of a distant orange flash low on a black ocean horizon, seen past a ship's dark deck rail, faint glow on the waves, night",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 13,
+      "chapter": "WHAT HAPPENED",
+      "narration": "In all, twenty-seven men were missing: fourteen in the five bombers and thirteen in the flying boat. For days, hundreds of aircraft and dozens of ships searched the sea, and found no confirmed trace.",
+      "visual_type": "COMPARISON_GRAPHIC",
+      "image_prompt": "Aerial view of an empty grey-blue ocean under broken cloud, white wave crests, a thin band of sunlight on the water",
+      "visual_spec": {
+        "items": [
+          {
+            "label": "Flight 19 airmen",
+            "value": "14"
+          },
+          {
+            "label": "Rescue flying boat crew",
+            "value": "13"
+          },
+          {
+            "label": "Total missing",
+            "value": "27"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 14,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The aircraft carried life rafts and radios. If the crews had come down together, rescuers expected to find something floating. The Navy never found anything it could tie to the missing planes.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a folded orange life raft on a wooden dock beside a coil of rope, overcast morning light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 15,
+      "chapter": "THE INVESTIGATION",
+      "narration": "The Navy convened a board of investigation. Its early findings pointed at the flight leader, concluding that Taylor had become confused about his position and led the flight away from land.",
+      "visual_type": "ARCHIVAL_DOCUMENT",
+      "image_prompt": "Period-style stack of blank aged cream sheets bound with string on a wooden desk, warm lamp light, no writing",
+      "visual_spec": null,
+      "archive_query": "Navy board of investigation report Flight 19 1946 National Archives",
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 16,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Taylor's mother challenged that conclusion. She pressed the Navy to reconsider, arguing that a skilled pilot could not simply be blamed for the loss of five aircraft without any proof.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Medium shot from behind of an older woman in a dark coat seated at a wooden table, hands folded, soft window light, nineteen forties living room",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 17,
+      "chapter": "THE INVESTIGATION",
+      "narration": "The Navy revised its wording. The loss of Flight Nineteen was recorded with the cause unknown, a phrase that later writers would treat as an invitation to the supernatural.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of an empty nineteen forties office, a single desk and chair, light through window blinds, dust in the air",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 18,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Investigators also looked at the flying boat. These aircraft had a reputation among crews as flying gas tanks, because fuel vapor could build up inside the hull, and a single spark could ignite it.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Low-angle shot of a large vintage twin-engine navy patrol flying boat with a high gull-shaped wing, grey paint, no markings, three-quarter view, on an airfield ramp, hazy sunlight",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 19,
+      "chapter": "THE INVESTIGATION",
+      "narration": "A tanker captain's report of an explosion fits that explanation, but the Navy did not confirm it. Nothing from the flying boat was ever recovered, so the idea remains an inference, not a finding.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of a dark oil slick swirling on grey seawater, a rainbow sheen on the surface, overcast light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 20,
+      "chapter": "THE INVESTIGATION",
+      "narration": "In nineteen ninety-one, divers found five Avengers on the seabed off Florida. For a moment it looked like the answer. Then serial numbers showed they were other aircraft, lost in unrelated training accidents. The Navy's paperwork was never what made Flight Nineteen famous.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Underwater view of a single wrecked vintage navy bomber resting on a sandy seabed, side view, covered in coral, blue-green light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 17,
+      "image_generated": false
+    },
+    {
+      "scene_id": 21,
+      "chapter": "THE EVIDENCE",
+      "narration": "The first evidence is the radio record. It shows a flight leader who sounded certain he was somewhere he was not. That proves confusion about position, but it cannot explain why his compasses seemed to fail.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of vintage radio valves glowing orange inside a dark metal chassis, shallow depth of field",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 22,
+      "chapter": "THE EVIDENCE",
+      "narration": "Second, the weather. Navy records show conditions were fair at takeoff and deteriorated through the evening, with rough seas by dark. That shows a night landing on the water would have been dangerous, but not where the planes came down.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Low-angle shot of large dark waves rolling under heavy cloud at dusk, white spray, no land in view",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 23,
+      "chapter": "THE EVIDENCE",
+      "narration": "Third, fuel. Aircraft of that type carried limited fuel, so once the flight was lost over open water, running dry after dark is the simplest explanation for the bombers going down. No wreckage has confirmed it.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a battered red metal fuel can on a concrete airfield apron, harsh side light, shallow depth of field",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 24,
+      "chapter": "THE EVIDENCE",
+      "narration": "Fourth, the flying boat. The tanker report and the oil slick fit an explosion, and so does the aircraft's reputation. But without wreckage, even the likeliest explanation stays an inference.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Distant wide shot of a large vintage twin-engine navy patrol flying boat with a high gull-shaped wing, grey paint, no markings, side view, silhouetted against a dark orange sunset sky above the sea",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 25,
+      "chapter": "THE EVIDENCE",
+      "narration": "Fifth, what is missing. No confirmed wreckage from either flight has been recovered. That is not unusual over a deep ocean swept by strong currents, and by itself it points to nothing unnatural.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Aerial view of a deep blue ocean with a long dark current line cutting across the surface, bright sun glitter",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 26,
+      "chapter": "THE EVIDENCE",
+      "narration": "And what the Navy record does not contain matters too. It includes no reports of strange lights, no unknown forces and no planes vanishing from clear skies. Those details arrived later, in books.",
+      "visual_type": "ARCHIVAL_DOCUMENT",
+      "image_prompt": "Period-style open leather folder holding a few blank cream sheets on a dark desk, brass lamp glow, no writing",
+      "visual_spec": null,
+      "archive_query": "Navy report loss of Flight 19 December 1945 radio transmissions Fort Lauderdale",
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 27,
+      "chapter": "THE THEORIES",
+      "narration": "The best-supported explanation is navigational error. A leader who doubts his compass and his position can take a flight farther from land with every turn. A version of this was accepted by most investigators.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Over-the-shoulder shot of a young airman in a brown leather flight jacket and cloth flight helmet with goggles, seen only in silhouette or from behind, at cockpit controls peering ahead at a hazy grey horizon, late afternoon",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 28,
+      "chapter": "THE THEORIES",
+      "narration": "A closely related explanation is fuel exhaustion in a rough, dark sea. Pilots who ditch in high waves at night face poor odds, and a heavy aircraft can sink quickly, leaving almost nothing to find.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Wide shot of a single-engine vintage World War II navy torpedo bomber, dark blue-grey paint, rounded engine cowling, large glass canopy, no markings, side view, descending toward dark rough water at dusk, last orange light on the horizon",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 29,
+      "chapter": "THE THEORIES",
+      "narration": "For the flying boat, an explosion from fuel vapor is the leading explanation. It matches the aircraft's reputation, the tanker captain's report and the oil slick, although it is still not proven.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of small flames flickering inside a dark open engine cowling, orange glow on bare metal, night, shallow depth of field",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 30,
+      "chapter": "THE THEORIES",
+      "narration": "Then came the legend. In nineteen sixty-four, a writer named Vincent Gaddis published a magazine article naming the Bermuda Triangle and listing Flight Nineteen among its mysteries.",
+      "visual_type": "TIMELINE",
+      "image_prompt": "Close-up of a vintage typewriter holding a blank sheet of paper, warm lamp light, shallow depth of field",
+      "visual_spec": {
+        "events": [
+          {
+            "date": "1945-12-05",
+            "label": "Flight 19 lost"
+          },
+          {
+            "date": "1964",
+            "label": "Gaddis article names the Bermuda Triangle"
+          },
+          {
+            "date": "1974",
+            "label": "Berlitz bestseller"
+          },
+          {
+            "date": "1975",
+            "label": "Kusche investigation"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 31,
+      "chapter": "THE THEORIES",
+      "narration": "In nineteen seventy-four, Charles Berlitz wrote a bestselling book that added dramatic details, such as perfect weather and strange sights over the ocean. Those details do not match the Navy records.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a stack of plain unmarked brown-covered books on a wooden shelf, warm light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 32,
+      "chapter": "THE THEORIES",
+      "narration": "In nineteen seventy-five, researcher Larry Kusche went back to original newspaper and Navy records for the Triangle's famous cases. He found that many had been exaggerated, misreported, or had happened far from the region.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Over-the-shoulder shot of a man at a desk with open archive boxes, warm lamp light, back to the viewer",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 33,
+      "chapter": "THE THEORIES",
+      "narration": "Insurers and the Coast Guard have reportedly found no unusual rate of losses there, in a region that is among the busiest for shipping and flying in the world.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a busy blue sea lane with a distant container ship and a white contrail overhead, clear light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 34,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is settled: five bombers and a flying boat left on December fifth, nineteen forty-five, and twenty-seven men did not come home. That is documented fact. It was a real tragedy before it was a legend.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Still dusk view of a calm sea with a thin orange sunset line and no land, soft light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 35,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is strongly supported: a flight leader unsure of his position, worsening weather and limited fuel. Together, they explain how experienced crews could be lost over open sea without any unknown force.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Medium close-up of weathered flight goggles hanging from a hook on a plain wall, dusty afternoon light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 36,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What remains unresolved is narrow but real: exactly why Taylor's compasses seemed to fail, where the five bombers finally came down, and what exactly destroyed the flying boat.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Overhead view of white wave crests breaking across a dark green-grey ocean surface, no horizon, flat light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 37,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "No confirmed wreck has been found, so the honest answer is a limit of knowledge, not a gap in the laws of physics. The ocean kept its evidence.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Underwater view looking up from the dark seabed toward fading sunlight on the surface, blue-black water",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 38,
+      "chapter": "THE CONCLUSION",
+      "narration": "Flight Nineteen is often told as a story about the ocean. The records tell a different one: about doubt, fading light and a sea that gives back very little.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a lone calm ocean at first light, pale pink sky, still water",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 39,
+      "chapter": "THE CONCLUSION",
+      "narration": "The real mystery is smaller and sadder than the legend. Twenty-seven men are still out there somewhere, and the Navy's final word on them was that the cause was unknown.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Silhouette of a young airman in a brown leather flight jacket and cloth flight helmet with goggles, seen only in silhouette or from behind, standing on a quiet shore at dawn, back to the viewer, looking out over flat water",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 40,
+      "chapter": "THE CONCLUSION",
+      "narration": "The legend gave the lost airmen a myth that was never theirs. The records, at least, keep what is true: who they were, when they left, and that they were expected back.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a folded brown leather flight jacket on a bare wooden bench, soft morning light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null,
+  "captions_generated": false
+}

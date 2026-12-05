@@ -1,0 +1,116 @@
+{
+  "video_id": "mystery_zodiac_340",
+  "title": "Zodiac's 340 Cipher: Unread for 51 Years",
+  "description": "A cipher mailed by the Zodiac Killer in 1969 stayed unsolved for 51 years, until amateur codebreakers cracked it in December 2020. The killer was never identified.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "A killer's coded letter went unread for fifty-one years, until three strangers cracked it.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of an empty 1960s California street at night, wet pavement, a single streetlamp, thin fog",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "The Zodiac Killer terrorized Northern California in the late nineteen sixties, and mailed taunting ciphers to newspapers.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of a foggy San Francisco bay shoreline with hills and a distant bridge, grey dawn",
+      "visual_spec": {
+        "highlight": [
+          "California"
+        ],
+        "markers": [
+          {
+            "label": "San Francisco",
+            "lat": 37.77,
+            "lon": -122.42
+          }
+        ],
+        "route": null
+      },
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "His first cipher, split across three newspapers, was solved within days by a teacher and his wife.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Medium shot from behind of a man and a woman at a kitchen table under a hanging lamp, heads close together over blank sheets of paper, 1960s kitchen",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "In November nineteen sixty-nine, he sent another: three hundred and forty characters. It resisted everyone.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a cracked brown paper envelope with a blank face lying on a worn desk, hard side light",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "Investigators, codebreakers and thousands of amateurs tried and failed.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Overhead view of a cluttered desk with stacks of blank paper, pencils and a lamp, dim room",
+      "visual_spec": null,
+      "duration": 3,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "narration": "Then in December twenty twenty, three amateurs finally cracked it: an American, a Belgian and an Australian.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Over-the-shoulder shot of a silhouette at a desk in a dark room, a laptop glowing with a soft blue light, back to camera",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "narration": "The message said he was not afraid of the gas chamber, and would not give his name.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Extreme close-up of a felt-tip pen tip resting on blank paper, ink bleeding slightly, harsh desk lamp",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "narration": "So the code is broken. The killer's name is not.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of a foggy hillside road above a bay at dusk, empty, cool tones",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "narration": "Fifty-one years to read what he wrote, and still no one knows who wrote it.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of an old brass padlock hanging open on a rusted latch, shallow focus, grey dawn",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null
+}
