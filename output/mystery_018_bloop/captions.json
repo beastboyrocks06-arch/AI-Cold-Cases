@@ -1,0 +1,507 @@
+{
+  "video_id": "mystery_018_bloop",
+  "width": 1080,
+  "height": 1920,
+  "style_name": "streamer_dynamic",
+  "font": {
+    "filename": "Bangers-Regular.ttf",
+    "path": "/home/runner/work/AI-Cold-Cases/AI-Cold-Cases/fonts/Bangers-Regular.ttf"
+  },
+  "style": {
+    "mode": "shorts",
+    "base_font_size": 200,
+    "uppercase": true,
+    "base_color": "#FFFFFF",
+    "highlight_color": "#18A0FB",
+    "outline_color": "#000000",
+    "outline_width": 9,
+    "shadow": 4,
+    "bold": false,
+    "italic": false,
+    "pop_effect": true,
+    "position": "lower_center",
+    "font_size": 180
+  },
+  "fingerprint": "9c2a4b98722a76f3",
+  "caption_count": 19,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 1.732,
+      "text": "IN 1997, UNDERWATER LISTENING",
+      "words": [
+        {
+          "text": "IN",
+          "start": 0.0,
+          "end": 0.128
+        },
+        {
+          "text": "1997,",
+          "start": 0.128,
+          "end": 0.513
+        },
+        {
+          "text": "UNDERWATER",
+          "start": 0.513,
+          "end": 1.155
+        },
+        {
+          "text": "LISTENING",
+          "start": 1.155,
+          "end": 1.732
+        }
+      ]
+    },
+    {
+      "start": 1.732,
+      "end": 3.208,
+      "text": "STATIONS DETECTED A SOUND",
+      "words": [
+        {
+          "text": "STATIONS",
+          "start": 1.732,
+          "end": 2.246
+        },
+        {
+          "text": "DETECTED",
+          "start": 2.246,
+          "end": 2.759
+        },
+        {
+          "text": "A",
+          "start": 2.759,
+          "end": 2.887
+        },
+        {
+          "text": "SOUND",
+          "start": 2.887,
+          "end": 3.208
+        }
+      ]
+    },
+    {
+      "start": 3.208,
+      "end": 4.748,
+      "text": "UNLIKE ANYTHING MOST PEOPLE",
+      "words": [
+        {
+          "text": "UNLIKE",
+          "start": 3.208,
+          "end": 3.593
+        },
+        {
+          "text": "ANYTHING",
+          "start": 3.593,
+          "end": 4.106
+        },
+        {
+          "text": "MOST",
+          "start": 4.106,
+          "end": 4.363
+        },
+        {
+          "text": "PEOPLE",
+          "start": 4.363,
+          "end": 4.748
+        }
+      ]
+    },
+    {
+      "start": 4.748,
+      "end": 5.582,
+      "text": "HAD HEARD.",
+      "words": [
+        {
+          "text": "HAD",
+          "start": 4.748,
+          "end": 4.94
+        },
+        {
+          "text": "HEARD.",
+          "start": 4.94,
+          "end": 5.582
+        }
+      ]
+    },
+    {
+      "start": 5.582,
+      "end": 6.865,
+      "text": "THE SIGNAL WAS POWERFUL",
+      "words": [
+        {
+          "text": "THE",
+          "start": 5.582,
+          "end": 5.774
+        },
+        {
+          "text": "SIGNAL",
+          "start": 5.774,
+          "end": 6.159
+        },
+        {
+          "text": "WAS",
+          "start": 6.159,
+          "end": 6.352
+        },
+        {
+          "text": "POWERFUL",
+          "start": 6.352,
+          "end": 6.865
+        }
+      ]
+    },
+    {
+      "start": 6.865,
+      "end": 8.02,
+      "text": "ENOUGH TO BE DETECTED",
+      "words": [
+        {
+          "text": "ENOUGH",
+          "start": 6.865,
+          "end": 7.25
+        },
+        {
+          "text": "TO",
+          "start": 7.25,
+          "end": 7.378
+        },
+        {
+          "text": "BE",
+          "start": 7.378,
+          "end": 7.507
+        },
+        {
+          "text": "DETECTED",
+          "start": 7.507,
+          "end": 8.02
+        }
+      ]
+    },
+    {
+      "start": 8.02,
+      "end": 9.303,
+      "text": "BY SENSORS THOUSANDS OF",
+      "words": [
+        {
+          "text": "BY",
+          "start": 8.02,
+          "end": 8.148
+        },
+        {
+          "text": "SENSORS",
+          "start": 8.148,
+          "end": 8.597
+        },
+        {
+          "text": "THOUSANDS",
+          "start": 8.597,
+          "end": 9.175
+        },
+        {
+          "text": "OF",
+          "start": 9.175,
+          "end": 9.303
+        }
+      ]
+    },
+    {
+      "start": 9.303,
+      "end": 10.266,
+      "text": "MILES APART.",
+      "words": [
+        {
+          "text": "MILES",
+          "start": 9.303,
+          "end": 9.624
+        },
+        {
+          "text": "APART.",
+          "start": 9.624,
+          "end": 10.266
+        }
+      ]
+    },
+    {
+      "start": 10.266,
+      "end": 11.228,
+      "text": "IT BECAME KNOWN AS",
+      "words": [
+        {
+          "text": "IT",
+          "start": 10.266,
+          "end": 10.394
+        },
+        {
+          "text": "BECAME",
+          "start": 10.394,
+          "end": 10.779
+        },
+        {
+          "text": "KNOWN",
+          "start": 10.779,
+          "end": 11.1
+        },
+        {
+          "text": "AS",
+          "start": 11.1,
+          "end": 11.228
+        }
+      ]
+    },
+    {
+      "start": 11.228,
+      "end": 12.96,
+      "text": "THE BLOOP, INSPIRING THEORIES",
+      "words": [
+        {
+          "text": "THE",
+          "start": 11.228,
+          "end": 11.42
+        },
+        {
+          "text": "BLOOP,",
+          "start": 11.42,
+          "end": 11.87
+        },
+        {
+          "text": "INSPIRING",
+          "start": 11.87,
+          "end": 12.447
+        },
+        {
+          "text": "THEORIES",
+          "start": 12.447,
+          "end": 12.96
+        }
+      ]
+    },
+    {
+      "start": 12.96,
+      "end": 14.372,
+      "text": "ABOUT AN ENORMOUS UNKNOWN",
+      "words": [
+        {
+          "text": "ABOUT",
+          "start": 12.96,
+          "end": 13.281
+        },
+        {
+          "text": "AN",
+          "start": 13.281,
+          "end": 13.409
+        },
+        {
+          "text": "ENORMOUS",
+          "start": 13.409,
+          "end": 13.923
+        },
+        {
+          "text": "UNKNOWN",
+          "start": 13.923,
+          "end": 14.372
+        }
+      ]
+    },
+    {
+      "start": 14.372,
+      "end": 15.398,
+      "text": "SEA CREATURE.",
+      "words": [
+        {
+          "text": "SEA",
+          "start": 14.372,
+          "end": 14.564
+        },
+        {
+          "text": "CREATURE.",
+          "start": 14.564,
+          "end": 15.398
+        }
+      ]
+    },
+    {
+      "start": 15.398,
+      "end": 16.617,
+      "text": "FOR YEARS, THE SOURCE",
+      "words": [
+        {
+          "text": "FOR",
+          "start": 15.398,
+          "end": 15.591
+        },
+        {
+          "text": "YEARS,",
+          "start": 15.591,
+          "end": 16.04
+        },
+        {
+          "text": "THE",
+          "start": 16.04,
+          "end": 16.232
+        },
+        {
+          "text": "SOURCE",
+          "start": 16.232,
+          "end": 16.617
+        }
+      ]
+    },
+    {
+      "start": 16.617,
+      "end": 17.836,
+      "text": "REMAINED A SUBJECT OF",
+      "words": [
+        {
+          "text": "REMAINED",
+          "start": 16.617,
+          "end": 17.131
+        },
+        {
+          "text": "A",
+          "start": 17.131,
+          "end": 17.259
+        },
+        {
+          "text": "SUBJECT",
+          "start": 17.259,
+          "end": 17.708
+        },
+        {
+          "text": "OF",
+          "start": 17.708,
+          "end": 17.836
+        }
+      ]
+    },
+    {
+      "start": 17.836,
+      "end": 19.44,
+      "text": "FASCINATION AND DEBATE.",
+      "words": [
+        {
+          "text": "FASCINATION",
+          "start": 17.836,
+          "end": 18.542
+        },
+        {
+          "text": "AND",
+          "start": 18.542,
+          "end": 18.735
+        },
+        {
+          "text": "DEBATE.",
+          "start": 18.735,
+          "end": 19.44
+        }
+      ]
+    },
+    {
+      "start": 19.44,
+      "end": 20.595,
+      "text": "NOAA LATER LINKED THE",
+      "words": [
+        {
+          "text": "NOAA",
+          "start": 19.44,
+          "end": 19.697
+        },
+        {
+          "text": "LATER",
+          "start": 19.697,
+          "end": 20.018
+        },
+        {
+          "text": "LINKED",
+          "start": 20.018,
+          "end": 20.403
+        },
+        {
+          "text": "THE",
+          "start": 20.403,
+          "end": 20.595
+        }
+      ]
+    },
+    {
+      "start": 20.595,
+      "end": 22.328,
+      "text": "SOUND TO ICE-RELATED ACTIVITY,",
+      "words": [
+        {
+          "text": "SOUND",
+          "start": 20.595,
+          "end": 20.916
+        },
+        {
+          "text": "TO",
+          "start": 20.916,
+          "end": 21.044
+        },
+        {
+          "text": "ICE-RELATED",
+          "start": 21.044,
+          "end": 21.686
+        },
+        {
+          "text": "ACTIVITY,",
+          "start": 21.686,
+          "end": 22.328
+        }
+      ]
+    },
+    {
+      "start": 22.328,
+      "end": 23.867,
+      "text": "SHOWING HOW STRANGE NATURAL",
+      "words": [
+        {
+          "text": "SHOWING",
+          "start": 22.328,
+          "end": 22.777
+        },
+        {
+          "text": "HOW",
+          "start": 22.777,
+          "end": 22.969
+        },
+        {
+          "text": "STRANGE",
+          "start": 22.969,
+          "end": 23.418
+        },
+        {
+          "text": "NATURAL",
+          "start": 23.418,
+          "end": 23.867
+        }
+      ]
+    },
+    {
+      "start": 23.867,
+      "end": 25.728,
+      "text": "EVENTS CAN SOUND MYSTERIOUS.",
+      "words": [
+        {
+          "text": "EVENTS",
+          "start": 23.867,
+          "end": 24.252
+        },
+        {
+          "text": "CAN",
+          "start": 24.252,
+          "end": 24.445
+        },
+        {
+          "text": "SOUND",
+          "start": 24.445,
+          "end": 24.766
+        },
+        {
+          "text": "MYSTERIOUS.",
+          "start": 24.766,
+          "end": 25.728
+        }
+      ]
+    }
+  ]
+}
