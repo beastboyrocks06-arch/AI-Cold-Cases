@@ -1,0 +1,498 @@
+{
+  "video_id": "documentary_077_zodiac_killer",
+  "title": "The Zodiac Killer: Five Confirmed Murders, Four Ciphers and No Name",
+  "description": "From December 1968, a killer in Northern California taunted newspapers with letters and ciphers. This film follows the attacks, the codes and the suspects.",
+  "category": "documentary",
+  "aspect_ratio": "16:9",
+  "target_duration_minutes": 10,
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [
+    {
+      "name": "The Zodiac",
+      "description": "a hooded figure in a dark hood and dark clothing shown only as a distant silhouette or shadow, never any face"
+    }
+  ],
+  "research_summary": {
+    "mystery_type": "UNSOLVED_CRIME",
+    "central_question": "Who was the Zodiac Killer, and why did he stop?",
+    "confirmed_facts": [
+      "Attacks attributed: 20 December 1968 (Faraday, Jensen), 4 July 1969 (Ferrin, Mageau), 27 September 1969 (Hartnell, Shepard), 11 October 1969 (Paul Stine)",
+      "Five confirmed murders; the writer claimed 37",
+      "Z408 solved in 1969 by Donald and Bettye Harden; Z340 solved in December 2020 by David Oranchak, Sam Blake and Jarl Van Eycke",
+      "Arthur Leigh Allen questioned in 1969, never charged, died 1992; DNA did not match",
+      "SFPD inactive 2004, reopened 2007"
+    ],
+    "disputed_or_speculative": [
+      "Arthur Leigh Allen as suspect (circumstantial only)",
+      "Other amateur suspects",
+      "Number of true victims beyond five",
+      "Reason for silence after the early 1970s"
+    ],
+    "unresolved_questions": [
+      "Identity of the Zodiac",
+      "Meaning of the Z13 and Z32 ciphers",
+      "Whether he committed further crimes"
+    ],
+    "sources": [
+      "SFPD and FBI records as reported",
+      "Wikipedia: Zodiac Killer",
+      "FBI: Zodiac Killer cipher announcement, December 2020"
+    ]
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "chapter": "THE HOOK",
+      "narration": "On the first of August, nineteen sixty-nine, three newspapers in the San Francisco Bay Area each received an anonymous letter. Each contained a third of a coded message, and each demanded that it be printed on the front page.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A rain-washed American 1960s city street at night with a lone streetlight, wide shot, deep blue tones.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "chapter": "THE HOOK",
+      "narration": "The writer threatened to kill more people if the demand was refused. The papers printed the codes. Within days, a schoolteacher and his wife had solved the first of them.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A kitchen table with a lamp and sheets of blank paper, over-the-shoulder view of two people bent over their work, 1960s.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "chapter": "THE HOOK",
+      "narration": "The writer was soon calling himself the Zodiac. He claimed more victims than police could confirm, and he was never identified. Who was he, and why did he stop?",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A dark California hill road at night with no vehicles, fog on the asphalt, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "chapter": "THE BACKGROUND",
+      "narration": "In the late nineteen sixties, the San Francisco Bay Area was a place of change and anxiety. Newspapers were thick with crime, and police departments in small counties handled serious cases with few resources.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Aerial view of a 1960s California bay town with a bridge in the distance, hazy light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "chapter": "THE BACKGROUND",
+      "narration": "The Zodiac cases crossed jurisdictions. The attacks happened in Benicia, Vallejo, Lake Berryessa and San Francisco, each under a different police force, and early cooperation was limited.",
+      "visual_type": "MAP",
+      "image_prompt": "A quiet dark California road with a single reflective post, wide shot, low light.",
+      "visual_spec": {
+        "highlight": [
+          "United States: California"
+        ],
+        "markers": [
+          {
+            "label": "Benicia",
+            "lat": 38.05,
+            "lon": -122.16
+          },
+          {
+            "label": "Vallejo",
+            "lat": 38.1,
+            "lon": -122.26
+          },
+          {
+            "label": "Lake Berryessa",
+            "lat": 38.6,
+            "lon": -122.1
+          },
+          {
+            "label": "San Francisco",
+            "lat": 37.77,
+            "lon": -122.42
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "chapter": "WHAT HAPPENED",
+      "narration": "On the twentieth of December, nineteen sixty-eight, two teenagers, David Faraday and Betty Lou Jensen, were shot dead on Lake Herman Road near Benicia. It is the first attack attributed to the Zodiac.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A parked 1960s car on a dark rural road at night, side view, headlights off, moonlight, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "chapter": "WHAT HAPPENED",
+      "narration": "On the fourth of July, nineteen sixty-nine, Darlene Ferrin and Michael Mageau were shot in a parking lot at Blue Rock Springs in Vallejo. Ferrin died. Mageau survived. A man later phoned police and claimed the attack.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A deserted parking lot at night with a single light pole, wide shot, 1960s feel, no people.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "chapter": "WHAT HAPPENED",
+      "narration": "On the twenty-seventh of September, nineteen sixty-nine, a hooded man approached Bryan Hartnell and Cecelia Shepard at Lake Berryessa and tied them up. He stabbed them both. Hartnell survived. Shepard died two days later.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A calm lake at dusk with a quiet shoreline and a single picnic area, wide shot, soft light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The attacker wore a dark hooded costume with a crossed circle on the chest. He told the couple he was an escaped convict who needed money and a car, and then he bound them with cord.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A plain dark cloth hood lying on a wooden table, close-up, hard side light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 10,
+      "chapter": "WHAT HAPPENED",
+      "narration": "A man later telephoned police in Napa to report the attack. The receiver was afterwards found hanging off the hook, and investigators lifted prints from the phone, but they did not lead to a suspect.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "A public telephone receiver hanging by its cord in an empty booth at night, close-up, harsh light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 11,
+      "chapter": "WHAT HAPPENED",
+      "narration": "At the lake, the attacker left a message on the door of the victims' car. It listed the dates of earlier attacks, and it was signed with a circle crossed by a vertical and horizontal line.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "A dark car door with a pale mark scratched into the paint, close-up, night, no readable letters.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 12,
+      "chapter": "WHAT HAPPENED",
+      "narration": "On the eleventh of October, nineteen sixty-nine, taxi driver Paul Stine was shot in the Presidio Heights district of San Francisco. Witnesses described a man walking away from the area. Soon after, a letter to the Chronicle enclosed a piece of the driver's shirt.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A vintage yellow taxi parked on a quiet residential San Francisco street at night, side view, wide shot, warm streetlight.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 18,
+      "image_generated": false
+    },
+    {
+      "scene_id": 13,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Police and the press received a stream of letters, many signed with the same crossed circle. Some carried ciphers. Others mocked the police, and one threatened to shoot children on a school bus.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A pile of plain envelopes on a wooden desk under a lamp, close-up, no writing visible.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 14,
+      "chapter": "THE INVESTIGATION",
+      "narration": "According to widely repeated accounts, a dispatch description of the suspect in the Stine shooting was wrong, and two officers who passed a man walking away from the area did not stop him. A brief moment may have cost the investigation its best chance.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Two 1960s police officers in a patrol car seen from behind driving down a dark city street, wide shot, streetlights.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 18,
+      "image_generated": false
+    },
+    {
+      "scene_id": 15,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The confirmed victims number five. The writer claimed thirty-seven. The last letters believed to be genuine arrived in the first half of the nineteen seventies, and the Zodiac then went silent.",
+      "visual_type": "COMPARISON_GRAPHIC",
+      "image_prompt": "A row of plain wooden chess pieces with five dark and many light ones, close-up, soft light.",
+      "visual_spec": {
+        "items": [
+          {
+            "label": "Confirmed victims",
+            "value": "5"
+          },
+          {
+            "label": "Claimed by the writer",
+            "value": "37"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 16,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Investigators had few leads. Witness descriptions varied, and the letters offered no clear name. The Vallejo police chief and the San Francisco inspectors were among the investigators, working in separate jurisdictions.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A 1960s police detective's office with filing cabinets and a single desk lamp, wide shot, warm light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 17,
+      "chapter": "THE INVESTIGATION",
+      "narration": "The first cipher, called the Z408, was solved by a schoolteacher, Donald Harden, and his wife Bettye, in Salinas, within about a week. The plain text described the writer's pleasure in killing, and it ended with a string of nonsense symbols.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "A table covered with graph paper, pencils and an eraser under a desk lamp, close-up, warm light, no marks readable.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 18,
+      "chapter": "THE INVESTIGATION",
+      "narration": "The signature symbol and the name Zodiac were chosen by the writer. The letters also used phrases and misspellings that investigators studied for clues, and handwriting experts compared them with those of many suspects.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "A magnifying glass over blank paper on a dark desk, close-up, lamp light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 19,
+      "chapter": "THE INVESTIGATION",
+      "narration": "The main suspect for many years was Arthur Leigh Allen, a Vallejo man. Police searched his home in nineteen sixty-nine, but he was never charged, and he died in nineteen ninety-two.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A modest 1960s suburban house at dusk, one window lit, side view, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 20,
+      "chapter": "THE INVESTIGATION",
+      "narration": "DNA analysis in the early two thousands did not match Allen. San Francisco police placed their file on inactive status in two thousand four, then reopened it in two thousand seven, and other agencies continue to hold evidence.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "A laboratory microscope beside small sample tubes on a steel bench, cool light, close-up.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 21,
+      "chapter": "THE EVIDENCE",
+      "narration": "The ciphers are the most distinctive evidence. The Z408 was solved in nineteen sixty-nine. The next cipher, the Z340, mailed in November of that year, resisted solution for more than half a century.",
+      "visual_type": "TIMELINE",
+      "image_prompt": "A chalkboard-free classroom desk with a stack of paper and a pencil, close-up, warm light.",
+      "visual_spec": {
+        "events": [
+          {
+            "date": "1969-08-01",
+            "label": "Z408 cipher mailed in three parts"
+          },
+          {
+            "date": "1969-11-08",
+            "label": "Z340 cipher mailed"
+          },
+          {
+            "date": "2020-12",
+            "label": "Z340 solved"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 22,
+      "chapter": "THE EVIDENCE",
+      "narration": "In December twenty twenty, a code-breaking team of David Oranchak, Sam Blake and Jarl Van Eycke solved the Z340. The FBI confirmed the solution. The message did not reveal the writer's name.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Three computer monitors glowing in a dim room showing abstract grids of symbols, seen from the side, blue light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 23,
+      "chapter": "THE EVIDENCE",
+      "narration": "Two shorter pieces, the Z13 and the Z32, remain unsolved. Some researchers think the thirteen-character cipher may contain the writer's name, but there is no agreed solution.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A small plain card with a short row of abstract marks lying on a wooden table, close-up, side light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 24,
+      "chapter": "THE EVIDENCE",
+      "narration": "Physical evidence includes fingerprints and partial prints from the Stine case. Some palm prints were taken from the taxi. None of the prints has been matched to a named suspect.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "A fingerprint lifted onto clear tape on a white card, close-up, clinical light, no markings.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 25,
+      "chapter": "THE EVIDENCE",
+      "narration": "Descriptions of the killer varied, but several witnesses described a heavyset man in his twenties or thirties. A police sketch was circulated widely, and hundreds of tips arrived, none conclusive.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A police artist's hand drawing at an easel in a 1960s office, seen from behind, lamp light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 26,
+      "chapter": "THE THEORIES",
+      "narration": "Arthur Leigh Allen has the longest record as a suspect. He lived in Vallejo, owned a watch with the crossed circle symbol, and was questioned in nineteen sixty-nine. Against him, fingerprints and handwriting did not match, and the DNA did not match.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A man's hand holding a plain wristwatch face down on a wooden table, close-up, warm light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 17,
+      "image_generated": false
+    },
+    {
+      "scene_id": 27,
+      "chapter": "THE THEORIES",
+      "narration": "Other names have been put forward by authors and amateur investigators. None of those theories has been confirmed by police, and several rest on interpreting ciphers and letters, which can be shaped to fit.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A cork board covered in plain colored strings and blank cards, wide shot, dim lighting.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 28,
+      "chapter": "THE THEORIES",
+      "narration": "Some researchers suspect the Zodiac killed more people than the five confirmed. The writer claimed thirty-seven, but police could not tie any further murders to him with confidence.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A lonely desert highway at night with a faint glow on the horizon, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 29,
+      "chapter": "THE THEORIES",
+      "narration": "Another view is that the Zodiac was a single man who stopped because of illness, imprisonment or death. There is no evidence for any of these, and the silence after the first half of the nineteen seventies remains unexplained.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "An empty California diner counter at night, one stool pulled out, warm neon glow, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 30,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is settled is limited. Five murders are attributed to the Zodiac, and two people survived attacks. The Z408 and Z340 ciphers have been solved, and neither named the killer.",
+      "visual_type": "COMPARISON_GRAPHIC",
+      "image_prompt": "A pair of keys and a padlock lying on a plain wooden table, close-up, side light.",
+      "visual_spec": {
+        "items": [
+          {
+            "label": "Murders attributed",
+            "value": "5"
+          },
+          {
+            "label": "Attack survivors",
+            "value": "2"
+          },
+          {
+            "label": "Ciphers solved",
+            "value": "2 of 4 major ciphers"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 31,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "Cases like this have been reopened as DNA techniques improve. Law enforcement has said evidence is still preserved, and amateur and professional investigators continue to work on the unsolved ciphers.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "A police evidence storage shelf with plain sealed boxes, wide shot, fluorescent light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 32,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "Whether the Zodiac was ever caught, or ever interviewed, is unknown. Nobody has confessed, and no suspect has been proven.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A quiet courthouse corridor with a single bench, wide shot, cool light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 8,
+      "image_generated": false
+    },
+    {
+      "scene_id": 33,
+      "chapter": "THE CONCLUSION",
+      "narration": "The Zodiac wanted to be known, and he built a name and a symbol for himself. But he never gave the one thing the police needed, which was his own.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A shadow of a man with a hat cast on a wall in a dark alley, seen from far away, no face.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 34,
+      "chapter": "THE CONCLUSION",
+      "narration": "More than fifty years later, the codes have been broken and the case is still open. The Zodiac's voice is on paper, but his identity remains unknown.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A single cracked envelope lying on a dark wooden surface with a faint stamp mark, close-up, hard light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null,
+  "captions_generated": false
+}

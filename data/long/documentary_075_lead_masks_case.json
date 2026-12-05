@@ -1,0 +1,474 @@
+{
+  "video_id": "documentary_075_lead_masks_case",
+  "title": "The Lead Masks Case: Two Technicians, a Notebook and a Brazilian Hill",
+  "description": "In August 1966, two Brazilian electronics technicians were found dead on Vintem Hill in Niteroi wearing lead eye masks. This film follows the notebook, the investigation and the competing theories.",
+  "category": "documentary",
+  "aspect_ratio": "16:9",
+  "target_duration_minutes": 10,
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [
+    {
+      "name": "The two technicians",
+      "description": "two men in dark 1960s suits with raincoats on top, seen only from far away or behind, never their faces, on a grassy hill"
+    }
+  ],
+  "research_summary": {
+    "mystery_type": "UNSOLVED_CRIME",
+    "central_question": "What happened to Manoel Pereira da Cruz and Miguel Jose Viana on Vintem Hill, and why were they wearing lead masks?",
+    "confirmed_facts": [
+      "Bodies found 20 August 1966 by Jorge da Costa Alves, an 18-year-old flying a kite on Vintem Hill, Niteroi",
+      "Victims: Manoel Pereira da Cruz and Miguel Jose Viana, married electronics technicians from Campos dos Goytacazes",
+      "Men left families on 17 August 1966, bought two identical raincoats in Niteroi, and bought a bottle of water; last seen near the top around 5 pm",
+      "Found wearing raincoats over suits with lead eye masks; notebook with instructions; no signs of violence",
+      "Cause of death never determined"
+    ],
+    "disputed_or_speculative": [
+      "Extraterrestrial contact (no independent evidence)",
+      "Murder claim by Hamilton Bezani (never confirmed)",
+      "Suicide or ritual",
+      "Accidental poisoning"
+    ],
+    "unresolved_questions": [
+      "Cause of death",
+      "Purpose of the masks and capsules",
+      "Whether anyone else was present"
+    ],
+    "sources": [
+      "Wikipedia: Lead masks case",
+      "Skeptoid episode 398",
+      "Today I Found Out: The Curious Case of the Lead Mask Deaths",
+      "All That's Interesting: Lead Masks Case"
+    ]
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "chapter": "THE HOOK",
+      "narration": "On the afternoon of the twentieth of August, nineteen sixty-six, a young man named Jorge da Costa Alves was flying a kite on Vintém Hill in Niterói, Brazil, across the bay from Rio de Janeiro. In the grass, he found two dead men.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A green hill above a tropical bay under bright afternoon sky, a small kite in the distance, wide aerial view.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 17,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "chapter": "THE HOOK",
+      "narration": "They lay side by side, as though they had simply lain down. Each wore a suit with a raincoat on top. Beside them lay a pair of crude lead masks, shaped to cover the eyes.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Two simple grey metal eye masks lying side by side on green grass, close-up, bright side light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "chapter": "THE HOOK",
+      "narration": "Nobody could explain why. Police found no sign of violence, and the cause of death has never been determined. What did two men plan to do on that hilltop?",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Narrow dirt trail winding up a grassy hill toward the summit, empty, wide shot, golden evening light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "chapter": "THE BACKGROUND",
+      "narration": "The dead men were Manoel Pereira da Cruz and Miguel José Viana. Both were married electronics technicians from Campos dos Goytacazes, a town roughly two hundred kilometres northeast of Rio de Janeiro.",
+      "visual_type": "MAP",
+      "image_prompt": "A small tropical town with low roofs along a river, aerial view, hazy light.",
+      "visual_spec": {
+        "highlight": [
+          "Brazil: Rio de Janeiro"
+        ],
+        "markers": [
+          {
+            "label": "Campos dos Goytacazes",
+            "lat": -21.75,
+            "lon": -41.32
+          },
+          {
+            "label": "Niteroi",
+            "lat": -22.88,
+            "lon": -43.1
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "chapter": "THE BACKGROUND",
+      "narration": "They repaired televisions and radios and were known as respectable men with young families. Accounts say they had an interest in the paranormal, including spiritualism and contact with extraterrestrials.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A vintage radio set with exposed valves on a workshop bench, close-up, warm lamp light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "chapter": "THE BACKGROUND",
+      "narration": "Their work took place in small spaces. Viana repaired television sets in a workshop that measured only three metres by four.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A cramped electronics workshop with shelves of old television parts, seen from the doorway, warm light, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 8,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "chapter": "THE BACKGROUND",
+      "narration": "In nineteen sixty-six, unidentified flying objects were a topic of widespread interest in Brazil, and press attention on the case would soon be intense.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A night sky over a tropical hill with faint stars and a thin cloud, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "chapter": "THE BACKGROUND",
+      "narration": "Niterói lies on the eastern shore of Guanabara Bay, facing Rio de Janeiro. Vintém Hill rises over a relatively wealthy suburb, close to houses and streets, not in a remote wilderness.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A green hill rising behind suburban rooftops on the shore of a bay, aerial view, hazy afternoon light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "chapter": "WHAT HAPPENED",
+      "narration": "On the seventeenth of August, a Wednesday, the two men told their families they were going to buy supplies for work. Instead, they left Campos, travelled to Niterói and bought two identical raincoats at a store.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Two men in suits boarding a bus on a sunny 1960s street, seen from behind, medium shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 10,
+      "chapter": "WHAT HAPPENED",
+      "narration": "They also bought a bottle of water from a bar. The woman who served them later told police that Viana seemed nervous and kept checking his watch. They kept the receipt for the bottle deposit.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A glass water bottle on a bar counter beside a small coin, close-up, soft daylight.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 11,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The labels on the raincoats showed they had been bought in Niterói that day. Keeping the receipt for the bottle deposit suggests, though it does not prove, that the men expected to return the bottle, and so expected to come back.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Two identical folded raincoats with price tags on a shop counter, close-up, soft daylight.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 12,
+      "chapter": "WHAT HAPPENED",
+      "narration": "At about three fifteen in the afternoon, the men took a trail toward Vintém Hill. A witness reported seeing them near the top at around five o'clock. That was the last time anyone saw them alive.",
+      "visual_type": "TIMELINE",
+      "image_prompt": "A dirt trail disappearing into tall grass on a hillside, wide shot, late afternoon light.",
+      "visual_spec": {
+        "events": [
+          {
+            "date": "1966-08-17",
+            "label": "Men leave Campos and go to Niteroi"
+          },
+          {
+            "date": "1966-08-17",
+            "label": "15:15 climb Vintem Hill"
+          },
+          {
+            "date": "1966-08-20",
+            "label": "Bodies found by Jorge da Costa Alves"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 13,
+      "chapter": "WHAT HAPPENED",
+      "narration": "A woman told police that around seven that evening, driving with her three children, she saw an orange oval object hovering over the hill. According to a report on the case, it rose and fell vertically for three or four minutes. Nobody else confirmed it.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "A glowing orange oval light hovering above a dark hillside at dusk, distant, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 18,
+      "image_generated": false
+    },
+    {
+      "scene_id": 14,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Police and onlookers gathered at the site. The bodies were already badly decomposed. They had been dead for some days, and nothing at the site suggested a struggle.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Several uniformed 1960s police officers gathered around a spot on a tropical grassy hillside, seen from behind, afternoon haze.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 15,
+      "chapter": "THE INVESTIGATION",
+      "narration": "One lead mask covered the eyes of one man, and another lay in the hand of the other. Police found no sign of violence. The men lay at the highest point of the hill, as if they had arrived at a chosen place.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "A crude grey metal mask held loosely in an open hand lying on dry grass, close-up, hard daylight.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 17,
+      "image_generated": false
+    },
+    {
+      "scene_id": 16,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Police found a note. It read, in short, that at sixteen thirty they should be at the agreed place, at eighteen thirty swallow the capsules, protect the metals, wait for the signal, and then put on the masks.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A small closed notebook and a pencil on green grass, close-up, bright light, no marks visible.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 17,
+      "chapter": "THE INVESTIGATION",
+      "narration": "The note shows planning, but not purpose. The agreed place may have been the hilltop itself, or a meeting with someone, and the signal may have been a person or an event.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A hilltop with a lone footpath and wide empty sky, wide shot, evening light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 18,
+      "chapter": "THE INVESTIGATION",
+      "narration": "The autopsy could not establish a cause of death. The bodies had lain in the open for days, and the case record does not identify a poison or a wound that could account for it.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A quiet 1960s hospital corridor with a single lit doorway, wide shot, cool light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 19,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Police reconstructed a plausible account of the men's last days, and the case entered the Brazilian press. Everything pointed toward some prearranged event, and none of it explained why the men died.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A 1960s police office desk with a typewriter and a single lamp, over-the-shoulder view, warm light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 20,
+      "chapter": "THE INVESTIGATION",
+      "narration": "The story reached the Brazilian press, and magazines such as Manchete and O Cruzeiro published photographs of the hill and the path that led to it. The pictures made the case famous, and made the facts harder to separate from rumour.",
+      "visual_type": "NEWSPAPER_ARCHIVE",
+      "image_prompt": "A pile of folded old newsprint on a wooden desk beside a lamp, close-up, warm light.",
+      "visual_spec": null,
+      "archive_query": "Manchete 10 September 1966 Morro do Vintem",
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 21,
+      "chapter": "THE EVIDENCE",
+      "narration": "The lead masks are the most striking evidence. Lead is known to block radiation, and the note mentions protecting metals, which has led to speculation about a ritual or an expected signal.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "A heavy grey metal mask shape lying on a wooden table, close-up, side light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 22,
+      "chapter": "THE EVIDENCE",
+      "narration": "Accounts of the case differ on basic details. Sources disagree about which man was thirty-two and which thirty-four, and whether the bodies were found on the twentieth or the twenty-first. The case has been retold many times, and errors repeat.",
+      "visual_type": "ARCHIVAL_DOCUMENT",
+      "image_prompt": "A cracked old photograph album lying open on a wooden table, blank pages, close-up, warm light.",
+      "visual_spec": null,
+      "archive_query": "Lead masks case 1966 police report Niteroi photographs",
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 23,
+      "chapter": "THE EVIDENCE",
+      "narration": "The raincoats are another puzzle. They were bought the same day and worn over suits. Their purpose is unknown, and the note does not mention them.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Two identical folded raincoats on a bench beside a pair of suits shoes, close-up, soft light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 24,
+      "chapter": "THE THEORIES",
+      "narration": "The paranormal theory is the most famous. Some believe the men went to Vintém Hill to meet extraterrestrials, and the lead masks and capsules were part of their preparations.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Two silhouetted figures standing on a dark hill beneath a pale glowing sky, far away, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 25,
+      "chapter": "THE THEORIES",
+      "narration": "Its weakness is that it rests on one witness report of a light and on the notebook, and neither shows contact with anything. Most investigators treat the extraterrestrial explanation as unsupported.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Dark hillside under cloudy sky with a faint light behind the cloud, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 26,
+      "chapter": "THE THEORIES",
+      "narration": "A second theory is murder. A man named Hamilton Bezani later told police that he and others had killed the men after meeting them at a spiritualist centre. His account was never confirmed.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A dim 1960s interior with chairs in a circle and a single candle, wide shot, shadows.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 27,
+      "chapter": "THE THEORIES",
+      "narration": "A third theory is suicide, perhaps part of a belief in an afterlife. But the men were married with children, and there is no clear evidence they wished to die.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A small hillside house in a tropical town with one lit window at night, wide shot, deep blue light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 28,
+      "chapter": "THE THEORIES",
+      "narration": "A fourth theory is accidental poisoning. The men may have taken capsules believing they were harmless, and died of a reaction. This remains possible, though no poison was ever identified.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Two small plain capsules on a white surface, close-up, clinical light, no labels.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 29,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What we know is limited. Two men died on Vintém Hill between the seventeenth and twentieth of August, nineteen sixty-six. They died wearing raincoats, with lead masks beside them, following a written plan.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A summit of a grassy hill at golden light with two small stones on the ground, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 30,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What we do not know includes the cause of death, the purpose of the masks and the identity of anyone else who might have been there.",
+      "visual_type": "COMPARISON_GRAPHIC",
+      "image_prompt": "Two empty rows of small wooden pegs on a pale board, close-up, soft light.",
+      "visual_spec": {
+        "items": [
+          {
+            "label": "Confirmed",
+            "value": "Two deaths, notes, lead masks"
+          },
+          {
+            "label": "Unknown",
+            "value": "Cause of death, purpose, other people"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 31,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "Nothing at the site explained how the two men died. A weight of speculation has grown around that gap, much of it repeated online as fact, though almost none of it has been proved.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A thick grey fog drifting slowly over a grassy hillside above a bay, wide shot, still air.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 32,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "No explanation has ever been established. Over time, articles, books and online discussions kept it alive, mixing documented facts with exaggeration.",
+      "visual_type": "NEWSPAPER_ARCHIVE",
+      "image_prompt": "A wall of old framed photographs in a dim room, seen from the side, warm light.",
+      "visual_spec": null,
+      "archive_query": "Manchete 1966 Morro do Vintem mascaras de chumbo",
+      "duration": 8,
+      "image_generated": false
+    },
+    {
+      "scene_id": 33,
+      "chapter": "THE CONCLUSION",
+      "narration": "Two men prepared with care, travelled across a bay and climbed a hill, and they did not come down. The evidence shows a plan, but not its purpose.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "An empty hilltop at dusk with long shadows across the grass, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 34,
+      "chapter": "THE CONCLUSION",
+      "narration": "More than half a century on, the lead masks of Vintém Hill remain one of Brazil's most puzzling unsolved cases, and the notebook is still the only voice either man left behind.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A pair of grey metal eye masks resting on the stones of a hilltop at twilight, long shadows, low angle.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null,
+  "captions_generated": false
+}

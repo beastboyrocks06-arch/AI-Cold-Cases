@@ -1,0 +1,662 @@
+{
+  "video_id": "documentary_072_isdal_woman",
+  "title": "The Isdal Woman: Eight False Names and a Burned Body in Norway",
+  "description": "On 29 November 1970, hikers found a woman's burned body in Isdalen near Bergen, Norway. She had travelled Europe under at least eight false names and was never identified. This film follows the evidence, the official suicide verdict and the theories that challenge it.",
+  "category": "documentary",
+  "aspect_ratio": "16:9",
+  "target_duration_minutes": 10,
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [
+    {
+      "name": "The unknown woman",
+      "description": "a slim woman of medium height with dark hair, in a long dark coat, shown only as a distant silhouette or from behind, never her face"
+    },
+    {
+      "name": "The hikers",
+      "description": "a man in a heavy wool jacket and two small girls in knitted hats, shown as small distant figures walking on a rocky mountain trail"
+    }
+  ],
+  "research_summary": {
+    "mystery_type": "UNSOLVED_CRIME",
+    "central_question": "Who was the Isdal Woman, and did she die by suicide, murder, or something connected to espionage?",
+    "confirmed_facts": [
+      "Body found 29 November 1970 in Isdalen near Bergen by a man and his two daughters; Bergen police case 134/70",
+      "Labels and identifying marks removed from her belongings; two suitcases found at Bergen railway station three days later, linked by a fingerprint on sunglasses",
+      "Five 100 Deutsche Mark notes found in a suitcase lining; wigs, coins from Belgium, Britain and Switzerland, a decoded notepad",
+      "Autopsy: phenobarbital and carbon monoxide poisoning; soot in lungs; bruised neck; 50 to 70 Fenemal pills in her system and 12 more beside her",
+      "Last seen 23 November 1970 checking out of Room 407, Hotel Hordaheimen",
+      "At least eight false identities on hotel forms, always claiming Belgian nationality; most street addresses false",
+      "Buried 5 February 1971 in an unmarked grave at Møllendal, Bergen, in a zinc coffin, with 16 police officers attending",
+      "2017 isotope analysis of teeth: born around 1930 (plus or minus four years) in or near Nuremberg, moved to France or the border region as a child",
+      "mtDNA haplogroup H24; 2016 NRK and police reopened the case; 2017 Interpol notice; 2018 BBC and NRK podcast Death in Ice Valley"
+    ],
+    "disputed_or_speculative": [
+      "Espionage, linked by some researchers to Penguin missile trials in 1970 (movements seem to match; no proof of employer)",
+      "Murder or assisted suicide, argued by author Dennis Zacher Aske",
+      "Aske's proposal that she was a sex worker",
+      "2005 Fløyen hiker sighting of a woman walking ahead of two men; never recorded at the time",
+      "1991 anonymous taxi driver claim that a man joined the ride to the station",
+      "2019 Forbach resident's claim of a relationship with her",
+      "2023 Neue Zürcher Zeitung suggestion of a link to François Genoud and intelligence interference"
+    ],
+    "unresolved_questions": [
+      "Who she was",
+      "Where she was between 23 and 29 November 1970",
+      "Whether anyone else was present when she died",
+      "Why she used at least eight false identities",
+      "Who the taxi driver was"
+    ],
+    "sources": [
+      "Wikipedia: Isdal Woman",
+      "BBC News: Isdal Woman: The mystery death haunting Norway for 46 years (13 May 2017)",
+      "BBC News: Death in Ice Valley: New clues in Isdal Woman mystery (24 June 2019)",
+      "NRK: The Isdalen Mystery (29 November 2016)",
+      "BBC World Service and NRK podcast: Death in Ice Valley",
+      "A&E: The Isdal Woman Cold Case",
+      "Neue Zürcher Zeitung, 12 June 2023"
+    ]
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "chapter": "THE HOOK",
+      "narration": "On the morning of the twenty-ninth of November, nineteen seventy, a man and his two young daughters were hiking in Isdalen, the Ice Valley, outside Bergen, Norway. Among the loose stones of a steep slope, they found the burned body of a woman.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Wide view of a man in a heavy wool jacket and two small girls in knitted hats, shown as small distant figures walking on a rocky mountain trail, grey late autumn morning, bare birch trees, low cloud.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 17,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "chapter": "THE HOOK",
+      "narration": "Around her lay an umbrella, two plastic bottles, rubber boots, a purse and an empty liqueur bottle. Every label and identifying mark on her belongings had been removed or rubbed away.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of an open black umbrella and a pair of rubber boots lying on grey stones, frost on the rocks, flat overcast light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "chapter": "THE HOOK",
+      "narration": "Police would learn that she had travelled through Europe under at least eight false names. She has never been identified.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A brass hotel room key with a plain unmarked tag resting on a dark wooden table, close-up, warm lamp light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 8,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "chapter": "THE HOOK",
+      "narration": "Who was she, and how did she die? The records answer only part of that, and the rest is theory.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Steep rocky valley in western Norway at dusk, scree slope and bare trees, mist settling low, wide aerial view, cold blue light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 8,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "chapter": "THE BACKGROUND",
+      "narration": "Isdalen lies in the foothills of Ulriken, the mountain on the northern side of Bergen, on Norway's western coast. The name means Ice Valley.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of a western Norwegian coastline with a fjord and steep mountains, soft morning light.",
+      "visual_spec": {
+        "highlight": [
+          "Norway: Bergen"
+        ],
+        "markers": [
+          {
+            "label": "Isdalen",
+            "lat": 60.42,
+            "lon": 5.35
+          },
+          {
+            "label": "Bergen",
+            "lat": 60.39,
+            "lon": 5.32
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "chapter": "THE BACKGROUND",
+      "narration": "Locals also called it Death Valley, a name tied to suicides recorded in the Middle Ages and to later hiking accidents.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Narrow dark mountain valley with a winding footpath and bare trees under heavy cloud, low angle, still and grey.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 8,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "chapter": "THE BACKGROUND",
+      "narration": "Nineteen seventy was the height of the Cold War. In the nineteen sixties, Norway had seen strange disappearances near military installations, and they were traced back to international espionage.",
+      "visual_type": "HISTORICAL_PHOTOGRAPH",
+      "image_prompt": "Period-style photograph of a snow-covered coastal military base in Norway at dusk, wide view, muted tones.",
+      "visual_spec": null,
+      "archive_query": "Norway military installation 1960s Cold War photograph",
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "chapter": "THE BACKGROUND",
+      "narration": "Bergen police treated the discovery as a major case. They responded quickly, launched a full investigation, and filed it as case one thirty-four of nineteen seventy.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A police officer in a dark 1970s uniform and cap, seen from behind, climbing a rocky slope, medium shot, overcast light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "chapter": "WHAT HAPPENED",
+      "narration": "She lay on her back among the scree, her hands clenched near her chest. The front of her body and her clothes were severely burned, and her face could not be recognised.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Rocky scree slope with blackened stones and a patch of grey ash, wide low angle, grey daylight.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 10,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Beneath her lay a fur hat, which later tests found carried traces of petrol. Around the body were scraps of burned paper, a watch, two earrings and a ring.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Extreme close-up of a fur hat resting on dark stones beside a gold earring and a ring, cold side light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 11,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Three days later, investigators found two suitcases left at Bergen railway station. A partial fingerprint on a pair of sunglasses inside matched the dead woman.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Two old leather suitcases standing side by side in an empty railway station hall, wide shot, dim light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 12,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Inside were wigs, makeup, clothing, maps and timetables, eczema cream, non-prescription glasses, and Belgian, British and Swiss coins. Every item had been stripped of identification.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "A dark wig on a plain stand beside an open makeup case on a table, soft lamp light, medium close-up.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 13,
+      "chapter": "WHAT HAPPENED",
+      "narration": "In the lining of one suitcase, police found five banknotes of one hundred Deutsche Marks each, worth about one hundred and thirty-seven dollars in nineteen seventy.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A hand lifting the torn lining of an old suitcase to reveal folded paper money, close-up, hands only, warm lamp light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 14,
+      "chapter": "WHAT HAPPENED",
+      "narration": "A notepad held entries that police were able to decode. They listed dates and places she had visited, and hotel check-in forms showed she had travelled through Oslo, Trondheim, Stavanger and Paris.",
+      "visual_type": "MAP",
+      "image_prompt": "An empty railway platform at dusk with a single warm lamp, wide shot.",
+      "visual_spec": {
+        "highlight": [
+          "Norway",
+          "France"
+        ],
+        "markers": [
+          {
+            "label": "Oslo",
+            "lat": 59.91,
+            "lon": 10.75
+          },
+          {
+            "label": "Trondheim",
+            "lat": 63.43,
+            "lon": 10.4
+          },
+          {
+            "label": "Stavanger",
+            "lat": 58.97,
+            "lon": 5.73
+          },
+          {
+            "label": "Bergen",
+            "lat": 60.39,
+            "lon": 5.32
+          },
+          {
+            "label": "Paris",
+            "lat": 48.86,
+            "lon": 2.35
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 15,
+      "chapter": "WHAT HAPPENED",
+      "narration": "She was last seen alive on the twenty-third of November. She checked out of Room four-oh-seven at the Hotel Hordaheimen, paid her bill in cash, and asked for a taxi.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "a slim woman of medium height with dark hair, in a long dark coat, shown only as a distant silhouette or from behind, never her face, standing by a hotel entrance at dusk, small in the frame, warm window light, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 16,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Her checkout was on the twenty-third of November. Her body was found on the twenty-ninth. Her movements across those six days remain unknown.",
+      "visual_type": "TIMELINE",
+      "image_prompt": "A quiet wooden desk with an empty notebook and a lit lamp, warm light, medium shot.",
+      "visual_spec": {
+        "events": [
+          {
+            "date": "1970-11-23",
+            "label": "Checkout, Hotel Hordaheimen"
+          },
+          {
+            "date": "1970-11-29",
+            "label": "Body found in Isdalen"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 17,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Police appealed to the public through Norwegian media. Hotel staff described a good-looking woman about one point six three metres tall, with dark brown hair and small brown eyes, who kept to her room and seemed on guard.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A hotel receptionist behind a wooden counter speaking to a policeman, over-the-shoulder view, 1970s lobby, warm light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 18,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Check-in forms revealed at least eight false identities, including Geneviève Lancier, Claudia Tielt and Elisabeth Leenhouwer. Birthdates and occupations changed from form to form, but she always claimed to be Belgian.",
+      "visual_type": "ARCHIVAL_DOCUMENT",
+      "image_prompt": "Plain cream paper cards lying on a dark wooden desk, soft side light, non-authentic period-style reconstruction.",
+      "visual_spec": null,
+      "archive_query": "Isdal Woman hotel registration forms Bergen police 1970",
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 19,
+      "chapter": "THE INVESTIGATION",
+      "narration": "The Belgian addresses on those forms were false too. Apart from one street, Rue de la Madeleine, the street names turned out not to be real.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A narrow old European street at dusk with cobblestones and shuttered windows, empty, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 20,
+      "chapter": "THE INVESTIGATION",
+      "narration": "She often told hotel staff she was a travelling saleswoman and antiquities dealer. She changed rooms after checking in, and people who met her said she wore wigs.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Three wigs of different colours on plain stands in a dim room, medium shot, low angle.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 21,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Witnesses said she spoke German, Flemish or broken English, and smelled of garlic. Composite sketches went out through Interpol to police in Europe, North Africa and the Middle East.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "An artist's hand drawing on blank paper under a desk lamp, over-the-shoulder view, drawing out of focus, warm light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 22,
+      "chapter": "THE INVESTIGATION",
+      "narration": "The autopsy found phenobarbital and carbon monoxide poisoning. Soot in her lungs showed she was alive while she burned. Her neck was bruised, possibly from a fall or a blow.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A quiet hospital corridor at night with one lit doorway, wide shot, cool light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 23,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Tests showed she had swallowed between fifty and seventy Fenemal sleeping pills. Twelve more were found beside her body.",
+      "visual_type": "COMPARISON_GRAPHIC",
+      "image_prompt": "A single glass of water on a bare table, window light, close-up.",
+      "visual_spec": {
+        "items": [
+          {
+            "label": "Pills in her system",
+            "value": "50 to 70"
+          },
+          {
+            "label": "Pills beside her body",
+            "value": "12"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 8,
+      "image_generated": false
+    },
+    {
+      "scene_id": 24,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Despite the resources deployed, police never identified her. The case was closed, and the official finding was suicide by sleeping pills. Others who worked on it believed she was murdered.",
+      "visual_type": "HISTORICAL_PHOTOGRAPH",
+      "image_prompt": "Period-style exterior of a plain police station in a Norwegian city at dusk, wide view, non-authentic reconstruction.",
+      "visual_spec": null,
+      "archive_query": "Bergen police headquarters 1970s",
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 25,
+      "chapter": "THE INVESTIGATION",
+      "narration": "On the fifth of February, nineteen seventy-one, she was given a Catholic burial in an unmarked grave at Møllendal in Bergen. Her zinc coffin was chosen to preserve her remains. Sixteen officers attended, and the funeral was photographed in case relatives came forward.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A small group of uniformed officers standing at a distance around a simple grave in a snowy cemetery, wide shot, grey light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 17,
+      "image_generated": false
+    },
+    {
+      "scene_id": 26,
+      "chapter": "THE EVIDENCE",
+      "narration": "The removed labels show a deliberate effort to hide who she was. The evidence cannot show whether she did it herself or someone did it for her.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro close-up of the inside of a dark coat collar with a bare stitched patch where a label was removed, soft side light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 27,
+      "chapter": "THE EVIDENCE",
+      "narration": "Soot in her lungs and petrol on the fur hat establish that fire and fuel were present when she died. Neither tells us who lit it.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wisps of smoke drifting over a dark rocky hillside at dusk, wide low angle, cold light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 28,
+      "chapter": "THE EVIDENCE",
+      "narration": "The pills point toward suicide. But author Dennis Zacher Aske argues that her drugged condition and the evidence at the site mean another person was probably there. That is his interpretation, not an established finding.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A small unlabelled amber glass bottle lying on its side on grey stones, close-up, overcast light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 29,
+      "chapter": "THE EVIDENCE",
+      "narration": "The hidden banknotes, the wigs and the plain glasses suggest planning and disguise. They do not explain what she was hiding from, or hiding for.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "a slim woman of medium height with dark hair, in a long dark coat, shown only as a distant silhouette or from behind, never her face, walking through a crowded 1970s railway station, medium shot, small in the frame.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 30,
+      "chapter": "THE EVIDENCE",
+      "narration": "In twenty seventeen, isotope analysis of her teeth indicated she was born around nineteen thirty, give or take four years, in or near Nuremberg, Germany. As a child she moved to France or the French-German border region.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of a medieval German town with red roofs beside a river, soft light.",
+      "visual_spec": {
+        "highlight": [
+          "Germany: Bavaria",
+          "France"
+        ],
+        "markers": [
+          {
+            "label": "Nuremberg",
+            "lat": 49.45,
+            "lon": 11.08
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 31,
+      "chapter": "THE EVIDENCE",
+      "narration": "Handwriting analysis had already suggested a French education, and the BBC and NRK podcast later concluded she was probably raised in French-speaking Belgium. Her mitochondrial haplogroup, H twenty-four, points to maternal ancestry in southeastern Europe or southwest Asia.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "A quiet laboratory bench with glass vials in a rack, cool side light, close-up.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 32,
+      "chapter": "THE THEORIES",
+      "narration": "The espionage theory is the most widely discussed. Declassified Norwegian Armed Forces records show that many of her movements seem to match top secret trials of the Penguin missile.",
+      "visual_type": "HISTORICAL_PHOTOGRAPH",
+      "image_prompt": "A grey navy patrol boat on a calm fjord at dawn, side view, pale mist, muted tones.",
+      "visual_spec": null,
+      "archive_query": "Penguin anti-ship missile test Norway 1970s",
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 33,
+      "chapter": "THE THEORIES",
+      "narration": "A fisherman reported seeing her near the missile test area in Stavanger, and a shoe salesman there said he sold her rubber boots. That places her in the city. It does not show who she worked for, if anyone.",
+      "visual_type": "MAP",
+      "image_prompt": "A fishing boat moored in a quiet harbour at dusk, side view, soft light.",
+      "visual_spec": {
+        "highlight": [
+          "Norway: Stavanger"
+        ],
+        "markers": [
+          {
+            "label": "Stavanger",
+            "lat": 58.97,
+            "lon": 5.73
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 34,
+      "chapter": "THE THEORIES",
+      "narration": "The taxi driver who took her from the hotel to the station was never found. In nineteen ninety-one, an anonymous driver said that after picking her up, a man joined them for the ride.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A vintage taxi seen from the side, parked outside a hotel entrance at dusk, warm lights glowing.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 35,
+      "chapter": "THE THEORIES",
+      "narration": "In two thousand five, a man who was twenty-six in nineteen seventy said he saw a woman on Fløyen five days before the discovery, walking ahead of two men in coats who looked southern. Police told him to forget it, so it was never recorded.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "A hillside path above a harbour city in late autumn, two distant figures in long coats walking behind a smaller figure, wide, overcast.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 18,
+      "image_generated": false
+    },
+    {
+      "scene_id": 36,
+      "chapter": "THE THEORIES",
+      "narration": "The official verdict was suicide, supported by the large quantity of sleeping pills. For investigators who believed in murder, the bruised neck, the petrol and a life lived under false names left too many doubts.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Quiet birch forest on a mountain slope in grey light, still and empty, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 37,
+      "chapter": "THE THEORIES",
+      "narration": "In twenty nineteen, a man from Forbach, France, told a newspaper he had a relationship with her in the summer of nineteen seventy. He described a polyglot with a Balkan accent, many wigs, and scheduled phone calls from abroad. His account rests on his word alone.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A man at the window of a small French apartment looking at a table of colourful clothes and wigs, side view, warm light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 18,
+      "image_generated": false
+    },
+    {
+      "scene_id": 38,
+      "chapter": "THE THEORIES",
+      "narration": "Aske has also proposed that she may have been a sex worker. In twenty twenty-three, the Neue Zürcher Zeitung suggested a link to the Swiss banker François Genoud and interference by Norway's intelligence service. Neither claim has been confirmed.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A stack of plain cloth-bound books and a magnifying glass on a desk, warm lamp light, close-up.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 39,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is settled is limited. She died around November nineteen seventy, aged between twenty-five and forty, from phenobarbital and carbon monoxide, in a valley outside Bergen.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Bergen harbour at dawn with wooden houses and mountains behind, wide aerial view, soft light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 40,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "In twenty sixteen, the broadcaster NRK reopened the investigation with police after reporters rediscovered her jawbone in a hospital cellar. In twenty seventeen, Interpol issued a new notice.",
+      "visual_type": "TIMELINE",
+      "image_prompt": "A dim hospital cellar corridor with shelves of old boxes, wide shot.",
+      "visual_spec": {
+        "events": [
+          {
+            "date": "1970-11-29",
+            "label": "Body found"
+          },
+          {
+            "date": "1971-02-05",
+            "label": "Burial in Bergen"
+          },
+          {
+            "date": "2016",
+            "label": "NRK reopens the case"
+          },
+          {
+            "date": "2017",
+            "label": "Interpol notice"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 41,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "In twenty eighteen, NRK and the BBC World Service released the podcast Death in Ice Valley. In twenty twenty-one, an episode examined two women proposed by listeners. It did not resolve the case, and she remains unidentified.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A vintage microphone and a pair of headphones on a wooden desk, warm light, close-up.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 42,
+      "chapter": "THE CONCLUSION",
+      "narration": "Tore Osland, son of the Bergen investigator Harald Osland, said his father could never put the case away. Another officer's granddaughter said it broke her grandfather's trust in his profession.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "An older man seated at a kitchen table with hands folded, side view, looking at a bare wall, warm lamp light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 43,
+      "chapter": "THE CONCLUSION",
+      "narration": "Fifty-six years later, the only name Norway can give her is the one the valley gave: the Isdal Woman. Her real name is still unknown.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A simple unmarked grave in a snowy cemetery in Bergen at dusk, wide shot, soft blue light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null,
+  "captions_generated": false
+}

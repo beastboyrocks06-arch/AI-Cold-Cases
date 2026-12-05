@@ -1,0 +1,522 @@
+{
+  "video_id": "documentary_076_roanoke_lost_colony",
+  "title": "The Lost Colony of Roanoke: 115 English Settlers and One Carved Word",
+  "description": "In 1590, John White returned to Roanoke Island and found the English colony he had left three years earlier abandoned, with the word Croatoan carved on a post. This film follows the evidence and the theories.",
+  "category": "documentary",
+  "aspect_ratio": "16:9",
+  "target_duration_minutes": 10,
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [
+    {
+      "name": "John White",
+      "description": "an Elizabethan man in a long dark coat and flat cap, seen only from behind or far away, never his face, standing on a ship or beach"
+    }
+  ],
+  "research_summary": {
+    "mystery_type": "HISTORICAL_MYSTERY",
+    "central_question": "What happened to the 115 English colonists who vanished from Roanoke Island between 1587 and 1590?",
+    "confirmed_facts": [
+      "Raleigh received a charter in 1584; Lane colony on Roanoke 1585-1586",
+      "John White led about 115 settlers to Roanoke in 1587; Virginia Dare born 18 August 1587",
+      "White returned to England in 1587, delayed by war with Spain and the Armada of 1588",
+      "White returned on 18 August 1590 and found the houses taken down, CROATOAN carved on a post, CRO on a tree, and no cross",
+      "First Colony Foundation excavations at Site X found English ceramics; 2012 discovery of a fort symbol under a patch on a White map"
+    ],
+    "disputed_or_speculative": [
+      "Move to Croatoan Island",
+      "Split between Croatoan and the mainland",
+      "Assimilation with Native communities",
+      "Attack by Native groups or Spanish forces (Strachey claim)",
+      "Dare Stones (judged forgeries)"
+    ],
+    "unresolved_questions": [
+      "Where the colonists went",
+      "Whether any survived and for how long",
+      "Whether Site X was their destination"
+    ],
+    "sources": [
+      "Wikipedia: Roanoke Colony",
+      "First Colony Foundation",
+      "British Museum: John White map",
+      "Smithsonian Magazine coverage of Site X"
+    ]
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "chapter": "THE HOOK",
+      "narration": "On the eighteenth of August, fifteen ninety, an English ship's captain named John White stepped ashore on Roanoke Island, off the coast of what is now North Carolina. He had been gone for three years. The settlement he had left was empty.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A quiet sandy shoreline on a barrier island with scrub pines and a flat grey sea, wide shot, overcast morning.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 17,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "chapter": "THE HOOK",
+      "narration": "The houses had been taken down. No people were there. On a post at the entrance, a single word was carved into the wood: Croatoan.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "A weathered wooden post at a rough palisade entrance with a shallow carved mark in the grain, close-up, soft side light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "chapter": "THE HOOK",
+      "narration": "White had left behind one hundred and fifteen colonists, among them his daughter and his infant granddaughter. They are remembered as the Lost Colony. What became of them has never been established.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A line of colonists in simple sixteenth century clothing standing on a beach, seen from far away, silhouettes, dawn light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "chapter": "THE BACKGROUND",
+      "narration": "England's first attempts to settle North America began under Queen Elizabeth the First. In fifteen eighty-four, she granted Walter Raleigh a charter to plant a colony, and the first expeditions sailed the following year.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A wooden sailing ship of the sixteenth century under full sail on a bright sea, side view, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "chapter": "THE BACKGROUND",
+      "narration": "In fifteen eighty-five, an English party under Ralph Lane built a fort on Roanoke Island. Relations with the local Native peoples worsened, and in June fifteen eighty-six the colonists left with Francis Drake's fleet.",
+      "visual_type": "MAP",
+      "image_prompt": "A wooden palisaded fort on a sandy island shore with a small boat drawn up, wide shot, hazy light.",
+      "visual_spec": {
+        "highlight": [
+          "United States: North Carolina"
+        ],
+        "markers": [
+          {
+            "label": "Roanoke Island",
+            "lat": 35.9,
+            "lon": -75.7
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "chapter": "THE BACKGROUND",
+      "narration": "A larger expedition followed in fifteen eighty-seven. John White was named governor of a colony of about one hundred and fifteen men, women and children, intended to settle on Chesapeake Bay, farther north.",
+      "visual_type": "TIMELINE",
+      "image_prompt": "A map-free wooden ship's deck crowded with barrels and chests, medium shot, bright daylight.",
+      "visual_spec": {
+        "events": [
+          {
+            "date": "1584",
+            "label": "Raleigh receives charter"
+          },
+          {
+            "date": "1585",
+            "label": "Lane's colony on Roanoke"
+          },
+          {
+            "date": "1586",
+            "label": "Colonists leave with Drake"
+          },
+          {
+            "date": "1587",
+            "label": "White's colony arrives"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "chapter": "THE BACKGROUND",
+      "narration": "The ship's pilot, Simon Fernandes, refused to carry them further. He left the colonists at Roanoke Island, where the fort of the earlier party stood, and the settlers began repairing the houses.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Settlers in plain sixteenth century clothes carrying timber toward half-ruined wooden houses, wide shot, late sun.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "chapter": "WHAT HAPPENED",
+      "narration": "On the eighteenth of August, fifteen eighty-seven, White's daughter Eleanor Dare gave birth to a girl, Virginia Dare. She was the first English child born in the Americas.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A woman's hands holding a small bundled infant in warm lamp light inside a rough wooden cabin, close-up, no faces.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Supplies were low, and the colonists urged White to return to England to ask for help. He sailed home in late August, leaving his family behind.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A man in a long dark coat standing on a ship's stern watching a distant shore, seen from behind, low sun.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 10,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Before he left, White and the colonists agreed on a signal. If they moved, they would carve the name of their new location on a tree or post. If they were in danger, they would add a cross.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "A hand carving a shallow mark into the bark of a pine tree with a knife, close-up, soft daylight.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 11,
+      "chapter": "WHAT HAPPENED",
+      "narration": "White's return was delayed by war. England and Spain were at war, and in fifteen eighty-eight the Spanish Armada sailed against England. Ships were held for defence, and no supply voyage was possible.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Dozens of sailing ships on a stormy grey sea seen from far away, dramatic clouds, wide aerial view.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 12,
+      "chapter": "WHAT HAPPENED",
+      "narration": "He did not reach Roanoke until the eighteenth of August, fifteen ninety, three years after he left. It was his granddaughter's third birthday.",
+      "visual_type": "TIMELINE",
+      "image_prompt": "A calm shoreline at dusk with a small anchored ship, wide shot, golden light.",
+      "visual_spec": {
+        "events": [
+          {
+            "date": "1587-08-18",
+            "label": "Virginia Dare born"
+          },
+          {
+            "date": "1587-08",
+            "label": "White sails for England"
+          },
+          {
+            "date": "1588",
+            "label": "Spanish Armada"
+          },
+          {
+            "date": "1590-08-18",
+            "label": "White returns to Roanoke"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 13,
+      "chapter": "WHAT HAPPENED",
+      "narration": "On the way in, White's party saw smoke rising from the island, but found no one there. Signs of the settlement were scattered. The houses had been taken down, and a palisade of tree trunks now enclosed the site.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Thin smoke rising from a distant treeline on a low sandy island, wide shot, hazy light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 14,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The letters CRO were carved into one tree, and the word CROATOAN into a post. There was no cross. Heavy chests that White had buried had been dug up and left open, their contents scattered.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "A deep rough carving in the trunk of a tree, close-up, raking light, no readable letters.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 15,
+      "chapter": "WHAT HAPPENED",
+      "narration": "White took the message as hopeful. Croatoan was the name of an island to the south, and of the people who lived there, who were friendly to the English. He planned to sail there.",
+      "visual_type": "MAP",
+      "image_prompt": "A long barrier island with dunes and scrub, aerial view, soft light.",
+      "visual_spec": {
+        "highlight": [
+          "United States: North Carolina"
+        ],
+        "markers": [
+          {
+            "label": "Roanoke Island",
+            "lat": 35.9,
+            "lon": -75.7
+          },
+          {
+            "label": "Croatoan Island (Hatteras)",
+            "lat": 35.25,
+            "lon": -75.6
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 16,
+      "chapter": "WHAT HAPPENED",
+      "narration": "A storm blew his ships off course. Supplies were low, an anchor had been lost, and his captains chose to sail for England. White never reached Croatoan Island, and he never saw his daughter or granddaughter again.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "A sailing ship in heavy seas under dark clouds, seen from the side, spray over the bow, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 17,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Raleigh's patent lapsed, and for years there was no organised search. Spanish expeditions looked for English settlements along the coast, and the English founded Jamestown in sixteen oh seven, farther north in Virginia.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A sixteenth century wooden ship anchored at the mouth of a wide river, side view, early morning light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 18,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Jamestown's leaders did try to learn what had become of the colonists. They asked the Native peoples nearby, and heard stories that some English had been living among them, but they never found proof.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A European man in simple clothing speaking with a Native person across a campfire, seen from a distance, dusk.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 19,
+      "chapter": "THE INVESTIGATION",
+      "narration": "William Strachey, an official at Jamestown, wrote that Powhatan had ordered the colonists killed. His claim has been questioned, since it came years later and cannot be confirmed from other sources.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A broad tidal river lined with tall trees under a pale sky, wide shot, still.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 20,
+      "chapter": "THE INVESTIGATION",
+      "narration": "In the centuries since, historians and archaeologists have searched Roanoke Island and the Outer Banks. The first colonies of fifteen eighty-five and fifteen eighty-seven both left traces, but nothing has clearly marked the fate of the second.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "An archaeologist's trowel scraping pale sand from a small ceramic fragment in a shallow trench, close-up, bright light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 21,
+      "chapter": "THE EVIDENCE",
+      "narration": "The word Croatoan is the strongest clue. It was left by the colonists themselves, using the agreed method, and it was not accompanied by the cross that meant distress. That suggests they left in an orderly way.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A rough wooden post standing alone at the edge of a pine forest, side view, soft light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 22,
+      "chapter": "THE EVIDENCE",
+      "narration": "The missing houses also suggest planning. Settlers who intended to move would take their houses apart, and carry the boards with them. A raid would more likely leave burned or ruined buildings.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Stacked old timber planks lying on sandy ground beside a rope, close-up, afternoon sun.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 23,
+      "chapter": "THE EVIDENCE",
+      "narration": "But the open chests are harder to read. Some argue that heavy items were buried because the settlers meant to come back. Others note that dug-up chests might mean the island was searched afterward by someone else.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "A heavy iron-bound chest open in a sandy pit, close-up, low sun, no contents shown.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 24,
+      "chapter": "THE EVIDENCE",
+      "narration": "In twenty twelve, researchers working on a map drawn by John White found a hidden patch. Under it was a symbol that looks like a small fort, near the junction of two rivers on the mainland.",
+      "visual_type": "ARCHIVAL_DOCUMENT",
+      "image_prompt": "A faded old parchment map section on a table lit by a small lamp, close-up, no readable marks.",
+      "visual_spec": null,
+      "archive_query": "John White La Virginea Pars map British Museum patch fort symbol",
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 25,
+      "chapter": "THE EVIDENCE",
+      "narration": "Researchers named the location Site X, in what is now Bertie County, North Carolina. Excavations by the First Colony Foundation found fragments of English ceramics there. The evidence suggests an English presence, though it is not proof.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Pale sandy soil in a shallow archaeological trench with a small ceramic shard visible, close-up, bright light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 26,
+      "chapter": "THE THEORIES",
+      "narration": "The first theory is that the colonists moved to Croatoan Island, as the carving said. That fits the message, and the friendly Croatoan people could have sheltered them. Its weakness is that no clear English remains have been found there.",
+      "visual_type": "MAP",
+      "image_prompt": "Low dunes and scrub on a long barrier island beach, wide shot, soft light.",
+      "visual_spec": {
+        "highlight": [
+          "United States: North Carolina"
+        ],
+        "markers": [
+          {
+            "label": "Croatoan Island (Hatteras)",
+            "lat": 35.25,
+            "lon": -75.6
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 27,
+      "chapter": "THE THEORIES",
+      "narration": "A second theory is that the colonists split up. Some may have gone to Croatoan, and some inland, to the area now called Site X. This would explain both the carving and the hidden fort symbol, but it is an interpretation, not a record.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A small group of figures with packs walking along a forest path in single file, seen from far away, dappled light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 18,
+      "image_generated": false
+    },
+    {
+      "scene_id": 28,
+      "chapter": "THE THEORIES",
+      "narration": "A third theory is assimilation. Over time, the English may have joined Native communities by marriage, adopting their way of life. Later stories from Jamestown of grey-eyed or English-speaking Native people fit the idea, but none has been proved.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A distant Native village of round bark houses among tall trees, wide shot, morning mist.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 29,
+      "chapter": "THE THEORIES",
+      "narration": "A fourth theory is violence. The colonists may have been attacked by Native groups, or by Spanish soldiers searching the coast. Spain did look for English settlements, but no record from Spain reports finding the colonists.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A sixteenth century ship's silhouette against a dark coast at dusk, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 30,
+      "chapter": "THE THEORIES",
+      "narration": "Several famous clues are not reliable. The so-called Dare Stones, which claimed to tell of the colony's end, have been judged forgeries, and tales of ghost lights on the island are folklore.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A rough grey stone with faint scratches lying on a wooden table, close-up, side light, no letters.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 31,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is settled is limited. The colony was real, the baby was born, White left, and in fifteen ninety the settlement was empty with the word Croatoan carved on a post.",
+      "visual_type": "TIMELINE",
+      "image_prompt": "A quiet sandy path leading into a pine forest, wide shot, soft golden light.",
+      "visual_spec": {
+        "events": [
+          {
+            "date": "1587-08-18",
+            "label": "Virginia Dare born"
+          },
+          {
+            "date": "1590-08-18",
+            "label": "White finds the settlement empty"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 32,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "The fate of the colonists remains unresolved. Archaeology continues at Site X and on the Outer Banks, and each season adds small finds that point in more than one direction.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "A line of small flags marking test pits on a sandy field, wide shot, bright light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 33,
+      "chapter": "THE CONCLUSION",
+      "narration": "The colonists did what they had agreed. They left a message, and it gave a name. What White found was not a ruin but a sign that people had chosen to go.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A solitary wooden post at the edge of a beach at sunset, wide shot, long shadows.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 34,
+      "chapter": "THE CONCLUSION",
+      "narration": "More than four centuries later, we still cannot follow where the message led. The Lost Colony may not be lost at all, only scattered, and quietly absorbed into the land.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Footprints in wet sand leading toward a forest edge at dusk, no person visible, low angle.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null,
+  "captions_generated": false
+}

@@ -1,0 +1,442 @@
+{
+  "video_id": "documentary_078_princes_in_the_tower",
+  "title": "The Princes in the Tower: Two Boys, One Throne and a Silence of 500 Years",
+  "description": "In 1483, two sons of Edward IV vanished from the Tower of London. This film follows the evidence, the suspects and the bones found in 1674.",
+  "category": "documentary",
+  "aspect_ratio": "16:9",
+  "target_duration_minutes": 10,
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [
+    {
+      "name": "The princes",
+      "description": "two small boys in medieval clothing, seen only as silhouettes or from behind, never their faces, in a stone tower"
+    }
+  ],
+  "research_summary": {
+    "mystery_type": "HISTORICAL_MYSTERY",
+    "central_question": "What happened to Edward V and Richard of York after they were last seen in the Tower of London in 1483?",
+    "confirmed_facts": [
+      "Edward IV died 9 April 1483; Edward V (12) and Richard of York (9) placed in the Tower",
+      "Richard III crowned 6 July 1483 after Titulus Regius declared the boys illegitimate",
+      "Boys last seen in summer 1483; Richard killed at Bosworth 22 August 1485",
+      "Bones found in 1674 at the Tower and reburied in Westminster Abbey; examined 1933; no DNA testing allowed",
+      "Richard III's remains identified in Leicester in 2012"
+    ],
+    "disputed_or_speculative": [
+      "Richard III as murderer (Thomas More)",
+      "Buckingham",
+      "Henry VII",
+      "Escape (Perkin Warbeck)",
+      "Death by illness"
+    ],
+    "unresolved_questions": [
+      "Fate of the boys",
+      "Whether the 1674 bones are theirs"
+    ],
+    "sources": [
+      "Wikipedia: Princes in the Tower",
+      "Thomas More, History of King Richard III",
+      "Dominic Mancini, The Usurpation of Richard III"
+    ]
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "chapter": "THE HOOK",
+      "narration": "In the summer of fourteen eighty-three, two boys, aged twelve and nine, were living in the Tower of London. One of them was the king of England. By autumn, nobody outside the Tower had seen either of them again.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "The White Tower of London rising above stone walls on a grey morning, wide shot, low mist.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "chapter": "THE HOOK",
+      "narration": "They were Edward the Fifth and his younger brother Richard, Duke of York. Their uncle took the throne, and the boys vanished from public sight. They are known as the Princes in the Tower.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Two small silhouetted boys in medieval clothing at a high arched stone window, seen from behind, dim light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "chapter": "THE HOOK",
+      "narration": "No contemporary record says how or when they died. Who ordered the disappearance of two children, and was it anyone at all?",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A narrow stone spiral staircase inside a medieval tower, empty, shadow and torch light, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "chapter": "THE BACKGROUND",
+      "narration": "King Edward the Fourth died suddenly on the ninth of April, fourteen eighty-three. His heir was his twelve-year-old son, Edward, who was living at Ludlow, far from London, with his maternal relatives, the Woodvilles.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A medieval bed chamber with heavy curtains and a lone candle, wide shot, warm light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "chapter": "THE BACKGROUND",
+      "narration": "England had only recently come through the Wars of the Roses, a long struggle between rival branches of the royal family. A child king meant a regent, and a regent meant a struggle for power.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A wide medieval battlefield at dawn with scattered banners and mist, empty, wide aerial view.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "chapter": "THE BACKGROUND",
+      "narration": "The dead king's brother, Richard, Duke of Gloucester, was named Protector of the realm. He was a capable soldier, and he had served his brother loyally in the north.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A medieval knight in plain armour standing on a castle wall at dusk, seen from behind, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "chapter": "WHAT HAPPENED",
+      "narration": "In late April, Gloucester intercepted the young king's party on the road to London. He arrested the king's uncle and half-brother, and took charge of the boy. Edward was lodged in the Tower of London, then used as a royal residence.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A column of riders on horseback on a muddy medieval road in early morning, seen from far away, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "chapter": "WHAT HAPPENED",
+      "narration": "In June, Richard's younger brother, nine-year-old Richard of York, was removed from sanctuary at Westminster Abbey, where his mother Elizabeth Woodville had taken refuge. He joined his brother in the Tower.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A stone abbey doorway with heavy oak doors, shadows across the steps, wide shot, dusk.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The boys were seen playing in the Tower grounds during the early summer. Then, as the weeks passed, they were seen less and less, and eventually not at all.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A small walled medieval garden inside a castle with a lone ball on the grass, wide shot, soft light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 10,
+      "chapter": "WHAT HAPPENED",
+      "narration": "In June, Gloucester's supporters declared his brother's marriage invalid, which made the boys illegitimate. Parliament later confirmed this in a document called Titulus Regius. On the sixth of July, fourteen eighty-three, he was crowned Richard the Third.",
+      "visual_type": "TIMELINE",
+      "image_prompt": "A medieval throne in an empty stone hall, wide shot, shafts of light from high windows.",
+      "visual_spec": {
+        "events": [
+          {
+            "date": "1483-04-09",
+            "label": "Edward IV dies"
+          },
+          {
+            "date": "1483-06",
+            "label": "Richard of York joins his brother in the Tower"
+          },
+          {
+            "date": "1483-07-06",
+            "label": "Richard III crowned"
+          },
+          {
+            "date": "1485-08-22",
+            "label": "Battle of Bosworth"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 11,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Rumours soon spread that the boys were dead. In October fourteen eighty-three, rebels rose against Richard in the name of Edward's family, and the rising failed. After that, there was no sign of the princes.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A rain-soaked road at night with distant torches and silhouettes of riders, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 12,
+      "chapter": "THE INVESTIGATION",
+      "narration": "No inquiry was ever opened in Richard's reign. If he had shown the boys alive, the rumours would have ended. He did not, and nobody close to him explained what had happened.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "An empty stone corridor in a medieval castle with a closed wooden door at the end, wide shot, low light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 13,
+      "chapter": "THE INVESTIGATION",
+      "narration": "In August fourteen eighty-five, Richard was killed at the Battle of Bosworth by Henry Tudor, who became Henry the Seventh and married Edward the Fourth's daughter, Elizabeth of York. Richard's defeat opened the way for the Tudor account.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "A medieval battlefield at dawn with a lone banner on the ground, wide shot, grey mist.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 14,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Henry did not publicly claim that Richard had killed the boys, but later Tudor writers did. The most influential was Thomas More, who wrote a history of Richard the Third, with a detailed account of the boys' murder.",
+      "visual_type": "OBJECT",
+      "image_prompt": "An old quill pen and leather-bound book on a candlelit desk, close-up, warm light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 15,
+      "chapter": "THE INVESTIGATION",
+      "narration": "More says that Richard ordered the murder, and that Sir James Tyrrell arranged it. According to More, two men smothered the boys in their beds, and buried them at the foot of a stair.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A dim stone stairway in a medieval tower with a single torch, seen from below, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 16,
+      "chapter": "THE INVESTIGATION",
+      "narration": "More's story was written decades after the event, and his source for the details is unknown. He was a child when the boys disappeared, and his book was never finished.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A half-written blank page on a desk beside an inkpot and quill, close-up, candle light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 17,
+      "chapter": "THE INVESTIGATION",
+      "narration": "In fifteen two, Tyrrell was executed for treason against Henry. He is said to have confessed to the murders, but the confession itself was not preserved, and nobody can confirm what he said.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A stone scaffold platform in an empty courtyard at dawn, wide shot, mist.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 18,
+      "chapter": "THE EVIDENCE",
+      "narration": "In sixteen seventy-four, workmen demolishing a staircase at the White Tower found a wooden chest holding two small human skeletons. The bones were believed to be those of the princes, and were reburied in Westminster Abbey by order of Charles the Second.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Workmen in plain seventeenth century clothes lifting a stone from a staircase, seen from behind, wide shot, dusty light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 17,
+      "image_generated": false
+    },
+    {
+      "scene_id": 19,
+      "chapter": "THE EVIDENCE",
+      "narration": "The bones were examined again in nineteen thirty-three, when the urn was opened. Anatomists concluded the remains were of two young people of about the right ages. The examination had flaws, and the findings were not conclusive.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "An ornate stone urn on a table in a quiet laboratory, cool light, close-up.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 20,
+      "chapter": "THE EVIDENCE",
+      "narration": "The Abbey has so far declined requests for new tests, including DNA analysis. Without them, no one can say whether the bones are those of the princes, or even whether they are from the right century.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "A heavy stone tomb inside Westminster Abbey with soft light through tall windows, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 21,
+      "chapter": "THE EVIDENCE",
+      "narration": "The Titulus Regius document is the strongest legal evidence. It declared the boys illegitimate and set aside their claim. It does not say that they were dead.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A rolled scroll with a wax seal on a wooden table, close-up, soft light, no writing visible.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 22,
+      "chapter": "THE EVIDENCE",
+      "narration": "An Italian visitor to England, Dominic Mancini, wrote in fourteen eighty-three that the boys were seen less and less behind the Tower windows, and that people feared for them. Mancini left England that summer, and his account stops there.",
+      "visual_type": "ARCHIVAL_DOCUMENT",
+      "image_prompt": "Old parchment pages on a stone windowsill with a quill, close-up, grey daylight.",
+      "visual_spec": null,
+      "archive_query": "Dominic Mancini Usurpation of Richard III manuscript",
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 23,
+      "chapter": "THE THEORIES",
+      "narration": "The oldest theory is that Richard the Third had them killed. He had the clearest motive, since the boys' claim threatened his throne, and he controlled the Tower. His supporters argue that he was not a child-killer, and that nothing links him to the deed.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A medieval king's crown resting on a stone table in a shadowed hall, close-up, low candle light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 18,
+      "image_generated": false
+    },
+    {
+      "scene_id": 24,
+      "chapter": "THE THEORIES",
+      "narration": "A second theory points to the Duke of Buckingham, who helped put Richard on the throne and later rebelled. He had the access and the ambition, but he had reason to keep the boys alive as a banner for his own rising.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A man in a long velvet robe standing at a castle window, seen from behind, dusk.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 17,
+      "image_generated": false
+    },
+    {
+      "scene_id": 25,
+      "chapter": "THE THEORIES",
+      "narration": "A third theory accuses Henry the Seventh. If the boys were still alive after Bosworth, Henry had every reason to remove them. But he did not accuse Richard of the murders in public, and no evidence ties Henry to the crime.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A closed heavy wooden door in a medieval castle corridor, side view, torchlight.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 26,
+      "chapter": "THE THEORIES",
+      "narration": "Some people have suggested that one or both boys escaped. This idea gained attention when Perkin Warbeck claimed in fourteen ninety-one to be Richard of York. Henry's government called him an impostor, and most historians agree.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A medieval ship leaving a harbour at dawn, wide shot, soft light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 27,
+      "chapter": "THE THEORIES",
+      "narration": "A last theory is that the boys died of illness. Sickness was common, and the secrecy surrounding them could have followed a natural death. There is no direct evidence for it.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A single candle burning beside an empty stone bed in a dark chamber, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 28,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is settled is limited. The boys were in the Tower in the summer of fourteen eighty-three, they were not seen after that, and no inquiry or proclamation explained their fate.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "The Tower of London at sunrise seen across a river, wide shot, golden light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 29,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "The bones in the Abbey have never been properly tested, and the documents of the period say very little. Most historians accept that the boys were probably killed, but they disagree about who did it.",
+      "visual_type": "COMPARISON_GRAPHIC",
+      "image_prompt": "A small wooden scale with two empty plates on a stone table, close-up, soft light.",
+      "visual_spec": {
+        "items": [
+          {
+            "label": "Boys last seen",
+            "value": "Summer 1483"
+          },
+          {
+            "label": "Bones found",
+            "value": "1674"
+          },
+          {
+            "label": "Modern DNA testing",
+            "value": "Not permitted"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 30,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "In twenty twelve, the remains of Richard the Third himself were found under a car park in Leicester. They were identified by DNA and reburied in Leicester Cathedral in twenty fifteen. The discovery renewed interest in the princes.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "A cathedral interior with a plain stone slab on the floor, wide shot, soft window light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 31,
+      "chapter": "THE CONCLUSION",
+      "narration": "The Princes in the Tower are the most famous missing children in English history, yet the evidence is thin. We know who benefited and who had the keys, but we do not know who acted.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Two small shoes side by side on an old stone step, close-up, soft light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 32,
+      "chapter": "THE CONCLUSION",
+      "narration": "Five centuries on, the story still depends on silence. Somewhere, someone knew what happened in the Tower, and no one wrote it down.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A heavy iron-studded door at the end of a dark stone passage, wide shot, low light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null,
+  "captions_generated": false
+}

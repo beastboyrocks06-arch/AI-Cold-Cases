@@ -1,0 +1,520 @@
+{
+  "video_id": "documentary_074_dancing_plague_1518",
+  "title": "The Dancing Plague of 1518: Why Strasbourg Could Not Stop Dancing",
+  "description": "In July 1518, a woman began to dance in a Strasbourg street and hundreds followed. This film follows the records, the official response and the theories behind history's strangest epidemic.",
+  "category": "documentary",
+  "aspect_ratio": "16:9",
+  "target_duration_minutes": 10,
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [
+    {
+      "name": "Frau Troffea",
+      "description": "a woman in a long plain medieval dress, seen only from far away or behind, never her face, dancing in a cobbled street"
+    }
+  ],
+  "research_summary": {
+    "mystery_type": "HISTORICAL_MYSTERY",
+    "central_question": "What caused hundreds of people in Strasbourg to dance uncontrollably for weeks in 1518?",
+    "confirmed_facts": [
+      "Outbreak began 14 July 1518 in Strasbourg with Frau Troffea, who danced for four to six days",
+      "Numbers of dancers uncertain, estimates from about 50 to about 400; some reportedly died",
+      "Authorities first encouraged dancing, then banned it and sent the worst-affected to the Saint Vitus shrine at Saverne",
+      "Outbreak ended around September 1518",
+      "Conditions: failed harvests, tripled grain prices, plague, syphilis"
+    ],
+    "disputed_or_speculative": [
+      "Mass psychogenic illness (John Waller)",
+      "Ergot poisoning (widely doubted)",
+      "Religious curse of Saint Vitus as shaping belief",
+      "Hot blood diagnosis by physicians (period belief)"
+    ],
+    "unresolved_questions": [
+      "Exact number of dancers and deaths",
+      "Identity of the first dancer",
+      "True cause"
+    ],
+    "sources": [
+      "John Waller, A Time to Dance, A Time to Die (2008)",
+      "Public Domain Review: The Dancing Plague of 1518",
+      "National Geographic",
+      "History.com",
+      "Wikipedia: Dancing plague of 1518"
+    ]
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "chapter": "THE HOOK",
+      "narration": "On the fourteenth of July, fifteen eighteen, a woman known as Frau Troffea stepped out of her half-timbered home in Strasbourg and began to dance. There was no music and no festival. She danced in the narrow street until she collapsed.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A narrow cobbled medieval street lined with half-timbered houses, empty at dawn, mist on the stones, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "chapter": "THE HOOK",
+      "narration": "She did not stop. Accounts say she danced for between four and six days, hardly eating or sleeping. Then others began to join her.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A lone woman in a long plain dress seen from far away dancing in a medieval street, small figure, soft morning light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "chapter": "THE HOOK",
+      "narration": "By late August, as many as four hundred people may have been caught up in the dancing. Some reportedly died of heart attacks, strokes or exhaustion.",
+      "visual_type": "COMPARISON_GRAPHIC",
+      "image_prompt": "Crowd of silhouetted figures in medieval dress moving in a stone square at dusk, wide aerial view, warm torch light.",
+      "visual_spec": {
+        "items": [
+          {
+            "label": "Dancers, earliest week (one account)",
+            "value": "34"
+          },
+          {
+            "label": "Dancers by late August (upper estimate)",
+            "value": "about 400"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "chapter": "THE HOOK",
+      "narration": "Nothing about the event is in doubt except its cause. Why did hundreds of people dance until they dropped, and who could stop it?",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A medieval stone cathedral spire above red rooftops at dusk, wide aerial view, heavy cloud.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "chapter": "THE BACKGROUND",
+      "narration": "Strasbourg in fifteen eighteen was a city in the Holy Roman Empire, in the Alsace region of what is now France. It was a busy trading town beside the river Rhine.",
+      "visual_type": "MAP",
+      "image_prompt": "A medieval riverside city with a tall cathedral and red roofs, aerial view, soft light.",
+      "visual_spec": {
+        "highlight": [
+          "France: Alsace"
+        ],
+        "markers": [
+          {
+            "label": "Strasbourg",
+            "lat": 48.58,
+            "lon": 7.75
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "chapter": "THE BACKGROUND",
+      "narration": "It was also a hard time to live there. Records and later historians describe failed harvests, grain prices that tripled, plague, syphilis and deep religious anxiety among the poor.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "A cracked clay bowl holding a few grains on a rough wooden table, close-up, cold window light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "chapter": "THE BACKGROUND",
+      "narration": "Many people believed in Saint Vitus, a saint who could punish sinners by making them dance. A shrine to him stood at Saverne, about thirty miles from Strasbourg.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A small stone chapel on a green hillside in northeastern France, wide shot, overcast light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "chapter": "THE BACKGROUND",
+      "narration": "Dancing manias were not new. Earlier outbreaks had been recorded in the Rhine region, and chroniclers connected them with sin, curses and divine punishment.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A medieval scribe's hands writing with a quill at a candlelit desk, close-up, warm light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Within a week, one account says thirty-four others had joined Frau Troffea. The dancers moved without joy, and they seemed unable to stop, even when their feet bled.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Silhouetted dancers in a dim medieval street, arms raised, seen from far away, dusk, no faces visible.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 10,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The crowds who gathered to watch did not see a festival. Contemporaries suspected the work of the devil, or a punishment from heaven. Frightened neighbours waited to see who would be taken next, and priests and families prayed for the dancers in the street.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Townspeople in plain medieval clothing standing back from a narrow cobbled street, seen from behind, worried posture, dusk light, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 18,
+      "image_generated": false
+    },
+    {
+      "scene_id": 11,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The city's physicians were consulted. According to historian John Waller, they decided the cause was hot blood, not an act of the stars or the supernatural.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "An old glass flask of dark liquid beside a candle on a wooden table, close-up, warm light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 12,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Following that advice, the authorities did something that seems backwards. They reportedly opened guildhalls and a grain market for dancing, built a stage and hired musicians, hoping the dancers would exhaust the sickness out of themselves.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "An empty medieval timber guildhall interior with a bare wooden stage and long benches, wide shot, dusty light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 13,
+      "chapter": "WHAT HAPPENED",
+      "narration": "It did not work. The number of dancers grew, and some collapsed from exhaustion. The Strasbourg chronicle records that in their madness people kept dancing until they fell unconscious, and many died.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "A single worn leather shoe lying on wet cobblestones in an empty medieval street, close-up, cold morning light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 14,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The council then changed course. It banned public music and dancing, and ordered the worst-affected dancers taken by wagon to the shrine of Saint Vitus at Saverne.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "An old wooden wagon on a muddy country road under grey cloud, side view, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 15,
+      "chapter": "WHAT HAPPENED",
+      "narration": "According to the Public Domain Review, Frau Troffea herself was among those taken to the shrine, and was said to have been cured there. Her name is the only one history has kept.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A woman in a long plain dress kneeling before a stone chapel doorway, seen from behind, soft candle light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 16,
+      "chapter": "WHAT HAPPENED",
+      "narration": "At the shrine, the dancers were given red shoes and made offerings. According to accounts, they eventually stopped, and without them the remaining dancers slowly stopped as well. The outbreak ended around September.",
+      "visual_type": "MAP",
+      "image_prompt": "A stone chapel altar with candles and a pair of red shoes placed before it, close-up, warm candle light.",
+      "visual_spec": {
+        "highlight": [
+          "France: Alsace"
+        ],
+        "markers": [
+          {
+            "label": "Strasbourg",
+            "lat": 48.58,
+            "lon": 7.75
+          },
+          {
+            "label": "Saverne",
+            "lat": 48.74,
+            "lon": 7.36
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 17,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Strasbourg's city council records and chronicles from the period mention the dancing, and the physician Paracelsus wrote about such events. Historians treat the outbreak as real, though the details vary between sources.",
+      "visual_type": "ARCHIVAL_DOCUMENT",
+      "image_prompt": "Old parchment pages stacked on a stone table in a dim archive, close-up, no writing visible, candle light.",
+      "visual_spec": null,
+      "archive_query": "Strasbourg chronicle 1518 dancing plague manuscript",
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 18,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Even basic facts are uncertain. Estimates of the number of dancers range from about fifty to four hundred, and it is unclear whether the first dancer was Frau Troffea or an unnamed woman.",
+      "visual_type": "COMPARISON_GRAPHIC",
+      "image_prompt": "A balance of two small stacks of wooden tokens on a table, close-up, soft light.",
+      "visual_spec": {
+        "items": [
+          {
+            "label": "Lowest estimate of dancers",
+            "value": "about 50"
+          },
+          {
+            "label": "Highest estimate of dancers",
+            "value": "about 400"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 19,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Her first name was never recorded. History preserved the plague she started, but not who she was, or why she began.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A woman's silhouette in a doorway of a half-timbered house at dawn, back to the viewer, soft mist.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 8,
+      "image_generated": false
+    },
+    {
+      "scene_id": 20,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Reports of deaths are also difficult to verify. Some popular accounts claim a hundred people died. The careful sources say only that some dancers reportedly died, without giving a firm count.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "A small brass bell hanging in a stone church window, close-up, grey morning light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 21,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Those who survived returned to their lives traumatised and tired, but otherwise fine. The records say little about what became of them, and almost nothing about what they felt.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A tired figure sitting on a stone doorstep at dawn, seen from far away, soft light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 22,
+      "chapter": "THE EVIDENCE",
+      "narration": "The strongest evidence is circumstantial. The outbreak followed a run of calamities, and the people affected were mostly poor and desperate. Dancing was a documented response to fear and misery.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A bare field of cracked dry earth under a pale sky, wide shot, no crops.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 23,
+      "chapter": "THE EVIDENCE",
+      "narration": "The dancing was, by accounts, unmusical and joyless. The dancers did not appear to be celebrating, and onlookers saw them as ill rather than merry.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A medieval townsperson watching dancers from a doorway, seen from the side, worried posture, dusk.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 24,
+      "chapter": "THE EVIDENCE",
+      "narration": "What the records do show is belief. Contemporaries thought the dancing was a curse from Saint Vitus, and that conviction shaped what the authorities did and what the dancers expected would cure them.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "A small carved wooden saint figure on a stone shelf, shallow depth of field, candle light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 25,
+      "chapter": "THE THEORIES",
+      "narration": "The most widely supported modern explanation is mass psychogenic illness. John Waller argues that extreme stress and a shared belief in Saint Vitus's curse pushed people into a trance-like state in which they danced.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "A group of simple silhouettes in a circle moving in unison against a soft gradient background, calm tones.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 26,
+      "chapter": "THE THEORIES",
+      "narration": "The theory fits the setting, since poverty, hunger and fear were everywhere. Its weakness is that no one can test it directly, and it cannot prove that the stress alone caused such extreme physical exertion.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A grey rainy medieval street with a lone lantern, wide shot, dusk.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 27,
+      "chapter": "THE THEORIES",
+      "narration": "Another idea blames ergot, a fungus that grows on rye and can cause convulsions and hallucinations. But ergot poisoning causes painful spasms and gangrene, not coordinated dancing for days, so most researchers doubt it.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "A close-up of a rye stalk with a dark fungal growth on the grain, soft natural light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 28,
+      "chapter": "THE THEORIES",
+      "narration": "A third view treats the outbreak as a religious event in its own terms. People believed that a saint could curse them with a dance, and so dancing became the expected symptom, and the shrine the expected cure.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A procession of silhouetted figures walking toward a stone chapel on a hill at dusk, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 29,
+      "chapter": "THE THEORIES",
+      "narration": "None of these explanations is certain. The dancing plague remains an event we can document but not diagnose.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A foggy medieval town square at night with a single torch, wide shot, still.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 8,
+      "image_generated": false
+    },
+    {
+      "scene_id": 30,
+      "chapter": "THE THEORIES",
+      "narration": "Waller himself admitted that when he began his research, the story seemed too strange to be true. The documents persuaded him that it had happened, even if they could not tell him exactly why.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A stack of old bound volumes and a magnifying glass on a wooden desk, warm lamp light, close-up.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 31,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What we know today is this. In July fifteen eighteen, in Strasbourg, a woman began to dance and others followed. Authorities first encouraged and then banned the dancing, and sent the worst-affected to a shrine.",
+      "visual_type": "TIMELINE",
+      "image_prompt": "A quiet stone square at dusk, empty, wide shot, warm lantern light.",
+      "visual_spec": {
+        "events": [
+          {
+            "date": "1518-07-14",
+            "label": "Frau Troffea begins to dance"
+          },
+          {
+            "date": "1518-08",
+            "label": "Dancers number in the hundreds"
+          },
+          {
+            "date": "1518-09",
+            "label": "Outbreak ends"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 32,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "Dancing manias are now classed as an example of mass psychogenic illness, in which a group shares physical symptoms with no single physical cause. It has been recorded in many forms in later centuries.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "A line of simple silhouettes across a pale plain, each in a different pose, soft background.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 33,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "Mass psychogenic illness is still recorded today, usually in tight-knit groups under pressure, such as schools or workplaces. Its symptoms are real, and they spread by observation, not by infection.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "A row of simple silhouettes seen from the side with a faint line connecting each, pale background.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 34,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "The event continues to inspire artists. In twenty twenty, the film maker Jonathan Glazer made a short film, Strasbourg fifteen eighteen, and in twenty twenty-three the novel The Dance Tree retold the summer.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A vintage film reel and projector light beam in a dark room, close-up, dusty air.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 35,
+      "chapter": "THE CONCLUSION",
+      "narration": "Five hundred years later, we still do not know what Frau Troffea felt as she stepped into the street. We know only that a city under strain found a way to move together, and could not make it stop.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A medieval city skyline seen from a hill at sunrise, rooftops and cathedral spire, soft golden light, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 36,
+      "chapter": "THE CONCLUSION",
+      "narration": "The dancing plague shows how fear can take a physical shape. The cause is probably human, shared, and impossible to fully reconstruct.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A single dancer's shadow cast long on cobblestones at sunset, no person visible, still.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null,
+  "captions_generated": false
+}

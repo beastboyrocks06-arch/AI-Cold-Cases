@@ -1,0 +1,472 @@
+{
+  "video_id": "documentary_079_wow_signal",
+  "title": "The Wow! Signal: 72 Seconds From Deep Space That Never Came Back",
+  "description": "On 15 August 1977, the Big Ear radio telescope in Ohio recorded a strong narrowband signal that was never detected again. This film follows the evidence and the theories.",
+  "category": "documentary",
+  "aspect_ratio": "16:9",
+  "target_duration_minutes": 10,
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [
+    {
+      "name": "The radio telescope",
+      "description": "a large fixed radio telescope with a long flat reflecting dish and a smaller tilted dish, on open farmland, shown from the side"
+    }
+  ],
+  "research_summary": {
+    "mystery_type": "SCIENTIFIC_MYSTERY",
+    "central_question": "What produced the Wow! signal recorded in 1977, and why has it never been detected again?",
+    "confirmed_facts": [
+      "Recorded 15 August 1977 by the Big Ear radio telescope at Ohio State University",
+      "Signal lasted 72 seconds and was about 30 times stronger than background noise",
+      "Frequency near 1420 MHz, the hydrogen line; printout read 6EQUJ5; Jerry Ehman wrote Wow",
+      "Never detected again; Big Ear was demolished in 1998",
+      "2017 comet hypothesis by Antonio Paris rejected by other astronomers"
+    ],
+    "disputed_or_speculative": [
+      "Extraterrestrial transmission",
+      "Human interference",
+      "Comet hydrogen cloud (rejected)",
+      "Rare natural phenomenon"
+    ],
+    "unresolved_questions": [
+      "Source of the signal",
+      "Whether it was natural or artificial",
+      "Why it has never repeated"
+    ],
+    "sources": [
+      "Wikipedia: Wow! signal",
+      "Big Ear Radio Observatory records",
+      "Jerry Ehman interviews"
+    ]
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "chapter": "THE HOOK",
+      "narration": "On the fifteenth of August, nineteen seventy-seven, a radio telescope in Ohio picked up a strong signal from deep space. It lasted seventy-two seconds, and it has never been heard again.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A large flat radio telescope dish in an Ohio field at night under stars, wide shot, blue tones.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "chapter": "THE HOOK",
+      "narration": "Days later, astronomer Jerry Ehman was reviewing the printouts when he found the signal. He circled the characters and wrote a single word beside them: Wow.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A hand holding a red pen over a sheet of continuous-feed computer paper, close-up, desk lamp light, no readable marks.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "chapter": "THE HOOK",
+      "narration": "The Wow signal is the strongest candidate for a message from beyond Earth that science has ever found. Yet nobody can say what produced it.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A starry night sky with the Milky Way arching over a silhouetted horizon, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "chapter": "THE BACKGROUND",
+      "narration": "The signal was recorded by the Big Ear radio telescope, operated by Ohio State University at the Perkins Observatory near Delaware, Ohio. It was among the first projects in the world to search for signs of intelligent life.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A vast fixed radio reflector with a long flat mesh dish on open farmland, wide shot, dawn light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "chapter": "THE BACKGROUND",
+      "narration": "Big Ear was a fixed telescope that relied on the rotation of the Earth to scan the sky. A source passing through its beam could be observed for only about seventy-two seconds.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Simple graphic of the Earth's rotation carrying a fixed dish past a point in the sky, clean lines, muted tones.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "chapter": "THE BACKGROUND",
+      "narration": "The telescope operated on a frequency near fourteen hundred and twenty megahertz, the natural emission line of hydrogen, the most common element in the universe. Many scientists argued that this would be a logical channel for any signal.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Simple glowing hydrogen atom model against a dark background, minimal design, cool light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "chapter": "THE BACKGROUND",
+      "narration": "The data printed as columns of numbers and letters on continuous paper, with each character showing signal strength. Volunteers and staff reviewed the pages by hand, usually days after the observations.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A stack of old green-and-white striped computer printout paper on a desk, close-up, lamp light, no readable marks.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "chapter": "THE BACKGROUND",
+      "narration": "The idea of listening at the hydrogen line came from a nineteen fifty-nine paper in the journal Nature by physicists Giuseppe Cocconi and Philip Morrison. They argued that any civilisation wanting to be noticed might broadcast near that natural frequency.",
+      "visual_type": "OBJECT",
+      "image_prompt": "An old bound scientific journal lying open on a wooden desk beside a pair of glasses, close-up, lamp light, no readable marks.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "chapter": "THE BACKGROUND",
+      "narration": "Ohio State University began its search for extraterrestrial radio signals in nineteen seventy-three. By the summer of nineteen seventy-seven, the Big Ear telescope had been scanning the sky for years without a convincing result.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A radio observatory control room in the nineteen seventies with a long desk and large paper printers, wide shot, dim light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 10,
+      "chapter": "WHAT HAPPENED",
+      "narration": "On the night of the fifteenth of August, the Big Ear dish was pointed at a region of sky in the direction of the constellation Sagittarius. For seventy-two seconds, it detected a narrow band of radio energy.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A night sky showing the constellation Sagittarius low on the horizon over an open field, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 11,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The signal rose gradually, peaked, and faded, exactly as an object fixed in the sky would do as the telescope scanned across it. It was about thirty times stronger than the background noise.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "A smooth rising and falling curve drawn as a simple glowing line on a dark plain background, minimal.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 12,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The printout recorded the signal as the sequence six, E, Q, U, J, five. In this system, the numbers and letters stand for rising levels of intensity, and the peak was one of the highest values ever recorded.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "A single line of tiny blurred characters circled in red on printout paper, extreme close-up, shallow depth of field.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 13,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Ehman circled the sequence and wrote Wow in the margin. The note gave the signal its name, and the photograph of that page has become one of the most famous images in astronomy.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A red pen resting on a printout page on a wooden desk, close-up, soft light, no readable marks.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 14,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The signal was not noticed live. The printouts were checked days later, and by then the telescope had long since moved on. Nobody could point it back to the same patch of sky while the signal was still present.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A researcher in a nineteen seventies sweater at a desk with a thick paper printout, seen from behind, warm light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 15,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Astronomers tried to find the source again. The Big Ear team returned to the same coordinates many times in the weeks that followed, and found nothing.",
+      "visual_type": "TIMELINE",
+      "image_prompt": "A radio telescope dish tilted toward the night sky on an empty field, wide shot, deep blue light.",
+      "visual_spec": {
+        "events": [
+          {
+            "date": "1977-08-15",
+            "label": "Wow signal recorded"
+          },
+          {
+            "date": "1977-08",
+            "label": "Big Ear team re-checks the coordinates"
+          },
+          {
+            "date": "1987",
+            "label": "Further searches"
+          },
+          {
+            "date": "1998",
+            "label": "Big Ear demolished"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 16,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Later, other observatories also searched the region. In the nineteen nineties, the Very Large Array in New Mexico looked again, and found no repeat of the signal.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A cluster of large white radio dishes in a desert valley, wide aerial view, bright light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 17,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Astronomer Robert Gray searched the region again in the mid nineteen nineties with the Very Large Array and other telescopes. He found no signal there that matched what Big Ear had recorded.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A researcher in a nineteen nineties office watching a monitor full of abstract dots, seen from behind, cool light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 18,
+      "chapter": "THE INVESTIGATION",
+      "narration": "The Big Ear observatory itself closed. In nineteen ninety-eight, the land was sold, and the telescope was demolished to make way for a golf course.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "An empty green golf course fairway at sunrise with a few distant trees, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 19,
+      "chapter": "THE INVESTIGATION",
+      "narration": "The signal remains the best candidate for a deliberate extraterrestrial transmission, but it fails the standard test of science, which requires that an observation be repeated, and that is why it remains unconfirmed after nearly half a century.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Two simple identical wave graphics with one fading to a flat line, minimal, dark background.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 20,
+      "chapter": "THE EVIDENCE",
+      "narration": "The signal's strength is notable. The peak was about thirty times above the background noise, which is unusual for natural interference.",
+      "visual_type": "COMPARISON_GRAPHIC",
+      "image_prompt": "A simple bar graphic with one very tall bar and many short bars on a dark background, minimal.",
+      "visual_spec": {
+        "items": [
+          {
+            "label": "Duration",
+            "value": "72 seconds"
+          },
+          {
+            "label": "Strength above background",
+            "value": "about 30 times"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 8,
+      "image_generated": false
+    },
+    {
+      "scene_id": 21,
+      "chapter": "THE EVIDENCE",
+      "narration": "Its frequency is notable. It was almost exactly on the hydrogen line, a frequency that is protected from human transmission by international agreement, because astronomers use it.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "A small glowing line on a dark spectrum with a single bright narrow peak at its centre, minimal.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 22,
+      "chapter": "THE EVIDENCE",
+      "narration": "The signal also occupied a narrow channel. Natural sources, such as stars and gas clouds, typically spread their radio energy across a broad range of frequencies, and a narrow spike is more often a mark of a transmitter.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "A flat noisy line with a single thin tall spike rising at the centre, minimal graphic, dark background.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 23,
+      "chapter": "THE EVIDENCE",
+      "narration": "Its duration is notable. The seventy-two seconds match exactly what Big Ear would record from a fixed source in space, which argues against a local glitch or a passing aircraft.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "A stopwatch-free plain wooden desk with a pencil and a ruler, close-up, soft light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 24,
+      "chapter": "THE EVIDENCE",
+      "narration": "But the Big Ear had two feed horns, and only one detected the signal. A real source should have been visible in both horns about three minutes apart, and critics point out that the second horn saw nothing.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Two simple funnel-shaped radio horns side by side on a metal frame, front view, cool light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 25,
+      "chapter": "THE THEORIES",
+      "narration": "The most exciting theory is that the Wow signal was a transmission from an extraterrestrial civilisation. It fits the frequency and the narrow band. But a single detection with no repeat cannot support such a claim.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A tiny bright star over a dark ridgeline, wide shot, deep blue sky.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 26,
+      "chapter": "THE THEORIES",
+      "narration": "A second theory is human interference, such as a satellite or a reflection of an Earth-based signal. Supporters note that such interference is common. Critics note that the hydrogen line is protected, and no source has been identified.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "A satellite silhouette passing across a starry sky, wide shot, faint trail.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 27,
+      "chapter": "THE THEORIES",
+      "narration": "In twenty seventeen, astronomer Antonio Paris proposed that the signal came from a hydrogen cloud around a comet that had passed through that part of the sky. Other astronomers rejected the idea, saying the comets were not in the right place.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A comet with a thin glowing tail crossing a dark sky above hills, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 28,
+      "chapter": "THE THEORIES",
+      "narration": "Another idea is that the signal was a natural but rare event, such as a flare from a distant object, or a brief gravitational lensing of a source. These explanations are possible, but none fits all of the measurements that Big Ear recorded, and none has been confirmed by later observations.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "A simple diagram of light bending around a dark circle, minimal lines, dark background.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 20,
+      "image_generated": false
+    },
+    {
+      "scene_id": 29,
+      "chapter": "THE THEORIES",
+      "narration": "Jerry Ehman himself has said that without a repeat, no firm conclusion can be drawn. He has described the signal as a tantalising candidate, not as proof, and has encouraged further searches.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "An older man in a plain shirt seated at a desk looking at a sheet of paper, seen from behind, warm light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 30,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What we know is limited. A single narrow signal was recorded for seventy-two seconds on the fifteenth of August, nineteen seventy-seven. It has not been seen again.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A quiet midwestern field at dusk with a distant observatory silhouette, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 31,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "Later searches by radio observatories and SETI projects have scanned the region repeatedly. None has found a repeat of the Wow signal.",
+      "visual_type": "MAP",
+      "image_prompt": "A bright night sky with a faint arc of the Milky Way above a mountain range, wide shot.",
+      "visual_spec": {
+        "highlight": [
+          "United States: Ohio"
+        ],
+        "markers": [
+          {
+            "label": "Big Ear site, Delaware, Ohio",
+            "lat": 40.25,
+            "lon": -83.07
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 32,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "It remains an example of how a single odd data point can hold attention for decades, and how careful science treats a signal that cannot be repeated.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "A single glowing dot on an otherwise dark grid, minimal, cool tones.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 33,
+      "chapter": "THE CONCLUSION",
+      "narration": "A man circled a line of characters, and wrote one word. Nearly fifty years later, the word has outlasted the telescope that found it.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A single sheet of printout paper with a circled mark lying on a dark table, close-up, hard light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 34,
+      "chapter": "THE CONCLUSION",
+      "narration": "The Wow signal may have been a message. It may have been noise. Until it is heard again, it is a question the sky has not yet answered.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A radio dish pointing at a star-filled sky over a silhouetted hill, wide shot, deep blue light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null,
+  "captions_generated": false
+}

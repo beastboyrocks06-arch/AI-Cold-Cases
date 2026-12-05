@@ -1,0 +1,439 @@
+{
+  "video_id": "documentary_080_black_dahlia",
+  "title": "The Black Dahlia: The Unsolved Murder of Elizabeth Short",
+  "description": "In January 1947, the body of 22-year-old Elizabeth Short was found in a Los Angeles lot. This film follows the case, the package sent to the press and the suspects.",
+  "category": "documentary",
+  "aspect_ratio": "16:9",
+  "target_duration_minutes": 10,
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [
+    {
+      "name": "Elizabeth Short",
+      "description": "a young woman in a dark 1940s dress and hat, shown only from behind or from far away, never her face, on a city street"
+    }
+  ],
+  "research_summary": {
+    "mystery_type": "UNSOLVED_CRIME",
+    "central_question": "Who killed Elizabeth Short, the Black Dahlia, in January 1947?",
+    "confirmed_facts": [
+      "Elizabeth Short, born 29 July 1924, last seen 9 January 1947 at the Biltmore Hotel in Los Angeles",
+      "Body found 15 January 1947 on Norton Avenue in Leimert Park",
+      "Cause of death: haemorrhage from blows to the head and face, and shock",
+      "Package sent to the Examiner on 21 January 1947; fingerprints wiped",
+      "Robert Manley questioned and cleared; no one ever charged"
+    ],
+    "disputed_or_speculative": [
+      "George Hodel as suspect (Steve Hodel, circumstantial)",
+      "Leslie Dillon (questioned and cleared)",
+      "Unknown stranger"
+    ],
+    "unresolved_questions": [
+      "Identity of the killer",
+      "Her movements between 9 and 15 January 1947"
+    ],
+    "sources": [
+      "LAPD and Los Angeles District Attorney records as reported",
+      "Wikipedia: Black Dahlia",
+      "Steve Hodel, Black Dahlia Avenger (2003)"
+    ]
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "chapter": "THE HOOK",
+      "narration": "On the morning of the fifteenth of January, nineteen forty-seven, a woman walking with her young daughter in the Leimert Park district of Los Angeles saw what she took to be a discarded mannequin lying in a vacant lot. It was the body of a young woman.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A vacant overgrown lot beside a quiet 1940s Los Angeles residential street, early morning, wide shot, pale light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 19,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "chapter": "THE HOOK",
+      "narration": "She was twenty-two years old. Her name was Elizabeth Short, and the press would soon call her the Black Dahlia. Her killer has never been identified.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A young woman in a dark 1940s dress and hat walking away down a city sidewalk, seen from behind, small figure, soft light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "chapter": "THE HOOK",
+      "narration": "Los Angeles police called it one of the most brutal crimes they had seen. More than seventy years later, who killed her, and why, remains unknown.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A vintage Los Angeles police car parked on an empty street at dawn, side view, low mist.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "chapter": "THE BACKGROUND",
+      "narration": "Elizabeth Short was born in Massachusetts on the twenty-ninth of July, nineteen twenty-four. She grew up in the Boston area, and later spent time in Florida and California, where she hoped to make a new start.",
+      "visual_type": "MAP",
+      "image_prompt": "A 1940s train carriage window with a view of passing coastal scenery, medium shot, soft light.",
+      "visual_spec": {
+        "highlight": [
+          "United States: Massachusetts",
+          "United States: California"
+        ],
+        "markers": [
+          {
+            "label": "Boston",
+            "lat": 42.36,
+            "lon": -71.06
+          },
+          {
+            "label": "Los Angeles",
+            "lat": 34.05,
+            "lon": -118.24
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "chapter": "THE BACKGROUND",
+      "narration": "She was often described as striking, with black hair and pale skin. Friends later said she dressed in black and hoped for work in film, though there is no record that she ever held a role.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A 1940s woman's hat and black gloves on a dressing table beside a mirror, close-up, warm lamp light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "chapter": "THE BACKGROUND",
+      "narration": "She had no stable home. In late nineteen forty-six, she moved between friends, boarding houses and hotels in Southern California, and little about her last months was recorded.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A row of modest 1940s boarding houses on a Los Angeles street at dusk, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "chapter": "WHAT HAPPENED",
+      "narration": "On the ninth of January, nineteen forty-seven, Short was driven from San Diego to Los Angeles by a salesman named Robert Manley, who knew her only slightly. He left her at the Biltmore Hotel, where she said she was meeting her sister.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A 1940s car pulling up outside a grand hotel entrance at dusk, side view, warm lights.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 17,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "chapter": "WHAT HAPPENED",
+      "narration": "She was seen in the Biltmore lobby around six-thirty in the evening, making a phone call. After that, no one reliably recorded seeing her for six days.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "The empty lobby of a grand 1940s hotel with a long carpet and a row of armchairs, wide shot, warm light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "chapter": "WHAT HAPPENED",
+      "narration": "On the morning of the fifteenth, the body was found on Norton Avenue, near Thirty-ninth Street, a few miles away. It had been cut in two, and the scene was staged in a way that suggested a message.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A 1940s suburban street at sunrise with a weedy lot and a lamp post, wide shot, pale light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 10,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The autopsy found that the cause of death was haemorrhage from blows to the head and face, and shock. The body had been washed, and there was little blood at the site, which indicated she had been killed elsewhere.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "A quiet 1940s medical office with a steel table and a glass cabinet, wide shot, cool light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 11,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The case became national news within hours. A reporter from the Los Angeles Examiner was among the first to contact her mother, and gave her only partial facts. Newspapers crowded each other for details.",
+      "visual_type": "NEWSPAPER_ARCHIVE",
+      "image_prompt": "A stack of 1940s newspapers on a desk beside a black telephone, close-up, warm light.",
+      "visual_spec": null,
+      "archive_query": "Los Angeles Examiner January 1947 Elizabeth Short",
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 12,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The nickname came from a film, The Blue Dahlia, which had recently been released, and from her dark hair and dress. It stuck, and it shaped how the public saw her.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A black flower in a glass on a bar counter, close-up, shallow depth of field, warm light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 13,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Detectives traced her last days. Manley, the last known person to see her, was questioned and gave a lie detector test. He was cleared, though his reputation suffered.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A 1940s detective at a desk with a lamp and a metal chair facing him, seen from behind, dim light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 14,
+      "chapter": "THE INVESTIGATION",
+      "narration": "On the twenty-first of January, a man telephoned the Examiner. He said he would send items belonging to the dead woman, and a package soon arrived. It held her birth certificate, business cards, photographs and an address book.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A brown paper parcel tied with string on a desk beside a lamp, close-up, no writing visible.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 15,
+      "chapter": "THE INVESTIGATION",
+      "narration": "The package had been wiped with gasoline, which removed fingerprints. The note with it had been made from letters cut out of newspapers, and was signed by the sender as the Black Dahlia Avenger.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Small paper letters cut from newsprint arranged on a plain sheet, close-up, no readable words, flat light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 16,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Over the following weeks, dozens of people confessed to the murder. Police rejected nearly all of them, and the case produced thousands of tips, most of them false or impossible to check.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A crowded 1940s police office with desks and ringing telephones, wide shot, warm light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 17,
+      "chapter": "THE INVESTIGATION",
+      "narration": "The Los Angeles County grand jury and the district attorney investigated the case in nineteen forty-nine and nineteen fifty. Nobody was ever charged, and the case remains open.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A 1940s courthouse exterior with tall columns and wide steps, wide shot, grey daylight.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 18,
+      "chapter": "THE EVIDENCE",
+      "narration": "The evidence is thin. The body was moved to the lot, and the killer left no obvious weapon or witness. Some details of how it was left suggest the killer wanted it to be found.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "A pair of 1940s women's shoes placed beside a curb, close-up, low sun.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 19,
+      "chapter": "THE EVIDENCE",
+      "narration": "The cut was clean. Some investigators concluded that the killer had anatomical knowledge, perhaps as a physician or a surgeon. Others pointed out that the cut could have been made with a hunting knife.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "A medical scalpel and a white cloth laid on a steel tray, close-up, cool clinical light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 20,
+      "chapter": "THE EVIDENCE",
+      "narration": "The package sent to the Examiner is the strongest physical evidence, but it proved little. The sender took pains to remove fingerprints, and the cut-and-paste note gave no handwriting.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A cut-and-pasted blank sheet and a pair of scissors on a dark desk, close-up, side light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 21,
+      "chapter": "THE EVIDENCE",
+      "narration": "Her last days are not fully accounted for. The six days between the Biltmore and the lot remain a gap, and witnesses who claimed to see her during that time often contradicted each other.",
+      "visual_type": "TIMELINE",
+      "image_prompt": "A 1940s hotel corridor with a row of closed doors, wide shot, dim light.",
+      "visual_spec": {
+        "events": [
+          {
+            "date": "1947-01-09",
+            "label": "Last seen at the Biltmore Hotel"
+          },
+          {
+            "date": "1947-01-15",
+            "label": "Body found in Leimert Park"
+          },
+          {
+            "date": "1947-01-21",
+            "label": "Package arrives at the Examiner"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 22,
+      "chapter": "THE THEORIES",
+      "narration": "The suspect whose name appears most often today is Dr. George Hodel, a Los Angeles physician. His son, former police detective Steve Hodel, argued in a book that his father was the killer. The Los Angeles district attorney's files from the time show Hodel was investigated, but he was never charged.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A mid-century doctor's office with a leather chair and a bookshelf, wide shot, warm light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 20,
+      "image_generated": false
+    },
+    {
+      "scene_id": 23,
+      "chapter": "THE THEORIES",
+      "narration": "Steve Hodel's theory is based on circumstantial links, such as photographs and interpretation of the letters. Critics note that nobody has found physical evidence connecting George Hodel to the crime, and the theory depends on speculation.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A cork board with plain index cards linked by colored thread, close-up, dim light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 24,
+      "chapter": "THE THEORIES",
+      "narration": "Other suspects include Leslie Dillon, a bellhop and aspiring writer who was questioned in nineteen forty-nine, and various men who knew Short. Police checked many and cleared almost all of them.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A narrow 1940s hotel stairwell with a lone figure in a hat on the landing, seen from behind, dim light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 25,
+      "chapter": "THE THEORIES",
+      "narration": "Some believe the killer was never in the suspect lists at all. A stranger who met her in a bar, or someone from a world of nightlife around Hollywood, could have escaped notice in a city of two million people.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A neon-lit 1940s Hollywood street at night, empty, wide shot, wet pavement.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 26,
+      "chapter": "THE THEORIES",
+      "narration": "The theories are shaped by the era. Newspapers in nineteen forty-seven were hungry for sensation, and early reporting included details that police later said were false. That makes it harder to rely on early accounts.",
+      "visual_type": "NEWSPAPER_ARCHIVE",
+      "image_prompt": "A newspaper press room with rolls of paper and a long machine, wide shot, warm industrial light.",
+      "visual_spec": null,
+      "archive_query": "Los Angeles newspaper press room 1947",
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 27,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is settled is limited. Elizabeth Short was killed in January nineteen forty-seven, her body was left in Leimert Park, and her killer has never been identified.",
+      "visual_type": "COMPARISON_GRAPHIC",
+      "image_prompt": "Two empty wooden chairs facing each other across a plain table, close-up, soft light.",
+      "visual_spec": {
+        "items": [
+          {
+            "label": "Age",
+            "value": "22"
+          },
+          {
+            "label": "Days between last sighting and discovery",
+            "value": "6"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 28,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "The Los Angeles Police Department treats the case as open. Evidence is held, but much of the original physical material has been lost or is not suitable for modern testing.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A police archive shelf of sealed cardboard boxes, wide shot, fluorescent light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 29,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "Fascination with the case has not faded. It has inspired novels, films and many popular theories, and each new claim sparks another round of argument.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A shelf of old paperback books and a film reel can on a table, close-up, warm light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 30,
+      "chapter": "THE CONCLUSION",
+      "narration": "Elizabeth Short was a young woman with little money, large hopes and no one to look for her. In death, she became a headline, and in the decades since, a legend that obscured who she was.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A single black glove lying on a park bench at dusk, close-up, soft light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 31,
+      "chapter": "THE CONCLUSION",
+      "narration": "Her case remains unsolved. What is left is a name, a nickname and a vacant lot, and a question that Los Angeles has never answered.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "The same vacant lot in Leimert Park at dusk with a streetlight glowing, wide shot, calm.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null,
+  "captions_generated": false
+}

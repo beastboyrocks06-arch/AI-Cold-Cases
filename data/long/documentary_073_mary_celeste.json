@@ -1,0 +1,607 @@
+{
+  "video_id": "documentary_073_mary_celeste",
+  "title": "The Mary Celeste: Ten People Vanish From a Seaworthy Ship",
+  "description": "In December 1872 the brigantine Mary Celeste was found drifting between the Azores and Portugal, sound and provisioned but empty. This film follows the Gibraltar inquiry and the theories that followed.",
+  "category": "documentary",
+  "aspect_ratio": "16:9",
+  "target_duration_minutes": 10,
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [
+    {
+      "name": "Captain Briggs",
+      "description": "a sea captain in a dark wool coat, seen only from behind or at a distance, never his face, standing on a wooden ship deck"
+    }
+  ],
+  "research_summary": {
+    "mystery_type": "HISTORICAL_MYSTERY",
+    "central_question": "What happened to the ten people aboard Mary Celeste, and why did they leave a seaworthy ship?",
+    "confirmed_facts": [
+      "Found 4 December 1872 by Dei Gratia; ten people aboard when she left New York on 7 November",
+      "Last log entry 25 November 1872, off Santa Maria Island; lifeboat missing; 1,701 barrels of alcohol cargo, nine found empty at Genoa",
+      "Gibraltar salvage hearings from 17 December 1872; blood stains disproved; salvage award 1,700 pounds, about one fifth of value",
+      "Wrecked deliberately off Haiti on 3 January 1885 in an insurance fraud"
+    ],
+    "disputed_or_speculative": [
+      "Explosion fear from alcohol fumes (Cobb, Begg, Sella experiment)",
+      "Waterspout and pump malfunction (Deveau)",
+      "Faulty chronometer and fear of reef",
+      "Mutiny, piracy, conspiracy (rejected for lack of evidence)",
+      "Fosdyk 1913 and Keating hoaxes (false)"
+    ],
+    "unresolved_questions": [
+      "What alarmed Briggs enough to order the yawl launched",
+      "Where the yawl and its occupants went"
+    ],
+    "sources": [
+      "Wikipedia: Mary Celeste",
+      "Paul Begg, Mary Celeste: The Greatest Mystery of the Sea (2007)",
+      "Charles Edey Fay, The Story of the Mary Celeste",
+      "Smithsonian Magazine, November 2007"
+    ]
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "chapter": "THE HOOK",
+      "narration": "On the fourth of December, eighteen seventy-two, the crew of the brigantine Dei Gratia watched a ship head unsteadily toward them in the Atlantic, midway between the Azores and Portugal. Nobody stood on her deck, and nobody answered their signals.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A lone two-masted sailing ship drifting on a grey open ocean, sails partly set and hanging loose, wide shot, overcast light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "chapter": "THE HOOK",
+      "narration": "Two men rowed across and climbed aboard. The name Mary Celeste was on her stern. The cargo was intact, the food was plentiful, and the captain's belongings were still in his cabin.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A small rowing boat approaching the stern of a large old sailing ship on a calm grey sea, side view, low angle.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "chapter": "THE HOOK",
+      "narration": "Ten people had sailed on her from New York four weeks earlier. The ship's only lifeboat was gone, and none of the ten was ever seen or heard from again.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "An empty rope cradle on a wooden ship deck where a small boat once rested, close-up, grey light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "chapter": "THE HOOK",
+      "narration": "Why would an experienced captain abandon a sound ship with ample provisions? The records offer several answers, and none has been proved.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Stern view of a sailing ship alone on a flat sea at dusk, long shadows on the water, wide aerial view.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "chapter": "THE BACKGROUND",
+      "narration": "Mary Celeste began life as Amazon, launched on the eighteenth of May, eighteen sixty-one, at Spencers Island, Nova Scotia. Her first captain, Robert McLellan, died on the nineteenth of June, within weeks of her launch.",
+      "visual_type": "MAP",
+      "image_prompt": "A wooden shipyard on a rocky Nova Scotia shore with a half-built wooden hull, grey light, wide shot.",
+      "visual_spec": {
+        "highlight": [
+          "Canada: Nova Scotia"
+        ],
+        "markers": [
+          {
+            "label": "Spencers Island",
+            "lat": 45.33,
+            "lon": -64.72
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "chapter": "THE BACKGROUND",
+      "narration": "In eighteen sixty-seven a storm drove her ashore on Cape Breton Island, and her owners abandoned her as a wreck. A New York mariner, Richard Haines, bought and restored her, and in December eighteen sixty-eight she was registered as the American ship Mary Celeste.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A damaged wooden brigantine stranded on a rocky shore after a storm, side view, grey waves, low light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 18,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "chapter": "THE BACKGROUND",
+      "narration": "In early eighteen seventy-two, a consortium led by James Winchester spent ten thousand dollars on a major refit. It lengthened the ship to one hundred and three feet and added a second deck.",
+      "visual_type": "COMPARISON_GRAPHIC",
+      "image_prompt": "A wooden ship hull on a shipyard slipway with scaffolding around it, wide shot, afternoon light.",
+      "visual_spec": {
+        "items": [
+          {
+            "label": "Length as built, 1861",
+            "value": "99.3 feet"
+          },
+          {
+            "label": "Length after refit, 1872",
+            "value": "103 feet"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "chapter": "THE BACKGROUND",
+      "narration": "Her new captain was Benjamin Spooner Briggs of Wareham, Massachusetts, a devout and respected shipmaster who owned a third of the vessel. He brought his wife Sarah and their two-year-old daughter Sophia.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A sea captain in a dark coat standing at a ship's rail, seen from behind, looking out over a harbour at dusk.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Briggs chose his crew with care. First mate Albert Richardson had sailed with him before. Four of the seamen were Germans from the Frisian Islands, and a later testimonial called them peaceable and first-class sailors.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Silhouetted sailors in wool caps carrying barrels along a wooden pier, wide shot, cold morning light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 10,
+      "chapter": "WHAT HAPPENED",
+      "narration": "On the twentieth of October, Briggs supervised the loading of one thousand seven hundred and one barrels of alcohol at Pier fifty on New York's East River. The cargo was bound for Genoa, Italy.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Rows of wooden barrels stacked in the dim hold of an old ship, close-up, low lantern light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 11,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The ship left the pier on the fifth of November, but the weather was uncertain, so Briggs anchored off Staten Island and waited. Two days later, on the seventh, Mary Celeste entered the Atlantic.",
+      "visual_type": "MAP",
+      "image_prompt": "A ship at anchor in a misty harbour at first light, wide shot, soft grey tones.",
+      "visual_spec": {
+        "highlight": [
+          "United States: New York",
+          "Italy: Liguria"
+        ],
+        "markers": [
+          {
+            "label": "New York",
+            "lat": 40.71,
+            "lon": -74.0
+          },
+          {
+            "label": "Santa Maria, Azores",
+            "lat": 36.97,
+            "lon": -25.09
+          },
+          {
+            "label": "Genoa",
+            "lat": 44.41,
+            "lon": 8.93
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 12,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The last log entry was written at eight in the morning on the twenty-fifth of November. It placed her off Santa Maria Island in the Azores, nearly four hundred nautical miles from where Dei Gratia met her nine days later.",
+      "visual_type": "TIMELINE",
+      "image_prompt": "A quiet wooden desk with a brass compass and a lamp, warm light, medium shot.",
+      "visual_spec": {
+        "events": [
+          {
+            "date": "1872-11-05",
+            "label": "Leaves Pier 50"
+          },
+          {
+            "date": "1872-11-07",
+            "label": "Enters the Atlantic"
+          },
+          {
+            "date": "1872-11-25",
+            "label": "Last log entry"
+          },
+          {
+            "date": "1872-12-04",
+            "label": "Found by Dei Gratia"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 13,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The final entry was a routine statement of position. It recorded no danger, no damage and no fear, and nothing that explained what happened next.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A closed unmarked leather book resting on a wooden table beside a brass compass, side light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 14,
+      "chapter": "WHAT HAPPENED",
+      "narration": "First mate Oliver Deveau found the sails partly set and in poor condition, some missing altogether, with rigging hanging over the sides. The fore and lazarette hatches stood open, their covers lying beside them.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Torn sails and loose ropes hanging from the masts of an old sailing ship, low angle, overcast sky.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 15,
+      "chapter": "WHAT HAPPENED",
+      "narration": "About three and a half feet of water lay in the hold, significant but not alarming. The compass housing had shifted and its glass was broken, and a makeshift sounding rod lay abandoned on deck.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "A shifted brass compass housing with cracked glass on a wooden deck, close-up, damp wood.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 16,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The cabins were wet and untidy but otherwise in reasonable order. Most of the ship's papers were missing, along with the captain's navigational instruments. There were no obvious signs of fire or violence.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "The inside of a small wooden ship cabin with a narrow bunk and an open sea chest, damp walls, lantern light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 17,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Captain David Morehouse sent Deveau and two seamen to sail the derelict to Gibraltar, six hundred nautical miles away. Dei Gratia reached Gibraltar on the twelfth of December. Mary Celeste arrived the next morning and was impounded.",
+      "visual_type": "MAP",
+      "image_prompt": "The great rock of Gibraltar rising above a harbour at dawn, small ships moored, wide shot.",
+      "visual_spec": {
+        "highlight": [
+          "Gibraltar"
+        ],
+        "markers": [
+          {
+            "label": "Gibraltar",
+            "lat": 36.14,
+            "lon": -5.35
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 18,
+      "chapter": "THE INVESTIGATION",
+      "narration": "The salvage hearings opened on the seventeenth of December under Chief Justice James Cochrane. The hearing was led by Frederick Solly-Flood, Attorney General of Gibraltar, who became convinced that a crime had been committed.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A formal nineteenth century courtroom with a high wooden bench and an empty witness stand, wide shot, grey window light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 19,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Surveyor John Austin reported cuts on each side of the bow, which he thought a sharp instrument had made. Royal Navy captains added that stains on a rail might be blood and that a deep mark might be from an axe.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "A pale gouge in dark weathered ship timber at the bow, close-up, raking side light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 20,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Flood concluded that the crew had gotten at the alcohol and murdered the Briggs family and the officers in a drunken frenzy. He also suspected the Dei Gratia men of hiding something, and thought the log had been doctored.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A stern official in a dark frock coat reading papers at a heavy desk, over-the-shoulder view, lamp light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 21,
+      "chapter": "THE INVESTIGATION",
+      "narration": "His theory collapsed. Scientific analysis found that the stains on the captain's sword and elsewhere were not blood. US Navy captain Robert Shufeldt reported that the marks on the bow came from the natural action of the sea.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "A laboratory bench with glass slides and a brass microscope, cool light, close-up.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 22,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Flood released the ship on the twenty-fifth of February. On the eighth of April, the court awarded seventeen hundred pounds for salvage, about one fifth of the value of ship and cargo, far lower than expected.",
+      "visual_type": "COMPARISON_GRAPHIC",
+      "image_prompt": "A brass set of balance scales on a wooden table, side light, close-up.",
+      "visual_spec": {
+        "items": [
+          {
+            "label": "Salvage award",
+            "value": "1,700 pounds"
+          },
+          {
+            "label": "Share of ship and cargo value",
+            "value": "about one fifth"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 23,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Suspicion lingered over Morehouse and his crew. The court's closing remarks criticised him sharply for sending Dei Gratia on to deliver its cargo, though he had remained at the court's disposal.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A harbour with small moored ships under a dull sky, a lone figure on a quay, wide shot, muted light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 24,
+      "chapter": "THE EVIDENCE",
+      "narration": "The missing lifeboat points to an orderly departure rather than sudden catastrophe. Briggs's cousin Oliver Cobb suggested the small yawl may have been towed behind the ship on a line, and that the line could have parted.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A thick coil of rope lying across wooden deck planks, close-up, overcast light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 25,
+      "chapter": "THE EVIDENCE",
+      "narration": "Nine of the barrels were found empty when the cargo was unloaded in Genoa, an acceptable loss for such a cargo. The other one thousand six hundred and ninety-two were intact.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "A single wooden barrel stave and iron hoop on a plank floor, close-up, side light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 26,
+      "chapter": "THE EVIDENCE",
+      "narration": "One documentary noted that the ship's pump was found disassembled on deck. Deveau suggested that a false sounding or a pump fault could have made Briggs believe the ship was filling with water.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A wooden ship's hand pump with brass fittings on a damp deck, close-up, soft light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 27,
+      "chapter": "THE EVIDENCE",
+      "narration": "The belongings of the captain and crew, some of significant value, were left behind. Historian Charles Edey Fay observed that this argues against piracy, since pirates would have looted the ship.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "An open sea chest on a wooden floor with folded clothes inside, close-up, lantern light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 28,
+      "chapter": "THE THEORIES",
+      "narration": "The explosion theory is among the most discussed. Briggs may have feared the alcohol fumes would blow up the ship, opened the hatches to air the hold, and ordered everyone into the yawl, which then broke away from the ship.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "A small open wooden boat with silhouetted figures rowing away from a large sailing ship at dusk, rough sea, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 29,
+      "chapter": "THE THEORIES",
+      "narration": "In two thousand six, chemist Andrea Sella built a model hold and set off butane. It produced a wave of flame but no soot or scorching. In twenty twenty-six, two Manchester chemists repeated the test with ethanol.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "A small wooden model of a ship's hold on a laboratory table, cool light, close-up.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 30,
+      "chapter": "THE THEORIES",
+      "narration": "Critics note that the ship showed no damage from any blast. Macdonald Hastings argued that an experienced captain would not trust a small yawl over a sound ship.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A tall waterspout rising from a grey sea in the distance under dark clouds, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 31,
+      "chapter": "THE THEORIES",
+      "narration": "A waterspout could explain the water in the hold and the ragged rigging. Its low pressure might have driven water up the pumps, leading the crew to overestimate how much the ship had taken on.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Cutaway-style illustration of a wooden ship hull in a storm, simple shapes, muted blue tones, side view.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 32,
+      "chapter": "THE THEORIES",
+      "narration": "A faulty chronometer is another idea. A documentary suggested Briggs may have believed land was near, when the ship was about one hundred and twenty miles farther west, and ordered the yawl launched for fear of running aground.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A sea captain's hands holding a brass pocket chronometer over a wooden table, close-up, warm lamp light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 33,
+      "chapter": "THE THEORIES",
+      "narration": "The foul-play theories failed on the evidence. Piracy, mutiny and a plot between Briggs and Morehouse found no support, and Dei Gratia was the slower ship, having left New York eight days later.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Two sailing ships far apart on an empty ocean, one small and one large, wide aerial view, grey light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 34,
+      "chapter": "THE THEORIES",
+      "narration": "Fiction filled the gap. In eighteen eighty-four Arthur Conan Doyle published a story that changed the facts, including the ship's name. A 1913 magazine account, the Abel Fosdyk story, was also full of simple errors.",
+      "visual_type": "NEWSPAPER_ARCHIVE",
+      "image_prompt": "A pile of old bound volumes under a reading lamp on a wooden table, warm light, close-up.",
+      "visual_spec": null,
+      "archive_query": "Strand Magazine 1913 Abel Fosdyk Mary Celeste",
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 35,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is certain is limited. The ship was found seaworthy and provisioned, the lifeboat was gone, and the last log entry had been written about nine days earlier.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A calm sunlit ocean horizon with a single distant sail, wide shot, soft light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 36,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "There were ten people aboard. Briggs, his wife Sarah and daughter Sophia, mates Richardson and Gilling, steward Edward Head, and four seamen. None of them was ever seen or heard from again.",
+      "visual_type": "COMPARISON_GRAPHIC",
+      "image_prompt": "An empty wooden dining table set with tin plates in a ship's cabin, side light, close-up.",
+      "visual_spec": {
+        "items": [
+          {
+            "label": "Family members aboard",
+            "value": "3"
+          },
+          {
+            "label": "Crew aboard",
+            "value": "7"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 37,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "Mary Celeste sailed on under new owners. On the third of January, eighteen eighty-five, her captain, Gilman Parker, deliberately ran her onto a reef off Haiti in an insurance fraud. She was wrecked beyond repair.",
+      "visual_type": "MAP",
+      "image_prompt": "A wooden ship breaking up on a coral reef under a bright sky, side view, wide shot.",
+      "visual_spec": {
+        "highlight": [
+          "Haiti"
+        ],
+        "markers": [
+          {
+            "label": "Gonave Island",
+            "lat": 18.85,
+            "lon": -73.0
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 38,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "In two thousand one, an expedition led by Clive Cussler announced wreckage in that reef. Tree-ring tests later showed the wood came from trees still growing in eighteen ninety-four, so it could not be from Mary Celeste.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Weathered dark timber pieces and rusted metal fittings laid on pale sand, close-up, bright light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 39,
+      "chapter": "THE CONCLUSION",
+      "narration": "Commentators generally agree that some extraordinary and alarming event must have made everyone leave a sound ship. What that event was has never been established.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A silhouette of an empty sailing ship at sunset on a still sea, wide shot, orange and grey light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 40,
+      "chapter": "THE CONCLUSION",
+      "narration": "More than a century and a half later, the name Mary Celeste still means an unexplained desertion. The ship was found. The ten people who sailed on her were not.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A small open boat drifting alone on a wide grey sea at dawn, seen from far away, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null,
+  "captions_generated": false
+}
