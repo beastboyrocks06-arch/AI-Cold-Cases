@@ -1,0 +1,482 @@
+{
+  "video_id": "documentary_sailing_stones",
+  "title": "The Sailing Stones of Death Valley: Mystery Solved",
+  "description": "For decades, rocks on a California dry lake left long trails and no one saw them move. In 2013 researchers finally recorded how they travel.",
+  "category": "documentary",
+  "aspect_ratio": "16:9",
+  "target_duration_minutes": 10,
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [
+    {
+      "name": "The stone",
+      "description": "a dark angular rock resting on cracked pale clay with a long smooth groove trailing behind it"
+    }
+  ],
+  "research_summary": {
+    "mystery_type": "SCIENTIFIC_MYSTERY",
+    "central_question": "How do heavy rocks move across Racetrack Playa without anyone touching them?",
+    "confirmed_facts": [
+      "Racetrack Playa lies in Death Valley National Park, California",
+      "Stones leave trails up to hundreds of feet long",
+      "Sharp and Carey studied them from 1972 without seeing motion",
+      "Richard Norris and James Norris recorded motion in December 2013",
+      "Results published in PLOS ONE in August 2014"
+    ],
+    "disputed_or_speculative": [
+      "Whether every trail was made in exactly this way"
+    ],
+    "unresolved_questions": [
+      "Full range of conditions that move the stones"
+    ],
+    "sources": [
+      "PLOS ONE 2014 paper by Norris and colleagues",
+      "US National Park Service Death Valley pages",
+      "NOTE: compiled without a supplied fact sheet; verify against primary sources before production"
+    ]
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "chapter": "THE HOOK",
+      "narration": "In a remote dry lake bed in California, rocks weighing hundreds of pounds slide across the ground, leaving long, smooth tracks behind them. For decades, no one had ever seen one move.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a dark angular rock resting on cracked pale clay with a long smooth groove trailing behind it on a vast flat cracked playa at dawn, long trail behind it, golden light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "chapter": "THE HOOK",
+      "narration": "The stones lie on Racetrack Playa, in Death Valley National Park. Their trails stretch for hundreds of feet, and some curve or turn sharply. Nobody was there when they moved.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a dark angular rock resting on cracked pale clay with a long smooth groove trailing behind it, the groove curving away across mud, raking light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "chapter": "THE HOOK",
+      "narration": "For about seventy years, the explanations included wind, ice, mud, magnetism and even visitors from space. In two thousand fourteen, scientists finally recorded the answer, and it turned out to be strange in its own way.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Wide silhouette of a distant mountain range over a flat pale desert lake bed at dusk, empty",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "chapter": "THE BACKGROUND",
+      "narration": "Racetrack Playa is a flat, dry lake bed high in the Panamint Range, in Death Valley National Park, California. It is about three miles long, and it lies at an altitude of almost four thousand feet.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of a flat pale dry lake bed ringed by brown mountains, hazy light",
+      "visual_spec": {
+        "highlight": [
+          "United States: California"
+        ],
+        "markers": [
+          {
+            "label": "Racetrack Playa",
+            "lat": 36.68,
+            "lon": -117.56
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "chapter": "THE BACKGROUND",
+      "narration": "The surface is clay that cracks into polygons when it dries. The area is extremely remote, reached by a long rough road, and there are few visitors.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of cracked polygon patterns in dry pale clay, low raking light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "chapter": "THE BACKGROUND",
+      "narration": "Scattered across the playa are rocks of dark dolomite, ranging from the size of a fist to that of a small boulder. Behind many of them runs a shallow groove, sometimes straight and sometimes curved.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Medium shot of a dark angular rock resting on cracked pale clay with a long smooth groove trailing behind it, side view, long shadow",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "chapter": "THE BACKGROUND",
+      "narration": "The longest trails run for hundreds of feet. Some stones left parallel tracks, as if moving together, while others turned sharply, or looped back, long after their neighbors' tracks ended.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Aerial view of several faint curved tracks crossing a flat pale lake bed, soft light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The tracks were noted in the nineteen forties, and geologists mapped them in nineteen forty-eight. Visitors began to name the rocks and photograph them, and the story of the sailing stones spread.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Silhouette of a man in a hat and boots crouching beside a rock on a pale playa, side view, dusk",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "chapter": "WHAT HAPPENED",
+      "narration": "In nineteen seventy-two, geologists Robert Sharp and Dwight Carey began a seven-year study. They staked out dozens of stones, and watched as some moved, but they never saw the stones in motion.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of a small wooden stake beside a dark rock on cracked clay, low sun",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 10,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Sharp and Carey saw that the stones sometimes moved in winter, and that they often moved in the same direction. They concluded that wind, perhaps with a thin film of mud or water, was responsible.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a flat lake bed under heavy wind clouds, dust blowing low across the ground",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 11,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Other explanations arose. Some thought a slippery layer of algae helped. Others proposed that ice was involved. A few suggested stranger forces, from magnetism to visitors from space, but those had no evidence.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Dark rock on a pale wet playa under a cold overcast sky, wide shot",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 12,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The history of the puzzle runs from the first maps of the tracks to a recorded observation in twenty thirteen.",
+      "visual_type": "TIMELINE",
+      "image_prompt": "Empty desert road crossing a dry lake basin at dusk, no vehicles",
+      "visual_spec": {
+        "events": [
+          {
+            "date": "1948",
+            "label": "Tracks mapped by geologists"
+          },
+          {
+            "date": "1972",
+            "label": "Sharp and Carey begin their study"
+          },
+          {
+            "date": "2011",
+            "label": "Norris project begins"
+          },
+          {
+            "date": "2013-12",
+            "label": "Stones recorded moving"
+          },
+          {
+            "date": "2014-08",
+            "label": "PLOS ONE paper published"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 7,
+      "image_generated": false
+    },
+    {
+      "scene_id": 13,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Wind alone seemed too weak. Measurements showed that, on a dry surface, even strong winds could not shift the larger stones. Something else had to help, and the question stayed open for decades.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Wide shot of tall dust swirling across a dry flat lake under pale sky",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 14,
+      "chapter": "THE INVESTIGATION",
+      "narration": "In twenty eleven, paleobiologist Richard Norris and his cousin James Norris launched a new study. They placed weather stations on the playa and fitted stones with GPS trackers.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Over-the-shoulder shot of two men in sun hats fitting a small device to a rock on a pale lake bed",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 15,
+      "chapter": "THE INVESTIGATION",
+      "narration": "They waited for the right conditions. Rain was rare, and then cold nights were needed. For two winters, the stones sat motionless while the team checked the instruments.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a lone weather station mast on a flat dry lake at dawn, frost on the ground",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 16,
+      "chapter": "THE INVESTIGATION",
+      "narration": "In December twenty thirteen, the cousins arrived on a cold day after a rain, and found the playa covered with a thin skin of ice. As the sun rose, they heard a strange cracking sound.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of a thin sheet of ice cracking over wet pale mud, soft early light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 17,
+      "chapter": "THE INVESTIGATION",
+      "narration": "The sun melted the ice into large floating panels, only a few millimeters thick. Light winds pushed the panels across the shallow water, and the panels pushed the stones, leaving trails in the soft mud below.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Wide shot of broken thin ice sheets floating on a shallow pool over pale mud, bright morning sun",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 18,
+      "chapter": "THE INVESTIGATION",
+      "narration": "The stones moved slowly, only a few meters per minute, and only for a short time. Most of the motion happened in moments, when sun, wind, water and ice came together in the right way.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a dark angular rock resting on cracked pale clay with a long smooth groove trailing behind it sitting in a shallow rippling film of water, soft light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 19,
+      "chapter": "THE INVESTIGATION",
+      "narration": "The team published its results in the journal PLOS ONE in August twenty fourteen. The video and GPS data showed what no earlier researchers had ever witnessed.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a quiet desert lake bed at sunrise with mirror-like water and distant mountains",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 20,
+      "chapter": "THE EVIDENCE",
+      "narration": "The first piece of evidence is the recording. Time-lapse cameras and GPS tracking captured the stones moving, which no earlier study had managed. That makes it direct observation, not inference.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of a small black GPS tracker attached to a dark rock, harsh light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 21,
+      "chapter": "THE EVIDENCE",
+      "narration": "The second is the ice. Panels of thin ice, a few millimeters thick, form on the playa during rare cold nights after rain, and break into floating sheets as the sun warms them.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Macro shot of a thin sheet of ice with fine cracks over wet clay, cold light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 22,
+      "chapter": "THE EVIDENCE",
+      "narration": "The third is the wind. Breezes of only a few meters per second were enough to push the sheets, because the water beneath them reduces friction. That is far weaker than earlier theories needed.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a gentle breeze rippling shallow water on a flat lake bed, soft light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 23,
+      "chapter": "THE EVIDENCE",
+      "narration": "The fourth is the tracks. The grooves in the mud match the paths recorded by GPS, and their shapes can be explained by the way ice sheets move and break up.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Low-angle close-up of a curved groove behind a dark angular rock resting on cracked pale clay with a long smooth groove trailing behind it, raking light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 24,
+      "chapter": "THE EVIDENCE",
+      "narration": "The fifth is the rarity. The conditions come together only occasionally, and a stone may move only once in years. That explains why no one saw it before.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Wide shot of a stark dry playa at midday with no wind and still dust, empty",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 25,
+      "chapter": "THE EVIDENCE",
+      "narration": "The sixth is what the study could not show. The team watched only some stones in a few events. It cannot prove that every track on the playa was made in exactly the same way.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of an old faded track groove half erased by wind in dry clay, side light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 26,
+      "chapter": "THE THEORIES",
+      "narration": "The first theory, now best supported, is that thin ice sheets and light wind move the stones. It matches the recorded motion, the tracks and the weather conditions, and it has been widely accepted by scientists.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Wide shot of floating ice panels pressed against a dark rock in a shallow pool, bright light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 27,
+      "chapter": "THE THEORIES",
+      "narration": "Its limits are real. The study covers a small number of stones and events. Some researchers think other factors, such as the roughness of the surface, may add to the picture.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a lake bed with uneven patches of mud and smooth clay under hard sun",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 28,
+      "chapter": "THE THEORIES",
+      "narration": "The second theory was that strong wind alone moves the stones. Measurements have shown that it takes extreme gusts to move the larger rocks on dry ground, and that theory is largely set aside.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Silhouette of a researcher holding a small wind-speed device on a dry lake bed, side view, dusk",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 29,
+      "chapter": "THE THEORIES",
+      "narration": "The third was that algae or slick mud reduced friction. Slippery mud does help the stones to slide, and algae may have a minor role, but neither explains the sheet motion that was recorded.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of wet glistening mud with a shallow sliding mark and a small pebble, side light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 30,
+      "chapter": "THE THEORIES",
+      "narration": "Fourth, there were claims of magnetism or even extraterrestrial influence. There has never been any evidence for them. Once real observations were made, they were no longer needed.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a small compass lying on pale cracked clay, harsh sun",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 31,
+      "chapter": "THE THEORIES",
+      "narration": "The sailing stones remind us that a mystery can last for decades because no one has seen the key moment. The answer was not hidden, only rare.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Slow wide shot of a single rock far out on a vast pale lake bed at golden hour",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 32,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is settled: stones on Racetrack Playa do move, and they leave tracks. In December twenty thirteen, researchers recorded their motion for the first time, using cameras and GPS.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a dark angular rock resting on cracked pale clay with a long smooth groove trailing behind it with fresh mud at its edge, cool light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 33,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is strongly supported: thin floating ice panels, pushed by light winds over wet, muddy ground, move the stones. This conclusion is backed by observations, not by assumption.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of ice panels sliding over a shallow pool on a flat desert lake, glinting sun",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 34,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is unresolved: whether every track was made this way, and exactly how the stones move in different conditions. Further study may refine the picture, but it is unlikely to overturn it.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of tiny ice crystals on a dark stone surface, cold light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 35,
+      "chapter": "THE CONCLUSION",
+      "narration": "A puzzle that looked supernatural turned out to depend on the weather. Ice, water, sunlight and a gentle breeze, working together for a few minutes, were enough to move stones.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Silhouette of two researchers watching a rock on a misty pale lake bed at dawn, back view",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 36,
+      "chapter": "THE CONCLUSION",
+      "narration": "The playa is quiet again, waiting for the next cold night after rain. The stones will move when the conditions allow, whether or not anyone is watching.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a flat pale lake bed at dusk with a single dark rock and a faint trail, mountains behind",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null,
+  "captions_generated": false
+}

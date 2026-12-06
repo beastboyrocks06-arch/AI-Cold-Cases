@@ -1,0 +1,485 @@
+{
+  "video_id": "documentary_oak_island_money_pit",
+  "title": "Oak Island: Two Centuries Digging the Money Pit",
+  "description": "Since 1795 treasure hunters have dug a pit on a small Nova Scotia island. Six deaths are reported, and no treasure has ever been confirmed.",
+  "category": "documentary",
+  "aspect_ratio": "16:9",
+  "target_duration_minutes": 10,
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [
+    {
+      "name": "The Money Pit",
+      "description": "a deep square timber-lined shaft in dark earth under a large oak tree, mud and water at the bottom"
+    }
+  ],
+  "research_summary": {
+    "mystery_type": "EXPLORATION_MYSTERY",
+    "central_question": "Is there anything buried in the Oak Island Money Pit, or is it a natural formation?",
+    "confirmed_facts": [
+      "Oak Island lies in Mahone Bay, Nova Scotia",
+      "Daniel McGinnis reportedly found a depression there in 1795",
+      "Digging has continued for more than two centuries, with reported deaths including four men in 1965",
+      "No confirmed treasure has been recovered"
+    ],
+    "disputed_or_speculative": [
+      "Whether Smith's Cove drains are man-made",
+      "Whether the pit is a natural sinkhole",
+      "Pirate, royal or relic treasure theories",
+      "Dating of recovered wood and fibers"
+    ],
+    "unresolved_questions": [
+      "Who dug the original shafts",
+      "Whether anything valuable was ever buried"
+    ],
+    "sources": [
+      "Encyclopaedia Britannica",
+      "Canadian Encyclopedia",
+      "NOTE: compiled without a supplied fact sheet; verify against primary sources before production"
+    ]
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "chapter": "THE HOOK",
+      "narration": "In seventeen ninety-five, a sixteen-year-old boy rowed to a small wooded island off Nova Scotia and found a strange dip in the ground, beneath an oak tree. Over two centuries, people have spent fortunes digging there.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a small tree-covered island in a calm bay at dawn, a lone oak above a grassy hollow",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "chapter": "THE HOOK",
+      "narration": "The hole they have chased is called the Money Pit. Six men have reportedly died searching it, and no treasure has ever been confirmed.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Low-angle shot of a deep square timber-lined shaft in dark earth under a large oak tree, mud and water at the bottom, torch glow on the timbers",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 8,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "chapter": "THE HOOK",
+      "narration": "Oak Island has drawn millionaires, a future American president and television crews. Is something buried beneath it, or is this the story of a hole no one could ever fill?",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Silhouette of a lone figure with a shovel standing at the edge of a dark pit at dusk, wide shot",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "chapter": "THE BACKGROUND",
+      "narration": "Oak Island lies in Mahone Bay, on the Atlantic coast of Nova Scotia, Canada. It is small and covered in trees, and today a causeway joins it to the mainland.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of a quiet bay with many small forested islands, calm blue water, soft light",
+      "visual_spec": {
+        "highlight": [
+          "Canada: Nova Scotia"
+        ],
+        "markers": [
+          {
+            "label": "Oak Island",
+            "lat": 44.52,
+            "lon": -64.29
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "chapter": "THE BACKGROUND",
+      "narration": "According to the story most often told, Daniel McGinnis saw a depression in the ground, and a pulley block hanging from an oak branch above it. He returned with two friends, and they began to dig.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Over-the-shoulder shot of a teenager and two companions with spades beside a tall oak, evening light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "chapter": "THE BACKGROUND",
+      "narration": "Their accounts, recorded decades later, say that they found layers of logs at regular intervals as they dug down. These details come from later tellings, and cannot be confirmed.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of stacked old oak logs inside a narrow earthen shaft, torch light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "chapter": "THE BACKGROUND",
+      "narration": "Without enough money to continue, the boys stopped. But the story spread. By the early eighteen hundreds, a company of investors had formed to dig deeper into what they called the Money Pit.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a muddy clearing with a wooden derrick and simple tents among trees, grey light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The company dug to a depth of about ninety feet. Reports say that the shaft then filled with water overnight. The crew pumped, but the water would not go down.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of dark water filling the base of a deep square timber-lined shaft in dark earth under a large oak tree, mud and water at the bottom, reflections of torch light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Over the following decades, treasure hunters tried again with pumps, drills and new shafts. In eighteen forty-nine, drill workers reported pulling up a few small fragments of metal from deep in the pit.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of a drill bit with clay and tiny fragments clinging to it, harsh light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 10,
+      "chapter": "WHAT HAPPENED",
+      "narration": "In the eighteen fifties, searchers found what appeared to be drains beneath a beach at Smith's Cove, which seemed to channel seawater toward the pit. Whether they were made by people or by nature is still argued.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a pebbled cove with low tide and dark rocks, pale morning light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 11,
+      "chapter": "WHAT HAPPENED",
+      "narration": "In nineteen oh nine, a group of investors, including a young Franklin Roosevelt, took part in a venture to dig on the island. It too found no treasure.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Silhouettes of well-dressed men standing around a muddy shaft with a wooden frame, side view, overcast",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 12,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Through the twentieth century, new groups arrived with new machines. The timeline of the search shows how often a new theory led to a new shaft, and then to flooding or collapse.",
+      "visual_type": "TIMELINE",
+      "image_prompt": "Empty wooden workbench in a shed with a coil of rope and a lantern, dusty light",
+      "visual_spec": {
+        "events": [
+          {
+            "date": "1795",
+            "label": "McGinnis finds a depression"
+          },
+          {
+            "date": "1849",
+            "label": "Drill finds reported"
+          },
+          {
+            "date": "1909",
+            "label": "Roosevelt joins a syndicate"
+          },
+          {
+            "date": "1965",
+            "label": "Four men die in a shaft"
+          },
+          {
+            "date": "2006",
+            "label": "Lagina brothers join the search"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 13,
+      "chapter": "WHAT HAPPENED",
+      "narration": "In nineteen sixty-five, four men died in a shaft on the island, apparently overcome by fumes. With earlier deaths, the toll has reportedly reached six. After that, the search became more cautious and more expensive.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Distant silhouette of a rescue team with ropes at the mouth of a dark shaft at dusk",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 14,
+      "chapter": "THE INVESTIGATION",
+      "narration": "In the following decades, new groups took over. One, led by Daniel Blankenship, drilled a deep shaft and reported seeing something in underwater images. Those claims have never been verified.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a large rusted steel casing standing in muddy ground among pines, grey light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 15,
+      "chapter": "THE INVESTIGATION",
+      "narration": "In two thousand six, brothers Rick and Marty Lagina bought a stake in the island. Their search has since been documented in a long-running television series.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Two silhouetted men in work jackets looking down at a drilling rig on a wooded island, back view, overcast",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 16,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Their teams have reported finding small objects, including pieces of old metal and a lead cross. Such finds are real, but their age and origin are debated, and none proves a hidden treasure.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of a small corroded lead cross on a damp cloth, side light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 17,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Scientists have also studied drill cores from across the island. Some geologists say the results show cavities and loose material consistent with a natural limestone sinkhole.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Close-up of a long cylinder of grey rock core sample lying on a table, cold light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 18,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Wood and fibers brought up by drills have been sent for dating. The results have been argued over, partly because the pit has been dug and refilled many times.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a small piece of dark waterlogged wood in a lab dish, cold light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 19,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Each generation has repeated the same pattern: a promising find, heavy spending, and then flooding or collapse. After more than two centuries, the pit has not given up one confirmed coin of treasure.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Wide shot of a deep square timber-lined shaft in dark earth under a large oak tree, mud and water at the bottom half collapsed with scattered timbers and puddles, grey dawn",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 20,
+      "chapter": "THE EVIDENCE",
+      "narration": "The first piece of evidence is the original depression. It was real, and it was noted by early settlers. But a dip in the ground is also a feature of natural sinkholes, so it proves little by itself.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Low close-up of a shallow bowl-shaped dip in mossy ground beneath tree roots, soft light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 21,
+      "chapter": "THE EVIDENCE",
+      "narration": "The second is the pattern of flooding. Water floods the shafts after a certain depth. Treasure hunters read that as a deliberate trap. Geologists point out that the island sits in a bay with large tides and porous rock.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Wide shot of a tidal bay with pale water pooling between dark rocks at low tide, soft light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 22,
+      "chapter": "THE EVIDENCE",
+      "narration": "The third is the drains at Smith's Cove. If they are man-made, they imply an elaborate engineering project. If they are natural, they imply nothing. That question remains open.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Low angle view of stones and wet sand on a beach with a seeping channel, morning light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 23,
+      "chapter": "THE EVIDENCE",
+      "narration": "The fourth is the small objects recovered over the years, including old metal fragments and a lead cross. They show that people have been on the island over time, but not that anything valuable was buried there.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a few rusted nails and a worn metal fragment on a wooden tray, side light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 24,
+      "chapter": "THE EVIDENCE",
+      "narration": "The fifth is the geology. Core samples show cavities and loose material, which some geologists explain as natural. Treasure hunters read the same data as signs of human-made tunnels. Neither side has settled it.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Close-up of layered grey and brown soil in a clean vertical trench wall, raking light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 25,
+      "chapter": "THE EVIDENCE",
+      "narration": "The sixth is what is missing: no document, no confirmed map, and no credible account of who might have buried a treasure there, or why. Without it, every theory has to be built from guesses.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of an empty weathered wooden hut interior with a single table and a window of grey light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 26,
+      "chapter": "THE THEORIES",
+      "narration": "The first explanation is a natural sinkhole. It fits the geology, the flooding and the lack of treasure. Many geologists consider it the simplest explanation, though it does not account for every reported find.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a flooded limestone hollow in a forest clearing, still dark water, overcast",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 27,
+      "chapter": "THE THEORIES",
+      "narration": "The second is a pirate hoard, often linked to the famous captain William Kidd. It is the most popular theory, but no document connects Kidd to the island, and the idea rests on legend.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Silhouette of a figure in a long coat and tricorn hat burying a wooden chest at night, side view, lantern light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 28,
+      "chapter": "THE THEORIES",
+      "narration": "The third is that the pit holds something else: lost royal treasure, religious relics or valuable documents. These theories are spectacular, but each depends on claims that have no verified evidence behind it.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of an ornate closed wooden chest bound with iron, resting in dark earth, candle light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 29,
+      "chapter": "THE THEORIES",
+      "narration": "A fourth idea is that earlier searchers, or the engineers working for them, shaped the pit as they dug, creating the very shafts and drains that later explorers found. Some researchers suggest this could explain part of the mystery without any hidden treasure.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Over-the-shoulder shot of workers in nineteenth-century clothes digging a timber-lined shaft, lantern light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 30,
+      "chapter": "THE THEORIES",
+      "narration": "Nothing has shown that any of these stories is true. The strongest honest statement is that the island has a complicated underground structure, and that no one has proved it was made on purpose.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Wide shot of a muddy excavation with water-filled trenches and a lone drilling rig, overcast",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 31,
+      "chapter": "THE THEORIES",
+      "narration": "Each new set of searchers brings new equipment and new hopes. Yet the pit continues to behave as it always has: flooding, collapsing, and offering just enough to keep people digging.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Dusk shot of a lit work site with a derrick silhouette among tall pines, mist",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 32,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is settled: Oak Island, Nova Scotia, has been dug for more than two hundred years, from seventeen ninety-five to today. People have died there, fortunes have been spent, and no confirmed treasure has been recovered.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a rusty iron shovel head leaning against a mossy oak trunk, soft light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 33,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is strongly supported: the island's underground has cavities and water channels that can be explained, at least in part, by natural processes. Many small objects have been found, but none proves a deliberate deposit.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of wet clay and small stones in a sample tray, cold light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 34,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is unresolved: who dug the original shafts, what the drains at Smith's Cove really are, and whether anything valuable was ever hidden. The pit has so far kept every answer to itself.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide aerial shot of the wooded island with a patch of cleared ground in its center, fog",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 35,
+      "chapter": "THE CONCLUSION",
+      "narration": "The Money Pit may be the most expensive hole in the history of treasure hunting. Whether it holds gold or only mud, it has produced two centuries of human stories.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Silhouette of a lone treasure hunter standing at a pit edge at sunset, back to the viewer",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 36,
+      "chapter": "THE CONCLUSION",
+      "narration": "The island today is quiet between digs. What remains is a question that gets harder to answer with every shovel of earth, and a hope that never quite dies.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a still bay at dusk with the dark island and a single glowing work light on shore",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null,
+  "captions_generated": false
+}

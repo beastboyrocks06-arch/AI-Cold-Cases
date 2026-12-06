@@ -1,0 +1,490 @@
+{
+  "video_id": "documentary_piltdown_man",
+  "title": "Piltdown Man: The Fossil That Fooled Science",
+  "description": "In 1912 a skull and jaw from a Sussex gravel pit were hailed as the missing link. In 1953 they were exposed as a forgery, and the forger has never been named for certain.",
+  "category": "documentary",
+  "aspect_ratio": "16:9",
+  "target_duration_minutes": 10,
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [
+    {
+      "name": "The fossil",
+      "description": "a brown stained fossil skull fragment and a heavy jawbone lying on a grey cloth"
+    }
+  ],
+  "research_summary": {
+    "mystery_type": "SCIENTIFIC_MYSTERY",
+    "central_question": "Who forged Piltdown Man, and how did it fool scientists for forty years?",
+    "confirmed_facts": [
+      "Announced on 18 December 1912 by Charles Dawson and Arthur Smith Woodward",
+      "Exposed as a forgery in 1953: medieval human skull, orangutan jaw, filed teeth, stained bones",
+      "Dawson died in 1916",
+      "A 2016 study concluded a single forger was likely responsible"
+    ],
+    "disputed_or_speculative": [
+      "Identity of the forger",
+      "Suspicions about Teilhard de Chardin and Martin Hinton",
+      "Whether anyone helped Dawson"
+    ],
+    "unresolved_questions": [
+      "The forger's motive",
+      "Whether others suspected the truth"
+    ],
+    "sources": [
+      "Natural History Museum research",
+      "Encyclopaedia Britannica",
+      "Royal Society Open Science 2016 study",
+      "NOTE: compiled without a supplied fact sheet; verify against primary sources before production"
+    ]
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "chapter": "THE HOOK",
+      "narration": "In nineteen fifty-three, scientists in London took a closer look at a famous fossil jaw and discovered that its teeth had been filed down with a tool. Britain's most celebrated human ancestor was a fraud.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Extreme close-up of the worn teeth of a heavy jawbone like a brown stained fossil skull fragment and a heavy jawbone lying on a grey cloth, harsh side light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "chapter": "THE HOOK",
+      "narration": "The skull and jaw had been found in nineteen twelve in a gravel pit in Sussex. For more than forty years they were displayed as a missing link between apes and humans. In truth, they were a medieval human skull and an orangutan jaw.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a brown stained fossil skull fragment and a heavy jawbone lying on a grey cloth in a glass museum case, spotlight",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "chapter": "THE HOOK",
+      "narration": "The fraud was exposed, but the forger was never named for certain. So who spent years deceiving some of the greatest scientists of the age?",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Silhouette of a man in a long coat and hat standing alone in a gravel pit at dusk, wide shot, back view",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 8,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "chapter": "THE BACKGROUND",
+      "narration": "In the early twentieth century, scientists searched for fossils that would show how humans evolved. Famous discoveries had been made in Germany and Java, but none had been found in Britain.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a tall Victorian museum gallery with cases of old bones and a high glass roof, empty",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "chapter": "THE BACKGROUND",
+      "narration": "Many in Britain hoped for an ancestor of their own. The story begins with Charles Dawson, an amateur archaeologist and solicitor in Sussex, who had a reputation for finding unusual objects.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Over-the-shoulder shot of a man in a tweed suit studying a stone fragment at a desk, window light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "chapter": "THE BACKGROUND",
+      "narration": "In nineteen twelve, Dawson wrote to Arthur Smith Woodward, a respected paleontologist at the British Museum, about fragments of a skull that he said workers had unearthed in a gravel pit at Piltdown.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a pair of hands in tweed sleeves holding a small curved bone fragment, soft light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "chapter": "THE BACKGROUND",
+      "narration": "Piltdown is a small village in East Sussex, in the south of England. The two men began to dig there together, searching the gravel for more pieces.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of English countryside with fields, hedgerows and a gravel pit scar, soft haze",
+      "visual_spec": {
+        "highlight": [
+          "England: East Sussex"
+        ],
+        "markers": [
+          {
+            "label": "Piltdown",
+            "lat": 50.99,
+            "lon": 0.05
+          },
+          {
+            "label": "London",
+            "lat": 51.5,
+            "lon": -0.12
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "chapter": "WHAT HAPPENED",
+      "narration": "They found more skull fragments, and then part of a jaw with two worn teeth. The jaw looked apelike, yet the skull was large and human, in just the combination that some theories of evolution seemed to predict.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of a worn molar tooth set in a brown jaw fragment, raking light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "chapter": "WHAT HAPPENED",
+      "narration": "On the eighteenth of December, nineteen twelve, Dawson and Smith Woodward announced the find at the Geological Society in London. They named the creature Eoanthropus dawsoni, or Dawson's dawn man.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Silhouettes of audience members in frock coats facing a lecture platform in a dim hall, back view, warm light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 10,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Newspapers and museums celebrated. The find suggested that humans had developed large brains before they developed human jaws, a view many British scientists found attractive.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a grand London street at dusk with horse carriages and gas lamps glowing",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 8,
+      "image_generated": false
+    },
+    {
+      "scene_id": 11,
+      "chapter": "WHAT HAPPENED",
+      "narration": "In nineteen thirteen, a canine tooth was found nearby by Pierre Teilhard de Chardin, a young priest, and a second site was reported in nineteen fifteen. Each find seemed to confirm the first.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of a hand brushing wet gravel from a small dark tooth, soft overcast light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 12,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The dates of the discovery, and of what followed, show how quickly it was accepted, and how long it took to unravel.",
+      "visual_type": "TIMELINE",
+      "image_prompt": "Empty wooden desk in a museum office with a lamp and a single bone fragment on a cloth, dust in the light",
+      "visual_spec": {
+        "events": [
+          {
+            "date": "1912-12-18",
+            "label": "Piltdown Man announced"
+          },
+          {
+            "date": "1913",
+            "label": "Canine tooth found"
+          },
+          {
+            "date": "1916",
+            "label": "Dawson dies"
+          },
+          {
+            "date": "1949",
+            "label": "Fluorine test suggests the bones are young"
+          },
+          {
+            "date": "1953",
+            "label": "Exposed as a forgery"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 7,
+      "image_generated": false
+    },
+    {
+      "scene_id": 13,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Not everyone was convinced. Some scientists said the jaw and skull seemed to belong to different creatures. But the specimen was held in a national museum, and access to it was limited.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a locked museum storeroom door at the end of a long dim corridor",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 14,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Doubt grew as other early human fossils turned up elsewhere in the world. They did not match Piltdown's pattern. For decades, the specimen sat awkwardly in the story of human evolution.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Dim gallery with a row of plain empty display cases and one lit case, shallow depth of field",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 15,
+      "chapter": "THE INVESTIGATION",
+      "narration": "In nineteen forty-nine, Kenneth Oakley used a fluorine test to compare the age of the Piltdown bones. The results suggested that the bones were much younger than the gravel in which they were said to have been found.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Bright clean laboratory bench with small bone samples in a row, cool light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 16,
+      "chapter": "THE INVESTIGATION",
+      "narration": "In nineteen fifty-three, Oakley, Joseph Weiner and Wilfrid Le Gros Clark examined the specimens again. Under the microscope they saw scratches on the teeth, showing that the teeth had been filed to look worn like human ones.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of tiny parallel scratches on a tooth from a brown stained fossil skull fragment and a heavy jawbone lying on a grey cloth, brilliant side light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 17,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Chemical tests showed that the bones had been stained with iron and another chemical to make them look ancient. The jaw belonged to an orangutan, and the skull to a modern human of the medieval period.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a brown stained fossil skull fragment and a heavy jawbone lying on a grey cloth next to a small glass bottle of dark liquid on a bench, cold light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 18,
+      "chapter": "THE INVESTIGATION",
+      "narration": "The exposure was announced in nineteen fifty-three, and Piltdown Man was removed from the story of human evolution. But the forger's identity was left unsolved.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a museum hall at closing time with long shadows and a single lamp on, empty",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 8,
+      "image_generated": false
+    },
+    {
+      "scene_id": 19,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Since then, researchers have named many suspects, and in recent years new scientific work with modern tools has narrowed the field considerably.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Over-the-shoulder shot of a researcher in a white coat studying a bone under a bright lamp",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 7,
+      "image_generated": false
+    },
+    {
+      "scene_id": 20,
+      "chapter": "THE EVIDENCE",
+      "narration": "The first piece of evidence is the filing on the teeth. The marks are visible only under magnification, and they show deliberate alteration. That proves a forger was involved, but not who it was.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Extreme close-up of a worn flat tooth surface with fine parallel lines, raking light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 21,
+      "chapter": "THE EVIDENCE",
+      "narration": "The second is the staining. The bones had been treated so that their colors matched the gravel. That points to a person with some knowledge of chemistry, and with access to old bones.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a stained bone fragment beside a small brush and a jar of dark liquid, soft light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 22,
+      "chapter": "THE EVIDENCE",
+      "narration": "The third is the orangutan jaw. Orangutans do not live in England, so the jaw must have been obtained from a collection or a dealer. That narrows the pool of possible forgers, but only slightly.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a dusty natural history storeroom with shelves of old specimen jars, dim light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 23,
+      "chapter": "THE EVIDENCE",
+      "narration": "The fourth is a two thousand sixteen study by researchers at the Natural History Museum, which examined the bones with modern methods, including DNA and scans. It found that the same materials were used across the specimens, suggesting a single forger.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Clean modern laboratory with a large white scanning machine and a tray holding a small bone, cold light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 24,
+      "chapter": "THE EVIDENCE",
+      "narration": "The fifth is the trunk. In the nineteen seventies, a trunk containing bones stained in a similar way was found in the museum's attic. It belonged to Martin Hinton, a museum zoologist. It is intriguing, but it proves nothing about Piltdown itself.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Low-angle view of a battered old wooden trunk in a dusty attic, one shaft of window light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 25,
+      "chapter": "THE EVIDENCE",
+      "narration": "The sixth is the lack of confession. No one ever admitted the forgery, and Dawson died in nineteen sixteen. Every argument about the forger's identity depends on circumstantial evidence.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Silhouette of a man seated at a desk at night, a single lamp, face turned away, side view",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 26,
+      "chapter": "THE THEORIES",
+      "narration": "The first suspect is Charles Dawson himself. He found most of the specimens, and had a history of questionable finds. The two thousand sixteen study concluded that a single forger was probably responsible, which points strongly toward him.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Silhouette of a man in a tweed jacket kneeling in a gravel pit with a trowel at dusk, side view",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 27,
+      "chapter": "THE THEORIES",
+      "narration": "Its weakness is that Dawson had no known training in chemistry or anatomy, and his motive would have been fame rather than money. Still, most researchers now consider him the most likely culprit.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a quiet Victorian study with shelves of rocks and fossils, lamp light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 28,
+      "chapter": "THE THEORIES",
+      "narration": "The second suspect is Pierre Teilhard de Chardin, who was present when a key canine was found. The idea rests mainly on his presence and on his later vagueness, and most historians reject it.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Silhouette of a figure in a long dark coat standing in a gravel pit, back to the viewer, overcast",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 29,
+      "chapter": "THE THEORIES",
+      "narration": "The third is Martin Hinton, whose trunk of stained bones was found decades later. Supporters see a possible hoaxer. Skeptics argue that he may have been experimenting with staining for other reasons.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a few stained bone fragments and a rusted trunk latch in dim attic light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 30,
+      "chapter": "THE THEORIES",
+      "narration": "Other names have been suggested, from respected scientists to famous writers. None has any evidence stronger than rumor. The theories add color, but they do not add proof.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a long library table covered with scattered blank sheets and an unlit lamp, soft light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 31,
+      "chapter": "THE THEORIES",
+      "narration": "A last possibility is that Dawson was not alone, and that others joined in or looked away. That idea is speculation, because the two thousand sixteen study found signs of a single hand.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of a bone surface showing consistent patterned file marks, side light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 32,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is settled: the Piltdown bones are a forgery. The skull is human, the jaw is from an orangutan, the teeth were filed, and all of it was stained to look ancient.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a brown stained fossil skull fragment and a heavy jawbone lying on a grey cloth under a bright lab lamp, stark shadows",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 33,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is strongly supported: a single forger was most likely responsible, and Charles Dawson, who died in nineteen sixteen, is the leading suspect. No confession or direct proof has ever been found.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a wet English gravel pit under heavy cloud, empty, muted light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 34,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is unresolved: the forger's motive, how much help Dawson had, and whether any other scientists suspected the truth. These questions probably cannot be answered with the evidence that remains.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Shadowy museum hall at night with a lone glass case catching moonlight, empty",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 35,
+      "chapter": "THE CONCLUSION",
+      "narration": "Piltdown Man fooled experts for forty years, because it told them what they wanted to hear. It remains one of the most famous warnings in science.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Silhouette of a lone scientist in a lab coat standing in front of a tall window at dusk, back view",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 36,
+      "chapter": "THE CONCLUSION",
+      "narration": "Science eventually found the truth, using its own tools. The forger was never named for certain, but the method that exposed the fraud is the reason we know it was a fraud.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a bright morning in an English meadow with a gravel pit in the distance, fresh light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null,
+  "captions_generated": false
+}

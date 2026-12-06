@@ -1,0 +1,489 @@
+{
+  "video_id": "documentary_nazca_lines",
+  "title": "The Nazca Lines: Giant Drawings Made for the Sky?",
+  "description": "In the desert of southern Peru, hundreds of enormous figures and straight lines were made about two thousand years ago. Archaeologists still debate why.",
+  "category": "documentary",
+  "aspect_ratio": "16:9",
+  "target_duration_minutes": 10,
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [
+    {
+      "name": "The geoglyph",
+      "description": "a huge pale line drawing of a hummingbird etched into a reddish-brown desert plain"
+    }
+  ],
+  "research_summary": {
+    "mystery_type": "ARCHAEOLOGICAL_MYSTERY",
+    "central_question": "Why did the Nazca people draw giant figures and lines across the Peruvian desert?",
+    "confirmed_facts": [
+      "Made by the Nazca culture roughly 200 BC to 600 AD by removing dark surface stones",
+      "Noted by Toribio Mejia Xesspe in 1927; studied by Paul Kosok from 1941 and Maria Reiche for decades",
+      "UNESCO World Heritage Site since 1994",
+      "Drones and AI have found many new figures in recent years"
+    ],
+    "disputed_or_speculative": [
+      "Astronomical calendar theory",
+      "Ritual paths linked to water",
+      "Ancient astronaut claims (rejected)"
+    ],
+    "unresolved_questions": [
+      "Exact meaning of each figure",
+      "Why the designs were made so large"
+    ],
+    "sources": [
+      "UNESCO World Heritage listing",
+      "Encyclopaedia Britannica",
+      "NOTE: compiled without a supplied fact sheet; verify against primary sources before production"
+    ]
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "chapter": "THE HOOK",
+      "narration": "In the dry desert of southern Peru, a hummingbird about ninety meters long lies spread across the ground. It was drawn roughly two thousand years ago, and it can only be seen clearly from the air.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Aerial view of a huge pale line drawing of a hummingbird etched into a reddish-brown desert plain, long shadows, golden light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "chapter": "THE HOOK",
+      "narration": "The Nazca Lines include monkeys, spiders, birds and hundreds of straight lines that run for miles. The people who made them left no written explanation of why.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of dark reddish stones piled beside a shallow pale groove in desert ground, raking light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "chapter": "THE HOOK",
+      "narration": "Science can show how they were made. The harder problem is who they were meant for. That question has produced theories about calendars, water and gods, and some claims that archaeologists firmly reject.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Wide shot of a lone figure standing on a vast empty desert plain at dawn, tiny against the horizon, back view",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "chapter": "THE BACKGROUND",
+      "narration": "The lines lie on a high, flat desert plain in southern Peru, between the towns of Nazca and Palpa. The region is one of the driest on earth, with almost no rain and very little wind.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of a dry brown desert plain with distant low hills, harsh midday light",
+      "visual_spec": {
+        "highlight": [
+          "Peru"
+        ],
+        "markers": [
+          {
+            "label": "Nazca",
+            "lat": -14.83,
+            "lon": -74.94
+          },
+          {
+            "label": "Palpa",
+            "lat": -14.53,
+            "lon": -75.18
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "chapter": "THE BACKGROUND",
+      "narration": "They were made by the Nazca culture, which flourished on this coast from roughly two hundred BC to six hundred AD. Archaeologists have found pottery, textiles and settlements that show a skilled farming people.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of an old painted clay pot with bird and fish patterns on a sandy cloth, soft light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "chapter": "THE BACKGROUND",
+      "narration": "The method was simple. The desert surface is covered with dark reddish stones. Workers moved them aside to uncover lighter ground below, leaving shallow lines that stand out against the darker plain.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Silhouettes of ancient workers in simple tunics moving stones at dawn across a desert plain, side view",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "chapter": "THE BACKGROUND",
+      "narration": "Because so little rain falls and so little wind blows, the lines have survived for two thousand years. Some of the figures stretch for tens of meters, while straight lines run for kilometers.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a long straight pale line crossing a flat desert to the horizon, bright light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The modern world first noticed the lines in the nineteen twenties. Peruvian archaeologist Toribio Mejía Xesspe saw them while walking in the hills, and took them for ancient paths.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Over-the-shoulder shot of a man in a hat on a desert ridge looking at faint lines on the plain below",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "chapter": "WHAT HAPPENED",
+      "narration": "In the nineteen thirties, airline passengers flying over the desert began to see the shapes of animals and geometric forms. The lines, almost invisible from the ground, suddenly made sense from above.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Aerial view of a faint pale spider shape drawn on a brown desert, soft side light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 10,
+      "chapter": "WHAT HAPPENED",
+      "narration": "In nineteen forty-one, American historian Paul Kosok studied the lines. He noticed that the sun set directly over the end of one of them on the winter solstice, and wondered whether they formed a calendar.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Low-angle shot of a red setting sun sitting at the end of a long straight desert line",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 11,
+      "chapter": "WHAT HAPPENED",
+      "narration": "A young German mathematician, Maria Reiche, joined the work and spent the rest of her life on the plain. She cleared the lines, mapped them, and campaigned to protect them until her death in nineteen ninety-eight.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Silhouette of a woman in a wide hat with a broom sweeping stones from a desert line, side view, dusk",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 12,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The dates of the discovery and study show how recently the lines were noticed, and how much remains to be learned.",
+      "visual_type": "TIMELINE",
+      "image_prompt": "Quiet desert plain at dawn with a single faint line in the foreground, soft haze",
+      "visual_spec": {
+        "events": [
+          {
+            "date": "1927",
+            "label": "Mejía Xesspe notes the lines"
+          },
+          {
+            "date": "1941",
+            "label": "Kosok studies the lines"
+          },
+          {
+            "date": "1994",
+            "label": "UNESCO World Heritage listing"
+          },
+          {
+            "date": "1998",
+            "label": "Maria Reiche dies"
+          },
+          {
+            "date": "2019",
+            "label": "AI finds new figures"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 7,
+      "image_generated": false
+    },
+    {
+      "scene_id": 13,
+      "chapter": "WHAT HAPPENED",
+      "narration": "In nineteen ninety-four, UNESCO named the Nazca and Pampas de Jumana lines a World Heritage site. Hundreds of figures and many hundreds of lines have now been mapped.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a weathered stone marker in desert sand, harsh sun",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 14,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Reiche argued that the figures and lines formed a vast astronomical calendar. Later researchers tested the idea. They found that only a small share of the lines point toward the rising or setting of the sun or stars.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Wide shot of a starry desert sky above a faint pale line, deep blue night",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 15,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Other researchers suggested the lines were ritual paths. People may have walked along them in ceremonies, perhaps to honor mountain gods and ask for water in a desert where rain is rare.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Distant silhouettes of a line of people walking along a pale desert path at sunrise, wide shot",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 16,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Studies of the plain have found that many of the lines and trapezoids lead toward places where water can be found, or flows after rare rains. That supports the water and ritual idea.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Aerial view of a dry riverbed winding through desert with faint pale lines nearby, soft light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 17,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Experiments have shown that the figures could be made with simple tools. Using wooden stakes, cords and measured steps, modern volunteers have reproduced large designs with remarkable accuracy.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a wooden stake with a coil of rope on dry desert ground, low sun",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 18,
+      "chapter": "THE INVESTIGATION",
+      "narration": "In recent years, drones and artificial intelligence have been used to scan the desert. Researchers have reported more than a hundred previously unknown figures, many of them smaller and older than the famous ones.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Small drone hovering above a pale desert plain, side view, bright sky",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 19,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Meanwhile, the lines have been damaged by trucks, intruders and development. Peruvian authorities now guard the site, and visitors are no longer allowed to walk on the plain.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a fence and a gravel road beside a desert plain, harsh light, empty",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 20,
+      "chapter": "THE EVIDENCE",
+      "narration": "The first piece of evidence is the method. The lines were made by removing stones and exposing lighter ground. That shows how they were made, and that the work needed organization but not advanced technology.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of a clean shallow groove in a desert surface with dark stones along its edges, raking light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 21,
+      "chapter": "THE EVIDENCE",
+      "narration": "The second is the pottery. Designs on Nazca pottery include the same animals and shapes found in the desert. That links the geoglyphs to the Nazca people, and rules out outside visitors.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a painted clay vessel with a spiral monkey-tail pattern, museum light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 22,
+      "chapter": "THE EVIDENCE",
+      "narration": "The third is the astronomy. A few lines do align with the sun at the solstices, but most do not. That means astronomy cannot be the whole explanation, though it may explain some lines.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Wide shot of the sun low on a desert horizon with a straight pale line leading to it",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 23,
+      "chapter": "THE EVIDENCE",
+      "narration": "The fourth is the water. The lines and figures cluster near sources of water and dry riverbeds. This supports the idea of rituals tied to water, though it does not prove their exact meaning.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Aerial view of a green oasis strip beside a dry brown plain, midday light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 24,
+      "chapter": "THE EVIDENCE",
+      "narration": "The fifth is the wear. Some lines show signs of repeated walking, suggesting that people used them. Others show no such wear, and may have been meant only to be seen.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of compacted pale desert soil with faint footprint-like marks, side light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 25,
+      "chapter": "THE EVIDENCE",
+      "narration": "The sixth is what is not there: no writing, no calendar carved in stone, and no explanation left by the makers. Every theory has to be built from circumstantial evidence.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Empty desert plain at dusk with long shadows and no marks, still air",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 26,
+      "chapter": "THE THEORIES",
+      "narration": "The first theory is that the lines formed an astronomical calendar. It was proposed early and was influential. Its weakness is that most lines do not match any known astronomical event, and critics think it was overstated.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Night desert sky with a faint arc of stars above a flat plain, deep blue light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 27,
+      "chapter": "THE THEORIES",
+      "narration": "The second theory is that the lines were ritual paths linked to water and mountain gods. It fits the desert setting and the pottery. Most archaeologists regard it as the best supported explanation.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Silhouettes of figures in ceremonial robes walking along a straight pale path toward distant mountains, back view",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 28,
+      "chapter": "THE THEORIES",
+      "narration": "Its weakness is that it explains the purpose in general terms but not every shape. Why a monkey, a spider or a hummingbird? That question remains unanswered, and researchers can only guess.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Aerial view of a huge pale line drawing of a hummingbird etched into a reddish-brown desert plain, hazy morning light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 29,
+      "chapter": "THE THEORIES",
+      "narration": "The third theory is that the figures were meant to be seen from above, by gods or ancestors. This is an idea found in many cultures, but it cannot be tested, and the Nazca left no description of it.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Wide shot of a pale sky over a desert plain with faint figures below, soft light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 30,
+      "chapter": "THE THEORIES",
+      "narration": "A fourth idea, popularized in the nineteen sixties by Erich von Däniken, is that the lines were landing strips for visitors from space. Archaeologists reject it, because the lines are made of loose stones and are unsuitable.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of loose pebbles and soft sand on the desert floor, harsh sun",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 31,
+      "chapter": "THE THEORIES",
+      "narration": "The Nazca needed no visitors. The evidence points to a clever, organized people who understood their environment, and who used it as a canvas for something that mattered deeply to them.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Silhouette of a lone ancient figure standing by a long straight line at sunset, back view",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 32,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is settled: the Nazca Lines were made by removing surface stones, about two thousand years ago, by the Nazca people. Hundreds of figures and straight lines cover the desert plain of southern Peru.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of dark desert stones set along a pale shallow groove, raking light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 33,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is strongly supported: the lines had a ritual purpose, most likely linked to water and fertility, and some were walked along. Astronomy may explain a few of them.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a long pale line crossing a desert toward faraway green hills, golden hour",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 34,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is unresolved: the meaning of each figure, how the designs were planned, and why the people made them so large. New discoveries keep adding to the puzzle.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of fine pale dust in a shallow desert groove, soft light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 35,
+      "chapter": "THE CONCLUSION",
+      "narration": "The Nazca drew on the desert with nothing more than stones, cords and patience. Two thousand years later, their message is still there, in plain sight, and we have not learned to read it.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Silhouette of a lone person with a cord and stake on a vast desert plain, side view, long shadow",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 36,
+      "chapter": "THE CONCLUSION",
+      "narration": "Some messages are meant to outlast the people who made them. The Nazca Lines remain open to the sky, asking a question long after the answer has gone.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Aerial view of a huge pale line drawing of a hummingbird etched into a reddish-brown desert plain at sunset, warm glow, empty plain",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null,
+  "captions_generated": false
+}

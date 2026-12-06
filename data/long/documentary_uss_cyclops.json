@@ -1,0 +1,510 @@
+{
+  "video_id": "documentary_uss_cyclops",
+  "title": "USS Cyclops: The Navy Ship That Vanished Without a Trace",
+  "description": "In March 1918 the US Navy collier Cyclops left Barbados with over 300 people aboard and was never seen again. No distress call or wreckage was ever confirmed.",
+  "category": "documentary",
+  "aspect_ratio": "16:9",
+  "target_duration_minutes": 10,
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [
+    {
+      "name": "The ship",
+      "description": "a large dark early-twentieth-century cargo steamship with a tall funnel and two cargo masts"
+    }
+  ],
+  "research_summary": {
+    "mystery_type": "DISAPPEARANCE",
+    "central_question": "What happened to USS Cyclops after she left Barbados in March 1918?",
+    "confirmed_facts": [
+      "Cyclops left Barbados on 4 March 1918 bound for Baltimore with about 306 people aboard",
+      "No distress call or wreckage has been confirmed",
+      "It is the largest non-combat loss of life in US Navy history",
+      "Reports say she was overloaded with manganese ore and had a damaged engine",
+      "German postwar records showed no sinking of Cyclops"
+    ],
+    "disputed_or_speculative": [
+      "Structural failure in heavy seas",
+      "Enemy action",
+      "Mutiny or sabotage",
+      "Bermuda Triangle explanations"
+    ],
+    "unresolved_questions": [
+      "Exact cause and location",
+      "What happened to those aboard"
+    ],
+    "sources": [
+      "US Naval History and Heritage Command",
+      "Encyclopaedia Britannica",
+      "NOTE: compiled without a supplied fact sheet; verify against primary sources before production"
+    ]
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "chapter": "THE HOOK",
+      "narration": "On the fourth of March, nineteen eighteen, a huge United States Navy cargo ship steamed out of Barbados with more than three hundred people aboard. It was never seen again, and it sent no distress call.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Side view of a large dark early-twentieth-century cargo steamship with a tall funnel and two cargo masts steaming away from a tropical island coast at dusk, thin smoke trail, calm sea",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "chapter": "THE HOOK",
+      "narration": "She was USS Cyclops, a coal carrier loaded with manganese ore, bound for Baltimore. No wreckage, lifeboat or body has ever been confirmed. It remains the largest loss of life in United States Navy history not caused by combat.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a brass ship's bell hanging from a steel frame, sea mist, dim light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "chapter": "THE HOOK",
+      "narration": "Ships vanish in wartime for many reasons. But no enemy ever claimed her, and no radio message ever explained this one. What happened to the Cyclops?",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Wide shot of a flat grey ocean under a dark horizon, a faint smudge of smoke far away",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "chapter": "THE BACKGROUND",
+      "narration": "The Cyclops was a collier, a ship built to carry coal for the fleet. Launched in nineteen ten, she was more than five hundred feet long, and she served the Navy as a supply vessel.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Three-quarter view of a large dark early-twentieth-century cargo steamship with a tall funnel and two cargo masts tied to a coal dock in morning haze, cranes behind",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "chapter": "THE BACKGROUND",
+      "narration": "In early nineteen eighteen, the United States was fighting in the First World War. The Cyclops had been sent to South America to refuel Allied warships, and she loaded manganese ore, needed for steel.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Silhouettes of dock workers loading heavy dark sacks onto a ship in a tropical port, back view, golden light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "chapter": "THE BACKGROUND",
+      "narration": "Her commander was Lieutenant Commander George Worley, a veteran merchant mariner who had been born in Germany and changed his name. Reports from people who sailed with him describe him as erratic.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Silhouette of a ship's officer in a peaked cap standing on a bridge wing at dusk, back to the viewer",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "chapter": "THE BACKGROUND",
+      "narration": "She left Rio de Janeiro in February, called at Bahia, and reached Barbados in early March. Baltimore lay roughly two thousand miles to the north.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of a bright blue Caribbean coastline with a small harbor, midday sun",
+      "visual_spec": {
+        "highlight": [
+          "Barbados"
+        ],
+        "markers": [
+          {
+            "label": "Rio de Janeiro",
+            "lat": -22.9,
+            "lon": -43.2
+          },
+          {
+            "label": "Bahia",
+            "lat": -12.97,
+            "lon": -38.5
+          },
+          {
+            "label": "Barbados",
+            "lat": 13.1,
+            "lon": -59.6
+          },
+          {
+            "label": "Baltimore",
+            "lat": 39.29,
+            "lon": -76.61
+          }
+        ],
+        "route": [
+          [
+            -22.9,
+            -43.2
+          ],
+          [
+            -12.97,
+            -38.5
+          ],
+          [
+            13.1,
+            -59.6
+          ],
+          [
+            39.29,
+            -76.61
+          ]
+        ]
+      },
+      "archive_query": null,
+      "duration": 8,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "chapter": "WHAT HAPPENED",
+      "narration": "At Barbados, the ship was reported to be riding very low in the water, overloaded with ore. She was also reported to be running with a damaged engine, which limited her speed.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of a cracked iron engine casing coated in oil and rust, harsh industrial light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "chapter": "WHAT HAPPENED",
+      "narration": "On the fourth of March, nineteen eighteen, the Cyclops left Barbados for Baltimore. Among those aboard was Alfred Gottschalk, a United States consul general returning home.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Side view of a large dark early-twentieth-century cargo steamship with a tall funnel and two cargo masts leaving a harbor past a stone breakwater, low evening light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 10,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The rest were sailors, officers and other passengers, in all roughly three hundred and six people, though sources give slightly different totals.",
+      "visual_type": "COMPARISON_GRAPHIC",
+      "image_prompt": "Wide shot of an empty ship's deck at dawn, coiled ropes and a closed hatch, soft light",
+      "visual_spec": {
+        "items": [
+          {
+            "label": "People aboard",
+            "value": "about 306"
+          },
+          {
+            "label": "Distance to Baltimore",
+            "value": "roughly 2,000 miles"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 7,
+      "image_generated": false
+    },
+    {
+      "scene_id": 11,
+      "chapter": "WHAT HAPPENED",
+      "narration": "She was expected in Baltimore within about two weeks. She never arrived. As the days passed without word, the Navy began to worry, and ordered ships and shore stations to watch for her.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Empty wooden pier in a busy-looking port with moored vessels but one vacant berth, grey morning light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 12,
+      "chapter": "WHAT HAPPENED",
+      "narration": "No distress signal was ever received. No lifeboat, life jacket or piece of debris was ever confirmed as coming from the ship. The Atlantic had simply closed over her.",
+      "visual_type": "TIMELINE",
+      "image_prompt": "Calm grey Atlantic water with a faint pale horizon, nothing in sight, overcast light",
+      "visual_spec": {
+        "events": [
+          {
+            "date": "1910",
+            "label": "Cyclops launched"
+          },
+          {
+            "date": "1918-03-04",
+            "label": "Leaves Barbados"
+          },
+          {
+            "date": "1918-03",
+            "label": "Expected in Baltimore, never arrives"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 13,
+      "chapter": "THE INVESTIGATION",
+      "narration": "The Navy launched a search along the likely route, from the Caribbean to the American coast. Vessels searched for weeks, and checked ports and islands along the way. They found nothing.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Aerial view of a grey Navy ship alone on a choppy sea, a long white wake behind it",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 14,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Investigators questioned people who had sailed on the Cyclops, including officers who had left her earlier in the voyage. Their accounts described tension on board, and doubts about the commander's judgment.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Over-the-shoulder shot of a man in a naval uniform at a long table in a dim office, a single lamp",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 15,
+      "chapter": "THE INVESTIGATION",
+      "narration": "The Navy also examined the ship's condition. Reports said that she carried more cargo than she was designed for, and that one of her engines was damaged. These concerns were recorded before she sailed.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a brass pressure valve on a ship's steam pipe, dim lantern light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 16,
+      "chapter": "THE INVESTIGATION",
+      "narration": "After the war, American officials checked German records for any sign that a submarine or raider had sunk the Cyclops. They found no evidence that one had.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Quiet archive room with tall wooden shelves of bound volumes and one window of grey light, empty",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 17,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Decades later, two of her sister ships, Proteus and Nereus, also vanished at sea in nineteen forty-one, carrying heavy cargoes. The coincidence led some to suspect a weakness in the design.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Low-angle view of a large dark early-twentieth-century cargo steamship with a tall funnel and two cargo masts rising over a high wave in a storm, side view, dark sky",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 18,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Without a wreck, none of these lines of inquiry could reach a verdict. The Navy's investigation ended with a conclusion that has never changed: the fate of the Cyclops, and of everyone aboard her, was unknown.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of an unlit brass ship's lantern on a wooden table, shadows",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 19,
+      "chapter": "THE EVIDENCE",
+      "narration": "The first piece of evidence is silence. The Cyclops sent no distress message, which suggests that whatever happened was sudden, or that her radio failed first. It cannot tell us which.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Extreme close-up of a silent brass radio key and wires on a dim wooden desk, warm light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 20,
+      "chapter": "THE EVIDENCE",
+      "narration": "The second is the ship's load. Reports say she was heavily overloaded with manganese ore, a dense cargo that puts great strain on a hull in heavy seas. That is suggestive, but it is not proof.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of heavy dark ore chunks piled in a steel hold, harsh lamp light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 21,
+      "chapter": "THE EVIDENCE",
+      "narration": "The third is the engine. A damaged engine would have limited her speed and her ability to turn into rough water. The reports come from before she sailed, but no inspection could confirm them afterward.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Wide shot of a dim ship engine room with large dark machinery and rising steam, no people",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 22,
+      "chapter": "THE EVIDENCE",
+      "narration": "The fourth is the testimony about her commander and officers. Accounts of friction aboard are worth noting, but they are secondhand, and none of them describes a plan for mutiny.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Silhouettes of two officers arguing on a ship's deck at night, side view, lantern glow",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 23,
+      "chapter": "THE EVIDENCE",
+      "narration": "The fifth is the absence of any enemy claim. German records examined after the war did not mention sinking the Cyclops. That weakens the submarine theory, though it cannot rule out every possibility.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a grey wartime sea with a faint periscope-like ripple far away, mist",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 24,
+      "chapter": "THE EVIDENCE",
+      "narration": "The sixth is the pattern of sister ships. The later losses of Proteus and Nereus show that ships of this type could vanish carrying heavy cargoes. That points to a common weakness, but each case remains unproven.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Dark wave breaking over a steel ship's bow in a night storm, spray in lantern light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 25,
+      "chapter": "THE THEORIES",
+      "narration": "The first theory is structural failure in rough seas. A heavily loaded ship with a damaged engine could have been overwhelmed by a storm. It fits the known problems, and many researchers consider it the most plausible explanation.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Side view of a large dark early-twentieth-century cargo steamship with a tall funnel and two cargo masts listing heavily in huge waves under a black sky",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 26,
+      "chapter": "THE THEORIES",
+      "narration": "Its weakness is that no wreck has been found to confirm it. It remains an inference from the ship's condition, not a conclusion supported by direct evidence.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Aerial view of dark deep ocean water with a faint swirl, grey light, nothing else",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 27,
+      "chapter": "THE THEORIES",
+      "narration": "The second theory is enemy action. Wartime suspicion fell on German submarines, and on a commander with German birth. But postwar records show no attack, and the theory has little support today.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Silhouette of a naval officer at a wartime desk studying a table of blank sheets, lamp light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 28,
+      "chapter": "THE THEORIES",
+      "narration": "The third is mutiny or sabotage, supported only by accounts of tension aboard. No document, survivor or confirmed object has ever supported it. It is speculation.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a locked steel ship's cabin door with a heavy brass handle, dim light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 29,
+      "chapter": "THE THEORIES",
+      "narration": "The fourth is a freak wave or sudden capsizing, which would also explain why no radio call was ever heard. It is plausible, but it too is unconfirmed.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a single enormous wave rising on an open grey sea, ominous sky",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 30,
+      "chapter": "THE THEORIES",
+      "narration": "A fifth idea ties the loss to the so-called Bermuda Triangle. Researchers who have studied such disappearances generally find ordinary explanations, such as storms and weak ships, rather than anything unusual in that region.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Wide aerial view of tropical Atlantic water with scattered cloud shadows, bright light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 31,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is settled: the Cyclops left Barbados on the fourth of March, nineteen eighteen, with about three hundred and six people aboard, and never arrived in Baltimore. No wreckage has been confirmed.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of an old brass ship's compass in a wooden housing, still needle, warm light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 32,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is strongly supported: she was overloaded and had a damaged engine, and the most likely cause is a sudden failure in heavy seas. No postwar records support an enemy attack.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of heavy swells under a pale stormy dawn, empty ocean",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 33,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is unresolved: the exact cause, the exact place, and what happened to the people aboard. Without a wreck, the Navy's finding remains the same as it was in nineteen eighteen.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of a rusted anchor chain link in shallow water, shifting light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 34,
+      "chapter": "THE CONCLUSION",
+      "narration": "More than three hundred families waited for news that never came. The Cyclops became a symbol of how quickly the sea can take a ship, with no witness, no signal and no trace.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Silhouette of a woman in a long coat standing on a quay looking at the sea, back to the viewer, dusk",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 35,
+      "chapter": "THE CONCLUSION",
+      "narration": "Over a century later, the ocean floor along her route is still largely unexplored. Until someone finds her, the Cyclops will remain what she became on the fourth of March: gone without a word.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a large dark early-twentieth-century cargo steamship with a tall funnel and two cargo masts very small on a vast calm sea at sunset, side view",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null,
+  "captions_generated": false
+}

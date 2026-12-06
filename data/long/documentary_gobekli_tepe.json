@@ -1,0 +1,492 @@
+{
+  "video_id": "documentary_gobekli_tepe",
+  "title": "Göbekli Tepe: The Temple Older Than Farming",
+  "description": "On a hilltop in southeastern Turkey, carved stone pillars stand in circles built more than 11,000 years ago, before farming, pottery or writing. Then they were buried on purpose.",
+  "category": "documentary",
+  "aspect_ratio": "16:9",
+  "target_duration_minutes": 10,
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [
+    {
+      "name": "The pillar",
+      "description": "a tall T-shaped limestone pillar carved in relief with a fox and a snake"
+    }
+  ],
+  "research_summary": {
+    "mystery_type": "ARCHAEOLOGICAL_MYSTERY",
+    "central_question": "Who built Göbekli Tepe before farming existed, and why did they bury it?",
+    "confirmed_facts": [
+      "Site near Şanlıurfa, Turkey, with enclosures of T-shaped pillars dated to about 9500 BC",
+      "Excavated from 1994 by Klaus Schmidt, who died in 2014",
+      "Pillars up to about five meters tall, carved with animals",
+      "Enclosures were deliberately backfilled",
+      "UNESCO World Heritage Site since 2018"
+    ],
+    "disputed_or_speculative": [
+      "Temple versus settlement",
+      "Meaning of the carvings",
+      "Link between the monument and the origin of farming"
+    ],
+    "unresolved_questions": [
+      "Who the builders were",
+      "Why the enclosures were buried",
+      "What lies in the unexcavated areas"
+    ],
+    "sources": [
+      "UNESCO World Heritage listing",
+      "German Archaeological Institute reports",
+      "Encyclopaedia Britannica",
+      "NOTE: compiled without a supplied fact sheet; verify against primary sources before production"
+    ]
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "chapter": "THE HOOK",
+      "narration": "On a hilltop in southeastern Turkey, enormous stone pillars stand in circles, carved with foxes, snakes and scorpions. They were raised more than eleven thousand years ago, before pottery, metal, writing or farming.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a tall T-shaped limestone pillar carved in relief with a fox and a snake standing in a stone ring on a dry hilltop, golden light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "chapter": "THE HOOK",
+      "narration": "That is about six thousand years before Stonehenge. Yet the people who built this place were, as far as we know, hunter-gatherers, with no cities and no wheels.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Low-angle close-up of a tall T-shaped limestone pillar carved in relief with a fox and a snake, hard side light, blue sky",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "chapter": "THE HOOK",
+      "narration": "Then, after generations of use, they buried it. Why would anyone build something so enormous, and then fill it in? The answer could change how we understand the beginning of civilization.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Wide shot of a mound of earth and rubble slowly covering a ring of pillars in a dusk-lit hill, side view",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "chapter": "THE BACKGROUND",
+      "narration": "Göbekli Tepe lies on a ridge near the city of Şanlıurfa, in southeastern Turkey. The name means Potbelly Hill. The region sits close to where early farming first appeared.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of a dry rolling Anatolian landscape with a low rounded hill, warm light",
+      "visual_spec": {
+        "highlight": [
+          "Turkey"
+        ],
+        "markers": [
+          {
+            "label": "Göbekli Tepe",
+            "lat": 37.22,
+            "lon": 38.92
+          },
+          {
+            "label": "Şanlıurfa",
+            "lat": 37.16,
+            "lon": 38.79
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "chapter": "THE BACKGROUND",
+      "narration": "For decades, the hill was thought to be a medieval cemetery. Survey teams in the nineteen sixties noticed flint tools and broken limestone slabs, but did not recognize their significance.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of chipped flint tools and broken limestone on dry soil, harsh sun",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "chapter": "THE BACKGROUND",
+      "narration": "In nineteen ninety-four, German archaeologist Klaus Schmidt visited the site. He recognized the slabs as the tops of carved pillars, and began excavations that continued until his death in two thousand fourteen.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Silhouette of a man in a wide hat kneeling by a half-buried stone slab on a hill, side view, dawn",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "chapter": "THE BACKGROUND",
+      "narration": "Radiocarbon dating placed the oldest structures at roughly nine thousand five hundred BC, in the period known as the Neolithic, when humans were just beginning to settle.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a ploughed brown field below a rocky hill under hazy sky",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The excavations revealed a series of circular enclosures. Each has a ring of massive T-shaped limestone pillars, set into stone walls, with two taller pillars standing in the center.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Wide view of a circular stone enclosure with a ring of tall T-shaped pillars, morning light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The largest pillars rise about five meters and may weigh around ten tons. They were cut from nearby limestone and raised, as far as we know, without metal tools, wheels or draft animals.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Low-angle shot of a tall T-shaped limestone pillar carved in relief with a fox and a snake against a deep blue sky, strong shadows",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 10,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Many pillars are carved in relief with animals: boars, foxes, snakes, scorpions, birds and wild cattle. Some have carved arms and hands that curve around the sides, as if the pillars were stylized people.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of a carved stone relief of a coiled snake and a fox on pale limestone, raking light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 11,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Geophysical surveys suggest the hill hides many more enclosures, perhaps twenty or more. Only a small portion of the site has been excavated, so what we know may be a fraction of what is there.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Aerial view of a bare hilltop with faint circular outlines in the soil, low sun",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 12,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The history of the site is short, though the site itself is very old. The dates show how recently it was recognized.",
+      "visual_type": "TIMELINE",
+      "image_prompt": "Quiet hilltop at dusk with a few uncovered stones in the grass, soft haze",
+      "visual_spec": {
+        "events": [
+          {
+            "date": "9500 BC",
+            "label": "Earliest structures built"
+          },
+          {
+            "date": "1960s",
+            "label": "Surveys note flint and slabs"
+          },
+          {
+            "date": "1994",
+            "label": "Klaus Schmidt begins excavation"
+          },
+          {
+            "date": "2014",
+            "label": "Schmidt dies"
+          },
+          {
+            "date": "2018",
+            "label": "UNESCO World Heritage listing"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 7,
+      "image_generated": false
+    },
+    {
+      "scene_id": 13,
+      "chapter": "WHAT HAPPENED",
+      "narration": "At some point, the enclosures were deliberately filled with rubble, animal bones and stone tools. That buried and preserved them, and it has left archaeologists asking why.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Wide shot of a stone ring being filled with rubble by silhouetted workers at dusk, side view",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 14,
+      "chapter": "THE INVESTIGATION",
+      "narration": "The fill contained a huge number of animal bones, mainly gazelle and wild cattle. They show that people feasted on hunted game at the site, in large quantities.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of scattered animal bone fragments in pale earth, raking light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 15,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Schmidt argued that this was a sanctuary, perhaps the oldest known temple. He believed that hunter-gatherers gathered here for rituals, and that the need to feed them may have driven the first farming.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Over-the-shoulder shot of a scholar looking down into a stone enclosure at sunrise",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 16,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Genetic studies of wild einkorn wheat point to hills not far from Göbekli Tepe as the place where the crop was first domesticated. That raises the idea that the monument and farming are linked.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Close-up of ripe golden wheat ears swaying on a dry hillside, warm light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 17,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Other archaeologists have challenged the idea of an empty temple. Evidence of tools, grinding stones and water cisterns suggests that people may have lived near, or even at, the site.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a worn stone grinding bowl and a rounded pestle on dry earth, side light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 18,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Later work reported carved human skull fragments, suggesting rituals involving the dead, and a pillar decorated with a vulture. These finds support the idea of a ritual place, though their meaning is debated.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of a carved bird shape in pale limestone, raking light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 19,
+      "chapter": "THE INVESTIGATION",
+      "narration": "In two thousand eighteen, UNESCO added Göbekli Tepe to the World Heritage list. Work continues, and a large protective roof shelters the pillars from the weather.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a modern canopy covering ancient stone circles on a hilltop, bright sky",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 20,
+      "chapter": "THE EVIDENCE",
+      "narration": "The first piece of evidence is the date. Radiocarbon samples place the first monuments about eleven and a half thousand years ago. That makes it far older than any other known monumental architecture.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of a dark charcoal sample in a small lab tray, cold light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 21,
+      "chapter": "THE EVIDENCE",
+      "narration": "The second is the scale. Raising pillars that weigh several tons required organization and cooperation by large groups. That is evidence of social complexity much earlier than expected.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Wide shot of a tall T-shaped limestone pillar carved in relief with a fox and a snake among other pillars, a few small figures far below, strong light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 22,
+      "chapter": "THE EVIDENCE",
+      "narration": "The third is the carving. The animal images are detailed and deliberate, which implies a shared symbolic language. But we cannot read what the carvings mean.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of a boar carved in stone relief, side light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 23,
+      "chapter": "THE EVIDENCE",
+      "narration": "The fourth is the burial. Enclosures were filled in on purpose, probably when they went out of use. That shows that the builders treated the place as special, but not why.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a stone ring half covered with rubble and earth, late afternoon",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 24,
+      "chapter": "THE EVIDENCE",
+      "narration": "The fifth is the farming link. Domestic grain appears nearby soon after the monument. The timing is striking, but it does not prove that the monument caused farming, or the other way around.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Aerial view of a hillside with terraces of green and gold crops, soft light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 25,
+      "chapter": "THE EVIDENCE",
+      "narration": "The sixth is what has not been found: no clear houses at the earliest levels, no writing, and no burials of the builders. Without them, the people behind the monument remain unknown.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Empty hilltop with a single standing stone at dusk, long shadow",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 26,
+      "chapter": "THE THEORIES",
+      "narration": "The first theory is that Göbekli Tepe was a ritual center, built by hunter-gatherers who gathered for ceremonies. It fits the carvings, the feast debris and the lack of homes. Many archaeologists favor it.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Silhouettes of people in animal-skin cloaks around a fire between tall pillars, wide shot, dusk",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 27,
+      "chapter": "THE THEORIES",
+      "narration": "Its weakness is that evidence of everyday activity is growing. Some researchers say that the choice between temple and village is too simple, and that the site may have been both.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a low stone building foundation near a pillar ring, morning light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 28,
+      "chapter": "THE THEORIES",
+      "narration": "The second theory is that people lived there year-round, in a settlement with ceremonial buildings. It is supported by the tools and water cisterns, but it does not yet explain the enclosures' size and care.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a carved stone water basin in dry rock, soft light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 29,
+      "chapter": "THE THEORIES",
+      "narration": "The third is that the pillars represent ancestors or spirits, with their arms and belts suggesting human forms. It is a reasonable reading, but the carvings carry no labels or explanation.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of the carved side of a tall T-shaped limestone pillar carved in relief with a fox and a snake showing a pair of curved arms, raking light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 30,
+      "chapter": "THE THEORIES",
+      "narration": "A fourth theory links the animals to constellations or the sky. Some researchers have proposed this, but others argue that the evidence is too thin, and that the symbols can be read in many ways.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Night sky full of stars over a silhouetted ring of tall stones",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 31,
+      "chapter": "THE THEORIES",
+      "narration": "No theory has yet explained everything. The best supported view is that the site was a gathering place for ritual and feasting, built by people more organized than we once believed.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Wide shot of a ring of pillars at sunrise with warm light and long shadows, no people",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 32,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is settled: Göbekli Tepe is a monumental site in southeastern Turkey, built around eleven and a half thousand years ago. It has circular enclosures with T-shaped pillars, many carved with animals.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a tall T-shaped limestone pillar carved in relief with a fox and a snake in warm afternoon light, shallow depth of field",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 33,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is strongly supported: it was built by people who did not yet farm or make pottery, and it was used for gatherings and feasting. It was deliberately buried when its use ended.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a hilltop with a sheltered excavation of stone rings, bright sky",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 34,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is unresolved: who the builders were, what the carvings mean, and why the enclosures were buried. Only a small part of the hill has been excavated.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of a soft brush clearing dust from a carved stone surface, warm light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 35,
+      "chapter": "THE CONCLUSION",
+      "narration": "Göbekli Tepe challenges a common story. We once thought that farming and cities came first, and monuments later. This hill suggests that the order may have been different.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Silhouette of an archaeologist standing among tall pillars at sunset, back to the viewer",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 36,
+      "chapter": "THE CONCLUSION",
+      "narration": "Under the soil of a Turkish hill, a puzzle from the dawn of settled life is slowly being uncovered. Every season of digging may rewrite part of our oldest story.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide aerial view of a golden dry landscape with a faint circular dig on a hilltop at dawn",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null,
+  "captions_generated": false
+}

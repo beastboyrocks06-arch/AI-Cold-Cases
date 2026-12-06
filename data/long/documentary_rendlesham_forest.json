@@ -1,0 +1,488 @@
+{
+  "video_id": "documentary_rendlesham_forest",
+  "title": "Rendlesham Forest: Britain's Most Famous UFO Case",
+  "description": "In December 1980 US airmen reported lights in a Suffolk forest beside two air bases. A memo and a tape survive, and explanations range from a lighthouse to a craft from elsewhere.",
+  "category": "documentary",
+  "aspect_ratio": "16:9",
+  "target_duration_minutes": 10,
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [
+    {
+      "name": "The forest",
+      "description": "a dark pine forest at night with a faint pale glow between the trunks"
+    }
+  ],
+  "research_summary": {
+    "mystery_type": "PARANORMAL_CLAIM",
+    "central_question": "What did US airmen see in Rendlesham Forest in December 1980?",
+    "confirmed_facts": [
+      "Airmen at RAF Woodbridge and RAF Bentwaters reported lights in Rendlesham Forest on 26 December 1980",
+      "Deputy base commander Charles Halt led a team there on 28 December with a tape recorder",
+      "Halt sent a memo to the Ministry of Defence dated 13 January 1981",
+      "A lighthouse at Orford Ness is visible from the forest"
+    ],
+    "disputed_or_speculative": [
+      "Extraterrestrial craft",
+      "Secret military activity",
+      "Later claims of contact and notebook symbols",
+      "Significance of the radiation reading"
+    ],
+    "unresolved_questions": [
+      "The ground marks",
+      "What exactly the witnesses saw"
+    ],
+    "sources": [
+      "UK Ministry of Defence released files",
+      "Halt memo and audio tape",
+      "Encyclopaedia Britannica",
+      "NOTE: compiled without a supplied fact sheet; verify against primary sources before production"
+    ]
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "chapter": "THE HOOK",
+      "narration": "In the early hours of the twenty-sixth of December, nineteen eighty, security guards at a pair of American air bases in Suffolk, England, saw lights in the forest. They went to investigate, and what they reported has been argued about ever since.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a dark pine forest at night with a faint pale glow between the trunks, a faint blue-white glow low in the trees, mist",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "chapter": "THE HOOK",
+      "narration": "A few weeks later, the deputy base commander wrote a memo to the British Ministry of Defence about unexplained lights in the same forest. That memo later became public, and made Rendlesham one of the most famous cases in British history.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of a plain buff folder on a metal desk with a rubber stamp beside it, harsh office light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "chapter": "THE HOOK",
+      "narration": "The case has been called Britain's Roswell. Was it a visitor from elsewhere, a misread lighthouse, or something more ordinary? The answer depends on which witness you trust.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Silhouette of a single airman in a winter coat standing at the edge of a dark pine forest at night with a faint pale glow between the trunks, back to the viewer",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "chapter": "THE BACKGROUND",
+      "narration": "RAF Woodbridge and RAF Bentwaters stood side by side in eastern England, separated by Rendlesham Forest. During the Cold War, they were operated by the United States Air Force as part of NATO's defenses.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of a flat airfield next to a large dark pine forest, winter morning light",
+      "visual_spec": {
+        "highlight": [
+          "England: Suffolk"
+        ],
+        "markers": [
+          {
+            "label": "RAF Woodbridge",
+            "lat": 52.09,
+            "lon": 1.4
+          },
+          {
+            "label": "RAF Bentwaters",
+            "lat": 52.13,
+            "lon": 1.43
+          },
+          {
+            "label": "Orford Ness lighthouse",
+            "lat": 52.08,
+            "lon": 1.58
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "chapter": "THE BACKGROUND",
+      "narration": "The forest is a large plantation of pine trees, with long straight tracks and a nearby coast. At night it is very dark, and the lighthouse at Orford Ness can be seen from some parts of it.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a long straight forest track between tall pines at dusk, a faint distant light on the horizon",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "chapter": "THE BACKGROUND",
+      "narration": "The base's security patrols were made up of young airmen, trained to respond to unusual events near a secure military airfield. The reports that followed came from trained observers, though not from scientists.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Silhouettes of two airmen in heavy coats walking along a fence line at night with flashlights, back view",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "chapter": "THE BACKGROUND",
+      "narration": "The events are known from witness statements, a written memo and an audio tape. There is no clear photograph or film of the objects described. That limits what can be proven.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of an old reel-to-reel tape recorder on a metal desk, dim lamp light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "chapter": "WHAT HAPPENED",
+      "narration": "In the early hours of the twenty-sixth of December, nineteen eighty, guards at the east gate of Woodbridge saw lights moving down through the trees. They thought an aircraft might have crashed.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Wide shot of a dark pine forest at night with a faint pale glow between the trunks with a glowing orange light drifting between the trunks, long exposure feel",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Three airmen went into the forest to investigate. They reported a glowing object among the trees, which seemed to move away as they approached. Details differ between their accounts.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Silhouettes of three men in winter coats walking into a dark forest with flashlight beams, back view",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 10,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The next morning, personnel returned to the site and reported finding three small depressions in the ground, in a triangular pattern. No clear photographs of them have been released.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of three shallow dents in frosty forest soil in a triangle, pale blue light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 11,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Two nights later, on the twenty-eighth of December, deputy base commander Lieutenant Colonel Charles Halt led a team into the forest with a tape recorder and a radiation detector.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a hand holding a small black handheld tape recorder in a dark forest, cold light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 12,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The sequence of events over those few weeks is short and simple, and most of the controversy comes from what was said and written afterward.",
+      "visual_type": "TIMELINE",
+      "image_prompt": "Quiet airbase office at night with a single desk lamp and blank papers, dust in the light",
+      "visual_spec": {
+        "events": [
+          {
+            "date": "1980-12-26",
+            "label": "First reported lights"
+          },
+          {
+            "date": "1980-12-28",
+            "label": "Halt leads a team into the forest"
+          },
+          {
+            "date": "1981-01-13",
+            "label": "Halt memo to the Ministry of Defence"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 8,
+      "image_generated": false
+    },
+    {
+      "scene_id": 13,
+      "chapter": "WHAT HAPPENED",
+      "narration": "During that night, Halt's team described lights in the sky and among the trees, which they said moved and changed color. Halt narrated their observations onto the tape as they happened.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a dark forest clearing under a starry sky with small distant lights, cold light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 14,
+      "chapter": "THE INVESTIGATION",
+      "narration": "In a memo to the Ministry of Defence, dated the thirteenth of January, nineteen eighty-one, Halt summarized the events, mentioning the ground marks, the radiation readings and the lights. The Ministry later concluded that it had no defense significance.",
+      "visual_type": "ARCHIVAL_DOCUMENT",
+      "image_prompt": "Plain closed buff folder with a metal clip on a bare table, flat office light",
+      "visual_spec": null,
+      "archive_query": "Halt memorandum Unexplained Lights 13 January 1981 RAF Bentwaters",
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 15,
+      "chapter": "THE INVESTIGATION",
+      "narration": "The memo reported that radiation levels at the ground marks were slightly higher than the background. The figures were modest, and many experts say they were not unusual or dangerous.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Close-up of a handheld detector instrument in a gloved hand over dark soil, cold light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 16,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Skeptics point out that a lighthouse on the coast at Orford Ness is visible from the forest, and that its sweeping beam matches the pattern of lights described in part of the tape.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Low-angle shot of a tall striped lighthouse on a flat shore with a beam sweeping across dusk sky",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 17,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Others point to a bright fireball that was seen across southern England in the early hours of the twenty-sixth. It could have been mistaken for something landing in the forest.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Wide shot of a bright meteor streak crossing a dark winter sky above silhouetted trees",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 18,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Years later, other witnesses made bolder claims. One airman said that he had touched an object, and later produced notebooks that he said recorded symbols. Those claims have been disputed, and the notebooks' origin has been questioned.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a worn small notebook with blank pages on a table, lamp light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 19,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Halt, now retired, has said that he believes the lights were under intelligent control. Not every witness agrees, and several of the original accounts have changed over time.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Over-the-shoulder shot of an older man in a coat looking out of a window at a dark forest, soft light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 20,
+      "chapter": "THE EVIDENCE",
+      "narration": "The first piece of evidence is the tape. It records the voices of the men, and their reactions as they see lights. It proves they saw something. It does not show what that something was.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of a spinning reel of magnetic tape on a recorder, warm light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 21,
+      "chapter": "THE EVIDENCE",
+      "narration": "The second is the memo. It is a real document from a senior officer, and it is evidence of what he reported. But a memo records a claim, not a verified event.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a metal filing cabinet drawer half open with plain folders inside, flat light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 22,
+      "chapter": "THE EVIDENCE",
+      "narration": "The third is the ground marks. Three depressions in a triangular pattern were reported, but a forest floor has many natural marks, including animal digging.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of forest floor soil with small natural dents and pine needles, cold light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 8,
+      "image_generated": false
+    },
+    {
+      "scene_id": 23,
+      "chapter": "THE EVIDENCE",
+      "narration": "The fourth is the radiation reading. It was reported as higher than background, but critics note that the instrument was not designed for precise measurement, and no later testing confirmed anything unusual.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Close-up of a worn handheld dial instrument in a gloved hand against dark trees, cold light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 24,
+      "chapter": "THE EVIDENCE",
+      "narration": "The fifth is the lighthouse. The beam is real, and it is visible from the forest. It cannot explain every report, but it fits the pattern in part of the tape, and it is a strong candidate for at least some of the lights.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a distant lighthouse beam sweeping over a dark forest line at night",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 25,
+      "chapter": "THE EVIDENCE",
+      "narration": "The sixth is what is missing: no photographs, no film, no physical fragments and no radar record have been made public. Without them, the case rests on testimony.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Empty dark forest clearing under a night sky, nothing visible, faint mist",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 26,
+      "chapter": "THE THEORIES",
+      "narration": "The first explanation is misidentification: a bright fireball, followed by the lighthouse and other lights, in a dark forest at night, interpreted by tired and alarmed observers. Many skeptics consider this the best supported explanation.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a night forest with a distant lighthouse glow and a faint meteor trail above the trees",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 27,
+      "chapter": "THE THEORIES",
+      "narration": "Its weakness is that it does not obviously explain the ground marks, and it requires several unusual events to coincide. Supporters of other theories say that is too much of a coincidence.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of three small frost-edged dents in dark soil with pine needles, cold light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 28,
+      "chapter": "THE THEORIES",
+      "narration": "The second theory is that the objects were extraterrestrial craft. It is the most dramatic idea, supported by the witnesses who believe it. But it has no physical evidence, and no scientific body has accepted it.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Wide shot of a dark pine forest at night with a faint pale glow between the trunks with a pulsing white glow rising above the tree line, night",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 29,
+      "chapter": "THE THEORIES",
+      "narration": "The third theory is that the incident involved secret military activity, or a training event, which was later covered up. That is speculation, and no documents have confirmed it.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a locked steel gate and heavy chain at the edge of a forest road at night, dim light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 30,
+      "chapter": "THE THEORIES",
+      "narration": "A fourth idea is that later retellings added details. The earliest records are more modest than the stories told decades later, which suggests that memory and publicity changed the account.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Silhouette of two men talking at a kitchen table in warm lamp light, side view",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 31,
+      "chapter": "THE THEORIES",
+      "narration": "Taken together, the evidence supports the view that something unusual was seen. It does not establish what it was, and it does not rule out an ordinary explanation.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a misty forest track at first light, a faint glow fading between trees",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 32,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is settled: on the nights of the twenty-sixth and twenty-eighth of December, nineteen eighty, American airmen reported lights in Rendlesham Forest. A memo and a tape record their claims.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a small reel of tape and a folded paper on a wooden table, warm light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 33,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is strongly supported: the lighthouse at Orford Ness and a bright fireball probably accounted for some of what was seen. Whether they explain everything is disputed.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a flat Suffolk coast at dusk with a lighthouse in the distance",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 34,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is unresolved: the ground marks, the radiation readings, and the later claims of closer contact. Without independent physical evidence, those claims cannot be tested.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of frosty soil and a few pine needles, cold side light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 8,
+      "image_generated": false
+    },
+    {
+      "scene_id": 35,
+      "chapter": "THE CONCLUSION",
+      "narration": "Rendlesham is a story about witnesses, and about how much a few minutes in a dark forest can grow with time. The people who were there still stand by what they saw.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Silhouette of an older man standing at the edge of a dark pine forest at dusk, back to the viewer",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 36,
+      "chapter": "THE CONCLUSION",
+      "narration": "Today the forest has a marked trail, and visitors can walk it. The lights are long gone, but one question remains: what did a group of airmen see that night?",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a quiet forest trail in the afternoon with sunlight between pine trunks",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null,
+  "captions_generated": false
+}

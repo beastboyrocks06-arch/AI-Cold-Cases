@@ -1,0 +1,484 @@
+{
+  "video_id": "documentary_kryptos",
+  "title": "Kryptos: The CIA Code Nobody Has Publicly Cracked",
+  "description": "A sculpture outside CIA headquarters carries four coded messages. Three have been solved. The last, ninety-seven characters long, has resisted codebreakers since 1990.",
+  "category": "documentary",
+  "aspect_ratio": "16:9",
+  "target_duration_minutes": 10,
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [
+    {
+      "name": "The sculpture",
+      "description": "a large curved S-shaped copper sculpture perforated with many small cut-out shapes, standing in a courtyard"
+    }
+  ],
+  "research_summary": {
+    "mystery_type": "SCIENTIFIC_MYSTERY",
+    "central_question": "What does the fourth section of Kryptos say, and how is it encoded?",
+    "confirmed_facts": [
+      "Kryptos was created by Jim Sanborn and installed at CIA headquarters in Langley, Virginia in 1990",
+      "Edward Scheidt advised on the cipher systems",
+      "K1 to K3 are solved",
+      "K4 has 97 characters and has not been publicly solved",
+      "Sanborn released clues: Berlin in 2010 and clock in 2014"
+    ],
+    "disputed_or_speculative": [
+      "Whether K4 needs a key outside the text",
+      "Claimed amateur solutions"
+    ],
+    "unresolved_questions": [
+      "The method and plaintext of K4"
+    ],
+    "sources": [
+      "Jim Sanborn interviews",
+      "Reports on Jim Gillogly's 1999 solution",
+      "CIA public statements",
+      "NOTE: compiled without a supplied fact sheet; verify against primary sources before production. Check whether K4 has been publicly solved since this was written."
+    ]
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "chapter": "THE HOOK",
+      "narration": "At the headquarters of the Central Intelligence Agency in Virginia, a copper sculpture carries four coded messages. Three have been solved. The fourth, just ninety-seven characters long, has resisted some of the best codebreakers in the world for over thirty years.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a large curved S-shaped copper sculpture perforated with many small cut-out shapes, standing in a courtyard, soft morning light, trees behind",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "chapter": "THE HOOK",
+      "narration": "The sculpture is called Kryptos, a Greek word for hidden. It was installed in nineteen ninety, and its creator has hinted that the last message holds more than a puzzle: it may point to a deeper secret.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of the perforated copper surface of a large curved S-shaped copper sculpture perforated with many small cut-out shapes, standing in a courtyard, patina and raking light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "chapter": "THE HOOK",
+      "narration": "Intelligence analysts, mathematicians and amateurs have all tried. So far, no one has publicly shown how to read the last message.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Silhouette of a figure standing before a tall copper sculpture at dusk, back view, soft light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 7,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "chapter": "THE BACKGROUND",
+      "narration": "Kryptos was created by American sculptor Jim Sanborn, who won a commission to make a work for the new headquarters building in Langley, Virginia, which was completed in the late nineteen eighties.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of a wooded campus with large low buildings and a courtyard, hazy light",
+      "visual_spec": {
+        "highlight": [
+          "United States: Virginia"
+        ],
+        "markers": [
+          {
+            "label": "CIA headquarters, Langley",
+            "lat": 38.95,
+            "lon": -77.15
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "chapter": "THE BACKGROUND",
+      "narration": "The sculpture is an S-shaped sheet of copper standing in a courtyard, with thousands of characters cut through the metal. The characters appear to be random, until they are run through a code.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Three-quarter view of a large curved S-shaped copper sculpture perforated with many small cut-out shapes, standing in a courtyard, afternoon sun through the cut-outs",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "chapter": "THE BACKGROUND",
+      "narration": "Sanborn did not work alone. He consulted Edward Scheidt, a retired chairman of the CIA's cryptographic center, who taught him the methods used to create the codes, and helped him to build the system.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Over-the-shoulder shot of two men at a drafting table studying blank grids of squares, lamp light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "chapter": "THE BACKGROUND",
+      "narration": "Sanborn has said that he wanted to create a work that mixed art and secrecy, in a place devoted to secrets. The text has about eight hundred and sixty-five characters, divided into four parts.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a quiet tree-lined courtyard with a stone path and benches, soft shade",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The sculpture was unveiled in November nineteen ninety. The CIA's own cryptanalysts began to attack it, and so did codebreakers outside, who studied photographs and copied the characters by hand.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Close-up of a hand copying a grid of marks onto plain paper under a desk lamp",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The first three parts, called K1, K2 and K3, were solved in the following years. The CIA analyst David Stein reportedly solved them by hand around nineteen ninety-two, and a group at the National Security Agency solved them soon after.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of a pencil and a plain grid sheet on a wooden desk, warm light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 10,
+      "chapter": "WHAT HAPPENED",
+      "narration": "In nineteen ninety-nine, California computer scientist Jim Gillogly independently cracked the first three, using a computer. The CIA then confirmed that analysts inside had already solved them years earlier.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Dark room with a single glowing computer screen and a desk, no people, cool light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 11,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The solved messages are a mix of poetry, coordinates, and a description of Howard Carter's opening of Tutankhamun's tomb. They also contain misspellings that appear deliberate, and that puzzled solvers.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a small golden mask-like object in warm museum light, shallow depth of field",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 12,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The dates of the sculpture and its solutions show how long the last section has held out, and how slowly the few clues have arrived.",
+      "visual_type": "TIMELINE",
+      "image_prompt": "Quiet courtyard at dusk with a bench and a single lamp glowing, empty",
+      "visual_spec": {
+        "events": [
+          {
+            "date": "1990",
+            "label": "Kryptos installed"
+          },
+          {
+            "date": "1992",
+            "label": "First sections reportedly solved by hand"
+          },
+          {
+            "date": "1999",
+            "label": "Gillogly publishes his solution"
+          },
+          {
+            "date": "2010",
+            "label": "First clue released"
+          },
+          {
+            "date": "2014",
+            "label": "Second clue released"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 8,
+      "image_generated": false
+    },
+    {
+      "scene_id": 13,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The fourth part, K4, did not yield. It is a block of ninety-seven letters, and every attack, from pencil to supercomputer, has so far failed to produce a convincing reading.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of a section of perforated copper from a large curved S-shaped copper sculpture perforated with many small cut-out shapes, standing in a courtyard, shallow depth of field, raking light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 14,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Solving it is harder because the method is unknown. Parts one and two used a well-known kind of cipher based on keywords, while part three used a rearrangement of letters. K4 may use something different.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Wide shot of a plain whiteboard in an empty classroom with chalk dust on the ledge, soft light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 15,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Sanborn has suggested that the first three parts lay groundwork for the fourth. He has also hinted that the sculpture itself may play a part in the solution.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Silhouette of a sculptor standing close to a large copper sheet in a workshop, side view, warm light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 16,
+      "chapter": "THE INVESTIGATION",
+      "narration": "In twenty ten, with the puzzle still unsolved, Sanborn revealed one of the clues: six characters in the middle of the message spell the word Berlin. Four years later, he gave a second clue: the word clock.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of a few cut-out shapes in copper with light passing through, shallow depth of field",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 17,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Those clues were taken to refer to the Berlin Wall and a famous clock in Berlin. But no one has been able to turn those hints into a full, verified decryption.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a grey European city square at dusk with a tall plain clock tower, no signage",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 18,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Hundreds of amateurs have posted claimed solutions. Each has failed the same test: the answer must be a coherent message, and it must follow from a clear method that others can repeat.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of crumpled sheets of paper and a pencil beside a keyboard, desk light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 19,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Meanwhile, the sculpture has become a landmark of the CIA campus. Visitors can see it only by invitation, and photographs taken by people with access are studied by enthusiasts around the world.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a security gate beside a wooded driveway at dawn, mist",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 20,
+      "chapter": "THE EVIDENCE",
+      "narration": "The first piece of evidence is the three solved sections. They show that the sculpture contains real, deliberate messages, and that the methods are within reach of careful analysis.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of a pencil resting on a solved grid on plain paper, warm light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 21,
+      "chapter": "THE EVIDENCE",
+      "narration": "The second is the structure of K4. Its ninety-seven characters appear random, and statistical tests suggest a more complex cipher than the earlier parts. But that conclusion is not definitive.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Rows of small plain squares arranged on a dark table under a lamp, shallow depth of field",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 22,
+      "chapter": "THE EVIDENCE",
+      "narration": "The third is the pair of clues, Berlin and clock. They tell us a little about the plaintext, and they allow solvers to test guesses. But they do not reveal the method.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a brass key beside a small clock face without numerals on a dark table, lamp light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 23,
+      "chapter": "THE EVIDENCE",
+      "narration": "The fourth is the sculpture itself. Sanborn has suggested that its shape, its layout and perhaps the words on it could play a part in the solution. That means a pure cipher attack may never succeed.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a large curved S-shaped copper sculpture perforated with many small cut-out shapes, standing in a courtyard with long shadows at sunrise",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 24,
+      "chapter": "THE EVIDENCE",
+      "narration": "The fifth is the errors. Sanborn has said that some mistakes in the carving were accidental, and one was corrected years later. That complicates every attempt at an exact solution.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of a cut-out shape with a faint corrected edge in copper, raking light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 25,
+      "chapter": "THE EVIDENCE",
+      "narration": "The sixth is the lack of an official answer. The CIA has not published a solution, and Sanborn has kept the plaintext private. Without it, no claimed solution can be fully checked.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Closed wooden drawer with a small brass lock in a dim study, soft side light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 26,
+      "chapter": "THE THEORIES",
+      "narration": "The first theory is that K4 is a more advanced cipher, such as one that uses multiple keywords or a layered process. It fits the pattern of increasing difficulty. Its weakness is that no tested version has produced readable text.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Wide shot of a long table covered in blank grid sheets under a pool of lamplight",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 27,
+      "chapter": "THE THEORIES",
+      "narration": "The second is that K4 needs a physical or contextual key, something on or around the sculpture, or a later message from Sanborn. This explains why computers have failed. It is not testable without the artist's help.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Over-the-shoulder shot of a person studying the cut-outs of a large curved S-shaped copper sculpture perforated with many small cut-out shapes, standing in a courtyard, afternoon light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 28,
+      "chapter": "THE THEORIES",
+      "narration": "The third theory is that K4 is meant to be extremely hard, and that its function is to keep the debate alive. Sanborn has said that it can be solved, which argues against this idea.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a quiet park bench facing a copper sculpture in the courtyard, evening",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 29,
+      "chapter": "THE THEORIES",
+      "narration": "A fourth possibility is that someone has already solved K4 privately, and has not announced it. There is no evidence for this, and it remains speculation.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Silhouette of a person at a window with a lamp behind, reading a sheet of paper, night",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 30,
+      "chapter": "THE THEORIES",
+      "narration": "A fifth idea is that the clues point to the Cold War, since Berlin was a center of espionage. That would fit the setting, but it does not by itself produce a decoding.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a worn brass compass on a plain dark desk, low light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 31,
+      "chapter": "THE THEORIES",
+      "narration": "None of these theories has been confirmed. What they show is how a very short text can carry a very long history of effort, and how stubborn a good cipher can be.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of tiny glints of light through cut-outs in a copper sheet, dark background",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 32,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is settled: Kryptos was installed at CIA headquarters in nineteen ninety. Its first three sections are solved, and their solutions have been published. The fourth section, K4, has ninety-seven characters.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of the edge of a large curved S-shaped copper sculpture perforated with many small cut-out shapes, standing in a courtyard, green patina, morning light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 33,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is strongly supported: K4 uses a method different from, or more complex than, the earlier sections. Two clues, Berlin and clock, were released by the artist.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a courtyard in early morning mist with a faint copper shape in the distance",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 34,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is unresolved: the method, the full plaintext, and whether the answer will ever be confirmed in public. Few puzzles have held out so long against so many.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of a keyhole in dark metal with a thin line of light, shallow depth of field",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 35,
+      "chapter": "THE CONCLUSION",
+      "narration": "Kryptos asks what a secret is worth, and who gets to keep it. The CIA has spent its history guarding secrets. This sculpture, in its own courtyard, guards one that no one has publicly broken.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Silhouette of a person leaving a courtyard at dusk beside a tall copper form, back view",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 36,
+      "chapter": "THE CONCLUSION",
+      "narration": "On a quiet day in Virginia, the copper plates catch the sun. Ninety-seven characters wait, as they have since nineteen ninety, for someone to read them aloud.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a large curved S-shaped copper sculpture perforated with many small cut-out shapes, standing in a courtyard glowing in warm late sunlight, long shadows",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null,
+  "captions_generated": false
+}

@@ -1,0 +1,523 @@
+{
+  "video_id": "documentary_carroll_a_deering",
+  "title": "The Carroll A. Deering: The Ghost Ship of Cape Hatteras",
+  "description": "In January 1921 a five-masted schooner ran aground off North Carolina with her sails set and no one aboard. Her crew was never found.",
+  "category": "documentary",
+  "aspect_ratio": "16:9",
+  "target_duration_minutes": 10,
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [
+    {
+      "name": "The schooner",
+      "description": "a large five-masted wooden schooner with all sails set, side view"
+    }
+  ],
+  "research_summary": {
+    "mystery_type": "DISAPPEARANCE",
+    "central_question": "What happened to the crew of the Carroll A. Deering?",
+    "confirmed_facts": [
+      "The Carroll A. Deering ran aground on Diamond Shoals off Cape Hatteras on 31 January 1921",
+      "She was found with sails set and no crew, and her lifeboats were missing",
+      "A federal inquiry by several agencies reached no firm conclusion",
+      "A message in a bottle claiming piracy was judged a hoax"
+    ],
+    "disputed_or_speculative": [
+      "Mutiny",
+      "Piracy by rum runners",
+      "Abandonment in a storm",
+      "Bermuda Triangle explanations"
+    ],
+    "unresolved_questions": [
+      "Why the crew left",
+      "What happened to the crew"
+    ],
+    "sources": [
+      "Reports on the 1921 federal inquiry",
+      "North Carolina maritime history sources",
+      "Encyclopaedia Britannica",
+      "NOTE: compiled without a supplied fact sheet; verify against primary sources before production"
+    ]
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "chapter": "THE HOOK",
+      "narration": "On the last day of January, nineteen twenty-one, the Coast Guard found a five-masted schooner stuck on a shoal off North Carolina. Her sails were set, her decks were empty, and no one was on board.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Side view of a large five-masted wooden schooner with all sails set, side view stuck on a shoal in rough grey surf, low winter light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "chapter": "THE HOOK",
+      "narration": "Her name was the Carroll A. Deering. She was nearly new, and she had left Rio de Janeiro bound for Norfolk, Virginia, with a crew of about eleven men. Every one of them had vanished, along with her lifeboats.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of an empty wooden davit with a dangling rope where a lifeboat once hung, grey light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "chapter": "THE HOOK",
+      "narration": "No bodies were ever found. No survivors came forward. The ship became known as a ghost ship, and her fate remains one of the strangest puzzles of the Atlantic coast.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Wide shot of a large five-masted wooden schooner with all sails set, side view listing on a shoal at dusk with fog and no light aboard",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "chapter": "THE BACKGROUND",
+      "narration": "The Deering was built in nineteen nineteen in Bath, Maine, by the G. G. Deering Company, a family shipbuilding firm. She was a big, five-masted schooner, designed to carry cargo along the Atlantic coast.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a wooden shipyard on a river with tall masts rising from a half-built hull, morning light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "chapter": "THE BACKGROUND",
+      "narration": "She was named for the son of the company's founder, and she was the pride of the fleet. In the autumn of nineteen twenty, she sailed south under Captain William Merritt, carrying coal to Brazil.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Side view of a large five-masted wooden schooner with all sails set, side view leaving a harbor at dawn, calm sea",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "chapter": "THE BACKGROUND",
+      "narration": "On the way home, Merritt fell ill at Barbados, and a new captain, William Wormell, took command. According to later accounts, relations on board were strained, especially between the new captain and the first mate.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Silhouettes of two men in coats arguing on a ship's deck at dusk, side view, lantern light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "chapter": "THE BACKGROUND",
+      "narration": "The Deering was bound from Rio to Norfolk, a route that led north along the coast of South America, through the Caribbean, and up the Atlantic coast toward the Virginia capes.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of a rough grey Atlantic coastline with long barrier islands, overcast",
+      "visual_spec": {
+        "highlight": [
+          "United States: North Carolina"
+        ],
+        "markers": [
+          {
+            "label": "Rio de Janeiro",
+            "lat": -22.9,
+            "lon": -43.2
+          },
+          {
+            "label": "Barbados",
+            "lat": 13.1,
+            "lon": -59.6
+          },
+          {
+            "label": "Cape Lookout",
+            "lat": 34.6,
+            "lon": -76.5
+          },
+          {
+            "label": "Cape Hatteras",
+            "lat": 35.25,
+            "lon": -75.53
+          },
+          {
+            "label": "Norfolk",
+            "lat": 36.85,
+            "lon": -76.29
+          }
+        ],
+        "route": [
+          [
+            -22.9,
+            -43.2
+          ],
+          [
+            13.1,
+            -59.6
+          ],
+          [
+            34.6,
+            -76.5
+          ],
+          [
+            36.85,
+            -76.29
+          ]
+        ]
+      },
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "chapter": "WHAT HAPPENED",
+      "narration": "In late January, nineteen twenty-one, the Deering passed the Cape Lookout lightship, off North Carolina. A crewman on deck shouted through a megaphone that the ship had lost both anchors.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Side view of a large five-masted wooden schooner with all sails set, side view passing a small red lightship in grey seas, wind-blown spray",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The lightship's keeper later said that the man on deck was a red-haired stranger who did not seem to be an officer, and that the rest of the deck seemed empty. He thought it was strange.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of a brass megaphone resting on a ship's rail, damp grey light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 10,
+      "chapter": "WHAT HAPPENED",
+      "narration": "She continued north toward the dangerous shoals of Cape Hatteras. Several vessels reportedly saw her, and some thought that something was wrong, but no one could reach her in the rough weather.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a long low coast with breaking surf and a storm sky",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 11,
+      "chapter": "WHAT HAPPENED",
+      "narration": "On the thirty-first of January, the Deering ran aground on Diamond Shoals. The Coast Guard saw her sails set and her decks deserted, and they could not get a boat out to her until the sea calmed.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Silhouette of a coast guard crew pulling a small boat through high surf, side view, grey dawn",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 12,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The dates of her short life, from launch to wreck, are easy to follow, even though what happened in her last days is not.",
+      "visual_type": "TIMELINE",
+      "image_prompt": "Quiet shipyard slipway at dusk with a lone lantern glowing, mist",
+      "visual_spec": {
+        "events": [
+          {
+            "date": "1919",
+            "label": "Built at Bath, Maine"
+          },
+          {
+            "date": "1920",
+            "label": "Sails for Rio with coal"
+          },
+          {
+            "date": "1921-01",
+            "label": "Passes Cape Lookout lightship"
+          },
+          {
+            "date": "1921-01-31",
+            "label": "Aground on Diamond Shoals"
+          },
+          {
+            "date": "1921-06",
+            "label": "Hoax bottle message found"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 8,
+      "image_generated": false
+    },
+    {
+      "scene_id": 13,
+      "chapter": "WHAT HAPPENED",
+      "narration": "When a boarding party finally reached her days later, they found the ship deserted. Reports say that both lifeboats, the ship's papers and the navigation instruments were gone. There was no sign of violence.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of an empty wooden chart table in a ship's cabin, a brass lamp and dust, dim light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 14,
+      "chapter": "THE INVESTIGATION",
+      "narration": "The anchors were missing. The galley, reports say, held food in the middle of being cooked, but such details come from later retellings, and are hard to confirm.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of a cold iron stove and an empty pot in a ship's galley, dim light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 15,
+      "chapter": "THE INVESTIGATION",
+      "narration": "A joint inquiry by several federal agencies began in nineteen twenty-one, and examined the case for months. It included the Department of Commerce, the Navy, the Department of Justice and the State Department.",
+      "visual_type": "ARCHIVAL_DOCUMENT",
+      "image_prompt": "Plain closed folders stacked on a wooden table in a government office, flat light",
+      "visual_spec": null,
+      "archive_query": "Carroll A. Deering schooner 1921 investigation Department of Commerce report",
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 16,
+      "chapter": "THE INVESTIGATION",
+      "narration": "In June nineteen twenty-one, a bottle was found on the beach at Cape Hatteras. A note inside claimed that the Deering had been captured by pirates. Investigators later concluded that the note was a hoax.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of an old glass bottle with a rolled blank paper inside, washed up on sand, soft light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 17,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Investigators also considered reports that other ships had disappeared in the same waters that spring. A steamer named Hewitt was reported missing, and some thought there might be a link. No proof of that was found.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a dark steamship on a stormy sea, side view, dusk",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 18,
+      "chapter": "THE INVESTIGATION",
+      "narration": "The Deering's logbook was never found, and neither was a clear record of her last days. Without it, the story of her final voyage had to be rebuilt from scattered statements by other crews.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Empty wooden shelf in a ship's cabin where a book once sat, dim light, dust",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 19,
+      "chapter": "THE INVESTIGATION",
+      "narration": "After months of investigation, the inquiry ended without a firm conclusion. The Deering's loss was recorded as a mystery, and the ship herself was later destroyed on the shoal.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of broken masts and timbers in grey surf on a shoal, overcast",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 20,
+      "chapter": "THE EVIDENCE",
+      "narration": "The first piece of evidence is the empty ship. The sails were set, the lifeboats were gone, and no one was on board. That shows that the crew left, but not why or how.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Wide shot of a large five-masted wooden schooner with all sails set, side view with sails set and a deserted deck, grey light, side view",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 21,
+      "chapter": "THE EVIDENCE",
+      "narration": "The second is the missing equipment. Reports say that the navigation instruments and ship's papers were gone, which suggests that the crew took them, as if they planned to survive in the boats.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of an open empty instrument box lined with velvet, dim cabin light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 22,
+      "chapter": "THE EVIDENCE",
+      "narration": "The third is the lightship sighting. A man on deck said the ship had lost her anchors, yet the ship kept sailing on. That is odd, since a captain would normally ask for help in that situation.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Wide shot of a small lightship in rolling grey seas with a distant sail, spray",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 23,
+      "chapter": "THE EVIDENCE",
+      "narration": "The fourth is the weather. A strong storm hit the coast around that time, and the shoals off Hatteras were notorious. That makes a sudden abandonment plausible.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of dark storm clouds over a surf-lashed coastline, heavy rain",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 24,
+      "chapter": "THE EVIDENCE",
+      "narration": "The fifth is the record of tension on board. Accounts of quarrels between captain and mate come from secondhand sources, and none of them describes a plan for mutiny.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Silhouette of a ship's officer standing alone on a lamp-lit deck at night, back view",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 25,
+      "chapter": "THE EVIDENCE",
+      "narration": "The sixth is what is missing: no survivors, no bodies, and no confirmed trace of the crew. Without any of that, every theory must be built from inference.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of a drifting coil of rope on dark water, cold light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 26,
+      "chapter": "THE THEORIES",
+      "narration": "The first theory is mutiny. Tension between the new captain and the first mate is reported, and the lightship sighting could fit a crew in disorder. But no evidence of violence was found, and the theory depends on rumor.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Silhouettes of several men crowded on a dark ship deck by lantern light, side view",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 27,
+      "chapter": "THE THEORIES",
+      "narration": "The second theory is piracy, possibly by rum runners during Prohibition. It was popular at the time, but no pirate, ship or ransom was ever identified, and the message in a bottle that supported it was a hoax.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Silhouette of a small fast boat with a lantern approaching a larger sailing ship at night, side view",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 28,
+      "chapter": "THE THEORIES",
+      "narration": "The third is weather. The crew may have abandoned ship in a storm, perhaps after losing her anchors, and then lost their lives at sea. This is the simplest explanation, and many investigators favored it.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Side view of a large five-masted wooden schooner with all sails set, side view heaving in giant waves under a dark sky",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 29,
+      "chapter": "THE THEORIES",
+      "narration": "Its weakness is that the ship stayed afloat and sailed on, and the lifeboats and equipment were taken away. That is hard to explain if the crew fled in a hurry.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of a neatly coiled rope beside an empty lifeboat cradle on a deck, grey light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 30,
+      "chapter": "THE THEORIES",
+      "narration": "A fourth idea blames the Bermuda Triangle, the supposed area of strange losses. Researchers who have studied such cases generally find ordinary causes, such as storms and human error.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Wide aerial view of tropical Atlantic water with scattered clouds, bright light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 31,
+      "chapter": "THE THEORIES",
+      "narration": "None of these theories can be proven. The most likely explanation combines several: a troubled voyage, a storm and a decision to abandon ship that ended badly. But that is inference, not discovery.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a worn brass ship's bell with salt crust, dim light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 32,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is settled: the Carroll A. Deering was found aground on Diamond Shoals on the thirty-first of January, nineteen twenty-one, with her sails set and no one aboard. Her crew has never been found.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of an old tarnished ship's wheel on an empty deck, grey light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 33,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is strongly supported: the crew left the ship in her lifeboats, taking papers and equipment. The message in a bottle was a hoax, and no evidence has supported piracy.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a long empty beach with debris and a gray sea at dawn",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 34,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is unresolved: why the crew left, where they went, and what happened to them afterward. The logbook is missing, and the official investigation did not reach a conclusion.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of a rusted anchor ring in wet sand, cold light",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 35,
+      "chapter": "THE CONCLUSION",
+      "narration": "The Deering was a young ship with a new captain, a troubled mate and a long way to go. She came home alone, and the sea kept everything else.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Silhouette of a large five-masted wooden schooner with all sails set, side view sailing alone at sunset, side view, calm sea",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 36,
+      "chapter": "THE CONCLUSION",
+      "narration": "Today the Graveyard of the Atlantic holds hundreds of wrecks. Few are as quiet as the Deering's story: a ship that arrived without anyone to bring her in.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Wide shot of a calm grey sea at sunrise with faint ripples near a distant shoal",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null,
+  "captions_generated": false
+}
