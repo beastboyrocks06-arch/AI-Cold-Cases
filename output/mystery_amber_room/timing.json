@@ -1,0 +1,632 @@
+[
+  {
+    "word": "A",
+    "start": 0,
+    "end": 0.123
+  },
+  {
+    "word": "room",
+    "start": 0.123,
+    "end": 0.368
+  },
+  {
+    "word": "made",
+    "start": 0.368,
+    "end": 0.613
+  },
+  {
+    "word": "of",
+    "start": 0.613,
+    "end": 0.736
+  },
+  {
+    "word": "amber",
+    "start": 0.736,
+    "end": 1.042
+  },
+  {
+    "word": "vanished",
+    "start": 1.042,
+    "end": 1.533
+  },
+  {
+    "word": "at",
+    "start": 1.533,
+    "end": 1.655
+  },
+  {
+    "word": "the",
+    "start": 1.655,
+    "end": 1.839
+  },
+  {
+    "word": "end",
+    "start": 1.839,
+    "end": 2.023
+  },
+  {
+    "word": "of",
+    "start": 2.023,
+    "end": 2.146
+  },
+  {
+    "word": "World",
+    "start": 2.146,
+    "end": 2.452
+  },
+  {
+    "word": "War",
+    "start": 2.452,
+    "end": 2.636
+  },
+  {
+    "word": "Two,",
+    "start": 2.636,
+    "end": 2.942
+  },
+  {
+    "word": "and",
+    "start": 2.942,
+    "end": 3.126
+  },
+  {
+    "word": "it",
+    "start": 3.126,
+    "end": 3.249
+  },
+  {
+    "word": "has",
+    "start": 3.249,
+    "end": 3.433
+  },
+  {
+    "word": "never",
+    "start": 3.433,
+    "end": 3.739
+  },
+  {
+    "word": "been",
+    "start": 3.739,
+    "end": 3.985
+  },
+  {
+    "word": "found.",
+    "start": 3.985,
+    "end": 4.598
+  },
+  {
+    "word": "Prussia",
+    "start": 4.598,
+    "end": 5.027
+  },
+  {
+    "word": "gave",
+    "start": 5.027,
+    "end": 5.272
+  },
+  {
+    "word": "the",
+    "start": 5.272,
+    "end": 5.456
+  },
+  {
+    "word": "panels",
+    "start": 5.456,
+    "end": 5.824
+  },
+  {
+    "word": "to",
+    "start": 5.824,
+    "end": 5.946
+  },
+  {
+    "word": "Russia's",
+    "start": 5.946,
+    "end": 6.375
+  },
+  {
+    "word": "Peter",
+    "start": 6.375,
+    "end": 6.682
+  },
+  {
+    "word": "the",
+    "start": 6.682,
+    "end": 6.866
+  },
+  {
+    "word": "Great",
+    "start": 6.866,
+    "end": 7.172
+  },
+  {
+    "word": "in",
+    "start": 7.172,
+    "end": 7.295
+  },
+  {
+    "word": "seventeen",
+    "start": 7.295,
+    "end": 7.846
+  },
+  {
+    "word": "sixteen.",
+    "start": 7.846,
+    "end": 8.582
+  },
+  {
+    "word": "Over",
+    "start": 8.582,
+    "end": 8.827
+  },
+  {
+    "word": "the",
+    "start": 8.827,
+    "end": 9.011
+  },
+  {
+    "word": "years,",
+    "start": 9.011,
+    "end": 9.44
+  },
+  {
+    "word": "it",
+    "start": 9.44,
+    "end": 9.563
+  },
+  {
+    "word": "grew",
+    "start": 9.563,
+    "end": 9.808
+  },
+  {
+    "word": "into",
+    "start": 9.808,
+    "end": 10.053
+  },
+  {
+    "word": "a",
+    "start": 10.053,
+    "end": 10.176
+  },
+  {
+    "word": "room",
+    "start": 10.176,
+    "end": 10.421
+  },
+  {
+    "word": "covering",
+    "start": 10.421,
+    "end": 10.911
+  },
+  {
+    "word": "walls",
+    "start": 10.911,
+    "end": 11.218
+  },
+  {
+    "word": "with",
+    "start": 11.218,
+    "end": 11.463
+  },
+  {
+    "word": "about",
+    "start": 11.463,
+    "end": 11.77
+  },
+  {
+    "word": "six",
+    "start": 11.77,
+    "end": 11.954
+  },
+  {
+    "word": "tons",
+    "start": 11.954,
+    "end": 12.199
+  },
+  {
+    "word": "of",
+    "start": 12.199,
+    "end": 12.321
+  },
+  {
+    "word": "amber.",
+    "start": 12.321,
+    "end": 12.934
+  },
+  {
+    "word": "In",
+    "start": 12.934,
+    "end": 13.057
+  },
+  {
+    "word": "nineteen",
+    "start": 13.057,
+    "end": 13.547
+  },
+  {
+    "word": "forty-one,",
+    "start": 13.547,
+    "end": 14.16
+  },
+  {
+    "word": "German",
+    "start": 14.16,
+    "end": 14.528
+  },
+  {
+    "word": "troops",
+    "start": 14.528,
+    "end": 14.896
+  },
+  {
+    "word": "dismantled",
+    "start": 14.896,
+    "end": 15.509
+  },
+  {
+    "word": "it",
+    "start": 15.509,
+    "end": 15.632
+  },
+  {
+    "word": "in",
+    "start": 15.632,
+    "end": 15.754
+  },
+  {
+    "word": "about",
+    "start": 15.754,
+    "end": 16.061
+  },
+  {
+    "word": "thirty-six",
+    "start": 16.061,
+    "end": 16.612
+  },
+  {
+    "word": "hours.",
+    "start": 16.612,
+    "end": 17.225
+  },
+  {
+    "word": "They",
+    "start": 17.225,
+    "end": 17.471
+  },
+  {
+    "word": "shipped",
+    "start": 17.471,
+    "end": 17.9
+  },
+  {
+    "word": "it",
+    "start": 17.9,
+    "end": 18.022
+  },
+  {
+    "word": "to",
+    "start": 18.022,
+    "end": 18.145
+  },
+  {
+    "word": "Königsberg,",
+    "start": 18.145,
+    "end": 18.88
+  },
+  {
+    "word": "where",
+    "start": 18.88,
+    "end": 19.187
+  },
+  {
+    "word": "it",
+    "start": 19.187,
+    "end": 19.31
+  },
+  {
+    "word": "was",
+    "start": 19.31,
+    "end": 19.493
+  },
+  {
+    "word": "displayed",
+    "start": 19.493,
+    "end": 20.045
+  },
+  {
+    "word": "in",
+    "start": 20.045,
+    "end": 20.168
+  },
+  {
+    "word": "a",
+    "start": 20.168,
+    "end": 20.29
+  },
+  {
+    "word": "castle",
+    "start": 20.29,
+    "end": 20.658
+  },
+  {
+    "word": "museum.",
+    "start": 20.658,
+    "end": 21.333
+  },
+  {
+    "word": "After",
+    "start": 21.333,
+    "end": 21.639
+  },
+  {
+    "word": "the",
+    "start": 21.639,
+    "end": 21.823
+  },
+  {
+    "word": "bombing",
+    "start": 21.823,
+    "end": 22.252
+  },
+  {
+    "word": "and",
+    "start": 22.252,
+    "end": 22.436
+  },
+  {
+    "word": "capture",
+    "start": 22.436,
+    "end": 22.865
+  },
+  {
+    "word": "of",
+    "start": 22.865,
+    "end": 22.988
+  },
+  {
+    "word": "Königsberg",
+    "start": 22.988,
+    "end": 23.601
+  },
+  {
+    "word": "in",
+    "start": 23.601,
+    "end": 23.723
+  },
+  {
+    "word": "nineteen",
+    "start": 23.723,
+    "end": 24.214
+  },
+  {
+    "word": "forty-five,",
+    "start": 24.214,
+    "end": 24.888
+  },
+  {
+    "word": "the",
+    "start": 24.888,
+    "end": 25.072
+  },
+  {
+    "word": "trail",
+    "start": 25.072,
+    "end": 25.378
+  },
+  {
+    "word": "ends.",
+    "start": 25.378,
+    "end": 25.93
+  },
+  {
+    "word": "Some",
+    "start": 25.93,
+    "end": 26.175
+  },
+  {
+    "word": "say",
+    "start": 26.175,
+    "end": 26.359
+  },
+  {
+    "word": "the",
+    "start": 26.359,
+    "end": 26.543
+  },
+  {
+    "word": "panels",
+    "start": 26.543,
+    "end": 26.911
+  },
+  {
+    "word": "burned,",
+    "start": 26.911,
+    "end": 27.401
+  },
+  {
+    "word": "some",
+    "start": 27.401,
+    "end": 27.646
+  },
+  {
+    "word": "that",
+    "start": 27.646,
+    "end": 27.892
+  },
+  {
+    "word": "they",
+    "start": 27.892,
+    "end": 28.137
+  },
+  {
+    "word": "were",
+    "start": 28.137,
+    "end": 28.382
+  },
+  {
+    "word": "hidden",
+    "start": 28.382,
+    "end": 28.75
+  },
+  {
+    "word": "in",
+    "start": 28.75,
+    "end": 28.872
+  },
+  {
+    "word": "a",
+    "start": 28.872,
+    "end": 28.995
+  },
+  {
+    "word": "mine",
+    "start": 28.995,
+    "end": 29.24
+  },
+  {
+    "word": "or",
+    "start": 29.24,
+    "end": 29.363
+  },
+  {
+    "word": "bunker.",
+    "start": 29.363,
+    "end": 30.037
+  },
+  {
+    "word": "Searches",
+    "start": 30.037,
+    "end": 30.528
+  },
+  {
+    "word": "have",
+    "start": 30.528,
+    "end": 30.773
+  },
+  {
+    "word": "pointed",
+    "start": 30.773,
+    "end": 31.202
+  },
+  {
+    "word": "to",
+    "start": 31.202,
+    "end": 31.324
+  },
+  {
+    "word": "bunkers,",
+    "start": 31.324,
+    "end": 31.876
+  },
+  {
+    "word": "castles",
+    "start": 31.876,
+    "end": 32.305
+  },
+  {
+    "word": "and",
+    "start": 32.305,
+    "end": 32.489
+  },
+  {
+    "word": "sunken",
+    "start": 32.489,
+    "end": 32.857
+  },
+  {
+    "word": "ships.",
+    "start": 32.857,
+    "end": 33.47
+  },
+  {
+    "word": "None",
+    "start": 33.47,
+    "end": 33.715
+  },
+  {
+    "word": "has",
+    "start": 33.715,
+    "end": 33.899
+  },
+  {
+    "word": "produced",
+    "start": 33.899,
+    "end": 34.389
+  },
+  {
+    "word": "the",
+    "start": 34.389,
+    "end": 34.573
+  },
+  {
+    "word": "room.",
+    "start": 34.573,
+    "end": 35.125
+  },
+  {
+    "word": "Russia",
+    "start": 35.125,
+    "end": 35.493
+  },
+  {
+    "word": "finished",
+    "start": 35.493,
+    "end": 35.983
+  },
+  {
+    "word": "a",
+    "start": 35.983,
+    "end": 36.106
+  },
+  {
+    "word": "replica",
+    "start": 36.106,
+    "end": 36.535
+  },
+  {
+    "word": "in",
+    "start": 36.535,
+    "end": 36.658
+  },
+  {
+    "word": "two",
+    "start": 36.658,
+    "end": 36.841
+  },
+  {
+    "word": "thousand",
+    "start": 36.841,
+    "end": 37.332
+  },
+  {
+    "word": "three.",
+    "start": 37.332,
+    "end": 37.945
+  },
+  {
+    "word": "The",
+    "start": 37.945,
+    "end": 38.129
+  },
+  {
+    "word": "original",
+    "start": 38.129,
+    "end": 38.619
+  },
+  {
+    "word": "is",
+    "start": 38.619,
+    "end": 38.742
+  },
+  {
+    "word": "still",
+    "start": 38.742,
+    "end": 39.048
+  },
+  {
+    "word": "lost.",
+    "start": 39.048,
+    "end": 39.6
+  }
+]

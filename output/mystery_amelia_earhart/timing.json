@@ -1,0 +1,702 @@
+[
+  {
+    "word": "A",
+    "start": 0,
+    "end": 0.122
+  },
+  {
+    "word": "pilot",
+    "start": 0.122,
+    "end": 0.427
+  },
+  {
+    "word": "radioed",
+    "start": 0.427,
+    "end": 0.855
+  },
+  {
+    "word": "that",
+    "start": 0.855,
+    "end": 1.099
+  },
+  {
+    "word": "she",
+    "start": 1.099,
+    "end": 1.282
+  },
+  {
+    "word": "was",
+    "start": 1.282,
+    "end": 1.466
+  },
+  {
+    "word": "low",
+    "start": 1.466,
+    "end": 1.649
+  },
+  {
+    "word": "on",
+    "start": 1.649,
+    "end": 1.771
+  },
+  {
+    "word": "fuel,",
+    "start": 1.771,
+    "end": 2.137
+  },
+  {
+    "word": "and",
+    "start": 2.137,
+    "end": 2.321
+  },
+  {
+    "word": "then",
+    "start": 2.321,
+    "end": 2.565
+  },
+  {
+    "word": "the",
+    "start": 2.565,
+    "end": 2.748
+  },
+  {
+    "word": "sky",
+    "start": 2.748,
+    "end": 2.931
+  },
+  {
+    "word": "went",
+    "start": 2.931,
+    "end": 3.176
+  },
+  {
+    "word": "silent.",
+    "start": 3.176,
+    "end": 3.847
+  },
+  {
+    "word": "July",
+    "start": 3.847,
+    "end": 4.092
+  },
+  {
+    "word": "second,",
+    "start": 4.092,
+    "end": 4.58
+  },
+  {
+    "word": "nineteen",
+    "start": 4.58,
+    "end": 5.069
+  },
+  {
+    "word": "thirty-seven.",
+    "start": 5.069,
+    "end": 6.046
+  },
+  {
+    "word": "Amelia",
+    "start": 6.046,
+    "end": 6.412
+  },
+  {
+    "word": "Earhart",
+    "start": 6.412,
+    "end": 6.84
+  },
+  {
+    "word": "and",
+    "start": 6.84,
+    "end": 7.023
+  },
+  {
+    "word": "navigator",
+    "start": 7.023,
+    "end": 7.573
+  },
+  {
+    "word": "Fred",
+    "start": 7.573,
+    "end": 7.817
+  },
+  {
+    "word": "Noonan",
+    "start": 7.817,
+    "end": 8.183
+  },
+  {
+    "word": "were",
+    "start": 8.183,
+    "end": 8.428
+  },
+  {
+    "word": "flying",
+    "start": 8.428,
+    "end": 8.794
+  },
+  {
+    "word": "toward",
+    "start": 8.794,
+    "end": 9.161
+  },
+  {
+    "word": "tiny",
+    "start": 9.161,
+    "end": 9.405
+  },
+  {
+    "word": "Howland",
+    "start": 9.405,
+    "end": 9.832
+  },
+  {
+    "word": "Island.",
+    "start": 9.832,
+    "end": 10.504
+  },
+  {
+    "word": "The",
+    "start": 10.504,
+    "end": 10.687
+  },
+  {
+    "word": "flight",
+    "start": 10.687,
+    "end": 11.054
+  },
+  {
+    "word": "from",
+    "start": 11.054,
+    "end": 11.298
+  },
+  {
+    "word": "Lae,",
+    "start": 11.298,
+    "end": 11.603
+  },
+  {
+    "word": "New",
+    "start": 11.603,
+    "end": 11.787
+  },
+  {
+    "word": "Guinea,",
+    "start": 11.787,
+    "end": 12.275
+  },
+  {
+    "word": "was",
+    "start": 12.275,
+    "end": 12.458
+  },
+  {
+    "word": "over",
+    "start": 12.458,
+    "end": 12.703
+  },
+  {
+    "word": "two",
+    "start": 12.703,
+    "end": 12.886
+  },
+  {
+    "word": "thousand",
+    "start": 12.886,
+    "end": 13.374
+  },
+  {
+    "word": "miles.",
+    "start": 13.374,
+    "end": 13.985
+  },
+  {
+    "word": "Howland",
+    "start": 13.985,
+    "end": 14.413
+  },
+  {
+    "word": "was",
+    "start": 14.413,
+    "end": 14.596
+  },
+  {
+    "word": "a",
+    "start": 14.596,
+    "end": 14.718
+  },
+  {
+    "word": "speck",
+    "start": 14.718,
+    "end": 15.023
+  },
+  {
+    "word": "in",
+    "start": 15.023,
+    "end": 15.145
+  },
+  {
+    "word": "the",
+    "start": 15.145,
+    "end": 15.329
+  },
+  {
+    "word": "ocean.",
+    "start": 15.329,
+    "end": 15.939
+  },
+  {
+    "word": "A",
+    "start": 15.939,
+    "end": 16.061
+  },
+  {
+    "word": "Coast",
+    "start": 16.061,
+    "end": 16.367
+  },
+  {
+    "word": "Guard",
+    "start": 16.367,
+    "end": 16.672
+  },
+  {
+    "word": "cutter,",
+    "start": 16.672,
+    "end": 17.161
+  },
+  {
+    "word": "the",
+    "start": 17.161,
+    "end": 17.344
+  },
+  {
+    "word": "Itasca,",
+    "start": 17.344,
+    "end": 17.833
+  },
+  {
+    "word": "waited",
+    "start": 17.833,
+    "end": 18.199
+  },
+  {
+    "word": "offshore",
+    "start": 18.199,
+    "end": 18.688
+  },
+  {
+    "word": "to",
+    "start": 18.688,
+    "end": 18.81
+  },
+  {
+    "word": "guide",
+    "start": 18.81,
+    "end": 19.115
+  },
+  {
+    "word": "her",
+    "start": 19.115,
+    "end": 19.298
+  },
+  {
+    "word": "in.",
+    "start": 19.298,
+    "end": 19.726
+  },
+  {
+    "word": "Her",
+    "start": 19.726,
+    "end": 19.909
+  },
+  {
+    "word": "radio",
+    "start": 19.909,
+    "end": 20.214
+  },
+  {
+    "word": "signals",
+    "start": 20.214,
+    "end": 20.642
+  },
+  {
+    "word": "grew",
+    "start": 20.642,
+    "end": 20.886
+  },
+  {
+    "word": "strong,",
+    "start": 20.886,
+    "end": 21.375
+  },
+  {
+    "word": "so",
+    "start": 21.375,
+    "end": 21.497
+  },
+  {
+    "word": "she",
+    "start": 21.497,
+    "end": 21.68
+  },
+  {
+    "word": "was",
+    "start": 21.68,
+    "end": 21.863
+  },
+  {
+    "word": "close.",
+    "start": 21.863,
+    "end": 22.474
+  },
+  {
+    "word": "But",
+    "start": 22.474,
+    "end": 22.657
+  },
+  {
+    "word": "she",
+    "start": 22.657,
+    "end": 22.84
+  },
+  {
+    "word": "reported",
+    "start": 22.84,
+    "end": 23.329
+  },
+  {
+    "word": "she",
+    "start": 23.329,
+    "end": 23.512
+  },
+  {
+    "word": "could",
+    "start": 23.512,
+    "end": 23.817
+  },
+  {
+    "word": "not",
+    "start": 23.817,
+    "end": 24.001
+  },
+  {
+    "word": "see",
+    "start": 24.001,
+    "end": 24.184
+  },
+  {
+    "word": "the",
+    "start": 24.184,
+    "end": 24.367
+  },
+  {
+    "word": "island.",
+    "start": 24.367,
+    "end": 25.039
+  },
+  {
+    "word": "Her",
+    "start": 25.039,
+    "end": 25.222
+  },
+  {
+    "word": "last",
+    "start": 25.222,
+    "end": 25.466
+  },
+  {
+    "word": "message",
+    "start": 25.466,
+    "end": 25.894
+  },
+  {
+    "word": "placed",
+    "start": 25.894,
+    "end": 26.26
+  },
+  {
+    "word": "her",
+    "start": 26.26,
+    "end": 26.443
+  },
+  {
+    "word": "on",
+    "start": 26.443,
+    "end": 26.566
+  },
+  {
+    "word": "a",
+    "start": 26.566,
+    "end": 26.688
+  },
+  {
+    "word": "line",
+    "start": 26.688,
+    "end": 26.932
+  },
+  {
+    "word": "running",
+    "start": 26.932,
+    "end": 27.359
+  },
+  {
+    "word": "through",
+    "start": 27.359,
+    "end": 27.787
+  },
+  {
+    "word": "Howland.",
+    "start": 27.787,
+    "end": 28.52
+  },
+  {
+    "word": "Then",
+    "start": 28.52,
+    "end": 28.764
+  },
+  {
+    "word": "there",
+    "start": 28.764,
+    "end": 29.069
+  },
+  {
+    "word": "was",
+    "start": 29.069,
+    "end": 29.253
+  },
+  {
+    "word": "nothing.",
+    "start": 29.253,
+    "end": 29.986
+  },
+  {
+    "word": "The",
+    "start": 29.986,
+    "end": 30.169
+  },
+  {
+    "word": "Navy",
+    "start": 30.169,
+    "end": 30.413
+  },
+  {
+    "word": "searched",
+    "start": 30.413,
+    "end": 30.902
+  },
+  {
+    "word": "about",
+    "start": 30.902,
+    "end": 31.207
+  },
+  {
+    "word": "a",
+    "start": 31.207,
+    "end": 31.329
+  },
+  {
+    "word": "quarter",
+    "start": 31.329,
+    "end": 31.757
+  },
+  {
+    "word": "million",
+    "start": 31.757,
+    "end": 32.184
+  },
+  {
+    "word": "square",
+    "start": 32.184,
+    "end": 32.55
+  },
+  {
+    "word": "miles",
+    "start": 32.55,
+    "end": 32.856
+  },
+  {
+    "word": "of",
+    "start": 32.856,
+    "end": 32.978
+  },
+  {
+    "word": "ocean.",
+    "start": 32.978,
+    "end": 33.589
+  },
+  {
+    "word": "It",
+    "start": 33.589,
+    "end": 33.711
+  },
+  {
+    "word": "found",
+    "start": 33.711,
+    "end": 34.016
+  },
+  {
+    "word": "no",
+    "start": 34.016,
+    "end": 34.138
+  },
+  {
+    "word": "wreckage.",
+    "start": 34.138,
+    "end": 34.932
+  },
+  {
+    "word": "Theories",
+    "start": 34.932,
+    "end": 35.421
+  },
+  {
+    "word": "say",
+    "start": 35.421,
+    "end": 35.604
+  },
+  {
+    "word": "she",
+    "start": 35.604,
+    "end": 35.787
+  },
+  {
+    "word": "crashed",
+    "start": 35.787,
+    "end": 36.215
+  },
+  {
+    "word": "at",
+    "start": 36.215,
+    "end": 36.337
+  },
+  {
+    "word": "sea,",
+    "start": 36.337,
+    "end": 36.642
+  },
+  {
+    "word": "or",
+    "start": 36.642,
+    "end": 36.764
+  },
+  {
+    "word": "landed",
+    "start": 36.764,
+    "end": 37.131
+  },
+  {
+    "word": "on",
+    "start": 37.131,
+    "end": 37.253
+  },
+  {
+    "word": "a",
+    "start": 37.253,
+    "end": 37.375
+  },
+  {
+    "word": "remote",
+    "start": 37.375,
+    "end": 37.741
+  },
+  {
+    "word": "atoll.",
+    "start": 37.741,
+    "end": 38.352
+  },
+  {
+    "word": "Neither",
+    "start": 38.352,
+    "end": 38.78
+  },
+  {
+    "word": "has",
+    "start": 38.78,
+    "end": 38.963
+  },
+  {
+    "word": "ever",
+    "start": 38.963,
+    "end": 39.207
+  },
+  {
+    "word": "been",
+    "start": 39.207,
+    "end": 39.451
+  },
+  {
+    "word": "confirmed.",
+    "start": 39.451,
+    "end": 40.306
+  },
+  {
+    "word": "She",
+    "start": 40.306,
+    "end": 40.49
+  },
+  {
+    "word": "was",
+    "start": 40.49,
+    "end": 40.673
+  },
+  {
+    "word": "declared",
+    "start": 40.673,
+    "end": 41.161
+  },
+  {
+    "word": "legally",
+    "start": 41.161,
+    "end": 41.589
+  },
+  {
+    "word": "dead",
+    "start": 41.589,
+    "end": 41.833
+  },
+  {
+    "word": "in",
+    "start": 41.833,
+    "end": 41.955
+  },
+  {
+    "word": "nineteen",
+    "start": 41.955,
+    "end": 42.444
+  },
+  {
+    "word": "thirty-nine.",
+    "start": 42.444,
+    "end": 43.36
+  },
+  {
+    "word": "Her",
+    "start": 43.36,
+    "end": 43.543
+  },
+  {
+    "word": "plane",
+    "start": 43.543,
+    "end": 43.848
+  },
+  {
+    "word": "has",
+    "start": 43.848,
+    "end": 44.032
+  },
+  {
+    "word": "never",
+    "start": 44.032,
+    "end": 44.337
+  },
+  {
+    "word": "been",
+    "start": 44.337,
+    "end": 44.581
+  },
+  {
+    "word": "found.",
+    "start": 44.581,
+    "end": 45.192
+  }
+]
