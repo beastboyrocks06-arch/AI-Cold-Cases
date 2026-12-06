@@ -151,7 +151,18 @@
     {
       "scene_id": 9,
       "chapter": "WHAT HAPPENED",
-      "narration": "On the morning of the fifteenth, the body was found on Norton Avenue, near Thirty-ninth Street, a few miles away. It had been cut in two, and the scene was staged in a way that suggested a message.",
+      "narration": "The woman who found her was Betty Bersinger, who was walking with her young daughter. She went to a nearby house and called the police.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A woman holding a small child by the hand walking along a quiet 1940s suburban sidewalk, seen from behind, morning light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 10,
+      "chapter": "WHAT HAPPENED",
+      "narration": "On the morning of the fifteenth, the body was found on Norton Avenue, near Thirty-ninth Street, a few miles away. It had been cut in two, and it had been posed in a way that suggested a message.",
       "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
       "image_prompt": "A 1940s suburban street at sunrise with a weedy lot and a lamp post, wide shot, pale light.",
       "visual_spec": null,
@@ -160,7 +171,7 @@
       "image_generated": false
     },
     {
-      "scene_id": 10,
+      "scene_id": 11,
       "chapter": "WHAT HAPPENED",
       "narration": "The autopsy found that the cause of death was haemorrhage from blows to the head and face, and shock. The body had been washed, and there was little blood at the site, which indicated she had been killed elsewhere.",
       "visual_type": "SCIENTIFIC_DIAGRAM",
@@ -171,7 +182,7 @@
       "image_generated": false
     },
     {
-      "scene_id": 11,
+      "scene_id": 12,
       "chapter": "WHAT HAPPENED",
       "narration": "The case became national news within hours. A reporter from the Los Angeles Examiner was among the first to contact her mother, and gave her only partial facts. Newspapers crowded each other for details.",
       "visual_type": "NEWSPAPER_ARCHIVE",
@@ -182,7 +193,7 @@
       "image_generated": false
     },
     {
-      "scene_id": 12,
+      "scene_id": 13,
       "chapter": "WHAT HAPPENED",
       "narration": "The nickname came from a film, The Blue Dahlia, which had recently been released, and from her dark hair and dress. It stuck, and it shaped how the public saw her.",
       "visual_type": "OBJECT",
@@ -193,7 +204,7 @@
       "image_generated": false
     },
     {
-      "scene_id": 13,
+      "scene_id": 14,
       "chapter": "THE INVESTIGATION",
       "narration": "Detectives traced her last days. Manley, the last known person to see her, was questioned and gave a lie detector test. He was cleared, though his reputation suffered.",
       "visual_type": "HISTORICAL_RECONSTRUCTION",
@@ -204,7 +215,7 @@
       "image_generated": false
     },
     {
-      "scene_id": 14,
+      "scene_id": 15,
       "chapter": "THE INVESTIGATION",
       "narration": "On the twenty-first of January, a man telephoned the Examiner. He said he would send items belonging to the dead woman, and a package soon arrived. It held her birth certificate, business cards, photographs and an address book.",
       "visual_type": "OBJECT",
@@ -215,7 +226,7 @@
       "image_generated": false
     },
     {
-      "scene_id": 15,
+      "scene_id": 16,
       "chapter": "THE INVESTIGATION",
       "narration": "The package had been wiped with gasoline, which removed fingerprints. The note with it had been made from letters cut out of newspapers, and was signed by the sender as the Black Dahlia Avenger.",
       "visual_type": "EVIDENCE_CLOSEUP",
@@ -226,7 +237,7 @@
       "image_generated": false
     },
     {
-      "scene_id": 16,
+      "scene_id": 17,
       "chapter": "THE INVESTIGATION",
       "narration": "Over the following weeks, dozens of people confessed to the murder. Police rejected nearly all of them, and the case produced thousands of tips, most of them false or impossible to check.",
       "visual_type": "HISTORICAL_RECONSTRUCTION",
@@ -237,7 +248,7 @@
       "image_generated": false
     },
     {
-      "scene_id": 17,
+      "scene_id": 18,
       "chapter": "THE INVESTIGATION",
       "narration": "The Los Angeles County grand jury and the district attorney investigated the case in nineteen forty-nine and nineteen fifty. Nobody was ever charged, and the case remains open.",
       "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
@@ -248,9 +259,9 @@
       "image_generated": false
     },
     {
-      "scene_id": 18,
+      "scene_id": 19,
       "chapter": "THE EVIDENCE",
-      "narration": "The evidence is thin. The body was moved to the lot, and the killer left no obvious weapon or witness. Some details of how it was left suggest the killer wanted it to be found.",
+      "narration": "The evidence is thin. The body was moved to the lot, and the killer left no obvious weapon and no witness. Some details of how it was left suggest the killer wanted it to be found.",
       "visual_type": "EVIDENCE_CLOSEUP",
       "image_prompt": "A pair of 1940s women's shoes placed beside a curb, close-up, low sun.",
       "visual_spec": null,
@@ -259,7 +270,18 @@
       "image_generated": false
     },
     {
-      "scene_id": 19,
+      "scene_id": 20,
+      "chapter": "THE EVIDENCE",
+      "narration": "Investigators in nineteen forty-seven had few of the tools used today. There was no DNA testing, and fingerprint records were limited, so even a partial print could only be matched against suspects already named.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "A 1940s fingerprint card and an inked roller on a steel table, close-up, flat clinical light, no markings.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 21,
       "chapter": "THE EVIDENCE",
       "narration": "The cut was clean. Some investigators concluded that the killer had anatomical knowledge, perhaps as a physician or a surgeon. Others pointed out that the cut could have been made with a hunting knife.",
       "visual_type": "SCIENTIFIC_DIAGRAM",
@@ -270,7 +292,7 @@
       "image_generated": false
     },
     {
-      "scene_id": 20,
+      "scene_id": 22,
       "chapter": "THE EVIDENCE",
       "narration": "The package sent to the Examiner is the strongest physical evidence, but it proved little. The sender took pains to remove fingerprints, and the cut-and-paste note gave no handwriting.",
       "visual_type": "OBJECT",
@@ -281,7 +303,7 @@
       "image_generated": false
     },
     {
-      "scene_id": 21,
+      "scene_id": 23,
       "chapter": "THE EVIDENCE",
       "narration": "Her last days are not fully accounted for. The six days between the Biltmore and the lot remain a gap, and witnesses who claimed to see her during that time often contradicted each other.",
       "visual_type": "TIMELINE",
@@ -307,7 +329,7 @@
       "image_generated": false
     },
     {
-      "scene_id": 22,
+      "scene_id": 24,
       "chapter": "THE THEORIES",
       "narration": "The suspect whose name appears most often today is Dr. George Hodel, a Los Angeles physician. His son, former police detective Steve Hodel, argued in a book that his father was the killer. The Los Angeles district attorney's files from the time show Hodel was investigated, but he was never charged.",
       "visual_type": "HISTORICAL_RECONSTRUCTION",
@@ -318,7 +340,7 @@
       "image_generated": false
     },
     {
-      "scene_id": 23,
+      "scene_id": 25,
       "chapter": "THE THEORIES",
       "narration": "Steve Hodel's theory is based on circumstantial links, such as photographs and interpretation of the letters. Critics note that nobody has found physical evidence connecting George Hodel to the crime, and the theory depends on speculation.",
       "visual_type": "OBJECT",
@@ -329,7 +351,7 @@
       "image_generated": false
     },
     {
-      "scene_id": 24,
+      "scene_id": 26,
       "chapter": "THE THEORIES",
       "narration": "Other suspects include Leslie Dillon, a bellhop and aspiring writer who was questioned in nineteen forty-nine, and various men who knew Short. Police checked many and cleared almost all of them.",
       "visual_type": "HISTORICAL_RECONSTRUCTION",
@@ -340,7 +362,7 @@
       "image_generated": false
     },
     {
-      "scene_id": 25,
+      "scene_id": 27,
       "chapter": "THE THEORIES",
       "narration": "Some believe the killer was never in the suspect lists at all. A stranger who met her in a bar, or someone from a world of nightlife around Hollywood, could have escaped notice in a city of two million people.",
       "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
@@ -351,18 +373,18 @@
       "image_generated": false
     },
     {
-      "scene_id": 26,
+      "scene_id": 28,
       "chapter": "THE THEORIES",
       "narration": "The theories are shaped by the era. Newspapers in nineteen forty-seven were hungry for sensation, and early reporting included details that police later said were false. That makes it harder to rely on early accounts.",
       "visual_type": "NEWSPAPER_ARCHIVE",
-      "image_prompt": "A newspaper press room with rolls of paper and a long machine, wide shot, warm industrial light.",
+      "image_prompt": "A printing press room with huge rolls of paper and a long machine, wide shot, warm industrial light.",
       "visual_spec": null,
       "archive_query": "Los Angeles newspaper press room 1947",
       "duration": 14,
       "image_generated": false
     },
     {
-      "scene_id": 27,
+      "scene_id": 29,
       "chapter": "WHAT WE KNOW TODAY",
       "narration": "What is settled is limited. Elizabeth Short was killed in January nineteen forty-seven, her body was left in Leimert Park, and her killer has never been identified.",
       "visual_type": "COMPARISON_GRAPHIC",
@@ -384,7 +406,7 @@
       "image_generated": false
     },
     {
-      "scene_id": 28,
+      "scene_id": 30,
       "chapter": "WHAT WE KNOW TODAY",
       "narration": "The Los Angeles Police Department treats the case as open. Evidence is held, but much of the original physical material has been lost or is not suitable for modern testing.",
       "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
@@ -395,7 +417,7 @@
       "image_generated": false
     },
     {
-      "scene_id": 29,
+      "scene_id": 31,
       "chapter": "WHAT WE KNOW TODAY",
       "narration": "Fascination with the case has not faded. It has inspired novels, films and many popular theories, and each new claim sparks another round of argument.",
       "visual_type": "OBJECT",
@@ -406,7 +428,7 @@
       "image_generated": false
     },
     {
-      "scene_id": 30,
+      "scene_id": 32,
       "chapter": "THE CONCLUSION",
       "narration": "Elizabeth Short was a young woman with little money, large hopes and no one to look for her. In death, she became a headline, and in the decades since, a legend that obscured who she was.",
       "visual_type": "HISTORICAL_RECONSTRUCTION",
@@ -417,7 +439,18 @@
       "image_generated": false
     },
     {
-      "scene_id": 31,
+      "scene_id": 33,
+      "chapter": "THE CONCLUSION",
+      "narration": "Short was a young woman with little money and large hopes. The press remembered only the nickname, and whatever she wanted from her own life was lost beneath it.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A small 1940s purse and a pair of black gloves on a bed, close-up, soft window light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 34,
       "chapter": "THE CONCLUSION",
       "narration": "Her case remains unsolved. What is left is a name, a nickname and a vacant lot, and a question that Los Angeles has never answered.",
       "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",

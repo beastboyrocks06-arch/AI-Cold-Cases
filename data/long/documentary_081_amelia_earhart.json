@@ -1,0 +1,506 @@
+{
+  "video_id": "documentary_081_amelia_earhart",
+  "title": "Amelia Earhart: The Last Flight Across the Pacific",
+  "description": "On 2 July 1937, Amelia Earhart and Fred Noonan left Lae, New Guinea, for Howland Island and disappeared. This film follows the search, the radio messages and the theories about where they came down.",
+  "category": "documentary",
+  "aspect_ratio": "16:9",
+  "target_duration_minutes": 10,
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [
+    {
+      "name": "Amelia Earhart",
+      "description": "a woman in a leather flying jacket and cloth helmet, shown only from behind or as a distant silhouette, never her face"
+    }
+  ],
+  "research_summary": {
+    "mystery_type": "DISAPPEARANCE",
+    "central_question": "Where did Amelia Earhart and Fred Noonan come down after leaving Lae on 2 July 1937?",
+    "confirmed_facts": [
+      "Left Lae on 2 July 1937 for Howland Island; last confirmed radio message on the morning of 3 July",
+      "US Navy search ended 18 July 1937, covering about 250,000 square miles",
+      "Declared legally dead on 5 January 1939",
+      "1940 skeleton found on Nikumaroro, since lost",
+      "2017 Jaluit dock photograph shown to predate the flight"
+    ],
+    "disputed_or_speculative": [
+      "Crash near Howland (most widely accepted, unproven)",
+      "Landing on Nikumaroro (TIGHAR)",
+      "Japanese capture (no evidence)",
+      "2023 sonar image (unconfirmed)"
+    ],
+    "unresolved_questions": [
+      "Where the aircraft came down",
+      "What happened to Earhart and Noonan"
+    ],
+    "sources": [
+      "Wikipedia: Amelia Earhart",
+      "TIGHAR",
+      "US Coast Guard Itasca radio logs as reported",
+      "Smithsonian National Air and Space Museum"
+    ]
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "chapter": "THE HOOK",
+      "narration": "On the second of July, nineteen thirty-seven, a twin-engine aircraft took off from a dirt airstrip at Lae, in New Guinea, with two people aboard. Its destination was a speck of land in the middle of the Pacific. It never arrived.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A grassy tropical airstrip beside a calm bay at sunrise, one small twin-engine aircraft on the field, side view, wide shot, soft light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "chapter": "THE HOOK",
+      "narration": "The pilot was Amelia Earhart, the most famous woman aviator in the world. Beside her was her navigator, Fred Noonan. Radio operators heard her voice, growing anxious, then it went silent.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "The silhouettes of two people in flying jackets standing beside a small aircraft at dawn, far away, seen from behind.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "chapter": "THE HOOK",
+      "narration": "The United States launched a vast search. It found nothing. Almost ninety years later, where Earhart and Noonan came down remains an open question.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A vast empty Pacific Ocean horizon under broken cloud, wide aerial view, silver light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "chapter": "THE BACKGROUND",
+      "narration": "Earhart was born in Atchison, Kansas, in eighteen ninety-seven. In nineteen thirty-two, she became the first woman to fly solo across the Atlantic, and she was a celebrity, an author and an advocate for women in aviation.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A woman in a leather flying jacket and goggles standing by a vintage aircraft, seen from behind, warm light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "chapter": "THE BACKGROUND",
+      "narration": "In nineteen thirty-seven, she attempted something no one had done: to fly around the world near the equator. Her husband and manager, George Putnam, helped plan and fund the flight, and Fred Noonan was hired as her navigator.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A wooden planning table with a globe and a pencil in a 1930s study, close-up, warm lamp light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "chapter": "THE BACKGROUND",
+      "narration": "The first attempt began from Oakland, California, in March nineteen thirty-seven, and ended in a crash on takeoff at Honolulu. The aircraft was repaired, and the flight began again, this time eastward from Miami on the first of June.",
+      "visual_type": "TIMELINE",
+      "image_prompt": "A 1930s airfield hangar with a lone aircraft under repair, wide shot, grey light.",
+      "visual_spec": {
+        "events": [
+          {
+            "date": "1937-03-20",
+            "label": "First attempt ends in Honolulu"
+          },
+          {
+            "date": "1937-06-01",
+            "label": "Second attempt leaves Miami"
+          },
+          {
+            "date": "1937-07-02",
+            "label": "Leaves Lae for Howland Island"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "chapter": "THE BACKGROUND",
+      "narration": "By the time they reached Lae, they had flown about twenty-two thousand miles. About seven thousand miles remained, most of them over open ocean.",
+      "visual_type": "COMPARISON_GRAPHIC",
+      "image_prompt": "A calm tropical coastline with a lone palm tree and a small boat, wide shot, hazy light.",
+      "visual_spec": {
+        "items": [
+          {
+            "label": "Distance flown",
+            "value": "about 22,000 miles"
+          },
+          {
+            "label": "Distance remaining",
+            "value": "about 7,000 miles"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The next leg was the most dangerous. From Lae, Earhart and Noonan had to fly about twenty-five hundred miles across open sea to Howland Island, a flat strip of land roughly two miles long and half a mile wide, barely above the waves.",
+      "visual_type": "MAP",
+      "image_prompt": "A tiny flat island with a white beach and a few low bushes surrounded by deep blue ocean, aerial view, bright light.",
+      "visual_spec": {
+        "highlight": [
+          "Papua New Guinea",
+          "United States Minor Outlying Islands"
+        ],
+        "markers": [
+          {
+            "label": "Lae",
+            "lat": -6.73,
+            "lon": 147.0
+          },
+          {
+            "label": "Howland Island",
+            "lat": 0.8,
+            "lon": -176.6
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "duration": 17,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "chapter": "WHAT HAPPENED",
+      "narration": "A United States Coast Guard cutter, the Itasca, waited off Howland Island. Its job was to guide the aircraft in by radio, and to burn black smoke to show the way. Earhart and the ship struggled to make a radio connection.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A white coast guard cutter at anchor on a calm bright ocean, side view, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 10,
+      "chapter": "WHAT HAPPENED",
+      "narration": "At about ten in the morning on the second of July, local time, the aircraft left Lae. They were expected to take about twenty hours. Radio contact continued for some hours, but it was weak.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A small twin-engine aircraft lifting off a grassy runway, three-quarter view, low angle, golden light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 11,
+      "chapter": "WHAT HAPPENED",
+      "narration": "At seven forty-two the next morning, Itasca heard Earhart say they must be close, but could not see the island, and that fuel was running low. The signals on both sides were poor.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A radio receiver with glowing dials inside a cramped ship cabin, side view, low blue light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 12,
+      "chapter": "WHAT HAPPENED",
+      "narration": "At eight forty-three, her last confirmed message was received. She said they were on a line of position, running north and south. Nothing more was heard from her that could be confirmed.",
+      "visual_type": "TIMELINE",
+      "image_prompt": "A vintage radio microphone standing on a wooden desk in a dim room, close-up, warm amber light.",
+      "visual_spec": {
+        "events": [
+          {
+            "date": "1937-07-02",
+            "label": "Leaves Lae"
+          },
+          {
+            "date": "1937-07-03",
+            "label": "Last confirmed radio message, morning"
+          },
+          {
+            "date": "1937-07-18",
+            "label": "US Navy search ends"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 13,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The Itasca tried to reach her on every frequency, and sent out smoke, but there was no response. By the time the ship realised they were lost, the aircraft would have been low on fuel.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A column of black smoke rising from a ship at sea under a bright sky, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 14,
+      "chapter": "THE INVESTIGATION",
+      "narration": "President Franklin Roosevelt authorised a major search, which lasted until the eighteenth of July. It used navy ships and aircraft, including the carrier Lexington, and covered about a quarter of a million square miles. The cost was around four million dollars.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A grey navy warship cutting through blue ocean waves, side view, wide shot, bright light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 15,
+      "chapter": "THE INVESTIGATION",
+      "narration": "The search found no wreckage, no life raft and no oil slick. George Putnam funded a further private search for a while, but that found nothing either.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A man in a 1930s suit looking over a wide ocean from a ship's rail, seen from behind, soft light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 16,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Radio operators across the Pacific and the United States reported hearing signals they believed came from Earhart's aircraft for days after the disappearance. Investigators judged almost all of them to be false or unverifiable.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A 1930s amateur radio set in a small room with a lamp and headphones, close-up, warm light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 17,
+      "chapter": "THE INVESTIGATION",
+      "narration": "On the fifth of January, nineteen thirty-nine, a court in Los Angeles declared Earhart legally dead. By then, the official verdict was that the aircraft had run out of fuel and crashed into the sea.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A quiet courthouse exterior in a 1930s city, wide shot, grey light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 18,
+      "chapter": "THE EVIDENCE",
+      "narration": "The evidence in the official case is simple. The aircraft had a limited fuel supply, the radio contact failed, and the island was almost impossible to see. Navigation errors over open ocean were common in the nineteen thirties.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "A simple aircraft silhouette over a wide sea with a faint line of flight path, minimal, soft blue tones.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 19,
+      "chapter": "THE EVIDENCE",
+      "narration": "Radio was the weak point. The aircraft carried a radio direction finder, but Earhart could not make it work with the signals from the Itasca, and the two sides used different frequencies at times.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "A vintage radio loop antenna on a metal frame, close-up, side light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 20,
+      "chapter": "THE EVIDENCE",
+      "narration": "Her last message gives a position line, not a position. It told the ship the aircraft was on a line running north and south, and no one could tell where on that line they were.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A single straight line drawn on a plain light-blue sheet beside a pencil, close-up, soft light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 21,
+      "chapter": "THE EVIDENCE",
+      "narration": "Nothing recovered from the sea has been confirmed as part of the aircraft. A single missing airframe in thousands of square miles of ocean is extremely hard to find, especially at depth.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "A dark deep ocean seen from a ship's deck at dusk, wide shot, calm swell.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 22,
+      "chapter": "THE THEORIES",
+      "narration": "The most widely accepted theory is the simplest. Earhart and Noonan ran out of fuel near Howland Island, and the aircraft crashed into the Pacific. This fits the radio calls, and it needs no extra assumptions. Its weakness is that it cannot be proved without wreckage.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A single wave breaking on an empty sea under a pale sky, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 18,
+      "image_generated": false
+    },
+    {
+      "scene_id": 23,
+      "chapter": "THE THEORIES",
+      "narration": "A second theory is that they landed on Nikumaroro, a small coral atoll about three hundred and fifty miles southeast of Howland, then known as Gardner Island. It was uninhabited and had a flat reef that an aircraft could use at low tide.",
+      "visual_type": "MAP",
+      "image_prompt": "A low coral atoll with white beaches and a turquoise lagoon, aerial view, bright light.",
+      "visual_spec": {
+        "highlight": [
+          "Kiribati"
+        ],
+        "markers": [
+          {
+            "label": "Howland Island",
+            "lat": 0.8,
+            "lon": -176.6
+          },
+          {
+            "label": "Nikumaroro",
+            "lat": -4.67,
+            "lon": -174.52
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "duration": 17,
+      "image_generated": false
+    },
+    {
+      "scene_id": 24,
+      "chapter": "THE THEORIES",
+      "narration": "The group TIGHAR has led many expeditions to Nikumaroro. It reports finding fragments of aircraft metal, pieces of a cosmetic jar and signs of a campsite. The finds are suggestive, but none has been confirmed as belonging to Earhart.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "A small team in sun hats sieving sand under a beach palm, medium shot, bright light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 25,
+      "chapter": "THE THEORIES",
+      "narration": "In nineteen forty, a British colonial officer found part of a human skeleton on the island. The bones were examined in Fiji and judged to be a man's, and then they were lost. A later analysis of the original measurements suggested they were similar to Earhart's, but that finding is disputed.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "A small wooden box on a table in a 1940s colonial office, close-up, lamp light, no markings.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 20,
+      "image_generated": false
+    },
+    {
+      "scene_id": 26,
+      "chapter": "THE THEORIES",
+      "narration": "A third theory says the Japanese military captured the fliers. The idea became popular after the war, but no document or witness has ever confirmed it, and most historians reject it.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A grey island shoreline under dark clouds with a distant ship, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 27,
+      "chapter": "THE THEORIES",
+      "narration": "A photograph discussed in a twenty seventeen documentary was said to show Earhart and Noonan on a dock in the Marshall Islands. Within days, a researcher found the same image in a Japanese travel book published in nineteen thirty-five, before the flight.",
+      "visual_type": "ARCHIVAL_DOCUMENT",
+      "image_prompt": "A small old photograph album on a wooden table in warm light, close-up, no readable marks.",
+      "visual_spec": null,
+      "archive_query": "Jaluit Atoll dock photograph 1935 Japanese travel book Earhart",
+      "duration": 17,
+      "image_generated": false
+    },
+    {
+      "scene_id": 28,
+      "chapter": "THE THEORIES",
+      "narration": "In twenty twenty-three, a company reported a sonar image of an object shaped like an aircraft on the seabed near Howland Island. It has not been confirmed as Earhart's aircraft, and searchers have not retrieved anything from the site.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "A calm ocean surface seen from the deck of a research ship, wide shot, early light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 29,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is settled is limited. The aircraft left Lae on the second of July, nineteen thirty-seven, and the last confirmed radio message came on the morning of the third. No wreckage has been confirmed.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A quiet beach at dawn with light waves on pale sand, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 30,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "Navy searches covered a vast area in nineteen thirty-seven, but they were conducted without modern technology. That is why researchers keep returning to the sea, and to the islands, each time with better tools.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "A modern research ship at sea seen from the side, bright light, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 31,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "The two theories with the most support are a crash at sea near Howland, and a landing on Nikumaroro. Neither has produced a definitive piece of evidence, and both could still be tested by an expedition.",
+      "visual_type": "COMPARISON_GRAPHIC",
+      "image_prompt": "Two small stones placed side by side on a plain wooden table, close-up, soft light.",
+      "visual_spec": {
+        "items": [
+          {
+            "label": "Crash near Howland",
+            "value": "Most widely held, unproven"
+          },
+          {
+            "label": "Landing on Nikumaroro",
+            "value": "Suggestive finds, unconfirmed"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 32,
+      "chapter": "THE CONCLUSION",
+      "narration": "Amelia Earhart wanted to prove that a woman could fly across the world. In the end, the world could not find her.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A woman's flying helmet and goggles resting on a wooden table, close-up, warm light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 33,
+      "chapter": "THE CONCLUSION",
+      "narration": "Eighty-nine years on, the sea has kept the answer. The coral, the ocean and the silence have not changed, and the search for her aircraft goes on.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A small aircraft silhouette far above a calm ocean at sunset, wide shot, golden light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null,
+  "captions_generated": false
+}

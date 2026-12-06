@@ -1,0 +1,465 @@
+{
+  "video_id": "documentary_082_jack_the_ripper",
+  "title": "Jack the Ripper: Five Victims, Many Suspects and No Answer",
+  "description": "Between August and November 1888, five women were murdered in Whitechapel, London. This film follows the police investigation, the letters and the suspects.",
+  "category": "documentary",
+  "aspect_ratio": "16:9",
+  "target_duration_minutes": 10,
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [
+    {
+      "name": "The Ripper silhouette",
+      "description": "a man in a top hat and long dark coat, shown only as a distant silhouette in fog, never any face"
+    }
+  ],
+  "research_summary": {
+    "mystery_type": "UNSOLVED_CRIME",
+    "central_question": "Who was Jack the Ripper, and why did the murders stop?",
+    "confirmed_facts": [
+      "Five canonical victims killed 31 August to 9 November 1888 in Whitechapel and the City of London",
+      "Letters including Dear Boss (received 27 September) and From Hell (16 October to George Lusk)",
+      "Commissioner Charles Warren resigned 8 November 1888",
+      "Macnaghten memorandum 1894 named Druitt, Kosminski and Ostrog",
+      "No one was ever convicted"
+    ],
+    "disputed_or_speculative": [
+      "Aaron Kosminski (2014 shawl DNA claim, disputed)",
+      "Montague Druitt",
+      "Michael Ostrog",
+      "Other named suspects"
+    ],
+    "unresolved_questions": [
+      "Identity of the killer",
+      "Whether some letters were genuine",
+      "Whether other murders were linked"
+    ],
+    "sources": [
+      "Wikipedia: Jack the Ripper",
+      "National Archives and London Metropolitan Archives",
+      "Macnaghten memorandum (1894)"
+    ]
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "chapter": "THE HOOK",
+      "narration": "Between the thirty-first of August and the ninth of November, eighteen eighty-eight, five women were killed in the poor streets of Whitechapel, in the East End of London. All were attacked at night, and all within about a mile of each other.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A narrow cobbled Victorian London alley at night lit by a single gas lamp, wet stones, fog, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 17,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "chapter": "THE HOOK",
+      "narration": "In the autumn of eighteen eighty-eight, the press gave the killer a name: Jack the Ripper. The police never caught him, and no one has ever proved who he was.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A silhouette of a man in a top hat and long coat at the end of a foggy gas-lit street, far away, seen from behind.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "chapter": "THE HOOK",
+      "narration": "The case produced hundreds of suspects, thousands of pages of reports and more than a century of argument. It also changed how the public thought about crime.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A long terrace of dark brick houses along a Victorian street at first light, low mist, aerial view.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "chapter": "THE BACKGROUND",
+      "narration": "Whitechapel in eighteen eighty-eight was one of the poorest districts of London. Thousands of people lived in crowded lodging houses, and many women who could not afford a bed slept on the streets or worked at night.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Crowded Victorian brick tenements with washing lines across a narrow street, wide shot, grey light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "chapter": "THE BACKGROUND",
+      "narration": "The police were stretched. The Metropolitan Police, led by Commissioner Sir Charles Warren, patrolled the area, while the neighbouring City of London Police handled crimes inside the old city boundary.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A Victorian police constable with a lantern standing on a foggy street corner, seen from behind, dim light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "chapter": "THE BACKGROUND",
+      "narration": "London's newspapers were hungry for sensation. Cheap papers sold on every corner, and the coverage of the murders turned a local tragedy into a national story.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A pile of folded Victorian printed sheets on a street vendor's wooden stand, close-up, grey light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "chapter": "WHAT HAPPENED",
+      "narration": "On the thirty-first of August, eighteen eighty-eight, Mary Ann Nichols was found dead in Buck's Row. She is regarded as the first of the canonical victims, though some researchers think earlier murders may be linked.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A narrow dark Victorian lane with high brick walls and a lone lamp, wide shot, night.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "chapter": "WHAT HAPPENED",
+      "narration": "On the eighth of September, Annie Chapman was found in the yard of a house on Hanbury Street. The killing was carried out within yards of sleeping residents, who heard nothing.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A small Victorian back yard with a wooden fence and a tall brick wall at dawn, wide shot, grey light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "chapter": "WHAT HAPPENED",
+      "narration": "On the night of the thirtieth of September came what newspapers called the double event. Elizabeth Stride was found in Dutfield's Yard, off Berner Street. Less than an hour later, Catherine Eddowes was found in Mitre Square, inside the City of London.",
+      "visual_type": "MAP",
+      "image_prompt": "A small enclosed Victorian square with a single lamp and dark brick buildings, wide shot, night.",
+      "visual_spec": {
+        "highlight": [
+          "United Kingdom: London"
+        ],
+        "markers": [
+          {
+            "label": "Buck's Row",
+            "lat": 51.517,
+            "lon": -0.062
+          },
+          {
+            "label": "Hanbury Street",
+            "lat": 51.52,
+            "lon": -0.072
+          },
+          {
+            "label": "Berner Street",
+            "lat": 51.512,
+            "lon": -0.062
+          },
+          {
+            "label": "Mitre Square",
+            "lat": 51.514,
+            "lon": -0.077
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "duration": 17,
+      "image_generated": false
+    },
+    {
+      "scene_id": 10,
+      "chapter": "WHAT HAPPENED",
+      "narration": "A piece of Eddowes's apron was found in Goulston Street, near a chalk message on a wall. The message was copied by police and then washed off at dawn on the orders of senior officers, who feared it would cause anti-Jewish riots.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "A scrap of cloth on a Victorian doorstep beside a wall with a faint chalk mark, close-up, grey light, no readable letters.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 17,
+      "image_generated": false
+    },
+    {
+      "scene_id": 11,
+      "chapter": "WHAT HAPPENED",
+      "narration": "On the ninth of November, Mary Jane Kelly was found in her rented room at Miller's Court, off Dorset Street. She was the only canonical victim killed indoors, and the last. After her, the killings stopped.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A small Victorian courtyard with a narrow doorway and a single window, wide shot, wet cobblestones, night.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 12,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Whether five is the right number is disputed. Police files at the time listed other murders in Whitechapel in the same period, and some historians link additional victims. The five canonical victims are the ones most scholars agree on.",
+      "visual_type": "COMPARISON_GRAPHIC",
+      "image_prompt": "Five plain wooden chairs in a row in an empty Victorian room, close-up, soft light.",
+      "visual_spec": {
+        "items": [
+          {
+            "label": "Canonical victims",
+            "value": "5"
+          },
+          {
+            "label": "Period",
+            "value": "31 Aug to 9 Nov 1888"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 13,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Detectives led by Inspector Frederick Abberline of Scotland Yard interviewed hundreds of people, and police made house-to-house inquiries across Whitechapel. They checked butchers, doctors and foreign sailors, as well as local men.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A Victorian detective in a bowler hat questioning a man at a doorway, medium shot, over-the-shoulder, lamp light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 14,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Residents formed the Whitechapel Vigilance Committee, led by builder George Lusk. They organised their own street patrols, and urged the government to offer a reward for the killer. The Home Office declined, though private rewards were offered.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A group of Victorian men in caps and coats walking a narrow lane at dusk, seen from behind, lantern light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 15,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Letters poured into newspapers and police stations. On the twenty-seventh of September, a letter dated the twenty-fifth, signed Jack the Ripper, reached a London news agency. It was the first use of the name that would define the case.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A plain Victorian envelope and a quill pen on a dark desk, close-up, warm lamp light, no writing visible.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 16,
+      "chapter": "THE INVESTIGATION",
+      "narration": "On the sixteenth of October, Lusk received a parcel containing half a kidney and a note beginning with the words From Hell. Doctors disagreed on whether it came from one of the victims, and the letter has never been proved genuine.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A small cardboard box tied with string on a wooden table in a dim room, close-up, side light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 17,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Many experts believe most of the letters were hoaxes, written by journalists or members of the public. Whether any came from the killer remains uncertain.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "An empty Victorian printing office at night with a long desk, a lamp and stacked paper, wide shot, warm light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 18,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Public pressure forced a change. On the eighth of November, the day before Kelly's murder, Commissioner Warren resigned, in part because of criticism of the handling of the case.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A senior Victorian police officer in a long coat standing at a window of a stone building, seen from behind, grey light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 19,
+      "chapter": "THE EVIDENCE",
+      "narration": "The evidence at each murder site was limited. There were no fingerprints used in British police work yet, no blood typing, and few photographs of the sites. The doctors' reports are the main surviving records.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "A Victorian doctor's black bag and a stethoscope on a wooden table, close-up, lamp light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 20,
+      "chapter": "THE EVIDENCE",
+      "narration": "The medical examiners disagreed about what the killer knew. Some said the cuts showed anatomical skill, and others said the killer had only the knowledge of a butcher or slaughterer. This disagreement has never been settled.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "A heavy Victorian butcher's cleaver resting on a worn wooden block, close-up, grey window light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 21,
+      "chapter": "THE EVIDENCE",
+      "narration": "Witness statements are inconsistent. Several people reported seeing victims with men shortly before they died, but the descriptions varied, and some witnesses were not believed or were not called.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A Victorian woman in a shawl standing in a doorway at dusk, seen from far away, no face visible.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 22,
+      "chapter": "THE EVIDENCE",
+      "narration": "The Goulston Street message could have been a clue to the killer's identity. It was never photographed, and no one can be certain exactly what it said. Its erasure remains one of the most criticised decisions of the investigation.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "A brick wall with a smudged chalk mark washed by rain, close-up, grey daylight, no readable letters.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 23,
+      "chapter": "THE THEORIES",
+      "narration": "The best-known suspect list comes from a memorandum written in eighteen ninety-four by Sir Melville Macnaghten, who named three men: Montague Druitt, Aaron Kosminski and Michael Ostrog. He wrote it years after the events, and his sources are unclear.",
+      "visual_type": "TIMELINE",
+      "image_prompt": "A Victorian study with a leather chair and a desk lamp, wide shot, warm light.",
+      "visual_spec": {
+        "events": [
+          {
+            "date": "1888-08-31",
+            "label": "First canonical murder"
+          },
+          {
+            "date": "1888-11-09",
+            "label": "Last canonical murder"
+          },
+          {
+            "date": "1888-12",
+            "label": "Druitt found drowned in the Thames"
+          },
+          {
+            "date": "1894",
+            "label": "Macnaghten memorandum"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 24,
+      "chapter": "THE THEORIES",
+      "narration": "Montague Druitt was a barrister and teacher whose body was found in the Thames in December eighteen eighty-eight. Macnaghten believed his death meant the murders had ended. But there is no direct evidence he was in Whitechapel on the nights in question.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A grey river Thames at dawn with a stone bridge and a thin mist, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 17,
+      "image_generated": false
+    },
+    {
+      "scene_id": 25,
+      "chapter": "THE THEORIES",
+      "narration": "Aaron Kosminski was a Polish Jewish hairdresser who lived in Whitechapel and was committed to an asylum in eighteen ninety-one. In twenty fourteen, a writer claimed DNA on a shawl linked to Kosminski. Scientists have disputed the method and the chain of custody.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "A faded shawl folded on a laboratory table under bright light, close-up, no pattern detail.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 17,
+      "image_generated": false
+    },
+    {
+      "scene_id": 26,
+      "chapter": "THE THEORIES",
+      "narration": "Other names have been put forward, including a travelling American doctor, a painter and members of the royal household. Most of these theories rely on coincidence and interpretation of letters, and professional historians do not accept them.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A cork board with plain index cards and coloured thread, close-up, dim light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 27,
+      "chapter": "THE THEORIES",
+      "narration": "Another view is that the Ripper was never identified because he was an ordinary local man, unremarkable enough to blend in. This fits the facts as known, but it also fits almost any suspect.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A Victorian man in a flat cap walking along a busy street at dusk, seen from behind, among passersby.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 28,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is settled is limited. Five women were murdered in Whitechapel between August and November eighteen eighty-eight, the killings stopped after Mary Jane Kelly, and no one was convicted.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A quiet Victorian street in soft morning light with a few shuttered shops, empty, wide shot, low sun.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 29,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "Police files survive in the National Archives and the London Metropolitan Archives, and historians continue to study them. New claims appear regularly, but none has produced a result that experts accept.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "A shelf of old archive boxes in a quiet records room, wide shot, cool light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 30,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "The identity of the Ripper has become one of the most studied puzzles in criminal history, and the public interest has shaped how the victims are remembered. Hundreds of books, plays and films have been made about the case.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A tall Victorian gas lamp post standing in thick fog on an empty street, wide shot, grey light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 31,
+      "chapter": "THE CONCLUSION",
+      "narration": "The five women had names and lives. Mary Ann Nichols, Annie Chapman, Elizabeth Stride, Catherine Eddowes and Mary Jane Kelly deserve to be remembered for who they were, not only for how they died.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Five small candles burning on a stone ledge at dusk, close-up, soft light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 32,
+      "chapter": "THE CONCLUSION",
+      "narration": "The Ripper has become a legend. The truth, if it can still be found, is in the records, not in the myth.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "First sunlight touching wet cobblestones at the end of a narrow London lane, low angle, pale gold light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null,
+  "captions_generated": false
+}
