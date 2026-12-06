@@ -18,7 +18,7 @@
       "image_prompt": "Wide shot of an empty Pacific sky at dawn, thin clouds over calm open ocean, one tiny silver twin-engine aircraft far away in side view",
       "visual_spec": null,
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 2,
@@ -51,7 +51,7 @@
         ]
       },
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 3,
@@ -60,7 +60,7 @@
       "image_prompt": "Close-up of a leather flight helmet and goggles resting on a wooden cockpit edge, warm morning light",
       "visual_spec": null,
       "duration": 7,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 4,
@@ -69,7 +69,7 @@
       "image_prompt": "Side view of a white 1930s coast guard cutter on calm sea, thin smoke from its funnel, overcast morning",
       "visual_spec": null,
       "duration": 5,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 5,
@@ -78,7 +78,7 @@
       "image_prompt": "Extreme close-up of an old radio dial and brass knobs in a dim cockpit, soft amber glow",
       "visual_spec": null,
       "duration": 7,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 6,
@@ -87,7 +87,7 @@
       "image_prompt": "Over-the-shoulder shot of a pilot in a leather jacket gripping a cockpit yoke, endless blue ocean through the windshield",
       "visual_spec": null,
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 7,
@@ -96,7 +96,7 @@
       "image_prompt": "Aerial view of a vast empty ocean with white wave crests, a single grey navy ship tiny in the distance",
       "visual_spec": null,
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 8,
@@ -105,7 +105,7 @@
       "image_prompt": "Low-angle shot of a weathered palm trunk on a deserted sandy beach at dusk, still lagoon behind",
       "visual_spec": null,
       "duration": 7,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 9,
@@ -114,11 +114,11 @@
       "image_prompt": "Wide shot of an empty hangar with a single shaft of dusty light on the bare concrete floor",
       "visual_spec": null,
       "duration": 5,
-      "image_generated": false
+      "image_generated": true
     }
   ],
   "voiceover_generated": false,
-  "slides_generated": false,
+  "slides_generated": true,
   "video_generated": false,
   "uploaded": false,
   "captions_generated": false,
