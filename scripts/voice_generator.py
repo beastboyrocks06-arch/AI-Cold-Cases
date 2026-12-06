@@ -17,7 +17,7 @@ load_dotenv(BASE_DIR / ".env")
 
 VOICE = os.getenv("TTS_VOICE", "en-US-AndrewNeural")
 RATE = os.getenv("TTS_RATE", "+5%")
-MAX_STORIES_PER_RUN = 3
+MAX_STORIES_PER_RUN = 2
 WORDS_PER_SECOND = 2.5
 
 
