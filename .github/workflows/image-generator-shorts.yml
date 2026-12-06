@@ -1,3 +1,4 @@
+
 name: Image Generator - Shorts
 
 on:
@@ -13,7 +14,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: image-generator
+  group: coldcase-repository-writes
   cancel-in-progress: false
 
 jobs:
@@ -26,6 +27,8 @@ jobs:
         uses: actions/checkout@v4
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
+          ref: main
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -52,9 +55,45 @@ jobs:
 
           git add data/shorts/ output/
 
-          if ! git diff --cached --quiet; then
-            git commit -m "Generate Shorts images"
-            git push
-          else
+          if git diff --cached --quiet; then
             echo "No generated files to commit."
+            exit 0
           fi
+
+          git commit -m "Generate Shorts images"
+
+      - name: Push generated files with retries
+        run: |
+          for attempt in 1 2 3 4 5; do
+            echo "Push attempt $attempt"
+
+            git fetch origin main
+
+            if ! git rebase origin/main; then
+              echo "Rebase conflict detected."
+              git rebase --abort
+              exit 1
+            fi
+
+            if git push origin HEAD:main; then
+              echo "Successfully pushed Shorts images."
+              exit 0
+            fi
+
+            sleep 5
+          done
+
+          echo "ERROR: Push failed after 5 attempts."
+          exit 1
+
+      - name: Backup generated files as GitHub Artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: shorts-generated-files-${{ github.run_id }}
+          path: |
+            data/shorts/
+            output/
+          if-no-files-found: warn
+          retention-days: 14
+          compression-level: 0

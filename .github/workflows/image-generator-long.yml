@@ -14,7 +14,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: storyteller-repository-writes
+  group: coldcase-repository-writes
   cancel-in-progress: false
 
 jobs:
