@@ -13,7 +13,6 @@ on:
 permissions:
   contents: write
 
-# Shared lock across ALL workflows that push to this repository
 concurrency:
   group: storyteller-repository-writes
   cancel-in-progress: false
@@ -50,6 +49,7 @@ jobs:
         run: python scripts/image_generator.py --type long
 
       - name: Commit generated images and JSON
+        id: commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -63,22 +63,41 @@ jobs:
 
           git commit -m "Generate long-video images"
 
-          # Retry if another workflow pushes during this operation
+      - name: Push generated files with retries
+        id: push
+        run: |
           for attempt in 1 2 3 4 5; do
             echo "Push attempt $attempt"
 
             git fetch origin main
 
-            git rebase origin/main
+            if ! git rebase origin/main; then
+              echo "Rebase conflict detected."
+              git rebase --abort
+              exit 1
+            fi
 
             if git push origin HEAD:main; then
               echo "Successfully pushed generated files."
               exit 0
             fi
 
-            echo "Push rejected. Retrying..."
-            sleep 3
+            echo "Push failed. Retrying in 5 seconds..."
+            sleep 5
           done
 
-          echo "ERROR: Could not push after 5 attempts."
+          echo "ERROR: Push failed after 5 attempts."
           exit 1
+
+      # ALWAYS preserve generated files, even when Git push fails
+      - name: Backup generated images as GitHub Artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: long-video-generated-files-${{ github.run_id }}
+          path: |
+            data/long/
+            output/
+          if-no-files-found: warn
+          retention-days: 14
+          compression-level: 0
