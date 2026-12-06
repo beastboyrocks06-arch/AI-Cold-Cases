@@ -1,3 +1,4 @@
+
 name: Image Generator - Long
 
 on:
@@ -12,8 +13,9 @@ on:
 permissions:
   contents: write
 
+# Shared lock across ALL workflows that push to this repository
 concurrency:
-  group: image-generator
+  group: storyteller-repository-writes
   cancel-in-progress: false
 
 jobs:
@@ -26,6 +28,8 @@ jobs:
         uses: actions/checkout@v4
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
+          ref: main
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -52,9 +56,29 @@ jobs:
 
           git add data/long/ output/
 
-          if ! git diff --cached --quiet; then
-            git commit -m "Generate long-video images"
-            git push
-          else
+          if git diff --cached --quiet; then
             echo "No generated files to commit."
+            exit 0
           fi
+
+          git commit -m "Generate long-video images"
+
+          # Retry if another workflow pushes during this operation
+          for attempt in 1 2 3 4 5; do
+            echo "Push attempt $attempt"
+
+            git fetch origin main
+
+            git rebase origin/main
+
+            if git push origin HEAD:main; then
+              echo "Successfully pushed generated files."
+              exit 0
+            fi
+
+            echo "Push rejected. Retrying..."
+            sleep 3
+          done
+
+          echo "ERROR: Could not push after 5 attempts."
+          exit 1
