@@ -1,0 +1,90 @@
+﻿[Script Info]
+Title: Cold Case Captions
+; ColdCaseCaptionFormat: steady-karaoke-v5
+; DataFingerprint: c87c97b12c8d359f
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Bangers,180,&H00FFFFFF,&H00FBA018,&H000A0705,&H80000000,0,0,0,0,100,85,0,0,1,9,4,2,65,65,500,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.20,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k13}A{\k0} {\k33}PILOT
+Dialogue: 0,0:00:00.00,0:00:01.20,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k46} {\k46}RADIOED{\k0} {\k27}THAT
+Dialogue: 0,0:00:01.20,0:00:01.93,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k20}SHE{\k0} {\k20}WAS{\k0} {\k20}LOW
+Dialogue: 0,0:00:01.20,0:00:01.93,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k60} {\k13}ON
+Dialogue: 0,0:00:01.93,0:00:02.99,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k40}FUEL,{\k0} {\k20}AND
+Dialogue: 0,0:00:01.93,0:00:02.99,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k60} {\k26}THEN{\k0} {\k20}THE
+Dialogue: 0,0:00:02.99,0:00:04.18,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k20}SKY{\k0} {\k27}WENT
+Dialogue: 0,0:00:02.99,0:00:04.18,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k46} {\k73}SILENT.
+Dialogue: 0,0:00:04.18,0:00:06.57,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k27}JULY{\k0} {\k53}SECOND,
+Dialogue: 0,0:00:04.18,0:00:06.57,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k80} {\k53}NINETEEN{\k0} {\k106}THIRTY-SEVEN.
+Dialogue: 0,0:00:06.57,0:00:08.23,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k40}AMELIA
+Dialogue: 0,0:00:06.57,0:00:08.23,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k40} {\k46}EARHART{\k0} {\k20}AND{\k0} {\k60}NAVIGATOR
+Dialogue: 0,0:00:08.23,0:00:09.56,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k27}FRED{\k0} {\k40}NOONAN
+Dialogue: 0,0:00:08.23,0:00:09.56,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k66} {\k27}WERE{\k0} {\k40}FLYING
+Dialogue: 0,0:00:09.56,0:00:11.42,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k40}TOWARD{\k0} {\k27}TINY
+Dialogue: 0,0:00:09.56,0:00:11.42,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k66} {\k46}HOWLAND{\k0} {\k73}ISLAND.
+Dialogue: 0,0:00:11.42,0:00:12.61,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k20}THE{\k0} {\k40}FLIGHT
+Dialogue: 0,0:00:11.42,0:00:12.61,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k60} {\k26}FROM{\k0} {\k33}LAE,
+Dialogue: 0,0:00:12.61,0:00:13.81,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k20}NEW{\k0} {\k53}GUINEA,
+Dialogue: 0,0:00:12.61,0:00:13.81,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k73} {\k20}WAS{\k0} {\k27}OVER
+Dialogue: 0,0:00:13.81,0:00:15.20,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k20}TWO{\k0} {\k53}THOUSAND
+Dialogue: 0,0:00:13.81,0:00:15.20,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k73} {\k66}MILES.
+Dialogue: 0,0:00:15.20,0:00:16.33,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k46}HOWLAND{\k0} {\k20}WAS
+Dialogue: 0,0:00:15.20,0:00:16.33,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k66} {\k13}A{\k0} {\k33}SPECK
+Dialogue: 0,0:00:16.33,0:00:17.32,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k13}IN{\k0} {\k20}THE
+Dialogue: 0,0:00:16.33,0:00:17.32,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k33} {\k66}OCEAN.
+Dialogue: 0,0:00:17.32,0:00:18.65,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k13}A{\k0} {\k33}COAST
+Dialogue: 0,0:00:17.32,0:00:18.65,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k46} {\k33}GUARD{\k0} {\k53}CUTTER,
+Dialogue: 0,0:00:18.65,0:00:20.31,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k20}THE{\k0} {\k53}ITASCA,
+Dialogue: 0,0:00:18.65,0:00:20.31,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k73} {\k40}WAITED{\k0} {\k53}OFFSHORE
+Dialogue: 0,0:00:20.31,0:00:21.44,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k13}TO{\k0} {\k33}GUIDE{\k0} {\k20}HER
+Dialogue: 0,0:00:20.31,0:00:21.44,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k66} {\k46}IN.
+Dialogue: 0,0:00:21.44,0:00:22.70,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k20}HER{\k0} {\k33}RADIO
+Dialogue: 0,0:00:21.44,0:00:22.70,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k53} {\k46}SIGNALS{\k0} {\k27}GREW
+Dialogue: 0,0:00:22.70,0:00:23.76,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k53}STRONG,{\k0} {\k13}SO
+Dialogue: 0,0:00:22.70,0:00:23.76,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k66} {\k20}SHE{\k0} {\k20}WAS
+Dialogue: 0,0:00:23.76,0:00:24.43,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k0} {\k66}CLOSE.
+Dialogue: 0,0:00:24.43,0:00:25.56,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k20}BUT{\k0} {\k20}SHE
+Dialogue: 0,0:00:24.43,0:00:25.56,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k40} {\k53}REPORTED{\k0} {\k20}SHE
+Dialogue: 0,0:00:25.56,0:00:26.49,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k33}COULD{\k0} {\k20}NOT
+Dialogue: 0,0:00:25.56,0:00:26.49,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k53} {\k20}SEE{\k0} {\k20}THE
+Dialogue: 0,0:00:26.49,0:00:27.22,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k0} {\k73}ISLAND.
+Dialogue: 0,0:00:27.22,0:00:28.54,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k20}HER{\k0} {\k27}LAST
+Dialogue: 0,0:00:27.22,0:00:28.54,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k46} {\k47}MESSAGE{\k0} {\k40}PLACED
+Dialogue: 0,0:00:28.54,0:00:29.27,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k20}HER{\k0} {\k13}ON{\k0} {\k13}A
+Dialogue: 0,0:00:28.54,0:00:29.27,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k47} {\k27}LINE
+Dialogue: 0,0:00:29.27,0:00:31.00,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k46}RUNNING
+Dialogue: 0,0:00:29.27,0:00:31.00,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k46} {\k46}THROUGH{\k0} {\k80}HOWLAND.
+Dialogue: 0,0:00:31.00,0:00:32.59,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k27}THEN{\k0} {\k33}THERE
+Dialogue: 0,0:00:31.00,0:00:32.59,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k60} {\k20}WAS{\k0} {\k80}NOTHING.
+Dialogue: 0,0:00:32.59,0:00:33.92,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k20}THE{\k0} {\k27}NAVY
+Dialogue: 0,0:00:32.59,0:00:33.92,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k46} {\k53}SEARCHED{\k0} {\k33}ABOUT
+Dialogue: 0,0:00:33.92,0:00:35.38,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k13}A{\k0} {\k47}QUARTER
+Dialogue: 0,0:00:33.92,0:00:35.38,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k60} {\k46}MILLION{\k0} {\k40}SQUARE
+Dialogue: 0,0:00:35.38,0:00:36.51,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k33}MILES{\k0} {\k13}OF
+Dialogue: 0,0:00:35.38,0:00:36.51,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k47} {\k66}OCEAN.
+Dialogue: 0,0:00:36.51,0:00:37.97,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k13}IT{\k0} {\k33}FOUND{\k0} {\k13}NO
+Dialogue: 0,0:00:36.51,0:00:37.97,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k60} {\k86}WRECKAGE.
+Dialogue: 0,0:00:37.97,0:00:39.36,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k53}THEORIES{\k0} {\k20}SAY
+Dialogue: 0,0:00:37.97,0:00:39.36,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k73} {\k20}SHE{\k0} {\k46}CRASHED
+Dialogue: 0,0:00:39.36,0:00:40.36,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k13}AT{\k0} {\k33}SEA,{\k0} {\k13}OR
+Dialogue: 0,0:00:39.36,0:00:40.36,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k60} {\k40}LANDED
+Dialogue: 0,0:00:40.36,0:00:41.69,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k13}ON{\k0} {\k13}A{\k0} {\k40}REMOTE
+Dialogue: 0,0:00:40.36,0:00:41.69,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k66} {\k66}ATOLL.
+Dialogue: 0,0:00:41.69,0:00:42.88,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k47}NEITHER{\k0} {\k20}HAS
+Dialogue: 0,0:00:41.69,0:00:42.88,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k66} {\k27}EVER{\k0} {\k27}BEEN
+Dialogue: 0,0:00:42.88,0:00:43.81,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k0} {\k93}CONFIRMED.
+Dialogue: 0,0:00:43.81,0:00:45.20,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k20}SHE{\k0} {\k20}WAS
+Dialogue: 0,0:00:43.81,0:00:45.20,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k40} {\k53}DECLARED{\k0} {\k46}LEGALLY
+Dialogue: 0,0:00:45.20,0:00:47.13,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k27}DEAD{\k0} {\k13}IN
+Dialogue: 0,0:00:45.20,0:00:47.13,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k40} {\k53}NINETEEN{\k0} {\k100}THIRTY-NINE.
+Dialogue: 0,0:00:47.13,0:00:48.19,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k20}HER{\k0} {\k33}PLANE
+Dialogue: 0,0:00:47.13,0:00:48.19,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k53} {\k20}HAS{\k0} {\k33}NEVER
+Dialogue: 0,0:00:48.19,0:00:49.12,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k0} {\k27}BEEN{\k0} {\k66}FOUND.
