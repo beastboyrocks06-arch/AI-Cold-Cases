@@ -653,10 +653,10 @@
   ],
   "voiceover_generated": true,
   "slides_generated": true,
-  "video_generated": false,
-  "uploaded": false,
-  "youtube_id": "",
-  "video_url": "",
-  "uploaded_at": "",
-  "captions_generated": false
+  "video_generated": true,
+  "uploaded": true,
+  "youtube_id": "7KXc5585tl0",
+  "video_url": "https://www.youtube.com/watch?v=7KXc5585tl0",
+  "uploaded_at": "2026-12-06T05:26:55.334626+00:00",
+  "captions_generated": true
 }
