@@ -1,0 +1,116 @@
+{
+  "video_id": "mystery_oak_island_money_pit",
+  "title": "The Pit That Swallowed Treasure Hunters",
+  "description": "A 1795 discovery in Nova Scotia started two centuries of digging; no treasure has been confirmed.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "A teenager found a hollow in the ground, and two centuries of digging began.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of a lone oak tree above a shallow grassy hollow on a small island, soft evening light",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "Nova Scotia, seventeen ninety-five. Sixteen-year-old Daniel McGinnis noticed a dip in the ground beneath an oak.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of a small tree-covered island off a rocky Atlantic coast, calm bay, overcast",
+      "visual_spec": {
+        "highlight": [
+          "Nova Scotia"
+        ],
+        "markers": [
+          {
+            "label": "Oak Island",
+            "lat": 44.52,
+            "lon": -64.29
+          }
+        ],
+        "route": null
+      },
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "Legend says he and friends dug down and hit layers of logs at regular intervals.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of stacked old oak logs in a narrow dark earthen shaft, torch light",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "Later crews reported oak platforms every ten feet. Then the shaft flooded.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Silhouetted figures peering down a flooded timber-lined shaft by lantern light, over-the-shoulder view",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "Flood tunnels, pumps and steel drills followed. Six men have reportedly died in the search.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of a muddy excavation site with a rusted pump and a wooden derrick under grey sky",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "narration": "Drill cores have brought up odd fragments, but nothing confirmed as treasure.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of a drill core sample of wet clay and wood fragments on a metal tray, cold light",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "narration": "Theories range from pirate gold to lost manuscripts. None has solid evidence behind it.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of an old iron-bound wooden chest, lid closed, buried halfway in dark soil",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "narration": "Some geologists argue the Money Pit is just a natural sinkhole.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Low-angle shot of a damp limestone cavity opening in the ground, roots hanging overhead, diffuse daylight",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "narration": "After more than two hundred years, the pit has not given up one confirmed coin.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Distant silhouette of a lone person with a shovel standing beside an empty pit at dusk",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null
+}

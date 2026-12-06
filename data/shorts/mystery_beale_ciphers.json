@@ -1,0 +1,104 @@
+{
+  "video_id": "mystery_beale_ciphers",
+  "title": "Three Codes, One Buried Fortune",
+  "description": "A pamphlet from 1885 describes treasure in Virginia; only one of its three ciphers has ever been solved.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "Three coded pages describe gold and silver buried in Virginia, and only one has been solved.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Three yellowed blank paper sheets fanned out on an old wooden desk beside a candle, warm light",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "Eighteen eighty-five. A pamphlet appears in Lynchburg, Virginia, claiming to tell a story from the eighteen-twenties.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of a quiet nineteenth-century Virginia town street at dusk, gas lamps glowing, empty road",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "It says a man named Thomas Beale buried a fortune in Bedford County, and left locked messages behind.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Silhouette of a man in a long coat and hat burying a small iron box at the foot of a hill, wide shot",
+      "visual_spec": null,
+      "duration": 7,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "The second cipher was cracked using the Declaration of Independence as the key.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Extreme close-up of an old parchment with dense rows of handwritten-style marks, no readable words, soft side light",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "It describes nearly three thousand pounds of gold and five thousand pounds of silver.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of rough gold nuggets and dull silver bars piled in an open leather bag, lamp light",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "narration": "The other two ciphers, locating the vault and naming the owners, have never been solved.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Aerial view of rolling wooded Virginia hills under heavy fog, a single winding dirt road",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "narration": "Many researchers think the whole story is a hoax. Treasure hunters keep digging anyway.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Silhouetted figure with a shovel and lantern climbing a forested hill at night, side view",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "narration": "Treasure hunters have dug across Bedford County for generations.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of freshly dug holes scattered across a wooded hillside at dawn, mist",
+      "visual_spec": null,
+      "duration": 3,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "narration": "Real or hoax, two of the three ciphers remain unbroken.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a brass key lying on a blank folded paper, shallow depth of field, dim light",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null
+}

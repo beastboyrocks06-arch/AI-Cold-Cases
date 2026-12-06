@@ -1,0 +1,128 @@
+{
+  "video_id": "mystery_amelia_earhart",
+  "title": "Amelia Earhart's Last Radio Calls",
+  "description": "In 1937 Amelia Earhart and Fred Noonan vanished over the Pacific while flying to Howland Island.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "A pilot radioed that she was low on fuel, and then the sky went silent.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of an empty Pacific sky at dawn, thin clouds over calm open ocean, one tiny silver twin-engine aircraft far away in side view",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "July second, nineteen thirty-seven. Amelia Earhart and navigator Fred Noonan were flying toward tiny Howland Island.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of a remote Pacific coral atoll surrounded by deep blue water, bright midday light",
+      "visual_spec": {
+        "highlight": [],
+        "markers": [
+          {
+            "label": "Lae",
+            "lat": -6.73,
+            "lon": 146.99
+          },
+          {
+            "label": "Howland Island",
+            "lat": 0.81,
+            "lon": -176.62
+          }
+        ],
+        "route": [
+          [
+            -6.73,
+            146.99
+          ],
+          [
+            0.81,
+            -176.62
+          ]
+        ]
+      },
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "The flight from Lae, New Guinea, was over two thousand miles. Howland was a speck in the ocean.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a leather flight helmet and goggles resting on a wooden cockpit edge, warm morning light",
+      "visual_spec": null,
+      "duration": 7,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "A Coast Guard cutter, the Itasca, waited offshore to guide her in.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Side view of a white 1930s coast guard cutter on calm sea, thin smoke from its funnel, overcast morning",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "Her radio signals grew strong, so she was close. But she reported she could not see the island.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Extreme close-up of an old radio dial and brass knobs in a dim cockpit, soft amber glow",
+      "visual_spec": null,
+      "duration": 7,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "narration": "Her last message placed her on a line running through Howland. Then there was nothing.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Over-the-shoulder shot of a pilot in a leather jacket gripping a cockpit yoke, endless blue ocean through the windshield",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "narration": "The Navy searched about a quarter million square miles of ocean. It found no wreckage.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Aerial view of a vast empty ocean with white wave crests, a single grey navy ship tiny in the distance",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "narration": "Theories say she crashed at sea, or landed on a remote atoll. Neither has ever been confirmed.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Low-angle shot of a weathered palm trunk on a deserted sandy beach at dusk, still lagoon behind",
+      "visual_spec": null,
+      "duration": 7,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "narration": "She was declared legally dead in nineteen thirty-nine. Her plane has never been found.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of an empty hangar with a single shaft of dusty light on the bare concrete floor",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null
+}

@@ -1,0 +1,104 @@
+{
+  "video_id": "mystery_princes_in_the_tower",
+  "title": "The Princes Who Vanished From the Tower",
+  "description": "In 1483 two English princes disappeared from the Tower of London.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "Two English princes entered the Tower of London in fourteen eighty-three, and nobody saw them again.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide low-angle shot of a medieval stone tower rising into a grey dusk sky, torch glow in a narrow window",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "Edward the Fifth was twelve. His brother Richard was nine.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Two small boy silhouettes in medieval tunics at a stone window, back view, soft dusk light",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "Their father, Edward the Fourth, had just died, and their uncle Richard became Protector.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a heavy gold crown on a stone table in a dim chamber, candle light",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "Parliament declared the boys illegitimate. Their uncle took the crown.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of a medieval throne room with tall stone arches and long shadows",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "Through that summer the boys were seen playing in the Tower grounds. Then no more.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Distant small figures of two boys in a medieval courtyard with a grey stone wall, hazy light",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "narration": "Accusations that Richard had them killed started early, but no direct proof has been found.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Extreme close-up of a broken red wax seal on a blank parchment, candle light",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "narration": "In sixteen seventy-four, workmen found two skeletons in a box beneath a staircase.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a dusty old wooden box in a dark stone stairwell, one beam of light",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "narration": "They were placed in Westminster Abbey. Modern DNA testing has never been permitted.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of the vaulted interior of a Gothic abbey with columns and soft stained light, empty",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "narration": "Other suspects include the Duke of Buckingham and Henry Tudor. Nothing has been proven.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Silhouette of a hooded figure walking down a torchlit stone corridor, back view",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null
+}

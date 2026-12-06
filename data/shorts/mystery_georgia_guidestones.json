@@ -1,0 +1,104 @@
+{
+  "video_id": "mystery_georgia_guidestones",
+  "title": "The Monument Nobody Claimed",
+  "description": "The Georgia Guidestones were built in 1980 by an unknown sponsor and destroyed in 2022.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "A granite monument in a Georgia field carried ten rules for humanity, written by someone unknown.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Low-angle shot of a tall grey granite monument of upright slabs in a green field, blue sky",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "Nineteen eighty, Elbert County. A man calling himself R. C. Christian paid for it.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of a quiet rural Georgia hilltop with a grassy field, soft morning light",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "Both the name and the group he claimed to represent were never verified.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Silhouette of a man in a suit and hat standing in a granite quarry, seen from behind, hazy light",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "The slabs stood about nineteen feet tall, with the guides in eight modern languages.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Extreme close-up of smooth polished granite with fine chiseled lines, raking light",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "Four ancient scripts also appeared, including Babylonian cuneiform and Egyptian hieroglyphs.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of ancient-style wedge-shaped carvings in grey stone, warm side light",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "narration": "The first guide called for keeping humanity under five hundred million.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of the granite monument at sunrise with long shadows over a field",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "narration": "Over the years it drew conspiracy theories, protests and vandalism.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Distant silhouette of a few people standing in front of a large stone monument at dusk",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "narration": "In July twenty twenty-two, an explosion destroyed one slab. Authorities later demolished the rest.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Aerial view of an empty grassy field with a bare rectangular stone base, overcast",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "narration": "Nobody has been charged, and its creator remains unknown.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a lone cracked granite slab fragment lying in grass, cool light",
+      "visual_spec": null,
+      "duration": 3,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null
+}

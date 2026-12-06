@@ -1,0 +1,116 @@
+{
+  "video_id": "mystery_taos_hum",
+  "title": "The Hum Only Some People Can Hear",
+  "description": "Since the 1990s some residents of Taos, New Mexico have reported a low hum that investigators never traced.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "Some people in a New Mexico town hear a low hum that investigators could never trace.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of a quiet adobe town at dusk with distant mountains, a single lit window, still air",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "Taos, New Mexico, early nineteen nineties. Residents complained of a steady, low droning.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of a high desert valley with scattered homes and a ridge of dark mountains, hazy golden light",
+      "visual_spec": {
+        "highlight": [
+          "New Mexico"
+        ],
+        "markers": [
+          {
+            "label": "Taos",
+            "lat": 36.41,
+            "lon": -105.57
+          }
+        ],
+        "route": null
+      },
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "Some said it was like a distant diesel engine idling. Others felt it in their bones.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Medium shot of a person in bed at night seen from behind with hands over ears, soft blue moonlight",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "Only a small share of residents reported hearing it. Most heard nothing.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a pair of ears and hands covering them, soft side light, dark background",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "In nineteen ninety-three, scientists from national laboratories were brought in to investigate.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of a scientist in a jacket setting up a tripod with equipment in a desert field, side view, dusk",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "narration": "They measured sound, vibration and radio waves. They found no source that explained it.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Extreme close-up of a vintage microphone with foam cover in a night field, cold blue light",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "narration": "Similar hums have been reported in Bristol, England, and other places.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of a quiet English city street at night with wet pavement and streetlights",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "narration": "Theories include power lines, ringing in the ears, and natural vibrations in the ground.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Low-angle shot of tall steel power line pylons against a purple dusk sky",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "narration": "Decades later, the hum is heard by some, and explained for no one.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Silhouette of a person standing alone in a dark desert field looking at distant mountains",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null
+}

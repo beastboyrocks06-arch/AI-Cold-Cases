@@ -1,0 +1,116 @@
+{
+  "video_id": "mystery_rendlesham_forest",
+  "title": "Britain's Roswell",
+  "description": "In December 1980, US airmen reported strange lights in Rendlesham Forest, Suffolk.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "US airmen reported strange lights in an English forest, and a memo reached the government.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of a dark pine forest at night with a faint glowing light between the trunks, mist",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "December twenty-sixth, nineteen eighty. Rendlesham Forest, beside two NATO air bases in Suffolk.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of dense pine forest beside a flat airfield, pale winter dawn",
+      "visual_spec": {
+        "highlight": [
+          "England"
+        ],
+        "markers": [
+          {
+            "label": "Rendlesham Forest",
+            "lat": 52.09,
+            "lon": 1.43
+          }
+        ],
+        "route": null
+      },
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "Guards saw lights descend among the trees and went to investigate.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Silhouettes of two men in winter coats walking into a dark forest with flashlights, back view",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "They reported a glowing object, and three small depressions in the ground.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of three shallow dents in frosty forest soil, pale blue light",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "Two nights later, deputy base commander Charles Halt led a team with a tape recorder.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a vintage handheld tape recorder resting on a pine log, cold night light",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "narration": "His memo to Britain's Ministry of Defence described lights moving through the trees.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of dark trees with faint moving points of light between them, thin fog",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "narration": "Skeptics point to a lighthouse at Orford Ness, visible through the forest.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Low-angle shot of a tall striped lighthouse beam sweeping across a dark coastline at night",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "narration": "Others cite a fireball seen over southern England that night.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of a bright meteor streak over a dark countryside, quiet fields below",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "narration": "Some call it Britain's Roswell. No explanation satisfies everyone.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Silhouette of a lone person standing in a dark forest clearing looking up at a pale glow",
+      "visual_spec": null,
+      "duration": 3,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null
+}

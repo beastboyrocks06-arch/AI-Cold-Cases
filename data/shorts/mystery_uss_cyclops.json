@@ -1,0 +1,128 @@
+{
+  "video_id": "mystery_uss_cyclops",
+  "title": "The Navy Ship That Never Called for Help",
+  "description": "In 1918 the USS Cyclops vanished after leaving Barbados with over three hundred people aboard.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "A navy ship carrying more than three hundred people vanished without sending one distress call.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of a large grey early-twentieth-century cargo steamship alone on a flat sea, side view, hazy dusk",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "March nineteen eighteen. The USS Cyclops left Barbados, bound for Baltimore.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of a tropical Caribbean island coastline with turquoise water, bright midday sun",
+      "visual_spec": {
+        "highlight": [],
+        "markers": [
+          {
+            "label": "Barbados",
+            "lat": 13.1,
+            "lon": -59.6
+          },
+          {
+            "label": "Baltimore",
+            "lat": 39.29,
+            "lon": -76.61
+          }
+        ],
+        "route": [
+          [
+            13.1,
+            -59.6
+          ],
+          [
+            39.29,
+            -76.61
+          ]
+        ]
+      },
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "It was a massive collier, loaded with manganese ore from Brazil.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of heaps of dark heavy ore piled in a steel ship hold, harsh work light",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "Reports say it was overloaded, with a damaged engine.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of a cracked iron engine part coated in oil and rust, cold industrial light",
+      "visual_spec": null,
+      "duration": 3,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "It was last seen leaving Barbados. No radio call for help ever arrived.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Silhouette of a sailor in a peacoat at a ship's rail looking at a darkening horizon, side view",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "narration": "Navy searches found no wreckage, no lifeboats and no survivors.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Aerial view of rough grey Atlantic water with scattered whitecaps, empty to the horizon",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "narration": "It remains the largest loss of life in US Navy history not caused by combat.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a brass ship's bell hanging from a steel frame, damp sea mist, dim light",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "narration": "Theories include overloading, structural failure, or an enemy attack. Nothing has been proven.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Low-angle shot of a tall wave rising under a stormy sky, dark teal water",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "narration": "Despite the Navy's investigation, the Cyclops has never been found.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Underwater view of a dark empty ocean floor with a faint beam of light from above",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null
+}

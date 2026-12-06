@@ -1,0 +1,104 @@
+{
+  "video_id": "mystery_judge_crater",
+  "title": "The Judge Who Hailed a Taxi",
+  "description": "In 1930 New York judge Joseph Crater vanished after dinner and was never found.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "A New York judge stepped into a taxi and was never seen again.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Side view of a vintage black taxi cab pulling away from a curb on a rainy night, glowing street lamps",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "August sixth, nineteen thirty. Justice Joseph Crater finished dinner on West Forty-Fifth Street.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of a nineteen-thirties Manhattan street at dusk, warm restaurant windows, quiet sidewalk",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "He had bought a ticket to a Broadway show.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a blank cream-colored theater ticket stub on a dark wooden table, lamp light",
+      "visual_spec": null,
+      "duration": 3,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "He climbed into a taxi, and nothing more is known.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Silhouette of a man in a hat and suit seen from behind, hand on the door of a taxi, night street",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "Police were not notified for weeks, and the trail went cold.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Empty wooden desk in a dim nineteen-thirties police office, a single desk lamp, dusty light",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "narration": "Days earlier, he had reportedly withdrawn thousands of dollars and cleared files from his office.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of an open empty cardboard file box on a wooden desk, warm window light",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "narration": "A grand jury heard many witnesses. Theories included corruption and a secret life.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Low-angle shot of an empty courtroom with a tall wooden bench and shafts of light through high windows",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "narration": "He was declared legally dead in nineteen thirty-nine.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of a rubber stamp and an ink pad on a blank sheet of paper, cold light",
+      "visual_spec": null,
+      "duration": 3,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "narration": "No body has ever been found. No confession. No answer.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Distant silhouette of a man in a hat walking away down a foggy city street at night",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null
+}

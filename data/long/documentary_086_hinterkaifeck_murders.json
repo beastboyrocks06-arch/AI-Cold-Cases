@@ -1,0 +1,523 @@
+{
+  "video_id": "documentary_086_hinterkaifeck_murders",
+  "title": "The Hinterkaifeck Murders: Six Dead on a Lonely Bavarian Farm",
+  "description": "On 31 March 1922, six people were killed on a remote farm in Bavaria. This film follows the strange events before the attack, the discovery of the bodies and the suspects.",
+  "category": "documentary",
+  "aspect_ratio": "16:9",
+  "target_duration_minutes": 10,
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [
+    {
+      "name": "The Gruber family",
+      "description": "a stern elderly farm couple and a woman with two small children in plain 1920s Bavarian rural clothes, shown only from far away or behind, never their faces"
+    }
+  ],
+  "research_summary": {
+    "mystery_type": "UNSOLVED_CRIME",
+    "central_question": "Who killed the Gruber family and their maid at Hinterkaifeck in 1922?",
+    "confirmed_facts": [
+      "Six people killed on the evening of 31 March 1922 at Hinterkaifeck, about 70 km north of Munich",
+      "Victims: Andreas and Cäzilia Gruber, daughter Viktoria Gabriel, her children Cäzilia (7) and Josef (2), and maid Maria Baumgartner",
+      "Weapon: a mattock belonging to the farm; bodies discovered 4 April 1922",
+      "Strange events before the attack: a quit maid, an unexplained Munich newspaper, footprints in the snow",
+      "Skulls sent to Munich for clairvoyant examination; family buried without heads"
+    ],
+    "disputed_or_speculative": [
+      "Lorenz Schlittenbauer as suspect (never charged)",
+      "Unknown stranger",
+      "Karl Gabriel survival (legend)",
+      "Local killer who knew the family"
+    ],
+    "unresolved_questions": [
+      "Identity of the killer",
+      "Whether the killer stayed on the farm after the murders",
+      "Motive"
+    ],
+    "sources": [
+      "Wikipedia: Hinterkaifeck murders",
+      "Mental Floss",
+      "All That's Interesting",
+      "Historic Mysteries",
+      "t-online and web.de reports (in German)"
+    ]
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "chapter": "THE HOOK",
+      "narration": "On the morning of the fourth of April, nineteen twenty-two, a group of men walked into a barn at a remote farmstead in Bavaria, Germany. Under a pile of hay, they found four bodies. In the house, they found two more.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A lonely Bavarian farmstead with a large timber barn on a flat field under a heavy grey sky, wide shot, cold light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "chapter": "THE HOOK",
+      "narration": "The dead were the entire Gruber family, and their new maid. They had been killed days earlier, with a farm tool, on a property where nobody had heard a thing.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "A heavy old farm mattock leaning against a wooden wall in a dim barn, close-up, side light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "chapter": "THE HOOK",
+      "narration": "Strangely, the farm showed signs that someone had stayed on after the killings. The animals had been fed, and smoke had been seen rising from the chimney. More than a century later, no one has been convicted.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A thin line of smoke rising from the chimney of an isolated farmhouse in winter, wide shot, grey light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "chapter": "THE HOOK",
+      "narration": "Who would murder six people on a lonely farm, and then, by some accounts, stay on among the bodies for days afterwards?",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A snow-covered Bavarian field with a single line of footprints leading toward a distant farmhouse, wide shot, dusk.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "chapter": "THE BACKGROUND",
+      "narration": "Hinterkaifeck was a farmstead about seventy kilometres north of Munich, near the village of Waidhofen. It was built around eighteen sixty-three, and it stood alone at the edge of a forest, a long walk from its nearest neighbours.",
+      "visual_type": "MAP",
+      "image_prompt": "A lonely farmhouse with a timber barn at the edge of a dark forest, aerial view, overcast light.",
+      "visual_spec": {
+        "highlight": [
+          "Germany: Bavaria"
+        ],
+        "markers": [
+          {
+            "label": "Hinterkaifeck",
+            "lat": 48.59,
+            "lon": 11.32
+          },
+          {
+            "label": "Munich",
+            "lat": 48.14,
+            "lon": 11.58
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "chapter": "THE BACKGROUND",
+      "narration": "The farm belonged to Andreas Gruber, who was about sixty-three, and his wife Cäzilia, who was seventy-two. Their daughter Viktoria lived with them, with her two children, Cäzilia, who was seven, and Josef, who was two.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "An elderly farm couple in plain rural clothing standing in the doorway of a farmhouse, seen from far away, dusk.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "chapter": "THE BACKGROUND",
+      "narration": "Viktoria was a widow. Her husband, Karl Gabriel, had been reported killed in the First World War at the Battle of Arras, in December nineteen fourteen. Her daughter was born a few weeks later.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A woman in a dark dress standing at a kitchen window looking out at a snowy yard, seen from behind, soft light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "chapter": "THE BACKGROUND",
+      "narration": "The Grubers were known to keep to themselves. In nineteen fourteen, he and Viktoria were convicted of incest. Neighbours kept their distance, and the family seldom welcomed visitors.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A heavy closed wooden gate in front of a rural farmyard at dusk, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "chapter": "WHAT HAPPENED",
+      "narration": "In the months before the murders, strange things happened. The family's maid left in the autumn of nineteen twenty-one. She said the house was haunted, because she had heard odd sounds in the attic.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A narrow wooden attic stairway leading into darkness, seen from below, one dim shaft of light, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 10,
+      "chapter": "WHAT HAPPENED",
+      "narration": "In March nineteen twenty-two, Andreas found a Munich newspaper on the farm. He had not bought it, and no one in the family had. He also found a broken lock on the machine shed, and strange footprints in the snow leading from the forest toward the farm.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Fresh footprints in deep snow leading from a dark forest edge toward a barn, close-up, low angle, blue light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 19,
+      "image_generated": false
+    },
+    {
+      "scene_id": 11,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The family also heard footsteps in the attic at night. Andreas searched the buildings, and found nothing. According to accounts, the house key could not be found, and he did not report these events to the police.",
+      "visual_type": "OBJECT",
+      "image_prompt": "An old iron house key hanging from a nail on a bare wooden wall, close-up, dim light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 12,
+      "chapter": "WHAT HAPPENED",
+      "narration": "On the afternoon of Friday, the thirty-first of March, a new maid, Maria Baumgartner, arrived at the farm. She was one of the last people to see the family alive, and she slept in the house that night.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A woman carrying a small bundle walking along a muddy country lane toward a distant farm, seen from behind, dusk.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 13,
+      "chapter": "WHAT HAPPENED",
+      "narration": "That evening, the family was killed one at a time. Police later concluded that the killer, or killers, lured them into the barn, and struck each of them on the head with a mattock belonging to the farm. Then they killed Maria and the little boy, Josef, in the house.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A large dark timber barn at night with a single faint lantern glow behind the door, wide shot, cold light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 20,
+      "image_generated": false
+    },
+    {
+      "scene_id": 14,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The bodies of the four adults and the girl in the barn were covered with hay. Josef lay in his cot in the house. The attack was brutal, and it seemed to be carried out with a calm that suggested the killer knew the family and the farm.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "A pile of loose straw on a wooden barn floor with a pitchfork resting beside it, close-up, dim light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 19,
+      "image_generated": false
+    },
+    {
+      "scene_id": 15,
+      "chapter": "THE INVESTIGATION",
+      "narration": "For four days, nobody noticed. On the first of April, two coffee salesmen visited and saw no one. The little girl, Cäzilia, was missing from school, and on Sunday the family did not turn up to church, though Viktoria sang in the choir.",
+      "visual_type": "TIMELINE",
+      "image_prompt": "A small village church on a hill under a grey spring sky, wide shot.",
+      "visual_spec": {
+        "events": [
+          {
+            "date": "1922-03-31",
+            "label": "Murders at Hinterkaifeck"
+          },
+          {
+            "date": "1922-04-01",
+            "label": "Coffee salesmen find no one"
+          },
+          {
+            "date": "1922-04-02",
+            "label": "Family absent from church"
+          },
+          {
+            "date": "1922-04-04",
+            "label": "Bodies discovered"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 17,
+      "image_generated": false
+    },
+    {
+      "scene_id": 16,
+      "chapter": "THE INVESTIGATION",
+      "narration": "On the morning of the fourth of April, a mechanic named Albert Hofner arrived to repair an engine. He found the farm silent. He alerted neighbours, including Lorenz Schlittenbauer, and a group went to search the buildings.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Three men in rural coats walking toward a silent farmhouse across a muddy yard, seen from behind, grey light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 17,
+      "chapter": "THE INVESTIGATION",
+      "narration": "In the barn, they found the bodies. In the house, they found Maria and Josef. Reports say the cattle had been fed and the animals tended, and that smoke had been seen from the chimney in the days after the murders.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A farmhouse chimney with faint smoke above a snow-covered roof, low angle, grey sky.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 18,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Doctor Johann Baptist Aumüller carried out the autopsies the next day. He concluded that all six had died from blows to the head, and that the little boy had been attacked in his cot.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A small rural examination room with a plain wooden table and a lamp, wide shot, cool light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 19,
+      "chapter": "THE INVESTIGATION",
+      "narration": "The investigation was thorough but confused. Police interviewed more than a hundred people. Over the years, authorities considered more than a hundred suspects, but no suspect was ever charged.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A rural 1920s police office with a wooden desk, a lamp and a heap of files, seen from the side, warm light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 20,
+      "chapter": "THE INVESTIGATION",
+      "narration": "One man who passed the farm the day after the murders said he met a person carrying a lantern near the buildings. Because of the glare, he could not see the face. Nobody has been able to say who that person was, or whether the meeting was real.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "A figure holding a glowing lantern on a dark country road, far away, silhouette, fog, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 19,
+      "image_generated": false
+    },
+    {
+      "scene_id": 21,
+      "chapter": "THE INVESTIGATION",
+      "narration": "In an unusual step, the victims' skulls were sent to Munich, where clairvoyants were asked to examine them. The consultation produced nothing useful, and the skulls were later lost. The family was buried without their heads.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A small village cemetery with plain wooden crosses in snow at dusk, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 22,
+      "chapter": "THE EVIDENCE",
+      "narration": "The mattock is the main physical evidence. It was found hidden in the attic, and it belonged to the farm. It shows the weapon came from the property, but it carries no clear sign of who used it.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "A rusted heavy iron farm tool lying across a wooden beam, close-up, hard side light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 23,
+      "chapter": "THE EVIDENCE",
+      "narration": "A penknife was also found in the hay in the barn. Nothing in the records links it to any suspect.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A small old folding penknife lying half buried in loose straw on a barn floor, close-up, dim light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 8,
+      "image_generated": false
+    },
+    {
+      "scene_id": 24,
+      "chapter": "THE EVIDENCE",
+      "narration": "The Munich newspaper, the broken lock and the footprints suggest someone had been on the farm before the murders. But Andreas never reported them, and the source of the newspaper was never established.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "A folded old printed sheet on a farm table beside an oil lamp, close-up, dim light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 25,
+      "chapter": "THE EVIDENCE",
+      "narration": "The most disturbing clue is that someone seems to have lingered. The cattle were fed, and smoke was seen from the chimney. If true, the killer stayed among the bodies for several days, which points to someone who felt secure on the farm.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A battered farmhouse stove with embers glowing in a dim kitchen, close-up, warm light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 17,
+      "image_generated": false
+    },
+    {
+      "scene_id": 26,
+      "chapter": "THE EVIDENCE",
+      "narration": "Even this evidence is contested. These accounts come from witnesses, not from physical evidence, and they cannot be fully checked today.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "A magnifying glass resting on a pile of worn case folders on a rural desk, close-up, soft lamp light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 8,
+      "image_generated": false
+    },
+    {
+      "scene_id": 27,
+      "chapter": "THE THEORIES",
+      "narration": "The suspect most often named is Lorenz Schlittenbauer, a neighbour who helped find the bodies. He had been in a relationship with Viktoria, and had disputed whether he was the father of her son Josef.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A man in a rural coat and hat standing alone in a farmyard, seen from far away, dusk, no face visible.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 28,
+      "chapter": "THE THEORIES",
+      "narration": "Schlittenbauer was questioned, and he was a suspect for years. But he was never convicted. Later police students concluded that the evidence could point to one man, but nothing was proved.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A bare courtroom bench in a small rural German court, wide shot, soft light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 29,
+      "chapter": "THE THEORIES",
+      "narration": "A second theory says the killer was a stranger, perhaps a drifter or burglar, who had been hiding on the farm. This fits the strange events before the murders, but it does not explain why the family would be killed one by one with such calm.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A lonely figure walking along a dark country road at dusk, seen from far away, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 18,
+      "image_generated": false
+    },
+    {
+      "scene_id": 30,
+      "chapter": "THE THEORIES",
+      "narration": "A third theory points to Karl Gabriel, Viktoria's husband, whose body was never recovered from Arras. Some believe he survived and returned. But there is no evidence that he did, and most historians treat this as a legend.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A soldier's silhouette standing at the edge of a snowy field at dusk, far away, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 31,
+      "chapter": "THE THEORIES",
+      "narration": "A fourth theory concerns the family itself. The Grubers had enemies, and their history made them targets for gossip. Some have argued that the killer came from the village and knew their secrets. This remains speculation.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A quiet Bavarian village street at dusk with small houses and a single lit window, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 32,
+      "chapter": "THE THEORIES",
+      "narration": "The paranormal story, that the house was haunted, is a popular part of the legend. But the sounds in the attic, if real, may have come from someone hiding there.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A dark attic with slatted light falling across old crates, wide shot, low angle.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 33,
+      "chapter": "THE THEORIES",
+      "narration": "Others have suggested a hidden family dispute or revenge. The village knew of the Grubers' secrets, and one villager may have felt wronged. But no evidence connects any one person to the killings, and many suspects were questioned and released.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A quiet village lane between old timber houses at dusk with no people, wide shot, grey light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 34,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is settled is limited. Six people were killed on the thirty-first of March, nineteen twenty-two, with a mattock belonging to the farm. The killer has never been identified, and no one has been convicted.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A Bavarian field in early spring with a bare tree and a low grey sky, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 35,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "In two thousand and seven, students at the police academy in Fürstenfeldbruck reviewed the case using modern techniques. They concluded that clues pointed to a particular man, but the case remained unresolved.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "A group of students seated at a long table with case files in a bright modern classroom, seen from the back, cool light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 36,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "The farmhouse was later demolished, and a small memorial now stands at the site in Waidhofen. The case is still one of the most famous unsolved crimes in German history.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A small stone memorial on an open field with fresh flowers, wide shot, soft morning light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 37,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "Several times, the case has been reopened. Each new review has raised new theories, but none has produced a confession, a weapon linked to a person, or a witness who saw the crime. The lack of those three things is why it remains unsolved.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "A reading lamp and an open folder on a plain desk in a quiet office, close-up, warm light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 18,
+      "image_generated": false
+    },
+    {
+      "scene_id": 38,
+      "chapter": "THE CONCLUSION",
+      "narration": "Behind the legend, there were six real people, a family and a young maid on her first night. Their story is one of fear, secrets and a farm too far from help.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Six small candles burning on a plain stone ledge, close-up, soft light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 39,
+      "chapter": "THE CONCLUSION",
+      "narration": "A century on, the farm is gone, and the questions remain. Someone walked across that snow in March nineteen twenty-two, and left no name.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A single line of footprints crossing a snowy field toward a distant forest, wide shot, soft dusk.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null,
+  "captions_generated": false
+}

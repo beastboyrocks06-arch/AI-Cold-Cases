@@ -1,0 +1,104 @@
+{
+  "video_id": "mystery_kaspar_hauser",
+  "title": "The Boy Who Appeared From Nowhere",
+  "description": "In 1828 Kaspar Hauser appeared in Nuremberg, said he had been held captive, and was fatally stabbed in 1833.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "A teenager appeared in a German city, barely able to speak, clutching a letter.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Silhouette of a thin teenage boy in worn clothes standing in a cobbled square at dusk, back view",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "Nuremberg, eighteen twenty-eight. Kaspar Hauser seemed to be about sixteen.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of a quiet nineteenth-century German city street with half-timbered houses, evening light",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "He could write little more than his name. The letter said he had been raised in secret.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a folded sealed blank paper letter in a pair of small hands, dim candle light",
+      "visual_spec": null,
+      "duration": 7,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "He later said he had spent years alone in a dark cell.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Extreme close-up of a rough straw bed in a bare stone cell, one narrow beam of light",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "He was taken in and educated, and soon much of Europe was talking about him.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of a bright schoolroom with a wooden desk and chalkboard, soft window light",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "narration": "In eighteen thirty-three, a stranger stabbed him in a garden in Ansbach.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Silhouette of a figure in a long coat walking away through a misty park at dusk, wide shot",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "narration": "A note in mirror writing was found nearby. He died days later.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of a small blank paper scrap on dark earth, cool shadow",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "narration": "Rumors said he was a prince of Baden, swapped at birth.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of an ornate gold crown on a dark velvet cushion, spotlight",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "narration": "DNA tests in two thousand two were inconclusive. His origin remains unsolved.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of a quiet old graveyard with a simple stone cross, fog",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null
+}

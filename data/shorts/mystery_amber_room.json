@@ -1,0 +1,104 @@
+{
+  "video_id": "mystery_amber_room",
+  "title": "The Room of Amber That Vanished",
+  "description": "The Amber Room, gift to Peter the Great, disappeared during World War II and has never been recovered.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "A room made of amber vanished at the end of World War Two, and it has never been found.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of glowing honey-colored amber panels with ornate gold frames, warm candle light",
+      "visual_spec": null,
+      "duration": 7,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "Prussia gave the panels to Russia's Peter the Great in seventeen sixteen.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of a baroque palace hall with tall windows and polished floors, soft daylight",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "Over the years, it grew into a room covering walls with about six tons of amber.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Medium shot of a craftsman in an apron fitting a glowing amber panel onto a wall, side view",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "In nineteen forty-one, German troops dismantled it in about thirty-six hours.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of wooden crates stacked in an empty ornate palace hall, harsh light",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "They shipped it to Königsberg, where it was displayed in a castle museum.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of a glowing amber mosaic panel in a glass case, museum spotlight",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "narration": "After the bombing and capture of Königsberg in nineteen forty-five, the trail ends.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Wide shot of a ruined castle at dusk with smoke and broken walls, grey sky",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "narration": "Some say the panels burned, some that they were hidden in a mine or bunker.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a dusty wooden crate in a dark underground tunnel, single lantern light",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "narration": "Searches have pointed to bunkers, castles and sunken ships. None has produced the room.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Aerial view of dark forest with a faint concrete bunker entrance in a hillside, overcast",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "narration": "Russia finished a replica in two thousand three. The original is still lost.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a bright amber panel with gold leaf edging under chandelier light",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null
+}

@@ -1,0 +1,517 @@
+{
+  "video_id": "documentary_083_beaumont_children",
+  "title": "The Beaumont Children: Three Siblings Vanish From an Adelaide Beach",
+  "description": "On Australia Day 1966, three children left home for Glenelg Beach and never returned. This film follows the witnesses, the search and the theories in Australia's most famous missing persons case.",
+  "category": "documentary",
+  "aspect_ratio": "16:9",
+  "target_duration_minutes": 10,
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [
+    {
+      "name": "The Beaumont children",
+      "description": "three small children aged nine, seven and four in 1960s summer clothes, shown only as distant silhouettes or from behind, never their faces"
+    }
+  ],
+  "research_summary": {
+    "mystery_type": "DISAPPEARANCE",
+    "central_question": "What happened to Jane, Arnna and Grant Beaumont after they were last seen at Glenelg Beach on 26 January 1966?",
+    "confirmed_facts": [
+      "Jane (9), Arnna (7) and Grant (4) left home in Somerton Park around 9:45 am on 26 January 1966",
+      "Witnesses saw them at Colley Reserve with a tall man with fair hair, mid-thirties",
+      "Parents reported them missing about 5:30 pm; Patawalonga Boat Haven drained 29 January",
+      "Croiset search in November 1966 found nothing; hoax letters from Dandenong in 1968",
+      "Nancy Beaumont died in September 2019"
+    ],
+    "disputed_or_speculative": [
+      "Stranger abduction",
+      "Link to 1973 Adelaide Oval disappearances",
+      "Suspect claims from a family in Glenelg (no charges)",
+      "Drowning (considered unlikely)"
+    ],
+    "unresolved_questions": [
+      "What happened to the children",
+      "Who the man at Colley Reserve was"
+    ],
+    "sources": [
+      "Wikipedia: Disappearance of the Beaumont children",
+      "Canberra Times and AAP reports",
+      "NBC News and People features"
+    ]
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "chapter": "THE HOOK",
+      "narration": "At a quarter to ten on the morning of the twenty-sixth of January, nineteen sixty-six, three children left their home in Somerton Park, Adelaide, and boarded a bus to Glenelg Beach. It was Australia Day, and the weather was hot. They were never seen again.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A sunny 1960s Australian beach with golden sand and a long jetty, nearly empty, wide shot, bright morning light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 18,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "chapter": "THE HOOK",
+      "narration": "Jane was nine, Arnna was seven, and Grant was four. Their mother gave them money for the bus and lunch. Witnesses later reported seeing them with a tall man with fair hair and a thin, sun-tanned face.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Three small children walking along a beachside path, seen from far away as silhouettes, 1960s, bright light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "chapter": "THE HOOK",
+      "narration": "Their disappearance remains one of the most famous unsolved cases in Australia. More than sixty years on, no one has been convicted, and the children have never been found.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "An empty bus stop shelter near a beach at midday, long shadows, wide shot, 1960s Australia.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "chapter": "THE BACKGROUND",
+      "narration": "The Beaumont family lived in Somerton Park, a suburb of Adelaide in South Australia. Jim Beaumont, a former serviceman, worked as a salesman and had been a taxi driver. His wife, Nancy, looked after the home and their children.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A row of modest 1960s Australian suburban houses with tidy lawns, wide shot, warm afternoon light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "chapter": "THE BACKGROUND",
+      "narration": "Glenelg was a popular beachside suburb, a short bus ride away. The children often went there, and Jane, the eldest, was trusted to look after her younger sister and brother.",
+      "visual_type": "MAP",
+      "image_prompt": "A coastal suburb with a long timber jetty reaching into calm blue water, aerial view, bright light.",
+      "visual_spec": {
+        "highlight": [
+          "Australia: South Australia"
+        ],
+        "markers": [
+          {
+            "label": "Somerton Park",
+            "lat": -34.99,
+            "lon": 138.52
+          },
+          {
+            "label": "Glenelg Beach",
+            "lat": -34.98,
+            "lon": 138.51
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "chapter": "THE BACKGROUND",
+      "narration": "In the nineteen sixties, many Australian parents let children roam freely. A trip to the beach unaccompanied was not unusual, and the idea that a child could be abducted in daylight felt remote.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Children's sandals and a rolled towel left on a wooden bench near a beach, close-up, warm light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "chapter": "THE BACKGROUND",
+      "narration": "On the twenty-fifth of January, Jim left on a three-day sales trip to Snowtown, north of Adelaide. The next day, the children asked their mother if they could go to the beach again.",
+      "visual_type": "TIMELINE",
+      "image_prompt": "A quiet 1960s car parked on a rural South Australian road at dusk, side view, wide shot.",
+      "visual_spec": {
+        "events": [
+          {
+            "date": "1966-01-25",
+            "label": "Jim leaves for Snowtown"
+          },
+          {
+            "date": "1966-01-26",
+            "label": "Children leave for Glenelg"
+          },
+          {
+            "date": "1966-01-29",
+            "label": "Boat haven drained"
+          },
+          {
+            "date": "1966-11-08",
+            "label": "Croiset arrives"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Nancy gave the children six shillings for the bus and for food. They caught a bus at about a quarter to ten and reached Glenelg in the late morning.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A 1960s city bus pulling away from a suburban stop, three-quarter view, bright sunshine.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Several witnesses reported seeing the three children at Colley Reserve, a grassy park beside the beach. They were playing with a man, described as in his mid-thirties, tall, with fair to light brown hair and a thin face.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A green grassy park with a few shade trees beside a beach on a hot afternoon, wide shot, 1960s.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 10,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Witnesses said the children appeared relaxed in his company. One witness remembered Jane carrying an airline bag, and the group seemed comfortable with each other.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A tall man and three small children seen from far away on a grassy area beside the sea, silhouettes, hazy light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 11,
+      "chapter": "WHAT HAPPENED",
+      "narration": "According to reports, the children later went to a bakery. A shop assistant said one of them paid with more money than their mother had given, and bought pies, which Nancy said the children would not normally eat.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A white paper bakery bag on a wooden counter beside a small coin, close-up, warm light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 12,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The children had been expected home on a bus around midday or early afternoon. When they did not arrive, Nancy waited at the bus stop, and the family searched the streets and visited friends' houses.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A quiet bus stop in a suburban street at dusk, empty bench, wide shot, warm streetlight.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 13,
+      "chapter": "WHAT HAPPENED",
+      "narration": "At about five-thirty in the afternoon, the parents reported the children missing at Glenelg police station. A search began that night.",
+      "visual_type": "TIMELINE",
+      "image_prompt": "A small 1960s police station with a single lit window at dusk, wide shot.",
+      "visual_spec": {
+        "events": [
+          {
+            "date": "1966-01-26",
+            "label": "09:45 children leave home"
+          },
+          {
+            "date": "1966-01-26",
+            "label": "17:30 parents report them missing"
+          },
+          {
+            "date": "1966-01-29",
+            "label": "Patawalonga Boat Haven drained"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 8,
+      "image_generated": false
+    },
+    {
+      "scene_id": 14,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Police and volunteers searched the beach, nearby streets and the water. Within a day, the case had become a national story, and tips flooded in.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Searchers walking in a line along a beach at dawn, seen from far away, 1960s, pale light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 15,
+      "chapter": "THE INVESTIGATION",
+      "narration": "On the twenty-ninth of January, the Patawalonga Boat Haven was drained after a woman said she had spoken with three children matching the description near the haven that evening. The search found nothing.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A drained boat harbour with exposed mud and tilted small boats, wide shot, grey light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 16,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Police released a sketch of the man seen with the children. They appealed for anyone who recognised him to come forward, and many people reported suspects, but none led to a charge.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A pencil on a blank sheet of paper on a detective's desk, close-up, lamp light, no drawing visible.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 17,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Within twenty-four hours, the police were inundated with tips. People insisted that a single abandoned flip-flop or a towel on the sand must be a clue. Every report had to be checked, and the flood of leads slowed the investigation.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A single child's flip-flop lying on pale sand near the waterline, close-up, hard sunlight.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 18,
+      "chapter": "THE INVESTIGATION",
+      "narration": "In November nineteen sixty-six, a Dutch psychic named Gerard Croiset was brought to Australia to help. He claimed to have a vision of where the children were buried. A search at the time, and another about thirty years later, found nothing, and the visit caused a furor in the press.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "A man in a dark suit walking on a beach with a stick, seen from far away, bright afternoon light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 20,
+      "image_generated": false
+    },
+    {
+      "scene_id": 19,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Two years later, in nineteen sixty-eight, the parents received two letters postmarked from Dandenong, Victoria. One was supposedly from Jane, and the other from a man who said he was keeping the children. They were thought to be hoaxes.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Two plain envelopes on a kitchen table in a 1960s home, close-up, soft daylight, no writing visible.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 20,
+      "chapter": "THE INVESTIGATION",
+      "narration": "There were no further letters. Sightings continued for years, and a Perth woman claimed to have lived next to the children in an isolated railway town, but the claim was never confirmed.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A lonely railway siding in an Australian desert town, wide shot, harsh sun.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 21,
+      "chapter": "THE EVIDENCE",
+      "narration": "The witness evidence is the strongest in the case. Several people independently described a man at Colley Reserve with the children, and the descriptions broadly agree.",
+      "visual_type": "COMPARISON_GRAPHIC",
+      "image_prompt": "Three blank sheets of paper fanned out on a detective's desk beside a pencil, close-up, soft light.",
+      "visual_spec": {
+        "items": [
+          {
+            "label": "Man's estimated age",
+            "value": "mid thirties"
+          },
+          {
+            "label": "Height",
+            "value": "tall"
+          },
+          {
+            "label": "Hair",
+            "value": "fair to light brown"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 22,
+      "chapter": "THE EVIDENCE",
+      "narration": "The bakery detail is more puzzling. Nancy said the children would not normally have eaten the food described, and that she had not given them enough money to pay for it. That suggests someone else may have been with them, or that the account was mistaken.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "A small paper bag of pastries sitting on a bench in sunlight, close-up.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 18,
+      "image_generated": false
+    },
+    {
+      "scene_id": 23,
+      "chapter": "THE EVIDENCE",
+      "narration": "No clothing, towels or belongings of the children were ever found. A single swimsuit or bag would have helped investigators. Their absence leaves nothing physical to examine.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "An empty sandy beach with a single small footprint trail leading toward the water, close-up, low sun.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 24,
+      "chapter": "THE EVIDENCE",
+      "narration": "The letters from Dandenong are the only communication that might have come from a perpetrator. But no one was ever found who could be tied to them, and they are widely believed to be a hoax.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "A postmark ink stamp resting on a worn wooden table beside a plain envelope, extreme close-up, side light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 25,
+      "chapter": "THE THEORIES",
+      "narration": "The most common theory is that the children were abducted by a stranger who first befriended them at the beach. The witness accounts support this, since they describe a friendly man who appeared to know how to talk with the children.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A tall figure in a light shirt standing beside three small figures near a beach park, far away, silhouettes.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 26,
+      "chapter": "THE THEORIES",
+      "narration": "A second theory links the case to the nineteen seventy-three disappearance of Joanne Ratcliffe and Kirste Gordon from the Adelaide Oval. A police sketch from that case looked strikingly like the sketch of the Beaumont suspect, but no firm link has been proved.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "An empty stadium in the late afternoon with long shadows across the grass, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 17,
+      "image_generated": false
+    },
+    {
+      "scene_id": 27,
+      "chapter": "THE THEORIES",
+      "narration": "Another theory points to a family with a connection to Glenelg. A man later told investigators that, as a teenager, he saw the children with his father in the backyard of their home. That claim has not led to any charges.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A small backyard with a clothesline and an old shed on a hot afternoon, wide shot, 1960s Australia.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 28,
+      "chapter": "THE THEORIES",
+      "narration": "Other names have been put forward, including convicted child killers. Police have examined several, and ruled out at least one, but no one has been proved to be the man seen at Colley Reserve.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A row of closed doors in an empty 1960s courthouse corridor, wide shot, cool light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 29,
+      "chapter": "THE THEORIES",
+      "narration": "On the twenty-fifth of August, nineteen seventy-three, eleven-year-old Joanne Ratcliffe and four-year-old Kirste Gordon vanished from a match at the Adelaide Oval. The two cases have been linked in the public mind ever since.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "The empty seats of a large sports ground at dusk, wide shot, low sun, 1970s feel.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 30,
+      "chapter": "THE THEORIES",
+      "narration": "Dieter Pfennig, convicted of the nineteen eighty-three murder of schoolgirl Louise Bell, has been named by some investigators as a person of interest in the Beaumont case. That remains a suggestion, not a finding.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A prison corridor with a single barred window and a long shadow on the floor, wide shot, cool light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 31,
+      "chapter": "THE THEORIES",
+      "narration": "Some people believe the children drowned and were swept out to sea. But three bodies in water would almost certainly have been found, and the witnesses who saw them in the afternoon make this explanation difficult.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A calm blue sea beyond a sandy shoreline at midday, wide shot, bright light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 32,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is settled is limited. Three children left home on the twenty-sixth of January, nineteen sixty-six, and were last seen at Glenelg. No bodies, belongings or confession have ever been found.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A beach at dusk with long shadows and an empty lifeguard tower, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 33,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "Nancy Beaumont died in September twenty nineteen, aged ninety-two, without learning what happened to her children. Jim Beaumont, her husband, has continued to hope for answers.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "An older woman's hands folded on a kitchen table, close-up, soft window light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 34,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "The case has never been closed. Cold cases like this one can be reopened if new evidence or new technology emerges.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "A police evidence shelf with sealed plain boxes under fluorescent light, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 8,
+      "image_generated": false
+    },
+    {
+      "scene_id": 35,
+      "chapter": "THE CONCLUSION",
+      "narration": "The Beaumont case changed Australian life. Parents began to supervise their children more closely, and communities came to view strangers differently. It marked the end of a certain kind of trust.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A parent holding a child's hand on a suburban street at dusk, seen from behind, warm light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 36,
+      "chapter": "THE CONCLUSION",
+      "narration": "Three children went to the beach on a summer morning, and the questions that followed have lasted a lifetime. Somewhere, someone knows what happened.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A bright summer beach at sunset with a long empty jetty, wide shot, golden light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null,
+  "captions_generated": false
+}

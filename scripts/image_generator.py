@@ -137,7 +137,7 @@ def main(video_type=None):
     if not ACCOUNT_ID or not API_TOKEN:
         raise RuntimeError("Missing Cloudflare credentials in environment variables.")
 
-    MAX_STORIES_PER_RUN = 3
+    MAX_STORIES_PER_RUN = 2
 
     json_files = get_story_files(video_type=video_type)
 

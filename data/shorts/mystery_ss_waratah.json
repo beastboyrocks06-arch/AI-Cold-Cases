@@ -1,0 +1,130 @@
+{
+  "video_id": "mystery_ss_waratah",
+  "title": "The Ship That Vanished Off South Africa",
+  "description": "In 1909 the Blue Anchor liner SS Waratah disappeared with 211 people aboard.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "A nearly new passenger ship vanished off South Africa with two hundred eleven people aboard.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of a large early-twentieth-century steamship on a rolling sea at dusk, side view, long smoke trail",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "The SS Waratah left Durban for Cape Town in July nineteen oh-nine.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of a rugged South African coastline with cliffs and surf, hazy light",
+      "visual_spec": {
+        "highlight": [
+          "South Africa"
+        ],
+        "markers": [
+          {
+            "label": "Durban",
+            "lat": -29.86,
+            "lon": 31.02
+          },
+          {
+            "label": "Cape Town",
+            "lat": -33.92,
+            "lon": 18.42
+          }
+        ],
+        "route": [
+          [
+            -29.86,
+            31.02
+          ],
+          [
+            -33.92,
+            18.42
+          ]
+        ]
+      },
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "The ship was less than a year old, and only on its second voyage.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a polished brass ship's compass in a wooden housing, warm light",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "One passenger left the ship at Durban, reportedly uneasy about its stability.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Silhouette of a man in a hat carrying a suitcase down a gangway toward a dock, side view",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "Another steamer, the Clan MacIntyre, reported seeing its smoke that night.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of a distant steamship's lights on a dark ocean under a stormy sky",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "narration": "A fierce storm hit. After that, the Waratah was never seen again.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Low-angle shot of a massive grey wave rising against a dark storm sky, white foam",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "narration": "Ships searched for months and found no trace.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Aerial view of an empty grey ocean with a single small search ship far away, overcast",
+      "visual_spec": null,
+      "duration": 3,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "narration": "Theories blame top-heaviness, a freak wave, or both.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a small wooden model ship tilting on a table, dim lamp light",
+      "visual_spec": null,
+      "duration": 3,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "narration": "More than a century later, the wreck of the Waratah has never been confirmed.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Underwater view of sandy seabed with a faint metal shape half buried, dim green light",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null
+}

@@ -1,0 +1,130 @@
+{
+  "video_id": "mystery_franklin_expedition",
+  "title": "129 Men Vanished in the Arctic",
+  "description": "Sir John Franklin's 1845 Arctic expedition disappeared; both ships were found decades later.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "One hundred twenty-nine men sailed into the Arctic. Not one came home.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of two tall wooden sailing ships frozen in pack ice under a low pale sun, side view",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "Sir John Franklin left England in eighteen forty-five, searching for the Northwest Passage.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of rugged grey Arctic coastline with broken sea ice, cold overcast light",
+      "visual_spec": {
+        "highlight": [
+          "Canada"
+        ],
+        "markers": [
+          {
+            "label": "London",
+            "lat": 51.5,
+            "lon": -0.12
+          },
+          {
+            "label": "King William Island",
+            "lat": 69.0,
+            "lon": -98.0
+          }
+        ],
+        "route": [
+          [
+            51.5,
+            -0.12
+          ],
+          [
+            69.0,
+            -98.0
+          ]
+        ]
+      },
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "His ships, Erebus and Terror, carried food for three years.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of wooden barrels and iron-banded crates stacked in a dim ship hold, lantern light",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "Two whalers saw them in Baffin Bay in July. No European ever saw them again.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Low-angle shot of tall icebergs in dark Arctic water at twilight, distant ship masts barely visible",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "Years later, searchers found a note in a stone cairn on King William Island.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of a small rusted metal canister half hidden between grey stones, frost on the rocks",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "narration": "It said Franklin had died in eighteen forty-seven, and the crews had abandoned both ships.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Distant silhouettes of men in heavy coats dragging a wooden boat across a vast snowfield, grey sky",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "narration": "Inuit accounts described starving men walking south across the ice.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of a lone snow-covered ridge with a small cairn of stones, blowing snow, pale light",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "narration": "Divers found Erebus in twenty fourteen and Terror in twenty sixteen, both preserved on the seabed.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Underwater shot of a ship's rusted anchor resting on a murky seabed, shafts of green light",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "narration": "Why the ships were deserted, and how each man died, is still debated.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Aerial view of a frozen bay with a thin dark crack in the ice, bleak overcast",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null
+}

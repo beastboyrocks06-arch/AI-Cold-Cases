@@ -59,7 +59,7 @@
       "archive_query": null,
       "scene_id": 1,
       "duration": 12,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "chapter": "THE HOOK",
@@ -70,7 +70,7 @@
       "archive_query": null,
       "scene_id": 2,
       "duration": 11,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "chapter": "THE HOOK",
@@ -81,7 +81,7 @@
       "archive_query": null,
       "scene_id": 3,
       "duration": 9,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "chapter": "THE BACKGROUND",
@@ -109,7 +109,7 @@
       "archive_query": null,
       "scene_id": 4,
       "duration": 11,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "chapter": "THE BACKGROUND",
@@ -120,7 +120,7 @@
       "archive_query": null,
       "scene_id": 5,
       "duration": 14,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "chapter": "THE BACKGROUND",
@@ -131,7 +131,7 @@
       "archive_query": null,
       "scene_id": 6,
       "duration": 11,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "chapter": "THE BACKGROUND",
@@ -142,7 +142,7 @@
       "archive_query": null,
       "scene_id": 7,
       "duration": 14,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "chapter": "THE BACKGROUND",
@@ -153,7 +153,7 @@
       "archive_query": null,
       "scene_id": 8,
       "duration": 12,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "chapter": "WHAT HAPPENED",
@@ -164,7 +164,7 @@
       "archive_query": null,
       "scene_id": 9,
       "duration": 13,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "chapter": "WHAT HAPPENED",
@@ -175,7 +175,7 @@
       "archive_query": null,
       "scene_id": 10,
       "duration": 11,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "chapter": "WHAT HAPPENED",
@@ -186,7 +186,7 @@
       "archive_query": null,
       "scene_id": 11,
       "duration": 12,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "chapter": "WHAT HAPPENED",
@@ -197,7 +197,7 @@
       "archive_query": "Adelaide railway station 1940s cloakroom photograph",
       "scene_id": 12,
       "duration": 15,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "chapter": "WHAT HAPPENED",
@@ -208,7 +208,7 @@
       "archive_query": null,
       "scene_id": 13,
       "duration": 11,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "chapter": "WHAT HAPPENED",
@@ -219,7 +219,7 @@
       "archive_query": null,
       "scene_id": 14,
       "duration": 15,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "chapter": "THE INVESTIGATION",
@@ -230,7 +230,7 @@
       "archive_query": null,
       "scene_id": 15,
       "duration": 14,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "chapter": "THE INVESTIGATION",
@@ -272,7 +272,7 @@
       "archive_query": null,
       "scene_id": 16,
       "duration": 14,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "chapter": "THE INVESTIGATION",
@@ -283,7 +283,7 @@
       "archive_query": null,
       "scene_id": 17,
       "duration": 10,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "chapter": "THE INVESTIGATION",
@@ -294,7 +294,7 @@
       "archive_query": null,
       "scene_id": 18,
       "duration": 12,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "chapter": "THE INVESTIGATION",
@@ -305,7 +305,7 @@
       "archive_query": null,
       "scene_id": 19,
       "duration": 12,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "chapter": "THE INVESTIGATION",
@@ -316,7 +316,7 @@
       "archive_query": null,
       "scene_id": 20,
       "duration": 15,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "chapter": "THE INVESTIGATION",
@@ -372,7 +372,7 @@
       "archive_query": null,
       "scene_id": 23,
       "duration": 17,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "chapter": "THE EVIDENCE",
@@ -383,7 +383,7 @@
       "archive_query": null,
       "scene_id": 24,
       "duration": 15,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "chapter": "THE EVIDENCE",
@@ -394,7 +394,7 @@
       "archive_query": null,
       "scene_id": 25,
       "duration": 13,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "chapter": "THE EVIDENCE",
@@ -405,7 +405,7 @@
       "archive_query": null,
       "scene_id": 26,
       "duration": 11,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "chapter": "THE EVIDENCE",
@@ -416,7 +416,7 @@
       "archive_query": null,
       "scene_id": 27,
       "duration": 10,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "chapter": "THE THEORIES",
@@ -449,7 +449,7 @@
       "archive_query": null,
       "scene_id": 28,
       "duration": 17,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "chapter": "THE THEORIES",
@@ -460,7 +460,7 @@
       "archive_query": null,
       "scene_id": 29,
       "duration": 16,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "chapter": "THE THEORIES",
@@ -471,7 +471,7 @@
       "archive_query": null,
       "scene_id": 30,
       "duration": 16,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "chapter": "WHAT WE KNOW TODAY",
@@ -482,7 +482,7 @@
       "archive_query": null,
       "scene_id": 31,
       "duration": 15,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "chapter": "WHAT WE KNOW TODAY",
@@ -520,7 +520,7 @@
       "archive_query": null,
       "scene_id": 32,
       "duration": 15,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "chapter": "WHAT WE KNOW TODAY",
@@ -542,7 +542,7 @@
       "archive_query": null,
       "scene_id": 33,
       "duration": 16,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "chapter": "WHAT WE KNOW TODAY",
@@ -553,7 +553,7 @@
       "archive_query": null,
       "scene_id": 34,
       "duration": 17,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "chapter": "THE CONCLUSION",
@@ -564,7 +564,7 @@
       "archive_query": null,
       "scene_id": 35,
       "duration": 13,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "chapter": "THE CONCLUSION",
@@ -575,7 +575,7 @@
       "archive_query": null,
       "scene_id": 36,
       "duration": 9,
-      "image_generated": false
+      "image_generated": true
     }
   ],
   "voiceover_generated": false,

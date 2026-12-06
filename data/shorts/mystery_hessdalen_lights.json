@@ -1,0 +1,116 @@
+{
+  "video_id": "mystery_hessdalen_lights",
+  "title": "The Valley of Unexplained Lights",
+  "description": "Mysterious lights have been reported in Norway's Hessdalen valley for decades and are still studied.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "In a quiet Norwegian valley, unexplained lights have been appearing for decades.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of a snowy Norwegian valley at night with a glowing orb above dark pines, still air",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "Hessdalen, central Norway. Reports surged in the early nineteen eighties, some weeks bringing about twenty sightings.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of a narrow snowy valley between dark forested ridges, deep blue twilight",
+      "visual_spec": {
+        "highlight": [
+          "Norway"
+        ],
+        "markers": [
+          {
+            "label": "Hessdalen",
+            "lat": 62.79,
+            "lon": 11.2
+          }
+        ],
+        "route": null
+      },
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "The lights were described as white, yellow or red, hovering or racing along the valley.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Silhouette of a person standing in a snowy field watching a glowing ball of light, back view",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "Some lasted seconds. Others stayed visible for over an hour.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a single bright warm glow reflected in a frozen puddle, dark background",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "In nineteen ninety-eight, researchers set up an automatic station to record them.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of a small wooden hut with antennas on a snowy hillside at dusk",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "narration": "Cameras and instruments have captured many glowing objects, but not all can be explained.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Extreme close-up of a camera lens reflecting a soft glowing orb, dark night",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "narration": "Ideas include burning dust, plasma, or unusual chemistry from the rock.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a rough dark mineral rock with faint glittering specks, cold light",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "narration": "Skeptics point to headlights and ordinary light sources.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Low-angle shot of a distant winding road with a single pair of headlights in a dark valley",
+      "visual_spec": null,
+      "duration": 3,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "narration": "Decades of study, and the valley still keeps its secret.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Distant lone silhouette beside a dark lake under a faint glowing sky, wide shot",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null
+}

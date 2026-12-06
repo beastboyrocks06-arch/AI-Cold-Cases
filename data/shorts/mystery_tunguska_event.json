@@ -1,0 +1,116 @@
+{
+  "video_id": "mystery_tunguska_event",
+  "title": "The Blast That Flattened a Forest",
+  "description": "In 1908 an explosion over Siberia flattened some eighty million trees; no crater was ever found.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "In nineteen oh-eight, something exploded over Siberia and flattened eighty million trees.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Aerial view of a vast Siberian pine forest with thousands of trees lying flat in one direction, hazy dawn light",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "June thirtieth, near the Tunguska River. The blast was heard hundreds of miles away.",
+      "visual_type": "MAP",
+      "image_prompt": "Wide shot of a remote Siberian river valley with dark taiga forest, low morning mist",
+      "visual_spec": {
+        "highlight": [
+          "Russia"
+        ],
+        "markers": [
+          {
+            "label": "Tunguska",
+            "lat": 60.89,
+            "lon": 101.89
+          }
+        ],
+        "route": null
+      },
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "Over two thousand square kilometers of forest lay flat, all pointing away from the center.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Overhead view of felled pine trunks fanning out like spokes across moss, soft grey light",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "Witnesses described a bright column of light in the sky, then a thunderous roar.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Distant silhouette of a small wooden hut under a huge glowing streak of light in a pale sky, wide shot",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "Yet when scientist Leonid Kulik arrived in nineteen twenty-seven, he found no crater.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of a flat boggy plain ringed by broken tree stumps, low clouds",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "narration": "At the center, a few trees still stood upright, stripped of their branches.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of a bare vertical tree trunk with no branches in a marsh, cold overcast light",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "narration": "Most scientists believe a stony asteroid or comet burst in the air, miles above the ground.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Low-angle view of a glowing fireball breaking apart high in a dark blue sky above a forest",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "narration": "That would explain the shockwave and the missing crater. But no large fragment has ever been confirmed.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of an empty swampy clearing with scattered charred stumps, evening haze",
+      "visual_spec": null,
+      "duration": 7,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "narration": "A blast far stronger than Hiroshima, and still no agreed culprit.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Silhouette of a lone figure standing in a flattened forest looking at a hazy orange sky, far away",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null
+}

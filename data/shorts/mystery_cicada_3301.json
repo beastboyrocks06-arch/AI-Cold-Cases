@@ -1,0 +1,104 @@
+{
+  "video_id": "mystery_cicada_3301",
+  "title": "The Internet Puzzle Nobody Finished",
+  "description": "In 2012 an anonymous puzzle called Cicada 3301 spread from the internet to posters in cities worldwide.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "In twenty twelve, an anonymous image appeared online, and thousands tried to solve it.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a glowing computer monitor showing a plain black screen with faint white noise in a dark room",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "January fourth, twenty twelve. A message board post said its authors wanted highly intelligent people.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of a dark bedroom with a lone desk and a glowing laptop, blue night light",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "Hidden inside the image was a text message that solvers had to decode.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Extreme close-up of pixels on a computer screen, dense grain of blue and white points, cold light",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "Each answer led to another puzzle, using ciphers, books and even Mayan numerals.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of an old leather book with a brass clasp lying open on a dark desk, lamp light",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "Then clues moved off the internet and onto posters stuck up in cities around the world.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of a rainy city street at night with a blank poster pasted on a lamp post, neon reflections",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "narration": "Solvers followed coordinates to phone numbers and web pages. Many dropped out as it grew harder.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Silhouette of a person holding a phone in a dark empty field at night, glow lighting their hands, side view",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "narration": "The puzzle returned in twenty thirteen and twenty fourteen, then went quiet.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of a deserted city square at dawn with a single blank poster fluttering, hazy light",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "narration": "The group never revealed who they were, or exactly what they wanted.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a hooded silhouette of a person seen from behind in front of a dark window, cold light",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "narration": "Some guess intelligence agencies, others a secret society. Nobody has confirmed either.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Dim hallway with a single door slightly open and light spilling out, empty and quiet",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null
+}

@@ -1,0 +1,460 @@
+{
+  "video_id": "documentary_084_kaspar_hauser",
+  "title": "Kaspar Hauser: The Boy Who Appeared From Nowhere in Nuremberg",
+  "description": "In 1828, a teenage boy appeared in Nuremberg claiming to have been raised in a dark cell. After several attacks on his life, he died of a stab wound in 1833. This film follows the evidence and the theories.",
+  "category": "documentary",
+  "aspect_ratio": "16:9",
+  "target_duration_minutes": 10,
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [
+    {
+      "name": "Kaspar Hauser",
+      "description": "a thin teenage boy in worn nineteenth century clothes, shown only from behind or at a distance, never his face"
+    }
+  ],
+  "research_summary": {
+    "mystery_type": "HISTORICAL_MYSTERY",
+    "central_question": "Who was Kaspar Hauser, and who stabbed him in Ansbach in 1833?",
+    "confirmed_facts": [
+      "Found in Nuremberg 26 May 1828 holding two papers; adopted by the city; taught by Friedrich Daumer from July 1828",
+      "Attacks in October 1829 and April 1830; Lord Stanhope became his guardian in 1831 and last saw him in January 1832",
+      "Stabbed in the Ansbach Court Garden on 14 December 1833; died 17 December; mirror-writing note found in a purse",
+      "2024 DNA study ruled out descent from the House of Baden"
+    ],
+    "disputed_or_speculative": [
+      "Lost prince of Baden (ruled out by 2024 DNA study)",
+      "Impostor or hoaxer",
+      "Self-inflicted wound",
+      "Abused foundling"
+    ],
+    "unresolved_questions": [
+      "Who Hauser was",
+      "Who, if anyone, stabbed him",
+      "Whether the cell story was true"
+    ],
+    "sources": [
+      "Wikipedia: Kaspar Hauser",
+      "Encyclopaedia Britannica",
+      "History Today: The Death of Caspar Hauser",
+      "Public Domain Review",
+      "Live Science"
+    ]
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "chapter": "THE HOOK",
+      "narration": "On the twenty-sixth of May, eighteen twenty-eight, a cobbler named George Weichmann saw a teenage boy standing unsteadily in a square in Nuremberg, Germany. The boy could barely walk, hardly speak, and held two folded papers in his hand.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A medieval German town square with half-timbered houses on a late spring afternoon, wide shot, soft light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "chapter": "THE HOOK",
+      "narration": "He was about sixteen. He said little beyond a few phrases, one of which he seemed to repeat without understanding. Over the next five years, the boy would become famous across Europe as Kaspar Hauser.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A thin teenage boy in worn clothes standing alone in a stone square, seen from behind, small figure, grey light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "chapter": "THE HOOK",
+      "narration": "He claimed to have grown up in a dark cell, never seeing another human face. He died of a stab wound in nineteen thirty-three. Who was he, and who wanted him gone?",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A narrow stone cell with a single small window high on the wall, empty, wide shot, dim light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "chapter": "THE BACKGROUND",
+      "narration": "Nuremberg in eighteen twenty-eight was a Bavarian city of medieval walls and towers, part of the Kingdom of Bavaria. It was a place where a strange boy could be found in a square and brought to a tower in the town's castle.",
+      "visual_type": "MAP",
+      "image_prompt": "An aerial view of a medieval walled German city with a castle on a hill, soft morning light.",
+      "visual_spec": {
+        "highlight": [
+          "Germany: Bavaria"
+        ],
+        "markers": [
+          {
+            "label": "Nuremberg",
+            "lat": 49.45,
+            "lon": 11.08
+          },
+          {
+            "label": "Ansbach",
+            "lat": 49.3,
+            "lon": 10.57
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "duration": 17,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "chapter": "THE BACKGROUND",
+      "narration": "The boy carried two papers. One was addressed to the captain of a cavalry squadron, Captain von Wessenig. It said the boy had been left at the writer's door as an infant, in eighteen twelve, and asked that he be taken in as a soldier.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Two folded sheets of aged paper on a wooden table in warm lamp light, close-up, no writing visible.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 18,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "chapter": "THE BACKGROUND",
+      "narration": "The second paper claimed to be from his mother, and was written to an earlier caretaker. Neither document named the boy's parents or his birthplace, and both seemed written by the same hand.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A pair of old creased papers lying side by side on a stone windowsill, close-up, soft daylight.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "chapter": "THE BACKGROUND",
+      "narration": "In nineteenth century Europe, noble houses guarded their succession carefully. A foundling with an unknown past was a source of curiosity, and rumour quickly suggested he might be of high birth.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A medieval stone palace corridor with a long carpet and tall windows, empty, wide shot, soft light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Hauser was taken to a prison tower in Nuremberg, where he was kept and watched. Officials noticed that he had very limited speech, walked awkwardly, and cried when he was left alone in the dark.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A round stone tower with a narrow door and a small barred window at dusk, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The town adopted him as a ward, and donors paid for his care. He was placed with the schoolmaster Friedrich Daumer in July eighteen twenty-eight, who taught him, and discovered that he had a talent for drawing.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A teacher and a young boy seated at a table with paper and pencils, seen from behind, warm candlelight.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 10,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Hauser learned quickly. Within months, he was reading, writing and speaking in full sentences, and he began to describe his past. He said he had lived in a small dark space, fed bread and water, and had seen only one man.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A boy's hands holding a pencil over a blank sheet of paper on a wooden table, close-up, candle light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 11,
+      "chapter": "WHAT HAPPENED",
+      "narration": "In October eighteen twenty-nine, Hauser was found bleeding in the house. He said a hooded man had cut his forehead, and told him that he must die before he left Nuremberg. Skeptics believed he had cut himself, after a quarrel with Daumer.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "A dark outhouse door in a courtyard at dusk with a faint shaft of light, wide shot, tense mood.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 17,
+      "image_generated": false
+    },
+    {
+      "scene_id": 12,
+      "chapter": "WHAT HAPPENED",
+      "narration": "In April eighteen thirty, a pistol shot was heard in his room. Hauser said he had been startled and shot himself by accident. The Nuremberg authorities moved him to the home of Baron von Tucher, who later complained about his vanity and lies.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "An old flintlock pistol lying on a wooden table, close-up, side light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 17,
+      "image_generated": false
+    },
+    {
+      "scene_id": 13,
+      "chapter": "WHAT HAPPENED",
+      "narration": "In eighteen thirty-one, a British nobleman, Lord Stanhope, took an interest in him, and in time became his guardian. Stanhope took Hauser to Ansbach, and arranged for him to live with a schoolmaster, Johann Georg Meyer.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A man in a long dark coat and top hat walking beside a boy along a narrow town street, seen from behind, dusk.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 14,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Stanhope hoped to prove Hauser's origins. Two trips to Hungary, where Hauser's few remembered words were thought to come from, led nowhere, and Stanhope began to doubt his protege. He saw Hauser for the last time in January eighteen thirty-two.",
+      "visual_type": "TIMELINE",
+      "image_prompt": "A horse-drawn coach on a muddy road in open countryside, side view, wide shot, grey sky.",
+      "visual_spec": {
+        "events": [
+          {
+            "date": "1828-05-26",
+            "label": "Hauser appears in Nuremberg"
+          },
+          {
+            "date": "1829-10",
+            "label": "Attack by a hooded man"
+          },
+          {
+            "date": "1831-12",
+            "label": "Moves to Ansbach"
+          },
+          {
+            "date": "1833-12-14",
+            "label": "Stabbed in the Court Garden"
+          },
+          {
+            "date": "1833-12-17",
+            "label": "Dies"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 15,
+      "chapter": "THE INVESTIGATION",
+      "narration": "In Ansbach, Hauser worked as a copyist in a law office. Meyer was strict and disliked his excuses. Hauser, hoping that Stanhope would take him to England, grew unhappy, and his patron Anselm von Feuerbach died in May eighteen thirty-three.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A copyist at a high wooden desk with a quill pen, seen from behind, candle light, 1830s office.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 16,
+      "chapter": "THE INVESTIGATION",
+      "narration": "On the ninth of December, Hauser and Meyer had a serious argument. Stanhope was expected to visit at Christmas, and Meyer said he did not know how he would face him.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A cold German town street in winter at dusk with shuttered windows, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 17,
+      "chapter": "THE INVESTIGATION",
+      "narration": "On the fourteenth of December, Hauser came home with a deep chest wound. He said a stranger had lured him to the Ansbach Court Garden, handed him a purse, and stabbed him. Three days later, on the seventeenth, he died.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A snow-dusted formal garden with bare trees and a stone path at dusk, wide shot, blue light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 18,
+      "chapter": "THE INVESTIGATION",
+      "narration": "A search of the Court Garden found a purse containing a note in mirror writing. The note said Hauser could tell the police where the man came from, and gave initials. The writing could only be read when held to a mirror.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A small dark leather purse lying on a snowy path, close-up, cold light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 17,
+      "image_generated": false
+    },
+    {
+      "scene_id": 19,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Police searched for the stabber, and offered a reward. They found nothing. No man was ever arrested, and no witness came forward.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Two nineteenth century policemen with lanterns searching a snowy park at night, seen from far away, silhouettes.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 20,
+      "chapter": "THE EVIDENCE",
+      "narration": "The two papers he carried in eighteen twenty-eight are central. They suggest an unknown writer arranged his arrival, but they did not identify anyone, and later handwriting analysis suggested they were written by the same person.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Aged paper with faint creases under a magnifying glass, extreme close-up, side light, no readable marks.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 21,
+      "chapter": "THE EVIDENCE",
+      "narration": "Hauser's account of a cell cannot be verified. No cell was ever found. His physical condition, including his weak legs and his tender feet, matched some descriptions of long confinement, but a doctor could not rule out other causes.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A bare plank bed in a dark stone room with a single shaft of light, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 22,
+      "chapter": "THE EVIDENCE",
+      "narration": "The attacks are the most debated. Several people who knew him, including Daumer, believed in them. Others believed that Hauser, a boy who loved attention, had invented or exaggerated them, and the wound in eighteen thirty-three was self-inflicted.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A nineteenth century physician examining a notebook at a desk, seen from behind, candlelight.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 23,
+      "chapter": "THE EVIDENCE",
+      "narration": "The mirror-writing note is another mystery. It was found where Hauser said it would be, but skeptics asked how the stabber could have arranged for it, and whether Hauser could have written it himself.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A hand-held mirror leaning against a stack of paper, close-up, warm lamp light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 24,
+      "chapter": "THE THEORIES",
+      "narration": "The most famous theory is that Hauser was the lost heir of the Grand Duchy of Baden, a prince born in eighteen twelve and secretly replaced with a dying child, to help a rival branch of the family gain the throne. It made Hauser a symbol of political crime.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "An empty gilded royal cradle in a dim palace room, side view, soft light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 20,
+      "image_generated": false
+    },
+    {
+      "scene_id": 25,
+      "chapter": "THE THEORIES",
+      "narration": "In twenty twenty-four, a scientific study compared DNA from items linked to Hauser with that of the House of Baden. The samples did not match, and the researchers concluded that the princely descent was ruled out.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "A row of sealed laboratory sample tubes on a steel rack, cool clinical light, close-up.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 26,
+      "chapter": "THE THEORIES",
+      "narration": "A second theory is that Hauser was an impostor, who built his story on a hoax. Supporters point to his inconsistencies, his love of attention, and the failed Hungarian trips. Against this, his early physical state and the speed of his learning are hard to explain.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A theatre stage with a single spotlight and empty chairs, wide shot, dramatic light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 18,
+      "image_generated": false
+    },
+    {
+      "scene_id": 27,
+      "chapter": "THE THEORIES",
+      "narration": "A third theory is that he suffered abuse and neglect in childhood, and that his story was the confused product of that experience. This fits the evidence of his condition, but it does not explain how he arrived in Nuremberg.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A young boy's silhouette in a doorway looking out to a street, seen from behind, dusk.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 28,
+      "chapter": "THE THEORIES",
+      "narration": "The most widely held view among historians is that Hauser wounded himself in eighteen thirty-three, and went too deep. This explains the missing stabber, though many people have not accepted it.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A bare winter tree against a cold sky, wide shot, soft light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 29,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is settled is limited. A boy appeared in Nuremberg on the twenty-sixth of May, eighteen twenty-eight, claimed to have been imprisoned, and died in Ansbach on the seventeenth of December, eighteen thirty-three.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A quiet cemetery in a small German town at dusk, wide shot, mist among the stones.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 30,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "His grave in Ansbach bears an inscription calling him the riddle of his time, with an unknown birth and a mysterious death. It describes the case as it is understood today.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A plain stone grave marker beneath a tree in a quiet cemetery, side view, no readable letters, soft light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 31,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "The case inspired books, plays and films, and the term Kaspar Hauser is used in psychology for children raised in extreme isolation.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A stack of old leather-bound books with a candle beside them, close-up, warm light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false
+    },
+    {
+      "scene_id": 32,
+      "chapter": "THE CONCLUSION",
+      "narration": "Kaspar Hauser is remembered as a foundling, a prince, a victim and a fraud. Each description fits some of the facts, and none fits them all.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A boy's single worn shoe on a stone doorstep, close-up, grey light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 33,
+      "chapter": "THE CONCLUSION",
+      "narration": "Nearly two centuries later, the boy from Nuremberg remains what his grave calls him, an enigma of his time.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A lone figure standing at the end of a long medieval street at dusk, far away, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 8,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null,
+  "captions_generated": false
+}

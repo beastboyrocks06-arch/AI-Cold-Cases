@@ -1,0 +1,104 @@
+{
+  "video_id": "mystery_shugborough_inscription",
+  "title": "Eight Letters Nobody Can Crack",
+  "description": "The Shepherd's Monument at Shugborough Hall carries a cipher that has defied decoders for centuries.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "Eight letters carved on a monument in England have resisted codebreakers for over two hundred years.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of weathered pale sandstone with a worn carved line of shapes, soft raking light",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "Shugborough Hall, Staffordshire, seventeen-fifties. The Shepherd's Monument stands in the garden.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of a classical stone monument framed by tall trees in an English garden, golden light",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "Beneath a stone relief copied from a famous painting, eight letters are carved in a row.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of carved grooves in weathered stone, moss in the cracks, side light",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "Two more letters, D and M, flank them, one on each side.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of an old stone surface with two small shallow carvings far apart, overcast light",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "The Anson family built it, but no record explains the letters.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of a grand English country house across a lawn, soft morning mist",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "narration": "Bletchley Park codebreakers reportedly failed to solve it.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Silhouettes of two people leaning over a table of papers in a dim wartime hut, side view",
+      "visual_spec": null,
+      "duration": 3,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "narration": "Guesses include a lover's message, Latin initials, or a clue to the Holy Grail.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of an old gold chalice on a dark wooden table, candle light",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "narration": "Each theory fits some letters. None convinces the experts.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Extreme close-up of rough carved stone surface with dark crevices, cold light",
+      "visual_spec": null,
+      "duration": 3,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "narration": "The monument still stands, quiet, in the Staffordshire woods.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of a stone monument in a misty English woodland at dusk, empty path",
+      "visual_spec": null,
+      "duration": 3,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null
+}

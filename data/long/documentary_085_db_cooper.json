@@ -1,0 +1,475 @@
+{
+  "video_id": "documentary_085_db_cooper",
+  "title": "D.B. Cooper: The Hijacker Who Vanished Into the Night in 1971",
+  "description": "On 24 November 1971, a man calling himself Dan Cooper hijacked Northwest Orient Flight 305, collected $200,000 and parachuted into the night. This film follows the hijacking, the evidence and the suspects.",
+  "category": "documentary",
+  "aspect_ratio": "16:9",
+  "target_duration_minutes": 10,
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [
+    {
+      "name": "Dan Cooper",
+      "description": "a man in a dark suit and dark sunglasses, shown only from behind or as a silhouette, never his face, carrying a black briefcase"
+    }
+  ],
+  "research_summary": {
+    "mystery_type": "UNSOLVED_CRIME",
+    "central_question": "Who was D.B. Cooper, and did he survive his jump?",
+    "confirmed_facts": [
+      "Hijacked Flight 305 from Portland to Seattle on 24 November 1971; demanded $200,000 and four parachutes",
+      "Released passengers in Seattle; jumped from the rear stairs of the aircraft over southwestern Washington after about 8 pm",
+      "About $5,800 in ransom bills found at Tena Bar on the Columbia River in 1980",
+      "FBI ended its active investigation in July 2016",
+      "2020 analysis suggested the money got wet months after the hijacking"
+    ],
+    "disputed_or_speculative": [
+      "Died in the jump",
+      "Experienced paratrooper survivor (Christiansen, Peterson)",
+      "Richard McCoy (does not match)",
+      "Lynn Doyle Cooper (ruled out)"
+    ],
+    "unresolved_questions": [
+      "Identity of the hijacker",
+      "His fate",
+      "How the money reached Tena Bar"
+    ],
+    "sources": [
+      "Wikipedia: D. B. Cooper",
+      "FBI NORJAK case history",
+      "History.com",
+      "A&E Cold Case Files",
+      "Biography.com"
+    ]
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "chapter": "THE HOOK",
+      "narration": "On the evening before Thanksgiving, nineteen seventy-one, a man in a dark suit and sunglasses sat in seat eighteen C of a Northwest Orient jet flying from Portland to Seattle. He ordered a bourbon and soda, and then he handed a note to a flight attendant.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "The interior of a vintage passenger jet cabin with empty rows of seats, warm cabin lighting, wide shot, 1970s.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 18,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "chapter": "THE HOOK",
+      "narration": "The note said he had a bomb. He wanted two hundred thousand dollars, four parachutes and a flight to Mexico. Hours later, he jumped from the back of the plane into the dark over southwestern Washington.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "A large vintage passenger jet flying at night through heavy cloud, side view, tail lights glowing, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "chapter": "THE HOOK",
+      "narration": "He was never caught. The FBI investigated for forty-five years, and closed the case in twenty sixteen. Who was he, and did he survive the jump?",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A dark forested mountain landscape in the Pacific Northwest at night, rain mist, wide aerial view.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "chapter": "THE BACKGROUND",
+      "narration": "Flight three hundred and five, a Boeing seven twenty-seven, left Portland, Oregon, at ten to three in the afternoon on the twenty-fourth of November, nineteen seventy-one. There were thirty-six passengers, including the hijacker, and a crew of six.",
+      "visual_type": "MAP",
+      "image_prompt": "A vintage passenger jet on the runway of a regional airport, side view, afternoon light.",
+      "visual_spec": {
+        "highlight": [
+          "United States: Oregon",
+          "United States: Washington"
+        ],
+        "markers": [
+          {
+            "label": "Portland",
+            "lat": 45.59,
+            "lon": -122.6
+          },
+          {
+            "label": "Seattle",
+            "lat": 47.45,
+            "lon": -122.3
+          },
+          {
+            "label": "Reno",
+            "lat": 39.5,
+            "lon": -119.77
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "chapter": "THE BACKGROUND",
+      "narration": "The man who bought the ticket gave his name as Dan Cooper. A news report later garbled it into D. B. Cooper, and the name stuck. He was described as in his mid-forties and about six feet tall.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A plain black briefcase on a seat in a vintage airport waiting area, close-up, warm light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "chapter": "THE BACKGROUND",
+      "narration": "Hijacking was common in that era. Airlines trained crews to comply with demands, and passengers were not searched as they are today. A man could board with a briefcase and no identification check.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A 1970s airport check-in hall with a long counter and few people, wide shot, warm light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Soon after takeoff, Cooper passed a note to flight attendant Florence Schaffner. She put it aside, but he told her to read it. He then asked her to sit beside him, and showed her a briefcase with wires and red cylinders.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Two silhouetted figures seated side by side in a vintage airplane cabin, seen from behind, warm light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Flight attendant Tina Mucklow, who spoke with him throughout, described Cooper as calm, polite and thoughtful. He did not seem nervous, and he paid for his drink.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A vintage flight attendant in a 1970s uniform standing in an aircraft aisle, seen from behind, soft light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The pilot told Seattle air traffic control. For about two hours, the plane circled Puget Sound while police and the FBI gathered two hundred thousand dollars in twenty-dollar bills, and four parachutes.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A vintage jet circling above a wide Pacific Northwest bay, seen from the side, grey cloud, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 10,
+      "chapter": "WHAT HAPPENED",
+      "narration": "In Seattle, Cooper released the thirty-five other passengers, and two flight attendants, in exchange for the money and the parachutes. He kept the pilots and one flight attendant on board, and asked for the plane to be refuelled.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A group of silhouetted passengers walking down airstairs onto a dark airport apron at dusk, far away.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 11,
+      "chapter": "WHAT HAPPENED",
+      "narration": "The plane took off again toward Mexico City, with a stop planned in Reno. Cooper told the crew to keep the plane low and slow, with the flaps down, and to leave the cabin door unlocked.",
+      "visual_type": "TIMELINE",
+      "image_prompt": "A vintage jet climbing into a dark sky at dusk, side view, runway lights below.",
+      "visual_spec": {
+        "events": [
+          {
+            "date": "1971-11-24",
+            "label": "14:50 leaves Portland"
+          },
+          {
+            "date": "1971-11-24",
+            "label": "Lands in Seattle, passengers released"
+          },
+          {
+            "date": "1971-11-24",
+            "label": "Leaves Seattle for Reno and Mexico"
+          },
+          {
+            "date": "1971-11-24",
+            "label": "Cooper jumps over southwest Washington"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 12,
+      "chapter": "WHAT HAPPENED",
+      "narration": "At around eight in the evening, a warning light showed that the rear stairs had been lowered. Cooper had gone. When the plane landed in Reno, the crew found the cabin empty. The money, the parachutes and the man were gone.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "A narrow metal staircase lowered from the back of an aircraft into a dark sky, close-up, wind and rain.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 13,
+      "chapter": "THE INVESTIGATION",
+      "narration": "The FBI called the case NORJAK, for Northwest Hijacking. Agents traced the jump to an area north of Portland, near the Lewis River, and searched forests and rivers for weeks. They found no parachute and no body.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A misty forested river valley in Washington State, aerial view, rain and cloud, muted tones.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 14,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Cooper left behind his tie, a clip-on with a mother-of-pearl pin, and a few cigarette butts. Investigators examined the tie, but its materials gave no clear way to his identity.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "A dark necktie with a small pearl tie pin resting on a plain surface, close-up, side light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 15,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Agents had recorded the serial numbers of the ransom bills. Banks were told to watch for them. For years, none of the money was reported spent.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A neat bundle of old paper money bound with a band on a wooden table, close-up, lamp light, no numbers visible.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 16,
+      "chapter": "THE INVESTIGATION",
+      "narration": "In February nineteen eighty, an eight-year-old boy digging on a sandy beach at Tena Bar on the Columbia River found about five thousand eight hundred dollars in decayed twenty-dollar bills. The serial numbers matched the ransom.",
+      "visual_type": "MAP",
+      "image_prompt": "A sandy river beach with driftwood and a calm wide river under a grey sky, wide shot.",
+      "visual_spec": {
+        "highlight": [
+          "United States: Washington"
+        ],
+        "markers": [
+          {
+            "label": "Tena Bar, Columbia River",
+            "lat": 45.77,
+            "lon": -122.76
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 17,
+      "chapter": "THE INVESTIGATION",
+      "narration": "The find was nowhere near the supposed drop zone, and it was miles from the supposed drop zone. In twenty twenty, an analysis of the money suggested it had only become wet in spring or summer, months after the hijacking. The FBI had earlier searched the area and found nothing else.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "A stack of old river sand layers in a cross-section, simple shapes, muted brown tones.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 20,
+      "image_generated": false
+    },
+    {
+      "scene_id": 18,
+      "chapter": "THE INVESTIGATION",
+      "narration": "In July twenty sixteen, the FBI formally ended its active investigation. It said its resources could be better used on other cases. It still invites anyone with physical evidence to come forward.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A federal building exterior in grey light, plain stone facade, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 19,
+      "chapter": "THE EVIDENCE",
+      "narration": "The strongest evidence is the money. It shows that at least part of the ransom reached the Columbia River. But it does not show whether Cooper survived, and its timing remains disputed.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A decayed old banknote partly buried in sand, close-up, side light, no numbers visible.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 20,
+      "chapter": "THE EVIDENCE",
+      "narration": "The parachutes are another clue. Reports say that one of the parachutes supplied was a training unit with a sewn-shut canopy, and that Cooper cut cord from another to tie up the money. Experts disagree on whether his choices showed skill or ignorance.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Folded old parachute silk and straps on a wooden bench, close-up, hard side light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 17,
+      "image_generated": false
+    },
+    {
+      "scene_id": 21,
+      "chapter": "THE EVIDENCE",
+      "narration": "The jump itself was very difficult. It was dark, raining and cold, at more than ten thousand feet, with a wind chill far below freezing. Many experts doubt that a man in a business suit and loafers could survive it.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "A person's silhouette leaping from a lowered rear staircase of a jet into dark clouds, small figure, minimal graphic.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 22,
+      "chapter": "THE EVIDENCE",
+      "narration": "Cooper's knowledge of the aircraft and the area is also debated. He seemed to know that the jet's rear stairs could be lowered in flight, and he specified how the plane should fly, which suggests knowledge. But some argue that anyone could have learned it.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A cockpit control panel with simple switches and knobs, close-up, dim lamp light, no numbers.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 18,
+      "image_generated": false
+    },
+    {
+      "scene_id": 23,
+      "chapter": "THE THEORIES",
+      "narration": "The most common theory is that Cooper died in the jump. Evidence for this includes the weather, his lack of proper equipment, and the lack of any confirmed sighting. Its weakness is that no body or parachute has ever been found.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A dark wet forest canopy under heavy rain, wide aerial view, grey light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 24,
+      "chapter": "THE THEORIES",
+      "narration": "A second theory is that Cooper was an experienced skydiver or paratrooper, and survived. Suspects include Kenneth Christiansen, a former paratrooper and Northwest employee, and Sheridan Peterson, another man named by researchers. Investigators did not charge either man.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A man in an old military jump jacket sitting alone on a bench, seen from behind, evening light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 25,
+      "chapter": "THE THEORIES",
+      "narration": "A third theory points to Richard McCoy, who hijacked a plane the following April using a similar method. He was caught, escaped prison, and was killed by the FBI in nineteen seventy-four. The FBI ruled him out.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A prison yard fence at dusk with a single watchtower, wide shot, cool light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 26,
+      "chapter": "THE THEORIES",
+      "narration": "A fourth theory came from a niece, who said her uncle Lynn Doyle Cooper admitted the crime when she was a child. The FBI investigated and ruled him out. None of the suspects has been proved to be the hijacker.",
+      "visual_type": "OBJECT",
+      "image_prompt": "An old family photo album open on a kitchen table, close-up, warm light, no faces visible.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 27,
+      "chapter": "THE THEORIES",
+      "narration": "Some researchers think the hijacker had insider knowledge, such as an airline or aviation background. Others argue he was a lucky amateur. The evidence does not prove either idea.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A vintage airline hangar with a single aircraft and tools on a bench, wide shot, low light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 28,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is settled is limited. A man hijacked Northwest Orient Flight 305 on the twenty-fourth of November, nineteen seventy-one, took two hundred thousand dollars and jumped. His identity and fate are unknown.",
+      "visual_type": "COMPARISON_GRAPHIC",
+      "image_prompt": "A plain wooden table with two empty chairs facing each other in a quiet room, soft light.",
+      "visual_spec": {
+        "items": [
+          {
+            "label": "Ransom demanded",
+            "value": "$200,000"
+          },
+          {
+            "label": "Ransom money recovered",
+            "value": "about $5,800"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 29,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "The FBI closed the investigation in twenty sixteen. Since then, amateur researchers have submitted new items for examination, including a piece of foam believed to be part of a parachute, but no breakthrough has been confirmed.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "A piece of grey foam padding on a laboratory table under a bright lamp, close-up.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 30,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "It remains the only unsolved hijacking in United States history. Each year, new theories appear, and each one meets the same obstacle: there is no proof.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A runway at night with blue lights and a distant aircraft taking off, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false
+    },
+    {
+      "scene_id": 31,
+      "chapter": "THE CONCLUSION",
+      "narration": "Dan Cooper chose a night when the sky was dark and the airline was careful. He asked for a bomb threat to be taken seriously, and it was. What he did next is what no one has ever explained.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A silhouette of a man in a dark suit walking away across an empty airport apron, far away, night.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 32,
+      "chapter": "THE CONCLUSION",
+      "narration": "More than half a century later, the only certain thing about D. B. Cooper is that he vanished into the night, and took his name with him.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A lone parachute silhouette far away against a dark rain-clouded sky, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null,
+  "captions_generated": false
+}

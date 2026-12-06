@@ -1,0 +1,104 @@
+{
+  "video_id": "mystery_piltdown_man",
+  "title": "The Skull That Fooled Science",
+  "description": "Piltdown Man was hailed as a missing link in 1912 and exposed as a forgery in 1953.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "A famous skull fooled the world's top scientists for forty years.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of an aged brown skull fragment resting on a velvet cloth in a museum case, warm spotlight",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "Nineteen twelve. Amateur collector Charles Dawson announced a find from a gravel pit at Piltdown, England.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of an English gravel pit with a wheelbarrow and spades, soft morning mist",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "Skull fragments and a jaw seemed to show the long-sought missing link between apes and humans.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of a bone fragment with a worn tooth on a white lab tray, cold even light",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "British scientists celebrated. It suggested that the big human brain evolved first.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Medium shot of men in tweed suits from behind, leaning over a table at a bone fragment, dim study light",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "For decades it appeared in textbooks, while other genuine fossils were overlooked.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of an old closed leather-bound textbook on a wooden desk, window light",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "narration": "In nineteen fifty-three, new tests showed the bones had been chemically stained to look ancient.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Extreme close-up of a brown stained bone surface under a bright lab lamp with a tweezer tip",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "narration": "The skull was medieval human. The jaw came from an orangutan, with the teeth filed down.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of a quiet museum storeroom with shelves of old boxed bones, dusty light",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "narration": "Dawson was the prime suspect, but he died in nineteen sixteen.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Silhouette of a man in a hat and coat standing alone in a gravel pit at dusk, wide shot",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "narration": "Others have been accused too. The forger has never been proven.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a pair of tweezers and a small bottle on a lab bench, cold light",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null
+}
