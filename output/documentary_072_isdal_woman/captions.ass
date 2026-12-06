@@ -1,0 +1,246 @@
+﻿[Script Info]
+Title: Cold Case Captions
+; ColdCaseCaptionFormat: steady-karaoke-v5
+; DataFingerprint: 5130224785875ff1
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Lato,46,&H00F4F4F4,&H008ED9F5,&H000A0705,&H80000000,0,0,0,0,100,85,0,0,1,3,2,1,120,360,85,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.00,Caption,,0,0,0,,{\k13}On{\k0} {\k20}the{\k0} {\k47}morning{\k0} {\k13}of{\k0} {\k20}the{\k0} {\k73}twenty-ninth{\k0} {\k13}of
+Dialogue: 0,0:00:02.00,0:00:04.53,Caption,,0,0,0,,{\k67}November,{\k0} {\k53}nineteen{\k0} {\k60}seventy,{\k0} {\k13}a{\k0} {\k20}man{\k0} {\k20}and{\k0} {\k20}his
+Dialogue: 0,0:00:04.53,0:00:07.06,Caption,,0,0,0,,{\k20}two{\k0} {\k33}young{\k0} {\k60}daughters{\k0} {\k27}were{\k0} {\k40}hiking{\k0} {\k13}in{\k0} {\k60}Isdalen,
+Dialogue: 0,0:00:07.06,0:00:09.73,Caption,,0,0,0,,{\k20}the{\k0} {\k20}Ice{\k0} {\k53}Valley,{\k0} {\k47}outside{\k0} {\k53}Bergen,{\k0} {\k73}Norway.
+Dialogue: 0,0:00:09.73,0:00:11.60,Caption,,0,0,0,,{\k33}Among{\k0} {\k20}the{\k0} {\k33}loose{\k0} {\k40}stones{\k0} {\k13}of{\k0} {\k13}a{\k0} {\k33}steep
+Dialogue: 0,0:00:11.60,0:00:13.66,Caption,,0,0,0,,{\k47}slope,{\k0} {\k27}they{\k0} {\k33}found{\k0} {\k20}the{\k0} {\k40}burned{\k0} {\k27}body{\k0} {\k13}of
+Dialogue: 0,0:00:13.66,0:00:14.46,Caption,,0,0,0,,{\k13}a{\k0} {\k67}woman.
+Dialogue: 0,0:00:14.46,0:00:16.73,Caption,,0,0,0,,{\k40}Around{\k0} {\k20}her{\k0} {\k20}lay{\k0} {\k13}an{\k0} {\k67}umbrella,{\k0} {\k20}two{\k0} {\k47}plastic
+Dialogue: 0,0:00:16.73,0:00:18.99,Caption,,0,0,0,,{\k60}bottles,{\k0} {\k40}rubber{\k0} {\k47}boots,{\k0} {\k13}a{\k0} {\k33}purse{\k0} {\k20}and{\k0} {\k13}an
+Dialogue: 0,0:00:18.99,0:00:20.52,Caption,,0,0,0,,{\k33}empty{\k0} {\k47}liqueur{\k0} {\k73}bottle.
+Dialogue: 0,0:00:20.52,0:00:22.72,Caption,,0,0,0,,{\k33}Every{\k0} {\k33}label{\k0} {\k20}and{\k0} {\k73}identifying{\k0} {\k27}mark{\k0} {\k13}on{\k0} {\k20}her
+Dialogue: 0,0:00:22.72,0:00:25.45,Caption,,0,0,0,,{\k67}belongings{\k0} {\k20}had{\k0} {\k27}been{\k0} {\k47}removed{\k0} {\k13}or{\k0} {\k40}rubbed{\k0} {\k60}away.
+Dialogue: 0,0:00:25.45,0:00:27.79,Caption,,0,0,0,,{\k40}Police{\k0} {\k33}would{\k0} {\k33}learn{\k0} {\k27}that{\k0} {\k20}she{\k0} {\k20}had{\k0} {\k60}travelled
+Dialogue: 0,0:00:27.79,0:00:30.12,Caption,,0,0,0,,{\k47}through{\k0} {\k40}Europe{\k0} {\k33}under{\k0} {\k13}at{\k0} {\k33}least{\k0} {\k33}eight{\k0} {\k33}false
+Dialogue: 0,0:00:30.12,0:00:30.78,Caption,,0,0,0,,{\k67}names.
+Dialogue: 0,0:00:30.78,0:00:32.78,Caption,,0,0,0,,{\k20}She{\k0} {\k20}has{\k0} {\k33}never{\k0} {\k27}been{\k0} {\k100}identified.
+Dialogue: 0,0:00:32.78,0:00:34.32,Caption,,0,0,0,,{\k20}Who{\k0} {\k20}was{\k0} {\k33}she,{\k0} {\k20}and{\k0} {\k20}how{\k0} {\k20}did{\k0} {\k20}she
+Dialogue: 0,0:00:34.32,0:00:34.85,Caption,,0,0,0,,{\k53}die?
+Dialogue: 0,0:00:34.85,0:00:36.98,Caption,,0,0,0,,{\k20}The{\k0} {\k47}records{\k0} {\k40}answer{\k0} {\k27}only{\k0} {\k27}part{\k0} {\k13}of{\k0} {\k40}that,
+Dialogue: 0,0:00:36.98,0:00:38.51,Caption,,0,0,0,,{\k20}and{\k0} {\k20}the{\k0} {\k27}rest{\k0} {\k13}is{\k0} {\k73}theory.
+Dialogue: 0,0:00:38.51,0:00:40.91,Caption,,0,0,0,,{\k47}Isdalen{\k0} {\k27}lies{\k0} {\k13}in{\k0} {\k20}the{\k0} {\k60}foothills{\k0} {\k13}of{\k0} {\k60}Ulriken,
+Dialogue: 0,0:00:40.91,0:00:42.91,Caption,,0,0,0,,{\k20}the{\k0} {\k53}mountain{\k0} {\k13}on{\k0} {\k20}the{\k0} {\k53}northern{\k0} {\k27}side{\k0} {\k13}of
+Dialogue: 0,0:00:42.91,0:00:45.18,Caption,,0,0,0,,{\k53}Bergen,{\k0} {\k13}on{\k0} {\k47}Norway's{\k0} {\k47}western{\k0} {\k67}coast.
+Dialogue: 0,0:00:45.18,0:00:46.91,Caption,,0,0,0,,{\k20}The{\k0} {\k27}name{\k0} {\k33}means{\k0} {\k20}Ice{\k0} {\k73}Valley.
+Dialogue: 0,0:00:46.91,0:00:49.11,Caption,,0,0,0,,{\k40}Locals{\k0} {\k27}also{\k0} {\k40}called{\k0} {\k13}it{\k0} {\k33}Death{\k0} {\k53}Valley,{\k0} {\k13}a
+Dialogue: 0,0:00:49.11,0:00:51.17,Caption,,0,0,0,,{\k27}name{\k0} {\k27}tied{\k0} {\k13}to{\k0} {\k53}suicides{\k0} {\k53}recorded{\k0} {\k13}in{\k0} {\k20}the
+Dialogue: 0,0:00:51.17,0:00:53.84,Caption,,0,0,0,,{\k40}Middle{\k0} {\k27}Ages{\k0} {\k20}and{\k0} {\k13}to{\k0} {\k33}later{\k0} {\k40}hiking{\k0} {\k93}accidents.
+Dialogue: 0,0:00:53.84,0:00:55.97,Caption,,0,0,0,,{\k53}Nineteen{\k0} {\k47}seventy{\k0} {\k20}was{\k0} {\k20}the{\k0} {\k40}height{\k0} {\k13}of{\k0} {\k20}the
+Dialogue: 0,0:00:55.97,0:00:56.77,Caption,,0,0,0,,{\k27}Cold{\k0} {\k53}War.
+Dialogue: 0,0:00:56.77,0:00:59.10,Caption,,0,0,0,,{\k13}In{\k0} {\k20}the{\k0} {\k53}nineteen{\k0} {\k60}sixties,{\k0} {\k40}Norway{\k0} {\k20}had{\k0} {\k27}seen
+Dialogue: 0,0:00:59.10,0:01:02.50,Caption,,0,0,0,,{\k47}strange{\k0} {\k93}disappearances{\k0} {\k27}near{\k0} {\k53}military{\k0} {\k100}installations,{\k0} {\k20}and
+Dialogue: 0,0:01:02.50,0:01:05.63,Caption,,0,0,0,,{\k27}they{\k0} {\k27}were{\k0} {\k40}traced{\k0} {\k27}back{\k0} {\k13}to{\k0} {\k87}international{\k0} {\k93}espionage.
+Dialogue: 0,0:01:05.63,0:01:07.97,Caption,,0,0,0,,{\k40}Bergen{\k0} {\k40}police{\k0} {\k47}treated{\k0} {\k20}the{\k0} {\k60}discovery{\k0} {\k13}as{\k0} {\k13}a
+Dialogue: 0,0:01:07.97,0:01:08.90,Caption,,0,0,0,,{\k33}major{\k0} {\k60}case.
+Dialogue: 0,0:01:08.90,0:01:12.30,Caption,,0,0,0,,{\k27}They{\k0} {\k60}responded{\k0} {\k60}quickly,{\k0} {\k53}launched{\k0} {\k13}a{\k0} {\k27}full{\k0} {\k100}investigation,
+Dialogue: 0,0:01:12.30,0:01:14.23,Caption,,0,0,0,,{\k20}and{\k0} {\k33}filed{\k0} {\k13}it{\k0} {\k13}as{\k0} {\k27}case{\k0} {\k20}one{\k0} {\k67}thirty-four
+Dialogue: 0,0:01:14.23,0:01:15.69,Caption,,0,0,0,,{\k13}of{\k0} {\k53}nineteen{\k0} {\k80}seventy.
+Dialogue: 0,0:01:15.69,0:01:17.23,Caption,,0,0,0,,{\k20}She{\k0} {\k20}lay{\k0} {\k13}on{\k0} {\k20}her{\k0} {\k27}back{\k0} {\k33}among{\k0} {\k20}the
+Dialogue: 0,0:01:17.23,0:01:19.89,Caption,,0,0,0,,{\k47}scree,{\k0} {\k20}her{\k0} {\k33}hands{\k0} {\k53}clenched{\k0} {\k27}near{\k0} {\k20}her{\k0} {\k67}chest.
+Dialogue: 0,0:01:19.89,0:01:21.42,Caption,,0,0,0,,{\k20}The{\k0} {\k33}front{\k0} {\k13}of{\k0} {\k20}her{\k0} {\k27}body{\k0} {\k20}and{\k0} {\k20}her
+Dialogue: 0,0:01:21.42,0:01:23.89,Caption,,0,0,0,,{\k47}clothes{\k0} {\k27}were{\k0} {\k53}severely{\k0} {\k53}burned,{\k0} {\k20}and{\k0} {\k20}her{\k0} {\k27}face
+Dialogue: 0,0:01:23.89,0:01:25.56,Caption,,0,0,0,,{\k33}could{\k0} {\k20}not{\k0} {\k13}be{\k0} {\k100}recognised.
+Dialogue: 0,0:01:25.56,0:01:27.42,Caption,,0,0,0,,{\k47}Beneath{\k0} {\k20}her{\k0} {\k20}lay{\k0} {\k13}a{\k0} {\k20}fur{\k0} {\k33}hat,{\k0} {\k33}which
+Dialogue: 0,0:01:27.42,0:01:30.15,Caption,,0,0,0,,{\k33}later{\k0} {\k33}tests{\k0} {\k33}found{\k0} {\k47}carried{\k0} {\k40}traces{\k0} {\k13}of{\k0} {\k73}petrol.
+Dialogue: 0,0:01:30.15,0:01:32.22,Caption,,0,0,0,,{\k40}Around{\k0} {\k20}the{\k0} {\k27}body{\k0} {\k27}were{\k0} {\k40}scraps{\k0} {\k13}of{\k0} {\k40}burned
+Dialogue: 0,0:01:32.22,0:01:34.35,Caption,,0,0,0,,{\k47}paper,{\k0} {\k13}a{\k0} {\k47}watch,{\k0} {\k20}two{\k0} {\k53}earrings{\k0} {\k20}and{\k0} {\k13}a
+Dialogue: 0,0:01:34.35,0:01:34.95,Caption,,0,0,0,,{\k60}ring.
+Dialogue: 0,0:01:34.95,0:01:38.02,Caption,,0,0,0,,{\k33}Three{\k0} {\k27}days{\k0} {\k47}later,{\k0} {\k87}investigators{\k0} {\k33}found{\k0} {\k20}two{\k0} {\k60}suitcases
+Dialogue: 0,0:01:38.02,0:01:40.08,Caption,,0,0,0,,{\k27}left{\k0} {\k13}at{\k0} {\k40}Bergen{\k0} {\k47}railway{\k0} {\k80}station.
+Dialogue: 0,0:01:40.08,0:01:42.08,Caption,,0,0,0,,{\k13}A{\k0} {\k47}partial{\k0} {\k73}fingerprint{\k0} {\k13}on{\k0} {\k13}a{\k0} {\k27}pair{\k0} {\k13}of
+Dialogue: 0,0:01:42.08,0:01:44.75,Caption,,0,0,0,,{\k67}sunglasses{\k0} {\k40}inside{\k0} {\k47}matched{\k0} {\k20}the{\k0} {\k27}dead{\k0} {\k67}woman.
+Dialogue: 0,0:01:44.75,0:01:47.48,Caption,,0,0,0,,{\k40}Inside{\k0} {\k27}were{\k0} {\k40}wigs,{\k0} {\k53}makeup,{\k0} {\k67}clothing,{\k0} {\k27}maps{\k0} {\k20}and
+Dialogue: 0,0:01:47.48,0:01:50.94,Caption,,0,0,0,,{\k80}timetables,{\k0} {\k40}eczema{\k0} {\k47}cream,{\k0} {\k100}non-prescription{\k0} {\k60}glasses,{\k0} {\k20}and
+Dialogue: 0,0:01:50.94,0:01:53.21,Caption,,0,0,0,,{\k60}Belgian,{\k0} {\k47}British{\k0} {\k20}and{\k0} {\k33}Swiss{\k0} {\k67}coins.
+Dialogue: 0,0:01:53.21,0:01:56.21,Caption,,0,0,0,,{\k33}Every{\k0} {\k27}item{\k0} {\k20}had{\k0} {\k27}been{\k0} {\k53}stripped{\k0} {\k13}of{\k0} {\k127}identification.
+Dialogue: 0,0:01:56.21,0:01:58.34,Caption,,0,0,0,,{\k13}In{\k0} {\k20}the{\k0} {\k40}lining{\k0} {\k13}of{\k0} {\k20}one{\k0} {\k67}suitcase,{\k0} {\k40}police
+Dialogue: 0,0:01:58.34,0:02:00.87,Caption,,0,0,0,,{\k33}found{\k0} {\k27}five{\k0} {\k60}banknotes{\k0} {\k13}of{\k0} {\k20}one{\k0} {\k47}hundred{\k0} {\k53}Deutsche
+Dialogue: 0,0:02:00.87,0:02:03.14,Caption,,0,0,0,,{\k33}Marks{\k0} {\k40}each,{\k0} {\k33}worth{\k0} {\k33}about{\k0} {\k20}one{\k0} {\k47}hundred{\k0} {\k20}and
+Dialogue: 0,0:02:03.14,0:02:05.80,Caption,,0,0,0,,{\k73}thirty-seven{\k0} {\k47}dollars{\k0} {\k13}in{\k0} {\k53}nineteen{\k0} {\k80}seventy.
+Dialogue: 0,0:02:05.80,0:02:08.07,Caption,,0,0,0,,{\k13}A{\k0} {\k47}notepad{\k0} {\k27}held{\k0} {\k47}entries{\k0} {\k27}that{\k0} {\k40}police{\k0} {\k27}were
+Dialogue: 0,0:02:08.07,0:02:09.20,Caption,,0,0,0,,{\k27}able{\k0} {\k13}to{\k0} {\k73}decode.
+Dialogue: 0,0:02:09.20,0:02:11.20,Caption,,0,0,0,,{\k27}They{\k0} {\k40}listed{\k0} {\k33}dates{\k0} {\k20}and{\k0} {\k40}places{\k0} {\k20}she{\k0} {\k20}had
+Dialogue: 0,0:02:11.20,0:02:13.73,Caption,,0,0,0,,{\k60}visited,{\k0} {\k20}and{\k0} {\k33}hotel{\k0} {\k47}check-in{\k0} {\k33}forms{\k0} {\k40}showed{\k0} {\k20}she
+Dialogue: 0,0:02:13.73,0:02:16.93,Caption,,0,0,0,,{\k20}had{\k0} {\k60}travelled{\k0} {\k47}through{\k0} {\k40}Oslo,{\k0} {\k73}Trondheim,{\k0} {\k60}Stavanger{\k0} {\k20}and
+Dialogue: 0,0:02:16.93,0:02:17.60,Caption,,0,0,0,,{\k67}Paris.
+Dialogue: 0,0:02:17.60,0:02:19.20,Caption,,0,0,0,,{\k20}She{\k0} {\k20}was{\k0} {\k27}last{\k0} {\k27}seen{\k0} {\k33}alive{\k0} {\k13}on{\k0} {\k20}the
+Dialogue: 0,0:02:19.20,0:02:20.93,Caption,,0,0,0,,{\k73}twenty-third{\k0} {\k13}of{\k0} {\k87}November.
+Dialogue: 0,0:02:20.93,0:02:23.06,Caption,,0,0,0,,{\k20}She{\k0} {\k47}checked{\k0} {\k20}out{\k0} {\k13}of{\k0} {\k27}Room{\k0} {\k73}four-oh-seven{\k0} {\k13}at
+Dialogue: 0,0:02:23.06,0:02:25.33,Caption,,0,0,0,,{\k20}the{\k0} {\k33}Hotel{\k0} {\k87}Hordaheimen,{\k0} {\k27}paid{\k0} {\k20}her{\k0} {\k27}bill{\k0} {\k13}in
+Dialogue: 0,0:02:25.33,0:02:27.19,Caption,,0,0,0,,{\k40}cash,{\k0} {\k20}and{\k0} {\k33}asked{\k0} {\k20}for{\k0} {\k13}a{\k0} {\k60}taxi.
+Dialogue: 0,0:02:27.19,0:02:29.32,Caption,,0,0,0,,{\k20}Her{\k0} {\k53}checkout{\k0} {\k20}was{\k0} {\k13}on{\k0} {\k20}the{\k0} {\k73}twenty-third{\k0} {\k13}of
+Dialogue: 0,0:02:29.32,0:02:30.19,Caption,,0,0,0,,{\k87}November.
+Dialogue: 0,0:02:30.19,0:02:32.59,Caption,,0,0,0,,{\k20}Her{\k0} {\k27}body{\k0} {\k20}was{\k0} {\k33}found{\k0} {\k13}on{\k0} {\k20}the{\k0} {\k106}twenty-ninth.
+Dialogue: 0,0:02:32.59,0:02:34.99,Caption,,0,0,0,,{\k20}Her{\k0} {\k60}movements{\k0} {\k40}across{\k0} {\k33}those{\k0} {\k20}six{\k0} {\k27}days{\k0} {\k40}remain
+Dialogue: 0,0:02:34.99,0:02:35.79,Caption,,0,0,0,,{\k80}unknown.
+Dialogue: 0,0:02:35.79,0:02:38.52,Caption,,0,0,0,,{\k40}Police{\k0} {\k53}appealed{\k0} {\k13}to{\k0} {\k20}the{\k0} {\k40}public{\k0} {\k47}through{\k0} {\k60}Norwegian
+Dialogue: 0,0:02:38.52,0:02:39.19,Caption,,0,0,0,,{\k67}media.
+Dialogue: 0,0:02:39.19,0:02:41.98,Caption,,0,0,0,,{\k33}Hotel{\k0} {\k33}staff{\k0} {\k60}described{\k0} {\k13}a{\k0} {\k73}good-looking{\k0} {\k33}woman{\k0} {\k33}about
+Dialogue: 0,0:02:41.98,0:02:44.12,Caption,,0,0,0,,{\k20}one{\k0} {\k33}point{\k0} {\k20}six{\k0} {\k33}three{\k0} {\k40}metres{\k0} {\k40}tall,{\k0} {\k27}with
+Dialogue: 0,0:02:44.12,0:02:46.25,Caption,,0,0,0,,{\k27}dark{\k0} {\k33}brown{\k0} {\k27}hair{\k0} {\k20}and{\k0} {\k33}small{\k0} {\k33}brown{\k0} {\k40}eyes,
+Dialogue: 0,0:02:46.25,0:02:47.91,Caption,,0,0,0,,{\k20}who{\k0} {\k27}kept{\k0} {\k13}to{\k0} {\k20}her{\k0} {\k27}room{\k0} {\k20}and{\k0} {\k40}seemed
+Dialogue: 0,0:02:47.91,0:02:48.71,Caption,,0,0,0,,{\k13}on{\k0} {\k67}guard.
+Dialogue: 0,0:02:48.71,0:02:51.18,Caption,,0,0,0,,{\k47}Check-in{\k0} {\k33}forms{\k0} {\k53}revealed{\k0} {\k13}at{\k0} {\k33}least{\k0} {\k33}eight{\k0} {\k33}false
+Dialogue: 0,0:02:51.18,0:02:54.58,Caption,,0,0,0,,{\k80}identities,{\k0} {\k60}including{\k0} {\k60}Geneviève{\k0} {\k60}Lancier,{\k0} {\k47}Claudia{\k0} {\k33}Tielt
+Dialogue: 0,0:02:54.58,0:02:56.38,Caption,,0,0,0,,{\k20}and{\k0} {\k60}Elisabeth{\k0} {\k100}Leenhouwer.
+Dialogue: 0,0:02:56.38,0:02:59.11,Caption,,0,0,0,,{\k67}Birthdates{\k0} {\k20}and{\k0} {\k73}occupations{\k0} {\k47}changed{\k0} {\k27}from{\k0} {\k27}form{\k0} {\k13}to
+Dialogue: 0,0:02:59.11,0:03:01.04,Caption,,0,0,0,,{\k40}form,{\k0} {\k20}but{\k0} {\k20}she{\k0} {\k40}always{\k0} {\k47}claimed{\k0} {\k13}to{\k0} {\k13}be
+Dialogue: 0,0:03:01.04,0:03:01.84,Caption,,0,0,0,,{\k80}Belgian.
+Dialogue: 0,0:03:01.84,0:03:04.17,Caption,,0,0,0,,{\k20}The{\k0} {\k47}Belgian{\k0} {\k60}addresses{\k0} {\k13}on{\k0} {\k33}those{\k0} {\k33}forms{\k0} {\k27}were
+Dialogue: 0,0:03:04.17,0:03:05.04,Caption,,0,0,0,,{\k33}false{\k0} {\k53}too.
+Dialogue: 0,0:03:05.04,0:03:06.84,Caption,,0,0,0,,{\k33}Apart{\k0} {\k27}from{\k0} {\k20}one{\k0} {\k53}street,{\k0} {\k20}Rue{\k0} {\k13}de{\k0} {\k13}la
+Dialogue: 0,0:03:06.84,0:03:09.30,Caption,,0,0,0,,{\k73}Madeleine,{\k0} {\k20}the{\k0} {\k40}street{\k0} {\k33}names{\k0} {\k40}turned{\k0} {\k20}out{\k0} {\k20}not
+Dialogue: 0,0:03:09.30,0:03:10.17,Caption,,0,0,0,,{\k13}to{\k0} {\k13}be{\k0} {\k60}real.
+Dialogue: 0,0:03:10.17,0:03:12.03,Caption,,0,0,0,,{\k20}She{\k0} {\k33}often{\k0} {\k27}told{\k0} {\k33}hotel{\k0} {\k33}staff{\k0} {\k20}she{\k0} {\k20}was
+Dialogue: 0,0:03:12.03,0:03:15.17,Caption,,0,0,0,,{\k13}a{\k0} {\k67}travelling{\k0} {\k67}saleswoman{\k0} {\k20}and{\k0} {\k73}antiquities{\k0} {\k73}dealer.
+Dialogue: 0,0:03:15.17,0:03:17.50,Caption,,0,0,0,,{\k20}She{\k0} {\k47}changed{\k0} {\k33}rooms{\k0} {\k33}after{\k0} {\k53}checking{\k0} {\k27}in,{\k0} {\k20}and
+Dialogue: 0,0:03:17.50,0:03:19.23,Caption,,0,0,0,,{\k40}people{\k0} {\k20}who{\k0} {\k20}met{\k0} {\k20}her{\k0} {\k27}said{\k0} {\k20}she{\k0} {\k27}wore
+Dialogue: 0,0:03:19.23,0:03:19.83,Caption,,0,0,0,,{\k60}wigs.
+Dialogue: 0,0:03:19.83,0:03:22.36,Caption,,0,0,0,,{\k60}Witnesses{\k0} {\k27}said{\k0} {\k20}she{\k0} {\k33}spoke{\k0} {\k53}German,{\k0} {\k47}Flemish{\k0} {\k13}or
+Dialogue: 0,0:03:22.36,0:03:24.90,Caption,,0,0,0,,{\k40}broken{\k0} {\k60}English,{\k0} {\k20}and{\k0} {\k47}smelled{\k0} {\k13}of{\k0} {\k73}garlic.
+Dialogue: 0,0:03:24.90,0:03:27.63,Caption,,0,0,0,,{\k60}Composite{\k0} {\k53}sketches{\k0} {\k27}went{\k0} {\k20}out{\k0} {\k47}through{\k0} {\k53}Interpol{\k0} {\k13}to
+Dialogue: 0,0:03:27.63,0:03:29.83,Caption,,0,0,0,,{\k40}police{\k0} {\k13}in{\k0} {\k53}Europe,{\k0} {\k33}North{\k0} {\k40}Africa{\k0} {\k20}and{\k0} {\k20}the
+Dialogue: 0,0:03:29.83,0:03:30.82,Caption,,0,0,0,,{\k40}Middle{\k0} {\k60}East.
+Dialogue: 0,0:03:30.82,0:03:33.82,Caption,,0,0,0,,{\k20}The{\k0} {\k47}autopsy{\k0} {\k33}found{\k0} {\k87}phenobarbital{\k0} {\k20}and{\k0} {\k40}carbon{\k0} {\k53}monoxide
+Dialogue: 0,0:03:33.82,0:03:34.76,Caption,,0,0,0,,{\k93}poisoning.
+Dialogue: 0,0:03:34.76,0:03:36.49,Caption,,0,0,0,,{\k27}Soot{\k0} {\k13}in{\k0} {\k20}her{\k0} {\k33}lungs{\k0} {\k40}showed{\k0} {\k20}she{\k0} {\k20}was
+Dialogue: 0,0:03:36.49,0:03:38.09,Caption,,0,0,0,,{\k33}alive{\k0} {\k33}while{\k0} {\k20}she{\k0} {\k73}burned.
+Dialogue: 0,0:03:38.09,0:03:40.29,Caption,,0,0,0,,{\k20}Her{\k0} {\k27}neck{\k0} {\k20}was{\k0} {\k60}bruised,{\k0} {\k53}possibly{\k0} {\k27}from{\k0} {\k13}a
+Dialogue: 0,0:03:40.29,0:03:41.42,Caption,,0,0,0,,{\k27}fall{\k0} {\k13}or{\k0} {\k13}a{\k0} {\k60}blow.
+Dialogue: 0,0:03:41.42,0:03:43.95,Caption,,0,0,0,,{\k33}Tests{\k0} {\k40}showed{\k0} {\k20}she{\k0} {\k20}had{\k0} {\k60}swallowed{\k0} {\k47}between{\k0} {\k33}fifty
+Dialogue: 0,0:03:43.95,0:03:46.28,Caption,,0,0,0,,{\k20}and{\k0} {\k47}seventy{\k0} {\k47}Fenemal{\k0} {\k53}sleeping{\k0} {\k67}pills.
+Dialogue: 0,0:03:46.28,0:03:48.75,Caption,,0,0,0,,{\k40}Twelve{\k0} {\k27}more{\k0} {\k27}were{\k0} {\k33}found{\k0} {\k40}beside{\k0} {\k20}her{\k0} {\k60}body.
+Dialogue: 0,0:03:48.75,0:03:52.08,Caption,,0,0,0,,{\k47}Despite{\k0} {\k20}the{\k0} {\k60}resources{\k0} {\k67}deployed,{\k0} {\k40}police{\k0} {\k33}never{\k0} {\k67}identified
+Dialogue: 0,0:03:52.08,0:03:52.61,Caption,,0,0,0,,{\k53}her.
+Dialogue: 0,0:03:52.61,0:03:54.75,Caption,,0,0,0,,{\k20}The{\k0} {\k27}case{\k0} {\k20}was{\k0} {\k53}closed,{\k0} {\k20}and{\k0} {\k20}the{\k0} {\k53}official
+Dialogue: 0,0:03:54.75,0:03:57.21,Caption,,0,0,0,,{\k47}finding{\k0} {\k20}was{\k0} {\k47}suicide{\k0} {\k13}by{\k0} {\k53}sleeping{\k0} {\k67}pills.
+Dialogue: 0,0:03:57.21,0:03:59.21,Caption,,0,0,0,,{\k40}Others{\k0} {\k20}who{\k0} {\k40}worked{\k0} {\k13}on{\k0} {\k13}it{\k0} {\k53}believed{\k0} {\k20}she
+Dialogue: 0,0:03:59.21,0:04:00.28,Caption,,0,0,0,,{\k20}was{\k0} {\k87}murdered.
+Dialogue: 0,0:04:00.28,0:04:03.07,Caption,,0,0,0,,{\k13}On{\k0} {\k20}the{\k0} {\k33}fifth{\k0} {\k13}of{\k0} {\k67}February,{\k0} {\k53}nineteen{\k0} {\k80}seventy-one,
+Dialogue: 0,0:04:03.07,0:04:05.01,Caption,,0,0,0,,{\k20}she{\k0} {\k20}was{\k0} {\k33}given{\k0} {\k13}a{\k0} {\k53}Catholic{\k0} {\k40}burial{\k0} {\k13}in
+Dialogue: 0,0:04:05.01,0:04:07.61,Caption,,0,0,0,,{\k13}an{\k0} {\k53}unmarked{\k0} {\k33}grave{\k0} {\k13}at{\k0} {\k60}Møllendal{\k0} {\k13}in{\k0} {\k73}Bergen.
+Dialogue: 0,0:04:07.61,0:04:09.74,Caption,,0,0,0,,{\k20}Her{\k0} {\k27}zinc{\k0} {\k40}coffin{\k0} {\k20}was{\k0} {\k40}chosen{\k0} {\k13}to{\k0} {\k53}preserve
+Dialogue: 0,0:04:09.74,0:04:10.74,Caption,,0,0,0,,{\k20}her{\k0} {\k80}remains.
+Dialogue: 0,0:04:10.74,0:04:13.47,Caption,,0,0,0,,{\k47}Sixteen{\k0} {\k53}officers{\k0} {\k67}attended,{\k0} {\k20}and{\k0} {\k20}the{\k0} {\k47}funeral{\k0} {\k20}was
+Dialogue: 0,0:04:13.47,0:04:16.34,Caption,,0,0,0,,{\k80}photographed{\k0} {\k13}in{\k0} {\k27}case{\k0} {\k60}relatives{\k0} {\k27}came{\k0} {\k80}forward.
+Dialogue: 0,0:04:16.34,0:04:18.87,Caption,,0,0,0,,{\k20}The{\k0} {\k47}removed{\k0} {\k40}labels{\k0} {\k27}show{\k0} {\k13}a{\k0} {\k67}deliberate{\k0} {\k40}effort
+Dialogue: 0,0:04:18.87,0:04:20.20,Caption,,0,0,0,,{\k13}to{\k0} {\k27}hide{\k0} {\k20}who{\k0} {\k20}she{\k0} {\k53}was.
+Dialogue: 0,0:04:20.20,0:04:22.46,Caption,,0,0,0,,{\k20}The{\k0} {\k53}evidence{\k0} {\k40}cannot{\k0} {\k27}show{\k0} {\k47}whether{\k0} {\k20}she{\k0} {\k20}did
+Dialogue: 0,0:04:22.46,0:04:24.20,Caption,,0,0,0,,{\k13}it{\k0} {\k47}herself{\k0} {\k13}or{\k0} {\k47}someone{\k0} {\k20}did{\k0} {\k13}it{\k0} {\k20}for
+Dialogue: 0,0:04:24.20,0:04:24.73,Caption,,0,0,0,,{\k53}her.
+Dialogue: 0,0:04:24.73,0:04:26.40,Caption,,0,0,0,,{\k27}Soot{\k0} {\k13}in{\k0} {\k20}her{\k0} {\k33}lungs{\k0} {\k20}and{\k0} {\k40}petrol{\k0} {\k13}on
+Dialogue: 0,0:04:26.40,0:04:28.33,Caption,,0,0,0,,{\k20}the{\k0} {\k20}fur{\k0} {\k20}hat{\k0} {\k60}establish{\k0} {\k27}that{\k0} {\k27}fire{\k0} {\k20}and
+Dialogue: 0,0:04:28.33,0:04:30.39,Caption,,0,0,0,,{\k27}fuel{\k0} {\k27}were{\k0} {\k47}present{\k0} {\k27}when{\k0} {\k20}she{\k0} {\k60}died.
+Dialogue: 0,0:04:30.39,0:04:32.19,Caption,,0,0,0,,{\k47}Neither{\k0} {\k33}tells{\k0} {\k13}us{\k0} {\k20}who{\k0} {\k20}lit{\k0} {\k47}it.
+Dialogue: 0,0:04:32.19,0:04:34.26,Caption,,0,0,0,,{\k20}The{\k0} {\k33}pills{\k0} {\k33}point{\k0} {\k40}toward{\k0} {\k80}suicide.
+Dialogue: 0,0:04:34.26,0:04:36.59,Caption,,0,0,0,,{\k20}But{\k0} {\k40}author{\k0} {\k40}Dennis{\k0} {\k40}Zacher{\k0} {\k27}Aske{\k0} {\k40}argues{\k0} {\k27}that
+Dialogue: 0,0:04:36.59,0:04:38.92,Caption,,0,0,0,,{\k20}her{\k0} {\k47}drugged{\k0} {\k60}condition{\k0} {\k20}and{\k0} {\k20}the{\k0} {\k53}evidence{\k0} {\k13}at
+Dialogue: 0,0:04:38.92,0:04:41.26,Caption,,0,0,0,,{\k20}the{\k0} {\k27}site{\k0} {\k27}mean{\k0} {\k47}another{\k0} {\k40}person{\k0} {\k20}was{\k0} {\k53}probably
+Dialogue: 0,0:04:41.26,0:04:41.92,Caption,,0,0,0,,{\k67}there.
+Dialogue: 0,0:04:41.92,0:04:44.65,Caption,,0,0,0,,{\k27}That{\k0} {\k13}is{\k0} {\k20}his{\k0} {\k107}interpretation,{\k0} {\k20}not{\k0} {\k13}an{\k0} {\k73}established
+Dialogue: 0,0:04:44.65,0:04:45.45,Caption,,0,0,0,,{\k80}finding.
+Dialogue: 0,0:04:45.45,0:04:47.65,Caption,,0,0,0,,{\k20}The{\k0} {\k40}hidden{\k0} {\k73}banknotes,{\k0} {\k20}the{\k0} {\k27}wigs{\k0} {\k20}and{\k0} {\k20}the
+Dialogue: 0,0:04:47.65,0:04:50.52,Caption,,0,0,0,,{\k33}plain{\k0} {\k47}glasses{\k0} {\k47}suggest{\k0} {\k53}planning{\k0} {\k20}and{\k0} {\k87}disguise.
+Dialogue: 0,0:04:50.52,0:04:52.25,Caption,,0,0,0,,{\k27}They{\k0} {\k13}do{\k0} {\k20}not{\k0} {\k47}explain{\k0} {\k27}what{\k0} {\k20}she{\k0} {\k20}was
+Dialogue: 0,0:04:52.25,0:04:54.12,Caption,,0,0,0,,{\k40}hiding{\k0} {\k40}from,{\k0} {\k13}or{\k0} {\k40}hiding{\k0} {\k53}for.
+Dialogue: 0,0:04:54.12,0:04:56.71,Caption,,0,0,0,,{\k13}In{\k0} {\k40}twenty{\k0} {\k73}seventeen,{\k0} {\k47}isotope{\k0} {\k53}analysis{\k0} {\k13}of{\k0} {\k20}her
+Dialogue: 0,0:04:56.71,0:04:59.25,Caption,,0,0,0,,{\k33}teeth{\k0} {\k60}indicated{\k0} {\k20}she{\k0} {\k20}was{\k0} {\k27}born{\k0} {\k40}around{\k0} {\k53}nineteen
+Dialogue: 0,0:04:59.25,0:05:01.31,Caption,,0,0,0,,{\k53}thirty,{\k0} {\k27}give{\k0} {\k13}or{\k0} {\k27}take{\k0} {\k27}four{\k0} {\k47}years,{\k0} {\k13}in
+Dialogue: 0,0:05:01.31,0:05:03.25,Caption,,0,0,0,,{\k13}or{\k0} {\k27}near{\k0} {\k73}Nuremberg,{\k0} {\k80}Germany.
+Dialogue: 0,0:05:03.25,0:05:04.91,Caption,,0,0,0,,{\k13}As{\k0} {\k13}a{\k0} {\k33}child{\k0} {\k20}she{\k0} {\k33}moved{\k0} {\k13}to{\k0} {\k40}France
+Dialogue: 0,0:05:04.91,0:05:07.18,Caption,,0,0,0,,{\k13}or{\k0} {\k20}the{\k0} {\k80}French-German{\k0} {\k40}border{\k0} {\k73}region.
+Dialogue: 0,0:05:07.18,0:05:10.24,Caption,,0,0,0,,{\k73}Handwriting{\k0} {\k53}analysis{\k0} {\k20}had{\k0} {\k47}already{\k0} {\k60}suggested{\k0} {\k13}a{\k0} {\k40}French
+Dialogue: 0,0:05:10.24,0:05:12.44,Caption,,0,0,0,,{\k73}education,{\k0} {\k20}and{\k0} {\k20}the{\k0} {\k20}BBC{\k0} {\k20}and{\k0} {\k20}NRK{\k0} {\k47}podcast
+Dialogue: 0,0:05:12.44,0:05:14.84,Caption,,0,0,0,,{\k33}later{\k0} {\k60}concluded{\k0} {\k20}she{\k0} {\k20}was{\k0} {\k53}probably{\k0} {\k40}raised{\k0} {\k13}in
+Dialogue: 0,0:05:14.84,0:05:16.57,Caption,,0,0,0,,{\k93}French-speaking{\k0} {\k80}Belgium.
+Dialogue: 0,0:05:16.57,0:05:19.90,Caption,,0,0,0,,{\k20}Her{\k0} {\k87}mitochondrial{\k0} {\k80}haplogroup,{\k0} {\k13}H{\k0} {\k80}twenty-four,{\k0} {\k40}points{\k0} {\k13}to
+Dialogue: 0,0:05:19.90,0:05:23.04,Caption,,0,0,0,,{\k53}maternal{\k0} {\k53}ancestry{\k0} {\k13}in{\k0} {\k80}southeastern{\k0} {\k40}Europe{\k0} {\k13}or{\k0} {\k60}southwest
+Dialogue: 0,0:05:23.04,0:05:23.63,Caption,,0,0,0,,{\k60}Asia.
+Dialogue: 0,0:05:23.63,0:05:25.83,Caption,,0,0,0,,{\k20}The{\k0} {\k60}espionage{\k0} {\k40}theory{\k0} {\k13}is{\k0} {\k20}the{\k0} {\k27}most{\k0} {\k40}widely
+Dialogue: 0,0:05:25.83,0:05:26.77,Caption,,0,0,0,,{\k93}discussed.
+Dialogue: 0,0:05:26.77,0:05:29.90,Caption,,0,0,0,,{\k80}Declassified{\k0} {\k60}Norwegian{\k0} {\k33}Armed{\k0} {\k40}Forces{\k0} {\k47}records{\k0} {\k27}show{\k0} {\k27}that
+Dialogue: 0,0:05:29.90,0:05:31.83,Caption,,0,0,0,,{\k27}many{\k0} {\k13}of{\k0} {\k20}her{\k0} {\k60}movements{\k0} {\k27}seem{\k0} {\k13}to{\k0} {\k33}match
+Dialogue: 0,0:05:31.83,0:05:34.43,Caption,,0,0,0,,{\k20}top{\k0} {\k40}secret{\k0} {\k40}trials{\k0} {\k13}of{\k0} {\k20}the{\k0} {\k47}Penguin{\k0} {\k80}missile.
+Dialogue: 0,0:05:34.43,0:05:36.76,Caption,,0,0,0,,{\k13}A{\k0} {\k60}fisherman{\k0} {\k53}reported{\k0} {\k40}seeing{\k0} {\k20}her{\k0} {\k27}near{\k0} {\k20}the
+Dialogue: 0,0:05:36.76,0:05:38.96,Caption,,0,0,0,,{\k47}missile{\k0} {\k27}test{\k0} {\k27}area{\k0} {\k13}in{\k0} {\k73}Stavanger,{\k0} {\k20}and{\k0} {\k13}a
+Dialogue: 0,0:05:38.96,0:05:40.96,Caption,,0,0,0,,{\k27}shoe{\k0} {\k53}salesman{\k0} {\k33}there{\k0} {\k27}said{\k0} {\k13}he{\k0} {\k27}sold{\k0} {\k20}her
+Dialogue: 0,0:05:40.96,0:05:42.02,Caption,,0,0,0,,{\k40}rubber{\k0} {\k67}boots.
+Dialogue: 0,0:05:42.02,0:05:43.82,Caption,,0,0,0,,{\k27}That{\k0} {\k40}places{\k0} {\k20}her{\k0} {\k13}in{\k0} {\k20}the{\k0} {\k60}city.
+Dialogue: 0,0:05:43.82,0:05:45.49,Caption,,0,0,0,,{\k13}It{\k0} {\k27}does{\k0} {\k20}not{\k0} {\k27}show{\k0} {\k20}who{\k0} {\k20}she{\k0} {\k40}worked
+Dialogue: 0,0:05:45.49,0:05:46.69,Caption,,0,0,0,,{\k33}for,{\k0} {\k13}if{\k0} {\k73}anyone.
+Dialogue: 0,0:05:46.69,0:05:48.49,Caption,,0,0,0,,{\k20}The{\k0} {\k27}taxi{\k0} {\k40}driver{\k0} {\k20}who{\k0} {\k27}took{\k0} {\k20}her{\k0} {\k27}from
+Dialogue: 0,0:05:48.49,0:05:50.35,Caption,,0,0,0,,{\k20}the{\k0} {\k33}hotel{\k0} {\k13}to{\k0} {\k20}the{\k0} {\k47}station{\k0} {\k20}was{\k0} {\k33}never
+Dialogue: 0,0:05:50.35,0:05:51.02,Caption,,0,0,0,,{\k67}found.
+Dialogue: 0,0:05:51.02,0:05:53.82,Caption,,0,0,0,,{\k13}In{\k0} {\k53}nineteen{\k0} {\k73}ninety-one,{\k0} {\k13}an{\k0} {\k60}anonymous{\k0} {\k40}driver{\k0} {\k27}said
+Dialogue: 0,0:05:53.82,0:05:55.69,Caption,,0,0,0,,{\k27}that{\k0} {\k33}after{\k0} {\k47}picking{\k0} {\k20}her{\k0} {\k27}up,{\k0} {\k13}a{\k0} {\k20}man
+Dialogue: 0,0:05:55.69,0:05:57.35,Caption,,0,0,0,,{\k40}joined{\k0} {\k27}them{\k0} {\k20}for{\k0} {\k20}the{\k0} {\k60}ride.
+Dialogue: 0,0:05:57.35,0:05:59.15,Caption,,0,0,0,,{\k13}In{\k0} {\k20}two{\k0} {\k53}thousand{\k0} {\k40}five,{\k0} {\k13}a{\k0} {\k20}man{\k0} {\k20}who
+Dialogue: 0,0:05:59.15,0:06:01.48,Caption,,0,0,0,,{\k20}was{\k0} {\k60}twenty-six{\k0} {\k13}in{\k0} {\k53}nineteen{\k0} {\k47}seventy{\k0} {\k27}said{\k0} {\k13}he
+Dialogue: 0,0:06:01.48,0:06:03.21,Caption,,0,0,0,,{\k20}saw{\k0} {\k13}a{\k0} {\k33}woman{\k0} {\k13}on{\k0} {\k40}Fløyen{\k0} {\k27}five{\k0} {\k27}days
+Dialogue: 0,0:06:03.21,0:06:05.68,Caption,,0,0,0,,{\k40}before{\k0} {\k20}the{\k0} {\k73}discovery,{\k0} {\k47}walking{\k0} {\k33}ahead{\k0} {\k13}of{\k0} {\k20}two
+Dialogue: 0,0:06:05.68,0:06:07.81,Caption,,0,0,0,,{\k20}men{\k0} {\k13}in{\k0} {\k33}coats{\k0} {\k20}who{\k0} {\k40}looked{\k0} {\k87}southern.
+Dialogue: 0,0:06:07.81,0:06:09.61,Caption,,0,0,0,,{\k40}Police{\k0} {\k27}told{\k0} {\k20}him{\k0} {\k13}to{\k0} {\k40}forget{\k0} {\k27}it,{\k0} {\k13}so
+Dialogue: 0,0:06:09.61,0:06:11.14,Caption,,0,0,0,,{\k13}it{\k0} {\k20}was{\k0} {\k33}never{\k0} {\k87}recorded.
+Dialogue: 0,0:06:11.14,0:06:13.88,Caption,,0,0,0,,{\k20}The{\k0} {\k53}official{\k0} {\k47}verdict{\k0} {\k20}was{\k0} {\k60}suicide,{\k0} {\k60}supported{\k0} {\k13}by
+Dialogue: 0,0:06:13.88,0:06:16.27,Caption,,0,0,0,,{\k20}the{\k0} {\k33}large{\k0} {\k53}quantity{\k0} {\k13}of{\k0} {\k53}sleeping{\k0} {\k67}pills.
+Dialogue: 0,0:06:16.27,0:06:18.94,Caption,,0,0,0,,{\k20}For{\k0} {\k87}investigators{\k0} {\k20}who{\k0} {\k53}believed{\k0} {\k13}in{\k0} {\k53}murder,{\k0} {\k20}the
+Dialogue: 0,0:06:18.94,0:06:21.00,Caption,,0,0,0,,{\k47}bruised{\k0} {\k40}neck,{\k0} {\k20}the{\k0} {\k40}petrol{\k0} {\k20}and{\k0} {\k13}a{\k0} {\k27}life
+Dialogue: 0,0:06:21.00,0:06:23.07,Caption,,0,0,0,,{\k33}lived{\k0} {\k33}under{\k0} {\k33}false{\k0} {\k33}names{\k0} {\k27}left{\k0} {\k20}too{\k0} {\k27}many
+Dialogue: 0,0:06:23.07,0:06:23.80,Caption,,0,0,0,,{\k73}doubts.
+Dialogue: 0,0:06:23.80,0:06:26.20,Caption,,0,0,0,,{\k13}In{\k0} {\k40}twenty{\k0} {\k67}nineteen,{\k0} {\k13}a{\k0} {\k20}man{\k0} {\k27}from{\k0} {\k60}Forbach,
+Dialogue: 0,0:06:26.20,0:06:28.20,Caption,,0,0,0,,{\k53}France,{\k0} {\k27}told{\k0} {\k13}a{\k0} {\k60}newspaper{\k0} {\k13}he{\k0} {\k20}had{\k0} {\k13}a
+Dialogue: 0,0:06:28.20,0:06:30.33,Caption,,0,0,0,,{\k80}relationship{\k0} {\k27}with{\k0} {\k20}her{\k0} {\k13}in{\k0} {\k20}the{\k0} {\k40}summer{\k0} {\k13}of
+Dialogue: 0,0:06:30.33,0:06:31.67,Caption,,0,0,0,,{\k53}nineteen{\k0} {\k80}seventy.
+Dialogue: 0,0:06:31.67,0:06:33.87,Caption,,0,0,0,,{\k13}He{\k0} {\k60}described{\k0} {\k13}a{\k0} {\k53}polyglot{\k0} {\k27}with{\k0} {\k13}a{\k0} {\k40}Balkan
+Dialogue: 0,0:06:33.87,0:06:36.53,Caption,,0,0,0,,{\k53}accent,{\k0} {\k27}many{\k0} {\k40}wigs,{\k0} {\k20}and{\k0} {\k60}scheduled{\k0} {\k33}phone{\k0} {\k33}calls
+Dialogue: 0,0:06:36.53,0:06:37.53,Caption,,0,0,0,,{\k27}from{\k0} {\k73}abroad.
+Dialogue: 0,0:06:37.53,0:06:39.80,Caption,,0,0,0,,{\k20}His{\k0} {\k47}account{\k0} {\k33}rests{\k0} {\k13}on{\k0} {\k20}his{\k0} {\k27}word{\k0} {\k67}alone.
+Dialogue: 0,0:06:39.80,0:06:41.73,Caption,,0,0,0,,{\k27}Aske{\k0} {\k20}has{\k0} {\k27}also{\k0} {\k53}proposed{\k0} {\k27}that{\k0} {\k20}she{\k0} {\k20}may
+Dialogue: 0,0:06:41.73,0:06:43.33,Caption,,0,0,0,,{\k27}have{\k0} {\k27}been{\k0} {\k13}a{\k0} {\k20}sex{\k0} {\k73}worker.
+Dialogue: 0,0:06:43.33,0:06:46.12,Caption,,0,0,0,,{\k13}In{\k0} {\k40}twenty{\k0} {\k87}twenty-three,{\k0} {\k20}the{\k0} {\k27}Neue{\k0} {\k47}Zürcher{\k0} {\k47}Zeitung
+Dialogue: 0,0:06:46.12,0:06:48.19,Caption,,0,0,0,,{\k60}suggested{\k0} {\k13}a{\k0} {\k27}link{\k0} {\k13}to{\k0} {\k20}the{\k0} {\k33}Swiss{\k0} {\k40}banker
+Dialogue: 0,0:06:48.19,0:06:51.52,Caption,,0,0,0,,{\k53}François{\k0} {\k40}Genoud{\k0} {\k20}and{\k0} {\k80}interference{\k0} {\k13}by{\k0} {\k47}Norway's{\k0} {\k80}intelligence
+Dialogue: 0,0:06:51.52,0:06:52.32,Caption,,0,0,0,,{\k80}service.
+Dialogue: 0,0:06:52.32,0:06:54.52,Caption,,0,0,0,,{\k47}Neither{\k0} {\k33}claim{\k0} {\k20}has{\k0} {\k27}been{\k0} {\k93}confirmed.
+Dialogue: 0,0:06:54.52,0:06:56.32,Caption,,0,0,0,,{\k27}What{\k0} {\k13}is{\k0} {\k47}settled{\k0} {\k13}is{\k0} {\k80}limited.
+Dialogue: 0,0:06:56.32,0:06:59.12,Caption,,0,0,0,,{\k20}She{\k0} {\k27}died{\k0} {\k40}around{\k0} {\k53}November{\k0} {\k53}nineteen{\k0} {\k60}seventy,{\k0} {\k27}aged
+Dialogue: 0,0:06:59.12,0:07:02.25,Caption,,0,0,0,,{\k47}between{\k0} {\k67}twenty-five{\k0} {\k20}and{\k0} {\k47}forty,{\k0} {\k27}from{\k0} {\k87}phenobarbital{\k0} {\k20}and
+Dialogue: 0,0:07:02.25,0:07:05.18,Caption,,0,0,0,,{\k40}carbon{\k0} {\k67}monoxide,{\k0} {\k13}in{\k0} {\k13}a{\k0} {\k40}valley{\k0} {\k47}outside{\k0} {\k73}Bergen.
+Dialogue: 0,0:07:05.18,0:07:07.98,Caption,,0,0,0,,{\k13}In{\k0} {\k40}twenty{\k0} {\k60}sixteen,{\k0} {\k20}the{\k0} {\k73}broadcaster{\k0} {\k20}NRK{\k0} {\k53}reopened
+Dialogue: 0,0:07:07.98,0:07:11.45,Caption,,0,0,0,,{\k20}the{\k0} {\k87}investigation{\k0} {\k27}with{\k0} {\k40}police{\k0} {\k33}after{\k0} {\k60}reporters{\k0} {\k80}rediscovered
+Dialogue: 0,0:07:11.45,0:07:13.64,Caption,,0,0,0,,{\k20}her{\k0} {\k47}jawbone{\k0} {\k13}in{\k0} {\k13}a{\k0} {\k53}hospital{\k0} {\k73}cellar.
+Dialogue: 0,0:07:13.64,0:07:16.18,Caption,,0,0,0,,{\k13}In{\k0} {\k40}twenty{\k0} {\k73}seventeen,{\k0} {\k53}Interpol{\k0} {\k40}issued{\k0} {\k13}a{\k0} {\k20}new
+Dialogue: 0,0:07:16.18,0:07:16.91,Caption,,0,0,0,,{\k73}notice.
+Dialogue: 0,0:07:16.91,0:07:18.91,Caption,,0,0,0,,{\k13}In{\k0} {\k40}twenty{\k0} {\k67}eighteen,{\k0} {\k20}NRK{\k0} {\k20}and{\k0} {\k20}the{\k0} {\k20}BBC
+Dialogue: 0,0:07:18.91,0:07:21.37,Caption,,0,0,0,,{\k33}World{\k0} {\k47}Service{\k0} {\k53}released{\k0} {\k20}the{\k0} {\k47}podcast{\k0} {\k33}Death{\k0} {\k13}in
+Dialogue: 0,0:07:21.37,0:07:22.31,Caption,,0,0,0,,{\k20}Ice{\k0} {\k73}Valley.
+Dialogue: 0,0:07:22.31,0:07:24.90,Caption,,0,0,0,,{\k13}In{\k0} {\k40}twenty{\k0} {\k73}twenty-one,{\k0} {\k13}an{\k0} {\k47}episode{\k0} {\k53}examined{\k0} {\k20}two
+Dialogue: 0,0:07:24.90,0:07:26.84,Caption,,0,0,0,,{\k33}women{\k0} {\k53}proposed{\k0} {\k13}by{\k0} {\k93}listeners.
+Dialogue: 0,0:07:26.84,0:07:28.64,Caption,,0,0,0,,{\k13}It{\k0} {\k20}did{\k0} {\k20}not{\k0} {\k47}resolve{\k0} {\k20}the{\k0} {\k40}case,{\k0} {\k20}and
+Dialogue: 0,0:07:28.64,0:07:30.44,Caption,,0,0,0,,{\k20}she{\k0} {\k47}remains{\k0} {\k113}unidentified.
+Dialogue: 0,0:07:30.44,0:07:32.97,Caption,,0,0,0,,{\k27}Tore{\k0} {\k53}Osland,{\k0} {\k20}son{\k0} {\k13}of{\k0} {\k20}the{\k0} {\k40}Bergen{\k0} {\k80}investigator
+Dialogue: 0,0:07:32.97,0:07:35.43,Caption,,0,0,0,,{\k40}Harald{\k0} {\k53}Osland,{\k0} {\k27}said{\k0} {\k20}his{\k0} {\k40}father{\k0} {\k33}could{\k0} {\k33}never
+Dialogue: 0,0:07:35.43,0:07:36.70,Caption,,0,0,0,,{\k20}put{\k0} {\k20}the{\k0} {\k27}case{\k0} {\k60}away.
+Dialogue: 0,0:07:36.70,0:07:39.50,Caption,,0,0,0,,{\k47}Another{\k0} {\k53}officer's{\k0} {\k87}granddaughter{\k0} {\k27}said{\k0} {\k13}it{\k0} {\k33}broke{\k0} {\k20}her
+Dialogue: 0,0:07:39.50,0:07:41.96,Caption,,0,0,0,,{\k80}grandfather's{\k0} {\k33}trust{\k0} {\k13}in{\k0} {\k20}his{\k0} {\k100}profession.
+Dialogue: 0,0:07:41.96,0:07:44.43,Caption,,0,0,0,,{\k53}Fifty-six{\k0} {\k33}years{\k0} {\k47}later,{\k0} {\k20}the{\k0} {\k27}only{\k0} {\k27}name{\k0} {\k40}Norway
+Dialogue: 0,0:07:44.43,0:07:45.83,Caption,,0,0,0,,{\k20}can{\k0} {\k27}give{\k0} {\k20}her{\k0} {\k13}is{\k0} {\k20}the{\k0} {\k20}one{\k0} {\k20}the
+Dialogue: 0,0:07:45.83,0:07:46.63,Caption,,0,0,0,,{\k40}valley{\k0} {\k40}gave:
+Dialogue: 0,0:07:46.63,0:07:47.83,Caption,,0,0,0,,{\k20}the{\k0} {\k33}Isdal{\k0} {\k67}Woman.
+Dialogue: 0,0:07:47.83,0:07:49.83,Caption,,0,0,0,,{\k20}Her{\k0} {\k27}real{\k0} {\k27}name{\k0} {\k13}is{\k0} {\k33}still{\k0} {\k80}unknown.

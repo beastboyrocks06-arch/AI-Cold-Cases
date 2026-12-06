@@ -1,0 +1,8194 @@
+{
+  "video_id": "documentary_072_isdal_woman",
+  "width": 1920,
+  "height": 1080,
+  "style_name": "cinematic_documentary",
+  "font": {
+    "filename": "Lato-Bold.ttf",
+    "path": "/home/runner/work/AI-Cold-Cases/AI-Cold-Cases/fonts/Lato-Bold.ttf"
+  },
+  "style": {
+    "mode": "long",
+    "base_font_size": 52,
+    "uppercase": false,
+    "base_color": "#F4F4F4",
+    "highlight_color": "#F5D98E",
+    "outline_color": "#0A0C10",
+    "outline_width": 3,
+    "shadow": 2,
+    "bold": false,
+    "italic": false,
+    "pop_effect": false,
+    "position": "lower_third",
+    "font_size": 46
+  },
+  "fingerprint": "81a3f4a096a02017",
+  "caption_count": 230,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 1.839,
+      "text": "On the morning of the twenty-ninth of",
+      "words": [
+        {
+          "text": "On",
+          "start": 0.0,
+          "end": 0.123
+        },
+        {
+          "text": "the",
+          "start": 0.123,
+          "end": 0.307
+        },
+        {
+          "text": "morning",
+          "start": 0.307,
+          "end": 0.736
+        },
+        {
+          "text": "of",
+          "start": 0.736,
+          "end": 0.858
+        },
+        {
+          "text": "the",
+          "start": 0.858,
+          "end": 1.042
+        },
+        {
+          "text": "twenty-ninth",
+          "start": 1.042,
+          "end": 1.716
+        },
+        {
+          "text": "of",
+          "start": 1.716,
+          "end": 1.839
+        }
+      ]
+    },
+    {
+      "start": 1.839,
+      "end": 4.169,
+      "text": "November, nineteen seventy, a man and his",
+      "words": [
+        {
+          "text": "November,",
+          "start": 1.839,
+          "end": 2.452
+        },
+        {
+          "text": "nineteen",
+          "start": 2.452,
+          "end": 2.942
+        },
+        {
+          "text": "seventy,",
+          "start": 2.942,
+          "end": 3.494
+        },
+        {
+          "text": "a",
+          "start": 3.494,
+          "end": 3.617
+        },
+        {
+          "text": "man",
+          "start": 3.617,
+          "end": 3.801
+        },
+        {
+          "text": "and",
+          "start": 3.801,
+          "end": 3.985
+        },
+        {
+          "text": "his",
+          "start": 3.985,
+          "end": 4.169
+        }
+      ]
+    },
+    {
+      "start": 4.169,
+      "end": 6.498,
+      "text": "two young daughters were hiking in Isdalen,",
+      "words": [
+        {
+          "text": "two",
+          "start": 4.169,
+          "end": 4.352
+        },
+        {
+          "text": "young",
+          "start": 4.352,
+          "end": 4.659
+        },
+        {
+          "text": "daughters",
+          "start": 4.659,
+          "end": 5.211
+        },
+        {
+          "text": "were",
+          "start": 5.211,
+          "end": 5.456
+        },
+        {
+          "text": "hiking",
+          "start": 5.456,
+          "end": 5.824
+        },
+        {
+          "text": "in",
+          "start": 5.824,
+          "end": 5.946
+        },
+        {
+          "text": "Isdalen,",
+          "start": 5.946,
+          "end": 6.498
+        }
+      ]
+    },
+    {
+      "start": 6.498,
+      "end": 8.95,
+      "text": "the Ice Valley, outside Bergen, Norway.",
+      "words": [
+        {
+          "text": "the",
+          "start": 6.498,
+          "end": 6.682
+        },
+        {
+          "text": "Ice",
+          "start": 6.682,
+          "end": 6.866
+        },
+        {
+          "text": "Valley,",
+          "start": 6.866,
+          "end": 7.356
+        },
+        {
+          "text": "outside",
+          "start": 7.356,
+          "end": 7.785
+        },
+        {
+          "text": "Bergen,",
+          "start": 7.785,
+          "end": 8.276
+        },
+        {
+          "text": "Norway.",
+          "start": 8.276,
+          "end": 8.95
+        }
+      ]
+    },
+    {
+      "start": 8.95,
+      "end": 10.667,
+      "text": "Among the loose stones of a steep",
+      "words": [
+        {
+          "text": "Among",
+          "start": 8.95,
+          "end": 9.257
+        },
+        {
+          "text": "the",
+          "start": 9.257,
+          "end": 9.44
+        },
+        {
+          "text": "loose",
+          "start": 9.44,
+          "end": 9.747
+        },
+        {
+          "text": "stones",
+          "start": 9.747,
+          "end": 10.115
+        },
+        {
+          "text": "of",
+          "start": 10.115,
+          "end": 10.237
+        },
+        {
+          "text": "a",
+          "start": 10.237,
+          "end": 10.36
+        },
+        {
+          "text": "steep",
+          "start": 10.36,
+          "end": 10.667
+        }
+      ]
+    },
+    {
+      "start": 10.667,
+      "end": 12.567,
+      "text": "slope, they found the burned body of",
+      "words": [
+        {
+          "text": "slope,",
+          "start": 10.667,
+          "end": 11.096
+        },
+        {
+          "text": "they",
+          "start": 11.096,
+          "end": 11.341
+        },
+        {
+          "text": "found",
+          "start": 11.341,
+          "end": 11.647
+        },
+        {
+          "text": "the",
+          "start": 11.647,
+          "end": 11.831
+        },
+        {
+          "text": "burned",
+          "start": 11.831,
+          "end": 12.199
+        },
+        {
+          "text": "body",
+          "start": 12.199,
+          "end": 12.444
+        },
+        {
+          "text": "of",
+          "start": 12.444,
+          "end": 12.567
+        }
+      ]
+    },
+    {
+      "start": 12.567,
+      "end": 13.303,
+      "text": "a woman.",
+      "words": [
+        {
+          "text": "a",
+          "start": 12.567,
+          "end": 12.69
+        },
+        {
+          "text": "woman.",
+          "start": 12.69,
+          "end": 13.303
+        }
+      ]
+    },
+    {
+      "start": 13.303,
+      "end": 15.387,
+      "text": "Around her lay an umbrella, two plastic",
+      "words": [
+        {
+          "text": "Around",
+          "start": 13.303,
+          "end": 13.67
+        },
+        {
+          "text": "her",
+          "start": 13.67,
+          "end": 13.854
+        },
+        {
+          "text": "lay",
+          "start": 13.854,
+          "end": 14.038
+        },
+        {
+          "text": "an",
+          "start": 14.038,
+          "end": 14.161
+        },
+        {
+          "text": "umbrella,",
+          "start": 14.161,
+          "end": 14.774
+        },
+        {
+          "text": "two",
+          "start": 14.774,
+          "end": 14.958
+        },
+        {
+          "text": "plastic",
+          "start": 14.958,
+          "end": 15.387
+        }
+      ]
+    },
+    {
+      "start": 15.387,
+      "end": 17.471,
+      "text": "bottles, rubber boots, a purse and an",
+      "words": [
+        {
+          "text": "bottles,",
+          "start": 15.387,
+          "end": 15.939
+        },
+        {
+          "text": "rubber",
+          "start": 15.939,
+          "end": 16.306
+        },
+        {
+          "text": "boots,",
+          "start": 16.306,
+          "end": 16.735
+        },
+        {
+          "text": "a",
+          "start": 16.735,
+          "end": 16.858
+        },
+        {
+          "text": "purse",
+          "start": 16.858,
+          "end": 17.165
+        },
+        {
+          "text": "and",
+          "start": 17.165,
+          "end": 17.348
+        },
+        {
+          "text": "an",
+          "start": 17.348,
+          "end": 17.471
+        }
+      ]
+    },
+    {
+      "start": 17.471,
+      "end": 18.881,
+      "text": "empty liqueur bottle.",
+      "words": [
+        {
+          "text": "empty",
+          "start": 17.471,
+          "end": 17.778
+        },
+        {
+          "text": "liqueur",
+          "start": 17.778,
+          "end": 18.207
+        },
+        {
+          "text": "bottle.",
+          "start": 18.207,
+          "end": 18.881
+        }
+      ]
+    },
+    {
+      "start": 18.881,
+      "end": 20.904,
+      "text": "Every label and identifying mark on her",
+      "words": [
+        {
+          "text": "Every",
+          "start": 18.881,
+          "end": 19.188
+        },
+        {
+          "text": "label",
+          "start": 19.188,
+          "end": 19.494
+        },
+        {
+          "text": "and",
+          "start": 19.494,
+          "end": 19.678
+        },
+        {
+          "text": "identifying",
+          "start": 19.678,
+          "end": 20.352
+        },
+        {
+          "text": "mark",
+          "start": 20.352,
+          "end": 20.597
+        },
+        {
+          "text": "on",
+          "start": 20.597,
+          "end": 20.72
+        },
+        {
+          "text": "her",
+          "start": 20.72,
+          "end": 20.904
+        }
+      ]
+    },
+    {
+      "start": 20.904,
+      "end": 23.417,
+      "text": "belongings had been removed or rubbed away.",
+      "words": [
+        {
+          "text": "belongings",
+          "start": 20.904,
+          "end": 21.517
+        },
+        {
+          "text": "had",
+          "start": 21.517,
+          "end": 21.701
+        },
+        {
+          "text": "been",
+          "start": 21.701,
+          "end": 21.946
+        },
+        {
+          "text": "removed",
+          "start": 21.946,
+          "end": 22.375
+        },
+        {
+          "text": "or",
+          "start": 22.375,
+          "end": 22.498
+        },
+        {
+          "text": "rubbed",
+          "start": 22.498,
+          "end": 22.866
+        },
+        {
+          "text": "away.",
+          "start": 22.866,
+          "end": 23.417
+        }
+      ]
+    },
+    {
+      "start": 23.417,
+      "end": 25.563,
+      "text": "Police would learn that she had travelled",
+      "words": [
+        {
+          "text": "Police",
+          "start": 23.417,
+          "end": 23.785
+        },
+        {
+          "text": "would",
+          "start": 23.785,
+          "end": 24.092
+        },
+        {
+          "text": "learn",
+          "start": 24.092,
+          "end": 24.398
+        },
+        {
+          "text": "that",
+          "start": 24.398,
+          "end": 24.643
+        },
+        {
+          "text": "she",
+          "start": 24.643,
+          "end": 24.827
+        },
+        {
+          "text": "had",
+          "start": 24.827,
+          "end": 25.011
+        },
+        {
+          "text": "travelled",
+          "start": 25.011,
+          "end": 25.563
+        }
+      ]
+    },
+    {
+      "start": 25.563,
+      "end": 27.708,
+      "text": "through Europe under at least eight false",
+      "words": [
+        {
+          "text": "through",
+          "start": 25.563,
+          "end": 25.992
+        },
+        {
+          "text": "Europe",
+          "start": 25.992,
+          "end": 26.36
+        },
+        {
+          "text": "under",
+          "start": 26.36,
+          "end": 26.666
+        },
+        {
+          "text": "at",
+          "start": 26.666,
+          "end": 26.789
+        },
+        {
+          "text": "least",
+          "start": 26.789,
+          "end": 27.095
+        },
+        {
+          "text": "eight",
+          "start": 27.095,
+          "end": 27.402
+        },
+        {
+          "text": "false",
+          "start": 27.402,
+          "end": 27.708
+        }
+      ]
+    },
+    {
+      "start": 27.708,
+      "end": 28.321,
+      "text": "names.",
+      "words": [
+        {
+          "text": "names.",
+          "start": 27.708,
+          "end": 28.321
+        }
+      ]
+    },
+    {
+      "start": 28.321,
+      "end": 30.161,
+      "text": "She has never been identified.",
+      "words": [
+        {
+          "text": "She",
+          "start": 28.321,
+          "end": 28.505
+        },
+        {
+          "text": "has",
+          "start": 28.505,
+          "end": 28.689
+        },
+        {
+          "text": "never",
+          "start": 28.689,
+          "end": 28.996
+        },
+        {
+          "text": "been",
+          "start": 28.996,
+          "end": 29.241
+        },
+        {
+          "text": "identified.",
+          "start": 29.241,
+          "end": 30.161
+        }
+      ]
+    },
+    {
+      "start": 30.161,
+      "end": 31.571,
+      "text": "Who was she, and how did she",
+      "words": [
+        {
+          "text": "Who",
+          "start": 30.161,
+          "end": 30.344
+        },
+        {
+          "text": "was",
+          "start": 30.344,
+          "end": 30.528
+        },
+        {
+          "text": "she,",
+          "start": 30.528,
+          "end": 30.835
+        },
+        {
+          "text": "and",
+          "start": 30.835,
+          "end": 31.019
+        },
+        {
+          "text": "how",
+          "start": 31.019,
+          "end": 31.203
+        },
+        {
+          "text": "did",
+          "start": 31.203,
+          "end": 31.387
+        },
+        {
+          "text": "she",
+          "start": 31.387,
+          "end": 31.571
+        }
+      ]
+    },
+    {
+      "start": 31.571,
+      "end": 32.061,
+      "text": "die?",
+      "words": [
+        {
+          "text": "die?",
+          "start": 31.571,
+          "end": 32.061
+        }
+      ]
+    },
+    {
+      "start": 32.061,
+      "end": 34.023,
+      "text": "The records answer only part of that,",
+      "words": [
+        {
+          "text": "The",
+          "start": 32.061,
+          "end": 32.245
+        },
+        {
+          "text": "records",
+          "start": 32.245,
+          "end": 32.674
+        },
+        {
+          "text": "answer",
+          "start": 32.674,
+          "end": 33.042
+        },
+        {
+          "text": "only",
+          "start": 33.042,
+          "end": 33.287
+        },
+        {
+          "text": "part",
+          "start": 33.287,
+          "end": 33.532
+        },
+        {
+          "text": "of",
+          "start": 33.532,
+          "end": 33.655
+        },
+        {
+          "text": "that,",
+          "start": 33.655,
+          "end": 34.023
+        }
+      ]
+    },
+    {
+      "start": 34.023,
+      "end": 35.433,
+      "text": "and the rest is theory.",
+      "words": [
+        {
+          "text": "and",
+          "start": 34.023,
+          "end": 34.206
+        },
+        {
+          "text": "the",
+          "start": 34.206,
+          "end": 34.39
+        },
+        {
+          "text": "rest",
+          "start": 34.39,
+          "end": 34.636
+        },
+        {
+          "text": "is",
+          "start": 34.636,
+          "end": 34.758
+        },
+        {
+          "text": "theory.",
+          "start": 34.758,
+          "end": 35.433
+        }
+      ]
+    },
+    {
+      "start": 35.433,
+      "end": 37.639,
+      "text": "Isdalen lies in the foothills of Ulriken,",
+      "words": [
+        {
+          "text": "Isdalen",
+          "start": 35.433,
+          "end": 35.862
+        },
+        {
+          "text": "lies",
+          "start": 35.862,
+          "end": 36.107
+        },
+        {
+          "text": "in",
+          "start": 36.107,
+          "end": 36.229
+        },
+        {
+          "text": "the",
+          "start": 36.229,
+          "end": 36.413
+        },
+        {
+          "text": "foothills",
+          "start": 36.413,
+          "end": 36.965
+        },
+        {
+          "text": "of",
+          "start": 36.965,
+          "end": 37.088
+        },
+        {
+          "text": "Ulriken,",
+          "start": 37.088,
+          "end": 37.639
+        }
+      ]
+    },
+    {
+      "start": 37.639,
+      "end": 39.478,
+      "text": "the mountain on the northern side of",
+      "words": [
+        {
+          "text": "the",
+          "start": 37.639,
+          "end": 37.823
+        },
+        {
+          "text": "mountain",
+          "start": 37.823,
+          "end": 38.314
+        },
+        {
+          "text": "on",
+          "start": 38.314,
+          "end": 38.436
+        },
+        {
+          "text": "the",
+          "start": 38.436,
+          "end": 38.62
+        },
+        {
+          "text": "northern",
+          "start": 38.62,
+          "end": 39.111
+        },
+        {
+          "text": "side",
+          "start": 39.111,
+          "end": 39.356
+        },
+        {
+          "text": "of",
+          "start": 39.356,
+          "end": 39.478
+        }
+      ]
+    },
+    {
+      "start": 39.478,
+      "end": 41.563,
+      "text": "Bergen, on Norway's western coast.",
+      "words": [
+        {
+          "text": "Bergen,",
+          "start": 39.478,
+          "end": 39.969
+        },
+        {
+          "text": "on",
+          "start": 39.969,
+          "end": 40.091
+        },
+        {
+          "text": "Norway's",
+          "start": 40.091,
+          "end": 40.521
+        },
+        {
+          "text": "western",
+          "start": 40.521,
+          "end": 40.95
+        },
+        {
+          "text": "coast.",
+          "start": 40.95,
+          "end": 41.563
+        }
+      ]
+    },
+    {
+      "start": 41.563,
+      "end": 43.157,
+      "text": "The name means Ice Valley.",
+      "words": [
+        {
+          "text": "The",
+          "start": 41.563,
+          "end": 41.747
+        },
+        {
+          "text": "name",
+          "start": 41.747,
+          "end": 41.992
+        },
+        {
+          "text": "means",
+          "start": 41.992,
+          "end": 42.298
+        },
+        {
+          "text": "Ice",
+          "start": 42.298,
+          "end": 42.482
+        },
+        {
+          "text": "Valley.",
+          "start": 42.482,
+          "end": 43.157
+        }
+      ]
+    },
+    {
+      "start": 43.157,
+      "end": 45.18,
+      "text": "Locals also called it Death Valley, a",
+      "words": [
+        {
+          "text": "Locals",
+          "start": 43.157,
+          "end": 43.524
+        },
+        {
+          "text": "also",
+          "start": 43.524,
+          "end": 43.77
+        },
+        {
+          "text": "called",
+          "start": 43.77,
+          "end": 44.137
+        },
+        {
+          "text": "it",
+          "start": 44.137,
+          "end": 44.26
+        },
+        {
+          "text": "Death",
+          "start": 44.26,
+          "end": 44.567
+        },
+        {
+          "text": "Valley,",
+          "start": 44.567,
+          "end": 45.057
+        },
+        {
+          "text": "a",
+          "start": 45.057,
+          "end": 45.18
+        }
+      ]
+    },
+    {
+      "start": 45.18,
+      "end": 47.08,
+      "text": "name tied to suicides recorded in the",
+      "words": [
+        {
+          "text": "name",
+          "start": 45.18,
+          "end": 45.425
+        },
+        {
+          "text": "tied",
+          "start": 45.425,
+          "end": 45.67
+        },
+        {
+          "text": "to",
+          "start": 45.67,
+          "end": 45.793
+        },
+        {
+          "text": "suicides",
+          "start": 45.793,
+          "end": 46.283
+        },
+        {
+          "text": "recorded",
+          "start": 46.283,
+          "end": 46.773
+        },
+        {
+          "text": "in",
+          "start": 46.773,
+          "end": 46.896
+        },
+        {
+          "text": "the",
+          "start": 46.896,
+          "end": 47.08
+        }
+      ]
+    },
+    {
+      "start": 47.08,
+      "end": 49.532,
+      "text": "Middle Ages and to later hiking accidents.",
+      "words": [
+        {
+          "text": "Middle",
+          "start": 47.08,
+          "end": 47.448
+        },
+        {
+          "text": "Ages",
+          "start": 47.448,
+          "end": 47.693
+        },
+        {
+          "text": "and",
+          "start": 47.693,
+          "end": 47.877
+        },
+        {
+          "text": "to",
+          "start": 47.877,
+          "end": 47.999
+        },
+        {
+          "text": "later",
+          "start": 47.999,
+          "end": 48.306
+        },
+        {
+          "text": "hiking",
+          "start": 48.306,
+          "end": 48.674
+        },
+        {
+          "text": "accidents.",
+          "start": 48.674,
+          "end": 49.532
+        }
+      ]
+    },
+    {
+      "start": 49.532,
+      "end": 51.494,
+      "text": "Nineteen seventy was the height of the",
+      "words": [
+        {
+          "text": "Nineteen",
+          "start": 49.532,
+          "end": 50.022
+        },
+        {
+          "text": "seventy",
+          "start": 50.022,
+          "end": 50.451
+        },
+        {
+          "text": "was",
+          "start": 50.451,
+          "end": 50.635
+        },
+        {
+          "text": "the",
+          "start": 50.635,
+          "end": 50.819
+        },
+        {
+          "text": "height",
+          "start": 50.819,
+          "end": 51.187
+        },
+        {
+          "text": "of",
+          "start": 51.187,
+          "end": 51.31
+        },
+        {
+          "text": "the",
+          "start": 51.31,
+          "end": 51.494
+        }
+      ]
+    },
+    {
+      "start": 51.494,
+      "end": 52.229,
+      "text": "Cold War.",
+      "words": [
+        {
+          "text": "Cold",
+          "start": 51.494,
+          "end": 51.739
+        },
+        {
+          "text": "War.",
+          "start": 51.739,
+          "end": 52.229
+        }
+      ]
+    },
+    {
+      "start": 52.229,
+      "end": 54.375,
+      "text": "In the nineteen sixties, Norway had seen",
+      "words": [
+        {
+          "text": "In",
+          "start": 52.229,
+          "end": 52.352
+        },
+        {
+          "text": "the",
+          "start": 52.352,
+          "end": 52.536
+        },
+        {
+          "text": "nineteen",
+          "start": 52.536,
+          "end": 53.026
+        },
+        {
+          "text": "sixties,",
+          "start": 53.026,
+          "end": 53.578
+        },
+        {
+          "text": "Norway",
+          "start": 53.578,
+          "end": 53.946
+        },
+        {
+          "text": "had",
+          "start": 53.946,
+          "end": 54.13
+        },
+        {
+          "text": "seen",
+          "start": 54.13,
+          "end": 54.375
+        }
+      ]
+    },
+    {
+      "start": 54.375,
+      "end": 57.501,
+      "text": "strange disappearances near military installations, and",
+      "words": [
+        {
+          "text": "strange",
+          "start": 54.375,
+          "end": 54.804
+        },
+        {
+          "text": "disappearances",
+          "start": 54.804,
+          "end": 55.662
+        },
+        {
+          "text": "near",
+          "start": 55.662,
+          "end": 55.907
+        },
+        {
+          "text": "military",
+          "start": 55.907,
+          "end": 56.398
+        },
+        {
+          "text": "installations,",
+          "start": 56.398,
+          "end": 57.317
+        },
+        {
+          "text": "and",
+          "start": 57.317,
+          "end": 57.501
+        }
+      ]
+    },
+    {
+      "start": 57.501,
+      "end": 60.382,
+      "text": "they were traced back to international espionage.",
+      "words": [
+        {
+          "text": "they",
+          "start": 57.501,
+          "end": 57.746
+        },
+        {
+          "text": "were",
+          "start": 57.746,
+          "end": 57.992
+        },
+        {
+          "text": "traced",
+          "start": 57.992,
+          "end": 58.359
+        },
+        {
+          "text": "back",
+          "start": 58.359,
+          "end": 58.605
+        },
+        {
+          "text": "to",
+          "start": 58.605,
+          "end": 58.727
+        },
+        {
+          "text": "international",
+          "start": 58.727,
+          "end": 59.524
+        },
+        {
+          "text": "espionage.",
+          "start": 59.524,
+          "end": 60.382
+        }
+      ]
+    },
+    {
+      "start": 60.382,
+      "end": 62.528,
+      "text": "Bergen police treated the discovery as a",
+      "words": [
+        {
+          "text": "Bergen",
+          "start": 60.382,
+          "end": 60.75
+        },
+        {
+          "text": "police",
+          "start": 60.75,
+          "end": 61.118
+        },
+        {
+          "text": "treated",
+          "start": 61.118,
+          "end": 61.547
+        },
+        {
+          "text": "the",
+          "start": 61.547,
+          "end": 61.731
+        },
+        {
+          "text": "discovery",
+          "start": 61.731,
+          "end": 62.283
+        },
+        {
+          "text": "as",
+          "start": 62.283,
+          "end": 62.405
+        },
+        {
+          "text": "a",
+          "start": 62.405,
+          "end": 62.528
+        }
+      ]
+    },
+    {
+      "start": 62.528,
+      "end": 63.386,
+      "text": "major case.",
+      "words": [
+        {
+          "text": "major",
+          "start": 62.528,
+          "end": 62.834
+        },
+        {
+          "text": "case.",
+          "start": 62.834,
+          "end": 63.386
+        }
+      ]
+    },
+    {
+      "start": 63.386,
+      "end": 66.513,
+      "text": "They responded quickly, launched a full investigation,",
+      "words": [
+        {
+          "text": "They",
+          "start": 63.386,
+          "end": 63.631
+        },
+        {
+          "text": "responded",
+          "start": 63.631,
+          "end": 64.183
+        },
+        {
+          "text": "quickly,",
+          "start": 64.183,
+          "end": 64.735
+        },
+        {
+          "text": "launched",
+          "start": 64.735,
+          "end": 65.225
+        },
+        {
+          "text": "a",
+          "start": 65.225,
+          "end": 65.348
+        },
+        {
+          "text": "full",
+          "start": 65.348,
+          "end": 65.593
+        },
+        {
+          "text": "investigation,",
+          "start": 65.593,
+          "end": 66.513
+        }
+      ]
+    },
+    {
+      "start": 66.513,
+      "end": 68.29,
+      "text": "and filed it as case one thirty-four",
+      "words": [
+        {
+          "text": "and",
+          "start": 66.513,
+          "end": 66.697
+        },
+        {
+          "text": "filed",
+          "start": 66.697,
+          "end": 67.003
+        },
+        {
+          "text": "it",
+          "start": 67.003,
+          "end": 67.126
+        },
+        {
+          "text": "as",
+          "start": 67.126,
+          "end": 67.248
+        },
+        {
+          "text": "case",
+          "start": 67.248,
+          "end": 67.493
+        },
+        {
+          "text": "one",
+          "start": 67.493,
+          "end": 67.677
+        },
+        {
+          "text": "thirty-four",
+          "start": 67.677,
+          "end": 68.29
+        }
+      ]
+    },
+    {
+      "start": 68.29,
+      "end": 69.639,
+      "text": "of nineteen seventy.",
+      "words": [
+        {
+          "text": "of",
+          "start": 68.29,
+          "end": 68.413
+        },
+        {
+          "text": "nineteen",
+          "start": 68.413,
+          "end": 68.903
+        },
+        {
+          "text": "seventy.",
+          "start": 68.903,
+          "end": 69.639
+        }
+      ]
+    },
+    {
+      "start": 69.639,
+      "end": 71.049,
+      "text": "She lay on her back among the",
+      "words": [
+        {
+          "text": "She",
+          "start": 69.639,
+          "end": 69.823
+        },
+        {
+          "text": "lay",
+          "start": 69.823,
+          "end": 70.007
+        },
+        {
+          "text": "on",
+          "start": 70.007,
+          "end": 70.129
+        },
+        {
+          "text": "her",
+          "start": 70.129,
+          "end": 70.313
+        },
+        {
+          "text": "back",
+          "start": 70.313,
+          "end": 70.559
+        },
+        {
+          "text": "among",
+          "start": 70.559,
+          "end": 70.865
+        },
+        {
+          "text": "the",
+          "start": 70.865,
+          "end": 71.049
+        }
+      ]
+    },
+    {
+      "start": 71.049,
+      "end": 73.501,
+      "text": "scree, her hands clenched near her chest.",
+      "words": [
+        {
+          "text": "scree,",
+          "start": 71.049,
+          "end": 71.478
+        },
+        {
+          "text": "her",
+          "start": 71.478,
+          "end": 71.662
+        },
+        {
+          "text": "hands",
+          "start": 71.662,
+          "end": 71.968
+        },
+        {
+          "text": "clenched",
+          "start": 71.968,
+          "end": 72.459
+        },
+        {
+          "text": "near",
+          "start": 72.459,
+          "end": 72.704
+        },
+        {
+          "text": "her",
+          "start": 72.704,
+          "end": 72.888
+        },
+        {
+          "text": "chest.",
+          "start": 72.888,
+          "end": 73.501
+        }
+      ]
+    },
+    {
+      "start": 73.501,
+      "end": 74.911,
+      "text": "The front of her body and her",
+      "words": [
+        {
+          "text": "The",
+          "start": 73.501,
+          "end": 73.685
+        },
+        {
+          "text": "front",
+          "start": 73.685,
+          "end": 73.991
+        },
+        {
+          "text": "of",
+          "start": 73.991,
+          "end": 74.114
+        },
+        {
+          "text": "her",
+          "start": 74.114,
+          "end": 74.298
+        },
+        {
+          "text": "body",
+          "start": 74.298,
+          "end": 74.543
+        },
+        {
+          "text": "and",
+          "start": 74.543,
+          "end": 74.727
+        },
+        {
+          "text": "her",
+          "start": 74.727,
+          "end": 74.911
+        }
+      ]
+    },
+    {
+      "start": 74.911,
+      "end": 77.179,
+      "text": "clothes were severely burned, and her face",
+      "words": [
+        {
+          "text": "clothes",
+          "start": 74.911,
+          "end": 75.34
+        },
+        {
+          "text": "were",
+          "start": 75.34,
+          "end": 75.585
+        },
+        {
+          "text": "severely",
+          "start": 75.585,
+          "end": 76.076
+        },
+        {
+          "text": "burned,",
+          "start": 76.076,
+          "end": 76.566
+        },
+        {
+          "text": "and",
+          "start": 76.566,
+          "end": 76.75
+        },
+        {
+          "text": "her",
+          "start": 76.75,
+          "end": 76.934
+        },
+        {
+          "text": "face",
+          "start": 76.934,
+          "end": 77.179
+        }
+      ]
+    },
+    {
+      "start": 77.179,
+      "end": 78.712,
+      "text": "could not be recognised.",
+      "words": [
+        {
+          "text": "could",
+          "start": 77.179,
+          "end": 77.486
+        },
+        {
+          "text": "not",
+          "start": 77.486,
+          "end": 77.67
+        },
+        {
+          "text": "be",
+          "start": 77.67,
+          "end": 77.792
+        },
+        {
+          "text": "recognised.",
+          "start": 77.792,
+          "end": 78.712
+        }
+      ]
+    },
+    {
+      "start": 78.712,
+      "end": 80.428,
+      "text": "Beneath her lay a fur hat, which",
+      "words": [
+        {
+          "text": "Beneath",
+          "start": 78.712,
+          "end": 79.141
+        },
+        {
+          "text": "her",
+          "start": 79.141,
+          "end": 79.325
+        },
+        {
+          "text": "lay",
+          "start": 79.325,
+          "end": 79.509
+        },
+        {
+          "text": "a",
+          "start": 79.509,
+          "end": 79.631
+        },
+        {
+          "text": "fur",
+          "start": 79.631,
+          "end": 79.815
+        },
+        {
+          "text": "hat,",
+          "start": 79.815,
+          "end": 80.122
+        },
+        {
+          "text": "which",
+          "start": 80.122,
+          "end": 80.428
+        }
+      ]
+    },
+    {
+      "start": 80.428,
+      "end": 82.942,
+      "text": "later tests found carried traces of petrol.",
+      "words": [
+        {
+          "text": "later",
+          "start": 80.428,
+          "end": 80.735
+        },
+        {
+          "text": "tests",
+          "start": 80.735,
+          "end": 81.041
+        },
+        {
+          "text": "found",
+          "start": 81.041,
+          "end": 81.348
+        },
+        {
+          "text": "carried",
+          "start": 81.348,
+          "end": 81.777
+        },
+        {
+          "text": "traces",
+          "start": 81.777,
+          "end": 82.145
+        },
+        {
+          "text": "of",
+          "start": 82.145,
+          "end": 82.267
+        },
+        {
+          "text": "petrol.",
+          "start": 82.267,
+          "end": 82.942
+        }
+      ]
+    },
+    {
+      "start": 82.942,
+      "end": 84.842,
+      "text": "Around the body were scraps of burned",
+      "words": [
+        {
+          "text": "Around",
+          "start": 82.942,
+          "end": 83.309
+        },
+        {
+          "text": "the",
+          "start": 83.309,
+          "end": 83.493
+        },
+        {
+          "text": "body",
+          "start": 83.493,
+          "end": 83.738
+        },
+        {
+          "text": "were",
+          "start": 83.738,
+          "end": 83.984
+        },
+        {
+          "text": "scraps",
+          "start": 83.984,
+          "end": 84.351
+        },
+        {
+          "text": "of",
+          "start": 84.351,
+          "end": 84.474
+        },
+        {
+          "text": "burned",
+          "start": 84.474,
+          "end": 84.842
+        }
+      ]
+    },
+    {
+      "start": 84.842,
+      "end": 86.804,
+      "text": "paper, a watch, two earrings and a",
+      "words": [
+        {
+          "text": "paper,",
+          "start": 84.842,
+          "end": 85.271
+        },
+        {
+          "text": "a",
+          "start": 85.271,
+          "end": 85.394
+        },
+        {
+          "text": "watch,",
+          "start": 85.394,
+          "end": 85.823
+        },
+        {
+          "text": "two",
+          "start": 85.823,
+          "end": 86.007
+        },
+        {
+          "text": "earrings",
+          "start": 86.007,
+          "end": 86.497
+        },
+        {
+          "text": "and",
+          "start": 86.497,
+          "end": 86.681
+        },
+        {
+          "text": "a",
+          "start": 86.681,
+          "end": 86.804
+        }
+      ]
+    },
+    {
+      "start": 86.804,
+      "end": 87.355,
+      "text": "ring.",
+      "words": [
+        {
+          "text": "ring.",
+          "start": 86.804,
+          "end": 87.355
+        }
+      ]
+    },
+    {
+      "start": 87.355,
+      "end": 90.175,
+      "text": "Three days later, investigators found two suitcases",
+      "words": [
+        {
+          "text": "Three",
+          "start": 87.355,
+          "end": 87.662
+        },
+        {
+          "text": "days",
+          "start": 87.662,
+          "end": 87.907
+        },
+        {
+          "text": "later,",
+          "start": 87.907,
+          "end": 88.336
+        },
+        {
+          "text": "investigators",
+          "start": 88.336,
+          "end": 89.133
+        },
+        {
+          "text": "found",
+          "start": 89.133,
+          "end": 89.44
+        },
+        {
+          "text": "two",
+          "start": 89.44,
+          "end": 89.623
+        },
+        {
+          "text": "suitcases",
+          "start": 89.623,
+          "end": 90.175
+        }
+      ]
+    },
+    {
+      "start": 90.175,
+      "end": 92.076,
+      "text": "left at Bergen railway station.",
+      "words": [
+        {
+          "text": "left",
+          "start": 90.175,
+          "end": 90.42
+        },
+        {
+          "text": "at",
+          "start": 90.42,
+          "end": 90.543
+        },
+        {
+          "text": "Bergen",
+          "start": 90.543,
+          "end": 90.911
+        },
+        {
+          "text": "railway",
+          "start": 90.911,
+          "end": 91.34
+        },
+        {
+          "text": "station.",
+          "start": 91.34,
+          "end": 92.076
+        }
+      ]
+    },
+    {
+      "start": 92.076,
+      "end": 93.915,
+      "text": "A partial fingerprint on a pair of",
+      "words": [
+        {
+          "text": "A",
+          "start": 92.076,
+          "end": 92.198
+        },
+        {
+          "text": "partial",
+          "start": 92.198,
+          "end": 92.627
+        },
+        {
+          "text": "fingerprint",
+          "start": 92.627,
+          "end": 93.302
+        },
+        {
+          "text": "on",
+          "start": 93.302,
+          "end": 93.424
+        },
+        {
+          "text": "a",
+          "start": 93.424,
+          "end": 93.547
+        },
+        {
+          "text": "pair",
+          "start": 93.547,
+          "end": 93.792
+        },
+        {
+          "text": "of",
+          "start": 93.792,
+          "end": 93.915
+        }
+      ]
+    },
+    {
+      "start": 93.915,
+      "end": 96.367,
+      "text": "sunglasses inside matched the dead woman.",
+      "words": [
+        {
+          "text": "sunglasses",
+          "start": 93.915,
+          "end": 94.528
+        },
+        {
+          "text": "inside",
+          "start": 94.528,
+          "end": 94.895
+        },
+        {
+          "text": "matched",
+          "start": 94.895,
+          "end": 95.325
+        },
+        {
+          "text": "the",
+          "start": 95.325,
+          "end": 95.508
+        },
+        {
+          "text": "dead",
+          "start": 95.508,
+          "end": 95.754
+        },
+        {
+          "text": "woman.",
+          "start": 95.754,
+          "end": 96.367
+        }
+      ]
+    },
+    {
+      "start": 96.367,
+      "end": 98.88,
+      "text": "Inside were wigs, makeup, clothing, maps and",
+      "words": [
+        {
+          "text": "Inside",
+          "start": 96.367,
+          "end": 96.734
+        },
+        {
+          "text": "were",
+          "start": 96.734,
+          "end": 96.98
+        },
+        {
+          "text": "wigs,",
+          "start": 96.98,
+          "end": 97.347
+        },
+        {
+          "text": "makeup,",
+          "start": 97.347,
+          "end": 97.838
+        },
+        {
+          "text": "clothing,",
+          "start": 97.838,
+          "end": 98.451
+        },
+        {
+          "text": "maps",
+          "start": 98.451,
+          "end": 98.696
+        },
+        {
+          "text": "and",
+          "start": 98.696,
+          "end": 98.88
+        }
+      ]
+    },
+    {
+      "start": 98.88,
+      "end": 102.068,
+      "text": "timetables, eczema cream, non-prescription glasses, and",
+      "words": [
+        {
+          "text": "timetables,",
+          "start": 98.88,
+          "end": 99.616
+        },
+        {
+          "text": "eczema",
+          "start": 99.616,
+          "end": 99.983
+        },
+        {
+          "text": "cream,",
+          "start": 99.983,
+          "end": 100.413
+        },
+        {
+          "text": "non-prescription",
+          "start": 100.413,
+          "end": 101.332
+        },
+        {
+          "text": "glasses,",
+          "start": 101.332,
+          "end": 101.884
+        },
+        {
+          "text": "and",
+          "start": 101.884,
+          "end": 102.068
+        }
+      ]
+    },
+    {
+      "start": 102.068,
+      "end": 104.152,
+      "text": "Belgian, British and Swiss coins.",
+      "words": [
+        {
+          "text": "Belgian,",
+          "start": 102.068,
+          "end": 102.619
+        },
+        {
+          "text": "British",
+          "start": 102.619,
+          "end": 103.049
+        },
+        {
+          "text": "and",
+          "start": 103.049,
+          "end": 103.232
+        },
+        {
+          "text": "Swiss",
+          "start": 103.232,
+          "end": 103.539
+        },
+        {
+          "text": "coins.",
+          "start": 103.539,
+          "end": 104.152
+        }
+      ]
+    },
+    {
+      "start": 104.152,
+      "end": 106.911,
+      "text": "Every item had been stripped of identification.",
+      "words": [
+        {
+          "text": "Every",
+          "start": 104.152,
+          "end": 104.459
+        },
+        {
+          "text": "item",
+          "start": 104.459,
+          "end": 104.704
+        },
+        {
+          "text": "had",
+          "start": 104.704,
+          "end": 104.888
+        },
+        {
+          "text": "been",
+          "start": 104.888,
+          "end": 105.133
+        },
+        {
+          "text": "stripped",
+          "start": 105.133,
+          "end": 105.623
+        },
+        {
+          "text": "of",
+          "start": 105.623,
+          "end": 105.746
+        },
+        {
+          "text": "identification.",
+          "start": 105.746,
+          "end": 106.911
+        }
+      ]
+    },
+    {
+      "start": 106.911,
+      "end": 108.872,
+      "text": "In the lining of one suitcase, police",
+      "words": [
+        {
+          "text": "In",
+          "start": 106.911,
+          "end": 107.033
+        },
+        {
+          "text": "the",
+          "start": 107.033,
+          "end": 107.217
+        },
+        {
+          "text": "lining",
+          "start": 107.217,
+          "end": 107.585
+        },
+        {
+          "text": "of",
+          "start": 107.585,
+          "end": 107.708
+        },
+        {
+          "text": "one",
+          "start": 107.708,
+          "end": 107.891
+        },
+        {
+          "text": "suitcase,",
+          "start": 107.891,
+          "end": 108.504
+        },
+        {
+          "text": "police",
+          "start": 108.504,
+          "end": 108.872
+        }
+      ]
+    },
+    {
+      "start": 108.872,
+      "end": 111.202,
+      "text": "found five banknotes of one hundred Deutsche",
+      "words": [
+        {
+          "text": "found",
+          "start": 108.872,
+          "end": 109.179
+        },
+        {
+          "text": "five",
+          "start": 109.179,
+          "end": 109.424
+        },
+        {
+          "text": "banknotes",
+          "start": 109.424,
+          "end": 109.976
+        },
+        {
+          "text": "of",
+          "start": 109.976,
+          "end": 110.098
+        },
+        {
+          "text": "one",
+          "start": 110.098,
+          "end": 110.282
+        },
+        {
+          "text": "hundred",
+          "start": 110.282,
+          "end": 110.711
+        },
+        {
+          "text": "Deutsche",
+          "start": 110.711,
+          "end": 111.202
+        }
+      ]
+    },
+    {
+      "start": 111.202,
+      "end": 113.286,
+      "text": "Marks each, worth about one hundred and",
+      "words": [
+        {
+          "text": "Marks",
+          "start": 111.202,
+          "end": 111.508
+        },
+        {
+          "text": "each,",
+          "start": 111.508,
+          "end": 111.876
+        },
+        {
+          "text": "worth",
+          "start": 111.876,
+          "end": 112.183
+        },
+        {
+          "text": "about",
+          "start": 112.183,
+          "end": 112.489
+        },
+        {
+          "text": "one",
+          "start": 112.489,
+          "end": 112.673
+        },
+        {
+          "text": "hundred",
+          "start": 112.673,
+          "end": 113.102
+        },
+        {
+          "text": "and",
+          "start": 113.102,
+          "end": 113.286
+        }
+      ]
+    },
+    {
+      "start": 113.286,
+      "end": 115.738,
+      "text": "thirty-seven dollars in nineteen seventy.",
+      "words": [
+        {
+          "text": "thirty-seven",
+          "start": 113.286,
+          "end": 113.96
+        },
+        {
+          "text": "dollars",
+          "start": 113.96,
+          "end": 114.389
+        },
+        {
+          "text": "in",
+          "start": 114.389,
+          "end": 114.512
+        },
+        {
+          "text": "nineteen",
+          "start": 114.512,
+          "end": 115.002
+        },
+        {
+          "text": "seventy.",
+          "start": 115.002,
+          "end": 115.738
+        }
+      ]
+    },
+    {
+      "start": 115.738,
+      "end": 117.822,
+      "text": "A notepad held entries that police were",
+      "words": [
+        {
+          "text": "A",
+          "start": 115.738,
+          "end": 115.861
+        },
+        {
+          "text": "notepad",
+          "start": 115.861,
+          "end": 116.29
+        },
+        {
+          "text": "held",
+          "start": 116.29,
+          "end": 116.535
+        },
+        {
+          "text": "entries",
+          "start": 116.535,
+          "end": 116.964
+        },
+        {
+          "text": "that",
+          "start": 116.964,
+          "end": 117.209
+        },
+        {
+          "text": "police",
+          "start": 117.209,
+          "end": 117.577
+        },
+        {
+          "text": "were",
+          "start": 117.577,
+          "end": 117.822
+        }
+      ]
+    },
+    {
+      "start": 117.822,
+      "end": 118.864,
+      "text": "able to decode.",
+      "words": [
+        {
+          "text": "able",
+          "start": 117.822,
+          "end": 118.068
+        },
+        {
+          "text": "to",
+          "start": 118.068,
+          "end": 118.19
+        },
+        {
+          "text": "decode.",
+          "start": 118.19,
+          "end": 118.864
+        }
+      ]
+    },
+    {
+      "start": 118.864,
+      "end": 120.704,
+      "text": "They listed dates and places she had",
+      "words": [
+        {
+          "text": "They",
+          "start": 118.864,
+          "end": 119.11
+        },
+        {
+          "text": "listed",
+          "start": 119.11,
+          "end": 119.477
+        },
+        {
+          "text": "dates",
+          "start": 119.477,
+          "end": 119.784
+        },
+        {
+          "text": "and",
+          "start": 119.784,
+          "end": 119.968
+        },
+        {
+          "text": "places",
+          "start": 119.968,
+          "end": 120.336
+        },
+        {
+          "text": "she",
+          "start": 120.336,
+          "end": 120.52
+        },
+        {
+          "text": "had",
+          "start": 120.52,
+          "end": 120.704
+        }
+      ]
+    },
+    {
+      "start": 120.704,
+      "end": 123.033,
+      "text": "visited, and hotel check-in forms showed she",
+      "words": [
+        {
+          "text": "visited,",
+          "start": 120.704,
+          "end": 121.255
+        },
+        {
+          "text": "and",
+          "start": 121.255,
+          "end": 121.439
+        },
+        {
+          "text": "hotel",
+          "start": 121.439,
+          "end": 121.746
+        },
+        {
+          "text": "check-in",
+          "start": 121.746,
+          "end": 122.175
+        },
+        {
+          "text": "forms",
+          "start": 122.175,
+          "end": 122.481
+        },
+        {
+          "text": "showed",
+          "start": 122.481,
+          "end": 122.849
+        },
+        {
+          "text": "she",
+          "start": 122.849,
+          "end": 123.033
+        }
+      ]
+    },
+    {
+      "start": 123.033,
+      "end": 125.975,
+      "text": "had travelled through Oslo, Trondheim, Stavanger and",
+      "words": [
+        {
+          "text": "had",
+          "start": 123.033,
+          "end": 123.217
+        },
+        {
+          "text": "travelled",
+          "start": 123.217,
+          "end": 123.769
+        },
+        {
+          "text": "through",
+          "start": 123.769,
+          "end": 124.198
+        },
+        {
+          "text": "Oslo,",
+          "start": 124.198,
+          "end": 124.566
+        },
+        {
+          "text": "Trondheim,",
+          "start": 124.566,
+          "end": 125.24
+        },
+        {
+          "text": "Stavanger",
+          "start": 125.24,
+          "end": 125.792
+        },
+        {
+          "text": "and",
+          "start": 125.792,
+          "end": 125.975
+        }
+      ]
+    },
+    {
+      "start": 125.975,
+      "end": 126.589,
+      "text": "Paris.",
+      "words": [
+        {
+          "text": "Paris.",
+          "start": 125.975,
+          "end": 126.589
+        }
+      ]
+    },
+    {
+      "start": 126.589,
+      "end": 128.06,
+      "text": "She was last seen alive on the",
+      "words": [
+        {
+          "text": "She",
+          "start": 126.589,
+          "end": 126.772
+        },
+        {
+          "text": "was",
+          "start": 126.772,
+          "end": 126.956
+        },
+        {
+          "text": "last",
+          "start": 126.956,
+          "end": 127.202
+        },
+        {
+          "text": "seen",
+          "start": 127.202,
+          "end": 127.447
+        },
+        {
+          "text": "alive",
+          "start": 127.447,
+          "end": 127.753
+        },
+        {
+          "text": "on",
+          "start": 127.753,
+          "end": 127.876
+        },
+        {
+          "text": "the",
+          "start": 127.876,
+          "end": 128.06
+        }
+      ]
+    },
+    {
+      "start": 128.06,
+      "end": 129.654,
+      "text": "twenty-third of November.",
+      "words": [
+        {
+          "text": "twenty-third",
+          "start": 128.06,
+          "end": 128.734
+        },
+        {
+          "text": "of",
+          "start": 128.734,
+          "end": 128.857
+        },
+        {
+          "text": "November.",
+          "start": 128.857,
+          "end": 129.654
+        }
+      ]
+    },
+    {
+      "start": 129.654,
+      "end": 131.615,
+      "text": "She checked out of Room four-oh-seven at",
+      "words": [
+        {
+          "text": "She",
+          "start": 129.654,
+          "end": 129.838
+        },
+        {
+          "text": "checked",
+          "start": 129.838,
+          "end": 130.267
+        },
+        {
+          "text": "out",
+          "start": 130.267,
+          "end": 130.451
+        },
+        {
+          "text": "of",
+          "start": 130.451,
+          "end": 130.573
+        },
+        {
+          "text": "Room",
+          "start": 130.573,
+          "end": 130.818
+        },
+        {
+          "text": "four-oh-seven",
+          "start": 130.818,
+          "end": 131.493
+        },
+        {
+          "text": "at",
+          "start": 131.493,
+          "end": 131.615
+        }
+      ]
+    },
+    {
+      "start": 131.615,
+      "end": 133.7,
+      "text": "the Hotel Hordaheimen, paid her bill in",
+      "words": [
+        {
+          "text": "the",
+          "start": 131.615,
+          "end": 131.799
+        },
+        {
+          "text": "Hotel",
+          "start": 131.799,
+          "end": 132.106
+        },
+        {
+          "text": "Hordaheimen,",
+          "start": 132.106,
+          "end": 132.903
+        },
+        {
+          "text": "paid",
+          "start": 132.903,
+          "end": 133.148
+        },
+        {
+          "text": "her",
+          "start": 133.148,
+          "end": 133.332
+        },
+        {
+          "text": "bill",
+          "start": 133.332,
+          "end": 133.577
+        },
+        {
+          "text": "in",
+          "start": 133.577,
+          "end": 133.7
+        }
+      ]
+    },
+    {
+      "start": 133.7,
+      "end": 135.416,
+      "text": "cash, and asked for a taxi.",
+      "words": [
+        {
+          "text": "cash,",
+          "start": 133.7,
+          "end": 134.067
+        },
+        {
+          "text": "and",
+          "start": 134.067,
+          "end": 134.251
+        },
+        {
+          "text": "asked",
+          "start": 134.251,
+          "end": 134.558
+        },
+        {
+          "text": "for",
+          "start": 134.558,
+          "end": 134.742
+        },
+        {
+          "text": "a",
+          "start": 134.742,
+          "end": 134.864
+        },
+        {
+          "text": "taxi.",
+          "start": 134.864,
+          "end": 135.416
+        }
+      ]
+    },
+    {
+      "start": 135.416,
+      "end": 137.378,
+      "text": "Her checkout was on the twenty-third of",
+      "words": [
+        {
+          "text": "Her",
+          "start": 135.416,
+          "end": 135.6
+        },
+        {
+          "text": "checkout",
+          "start": 135.6,
+          "end": 136.09
+        },
+        {
+          "text": "was",
+          "start": 136.09,
+          "end": 136.274
+        },
+        {
+          "text": "on",
+          "start": 136.274,
+          "end": 136.397
+        },
+        {
+          "text": "the",
+          "start": 136.397,
+          "end": 136.581
+        },
+        {
+          "text": "twenty-third",
+          "start": 136.581,
+          "end": 137.255
+        },
+        {
+          "text": "of",
+          "start": 137.255,
+          "end": 137.378
+        }
+      ]
+    },
+    {
+      "start": 137.378,
+      "end": 138.175,
+      "text": "November.",
+      "words": [
+        {
+          "text": "November.",
+          "start": 137.378,
+          "end": 138.175
+        }
+      ]
+    },
+    {
+      "start": 138.175,
+      "end": 140.381,
+      "text": "Her body was found on the twenty-ninth.",
+      "words": [
+        {
+          "text": "Her",
+          "start": 138.175,
+          "end": 138.358
+        },
+        {
+          "text": "body",
+          "start": 138.358,
+          "end": 138.604
+        },
+        {
+          "text": "was",
+          "start": 138.604,
+          "end": 138.788
+        },
+        {
+          "text": "found",
+          "start": 138.788,
+          "end": 139.094
+        },
+        {
+          "text": "on",
+          "start": 139.094,
+          "end": 139.217
+        },
+        {
+          "text": "the",
+          "start": 139.217,
+          "end": 139.401
+        },
+        {
+          "text": "twenty-ninth.",
+          "start": 139.401,
+          "end": 140.381
+        }
+      ]
+    },
+    {
+      "start": 140.381,
+      "end": 142.588,
+      "text": "Her movements across those six days remain",
+      "words": [
+        {
+          "text": "Her",
+          "start": 140.381,
+          "end": 140.565
+        },
+        {
+          "text": "movements",
+          "start": 140.565,
+          "end": 141.117
+        },
+        {
+          "text": "across",
+          "start": 141.117,
+          "end": 141.485
+        },
+        {
+          "text": "those",
+          "start": 141.485,
+          "end": 141.791
+        },
+        {
+          "text": "six",
+          "start": 141.791,
+          "end": 141.975
+        },
+        {
+          "text": "days",
+          "start": 141.975,
+          "end": 142.221
+        },
+        {
+          "text": "remain",
+          "start": 142.221,
+          "end": 142.588
+        }
+      ]
+    },
+    {
+      "start": 142.588,
+      "end": 143.324,
+      "text": "unknown.",
+      "words": [
+        {
+          "text": "unknown.",
+          "start": 142.588,
+          "end": 143.324
+        }
+      ]
+    },
+    {
+      "start": 143.324,
+      "end": 145.837,
+      "text": "Police appealed to the public through Norwegian",
+      "words": [
+        {
+          "text": "Police",
+          "start": 143.324,
+          "end": 143.692
+        },
+        {
+          "text": "appealed",
+          "start": 143.692,
+          "end": 144.182
+        },
+        {
+          "text": "to",
+          "start": 144.182,
+          "end": 144.305
+        },
+        {
+          "text": "the",
+          "start": 144.305,
+          "end": 144.489
+        },
+        {
+          "text": "public",
+          "start": 144.489,
+          "end": 144.856
+        },
+        {
+          "text": "through",
+          "start": 144.856,
+          "end": 145.286
+        },
+        {
+          "text": "Norwegian",
+          "start": 145.286,
+          "end": 145.837
+        }
+      ]
+    },
+    {
+      "start": 145.837,
+      "end": 146.45,
+      "text": "media.",
+      "words": [
+        {
+          "text": "media.",
+          "start": 145.837,
+          "end": 146.45
+        }
+      ]
+    },
+    {
+      "start": 146.45,
+      "end": 149.025,
+      "text": "Hotel staff described a good-looking woman about",
+      "words": [
+        {
+          "text": "Hotel",
+          "start": 146.45,
+          "end": 146.757
+        },
+        {
+          "text": "staff",
+          "start": 146.757,
+          "end": 147.063
+        },
+        {
+          "text": "described",
+          "start": 147.063,
+          "end": 147.615
+        },
+        {
+          "text": "a",
+          "start": 147.615,
+          "end": 147.738
+        },
+        {
+          "text": "good-looking",
+          "start": 147.738,
+          "end": 148.412
+        },
+        {
+          "text": "woman",
+          "start": 148.412,
+          "end": 148.719
+        },
+        {
+          "text": "about",
+          "start": 148.719,
+          "end": 149.025
+        }
+      ]
+    },
+    {
+      "start": 149.025,
+      "end": 150.987,
+      "text": "one point six three metres tall, with",
+      "words": [
+        {
+          "text": "one",
+          "start": 149.025,
+          "end": 149.209
+        },
+        {
+          "text": "point",
+          "start": 149.209,
+          "end": 149.515
+        },
+        {
+          "text": "six",
+          "start": 149.515,
+          "end": 149.699
+        },
+        {
+          "text": "three",
+          "start": 149.699,
+          "end": 150.006
+        },
+        {
+          "text": "metres",
+          "start": 150.006,
+          "end": 150.374
+        },
+        {
+          "text": "tall,",
+          "start": 150.374,
+          "end": 150.741
+        },
+        {
+          "text": "with",
+          "start": 150.741,
+          "end": 150.987
+        }
+      ]
+    },
+    {
+      "start": 150.987,
+      "end": 152.948,
+      "text": "dark brown hair and small brown eyes,",
+      "words": [
+        {
+          "text": "dark",
+          "start": 150.987,
+          "end": 151.232
+        },
+        {
+          "text": "brown",
+          "start": 151.232,
+          "end": 151.538
+        },
+        {
+          "text": "hair",
+          "start": 151.538,
+          "end": 151.784
+        },
+        {
+          "text": "and",
+          "start": 151.784,
+          "end": 151.968
+        },
+        {
+          "text": "small",
+          "start": 151.968,
+          "end": 152.274
+        },
+        {
+          "text": "brown",
+          "start": 152.274,
+          "end": 152.581
+        },
+        {
+          "text": "eyes,",
+          "start": 152.581,
+          "end": 152.948
+        }
+      ]
+    },
+    {
+      "start": 152.948,
+      "end": 154.481,
+      "text": "who kept to her room and seemed",
+      "words": [
+        {
+          "text": "who",
+          "start": 152.948,
+          "end": 153.132
+        },
+        {
+          "text": "kept",
+          "start": 153.132,
+          "end": 153.377
+        },
+        {
+          "text": "to",
+          "start": 153.377,
+          "end": 153.5
+        },
+        {
+          "text": "her",
+          "start": 153.5,
+          "end": 153.684
+        },
+        {
+          "text": "room",
+          "start": 153.684,
+          "end": 153.929
+        },
+        {
+          "text": "and",
+          "start": 153.929,
+          "end": 154.113
+        },
+        {
+          "text": "seemed",
+          "start": 154.113,
+          "end": 154.481
+        }
+      ]
+    },
+    {
+      "start": 154.481,
+      "end": 155.217,
+      "text": "on guard.",
+      "words": [
+        {
+          "text": "on",
+          "start": 154.481,
+          "end": 154.604
+        },
+        {
+          "text": "guard.",
+          "start": 154.604,
+          "end": 155.217
+        }
+      ]
+    },
+    {
+      "start": 155.217,
+      "end": 157.485,
+      "text": "Check-in forms revealed at least eight false",
+      "words": [
+        {
+          "text": "Check-in",
+          "start": 155.217,
+          "end": 155.646
+        },
+        {
+          "text": "forms",
+          "start": 155.646,
+          "end": 155.952
+        },
+        {
+          "text": "revealed",
+          "start": 155.952,
+          "end": 156.443
+        },
+        {
+          "text": "at",
+          "start": 156.443,
+          "end": 156.565
+        },
+        {
+          "text": "least",
+          "start": 156.565,
+          "end": 156.872
+        },
+        {
+          "text": "eight",
+          "start": 156.872,
+          "end": 157.178
+        },
+        {
+          "text": "false",
+          "start": 157.178,
+          "end": 157.485
+        }
+      ]
+    },
+    {
+      "start": 157.485,
+      "end": 160.611,
+      "text": "identities, including Geneviève Lancier, Claudia Tielt",
+      "words": [
+        {
+          "text": "identities,",
+          "start": 157.485,
+          "end": 158.22
+        },
+        {
+          "text": "including",
+          "start": 158.22,
+          "end": 158.772
+        },
+        {
+          "text": "Geneviève",
+          "start": 158.772,
+          "end": 159.324
+        },
+        {
+          "text": "Lancier,",
+          "start": 159.324,
+          "end": 159.875
+        },
+        {
+          "text": "Claudia",
+          "start": 159.875,
+          "end": 160.305
+        },
+        {
+          "text": "Tielt",
+          "start": 160.305,
+          "end": 160.611
+        }
+      ]
+    },
+    {
+      "start": 160.611,
+      "end": 162.266,
+      "text": "and Elisabeth Leenhouwer.",
+      "words": [
+        {
+          "text": "and",
+          "start": 160.611,
+          "end": 160.795
+        },
+        {
+          "text": "Elisabeth",
+          "start": 160.795,
+          "end": 161.347
+        },
+        {
+          "text": "Leenhouwer.",
+          "start": 161.347,
+          "end": 162.266
+        }
+      ]
+    },
+    {
+      "start": 162.266,
+      "end": 164.78,
+      "text": "Birthdates and occupations changed from form to",
+      "words": [
+        {
+          "text": "Birthdates",
+          "start": 162.266,
+          "end": 162.879
+        },
+        {
+          "text": "and",
+          "start": 162.879,
+          "end": 163.063
+        },
+        {
+          "text": "occupations",
+          "start": 163.063,
+          "end": 163.737
+        },
+        {
+          "text": "changed",
+          "start": 163.737,
+          "end": 164.167
+        },
+        {
+          "text": "from",
+          "start": 164.167,
+          "end": 164.412
+        },
+        {
+          "text": "form",
+          "start": 164.412,
+          "end": 164.657
+        },
+        {
+          "text": "to",
+          "start": 164.657,
+          "end": 164.78
+        }
+      ]
+    },
+    {
+      "start": 164.78,
+      "end": 166.557,
+      "text": "form, but she always claimed to be",
+      "words": [
+        {
+          "text": "form,",
+          "start": 164.78,
+          "end": 165.147
+        },
+        {
+          "text": "but",
+          "start": 165.147,
+          "end": 165.331
+        },
+        {
+          "text": "she",
+          "start": 165.331,
+          "end": 165.515
+        },
+        {
+          "text": "always",
+          "start": 165.515,
+          "end": 165.883
+        },
+        {
+          "text": "claimed",
+          "start": 165.883,
+          "end": 166.312
+        },
+        {
+          "text": "to",
+          "start": 166.312,
+          "end": 166.435
+        },
+        {
+          "text": "be",
+          "start": 166.435,
+          "end": 166.557
+        }
+      ]
+    },
+    {
+      "start": 166.557,
+      "end": 167.293,
+      "text": "Belgian.",
+      "words": [
+        {
+          "text": "Belgian.",
+          "start": 166.557,
+          "end": 167.293
+        }
+      ]
+    },
+    {
+      "start": 167.293,
+      "end": 169.439,
+      "text": "The Belgian addresses on those forms were",
+      "words": [
+        {
+          "text": "The",
+          "start": 167.293,
+          "end": 167.477
+        },
+        {
+          "text": "Belgian",
+          "start": 167.477,
+          "end": 167.906
+        },
+        {
+          "text": "addresses",
+          "start": 167.906,
+          "end": 168.458
+        },
+        {
+          "text": "on",
+          "start": 168.458,
+          "end": 168.58
+        },
+        {
+          "text": "those",
+          "start": 168.58,
+          "end": 168.887
+        },
+        {
+          "text": "forms",
+          "start": 168.887,
+          "end": 169.193
+        },
+        {
+          "text": "were",
+          "start": 169.193,
+          "end": 169.439
+        }
+      ]
+    },
+    {
+      "start": 169.439,
+      "end": 170.235,
+      "text": "false too.",
+      "words": [
+        {
+          "text": "false",
+          "start": 169.439,
+          "end": 169.745
+        },
+        {
+          "text": "too.",
+          "start": 169.745,
+          "end": 170.235
+        }
+      ]
+    },
+    {
+      "start": 170.235,
+      "end": 171.891,
+      "text": "Apart from one street, Rue de la",
+      "words": [
+        {
+          "text": "Apart",
+          "start": 170.235,
+          "end": 170.542
+        },
+        {
+          "text": "from",
+          "start": 170.542,
+          "end": 170.787
+        },
+        {
+          "text": "one",
+          "start": 170.787,
+          "end": 170.971
+        },
+        {
+          "text": "street,",
+          "start": 170.971,
+          "end": 171.462
+        },
+        {
+          "text": "Rue",
+          "start": 171.462,
+          "end": 171.645
+        },
+        {
+          "text": "de",
+          "start": 171.645,
+          "end": 171.768
+        },
+        {
+          "text": "la",
+          "start": 171.768,
+          "end": 171.891
+        }
+      ]
+    },
+    {
+      "start": 171.891,
+      "end": 174.159,
+      "text": "Madeleine, the street names turned out not",
+      "words": [
+        {
+          "text": "Madeleine,",
+          "start": 171.891,
+          "end": 172.565
+        },
+        {
+          "text": "the",
+          "start": 172.565,
+          "end": 172.749
+        },
+        {
+          "text": "street",
+          "start": 172.749,
+          "end": 173.117
+        },
+        {
+          "text": "names",
+          "start": 173.117,
+          "end": 173.423
+        },
+        {
+          "text": "turned",
+          "start": 173.423,
+          "end": 173.791
+        },
+        {
+          "text": "out",
+          "start": 173.791,
+          "end": 173.975
+        },
+        {
+          "text": "not",
+          "start": 173.975,
+          "end": 174.159
+        }
+      ]
+    },
+    {
+      "start": 174.159,
+      "end": 174.956,
+      "text": "to be real.",
+      "words": [
+        {
+          "text": "to",
+          "start": 174.159,
+          "end": 174.281
+        },
+        {
+          "text": "be",
+          "start": 174.281,
+          "end": 174.404
+        },
+        {
+          "text": "real.",
+          "start": 174.404,
+          "end": 174.956
+        }
+      ]
+    },
+    {
+      "start": 174.956,
+      "end": 176.672,
+      "text": "She often told hotel staff she was",
+      "words": [
+        {
+          "text": "She",
+          "start": 174.956,
+          "end": 175.14
+        },
+        {
+          "text": "often",
+          "start": 175.14,
+          "end": 175.446
+        },
+        {
+          "text": "told",
+          "start": 175.446,
+          "end": 175.691
+        },
+        {
+          "text": "hotel",
+          "start": 175.691,
+          "end": 175.998
+        },
+        {
+          "text": "staff",
+          "start": 175.998,
+          "end": 176.304
+        },
+        {
+          "text": "she",
+          "start": 176.304,
+          "end": 176.488
+        },
+        {
+          "text": "was",
+          "start": 176.488,
+          "end": 176.672
+        }
+      ]
+    },
+    {
+      "start": 176.672,
+      "end": 179.553,
+      "text": "a travelling saleswoman and antiquities dealer.",
+      "words": [
+        {
+          "text": "a",
+          "start": 176.672,
+          "end": 176.795
+        },
+        {
+          "text": "travelling",
+          "start": 176.795,
+          "end": 177.408
+        },
+        {
+          "text": "saleswoman",
+          "start": 177.408,
+          "end": 178.021
+        },
+        {
+          "text": "and",
+          "start": 178.021,
+          "end": 178.205
+        },
+        {
+          "text": "antiquities",
+          "start": 178.205,
+          "end": 178.879
+        },
+        {
+          "text": "dealer.",
+          "start": 178.879,
+          "end": 179.553
+        }
+      ]
+    },
+    {
+      "start": 179.553,
+      "end": 181.699,
+      "text": "She changed rooms after checking in, and",
+      "words": [
+        {
+          "text": "She",
+          "start": 179.553,
+          "end": 179.737
+        },
+        {
+          "text": "changed",
+          "start": 179.737,
+          "end": 180.166
+        },
+        {
+          "text": "rooms",
+          "start": 180.166,
+          "end": 180.473
+        },
+        {
+          "text": "after",
+          "start": 180.473,
+          "end": 180.779
+        },
+        {
+          "text": "checking",
+          "start": 180.779,
+          "end": 181.27
+        },
+        {
+          "text": "in,",
+          "start": 181.27,
+          "end": 181.515
+        },
+        {
+          "text": "and",
+          "start": 181.515,
+          "end": 181.699
+        }
+      ]
+    },
+    {
+      "start": 181.699,
+      "end": 183.293,
+      "text": "people who met her said she wore",
+      "words": [
+        {
+          "text": "people",
+          "start": 181.699,
+          "end": 182.067
+        },
+        {
+          "text": "who",
+          "start": 182.067,
+          "end": 182.251
+        },
+        {
+          "text": "met",
+          "start": 182.251,
+          "end": 182.435
+        },
+        {
+          "text": "her",
+          "start": 182.435,
+          "end": 182.618
+        },
+        {
+          "text": "said",
+          "start": 182.618,
+          "end": 182.864
+        },
+        {
+          "text": "she",
+          "start": 182.864,
+          "end": 183.048
+        },
+        {
+          "text": "wore",
+          "start": 183.048,
+          "end": 183.293
+        }
+      ]
+    },
+    {
+      "start": 183.293,
+      "end": 183.845,
+      "text": "wigs.",
+      "words": [
+        {
+          "text": "wigs.",
+          "start": 183.293,
+          "end": 183.845
+        }
+      ]
+    },
+    {
+      "start": 183.845,
+      "end": 186.174,
+      "text": "Witnesses said she spoke German, Flemish or",
+      "words": [
+        {
+          "text": "Witnesses",
+          "start": 183.845,
+          "end": 184.396
+        },
+        {
+          "text": "said",
+          "start": 184.396,
+          "end": 184.641
+        },
+        {
+          "text": "she",
+          "start": 184.641,
+          "end": 184.825
+        },
+        {
+          "text": "spoke",
+          "start": 184.825,
+          "end": 185.132
+        },
+        {
+          "text": "German,",
+          "start": 185.132,
+          "end": 185.622
+        },
+        {
+          "text": "Flemish",
+          "start": 185.622,
+          "end": 186.051
+        },
+        {
+          "text": "or",
+          "start": 186.051,
+          "end": 186.174
+        }
+      ]
+    },
+    {
+      "start": 186.174,
+      "end": 188.503,
+      "text": "broken English, and smelled of garlic.",
+      "words": [
+        {
+          "text": "broken",
+          "start": 186.174,
+          "end": 186.542
+        },
+        {
+          "text": "English,",
+          "start": 186.542,
+          "end": 187.094
+        },
+        {
+          "text": "and",
+          "start": 187.094,
+          "end": 187.277
+        },
+        {
+          "text": "smelled",
+          "start": 187.277,
+          "end": 187.707
+        },
+        {
+          "text": "of",
+          "start": 187.707,
+          "end": 187.829
+        },
+        {
+          "text": "garlic.",
+          "start": 187.829,
+          "end": 188.503
+        }
+      ]
+    },
+    {
+      "start": 188.503,
+      "end": 191.017,
+      "text": "Composite sketches went out through Interpol to",
+      "words": [
+        {
+          "text": "Composite",
+          "start": 188.503,
+          "end": 189.055
+        },
+        {
+          "text": "sketches",
+          "start": 189.055,
+          "end": 189.546
+        },
+        {
+          "text": "went",
+          "start": 189.546,
+          "end": 189.791
+        },
+        {
+          "text": "out",
+          "start": 189.791,
+          "end": 189.975
+        },
+        {
+          "text": "through",
+          "start": 189.975,
+          "end": 190.404
+        },
+        {
+          "text": "Interpol",
+          "start": 190.404,
+          "end": 190.894
+        },
+        {
+          "text": "to",
+          "start": 190.894,
+          "end": 191.017
+        }
+      ]
+    },
+    {
+      "start": 191.017,
+      "end": 193.04,
+      "text": "police in Europe, North Africa and the",
+      "words": [
+        {
+          "text": "police",
+          "start": 191.017,
+          "end": 191.385
+        },
+        {
+          "text": "in",
+          "start": 191.385,
+          "end": 191.507
+        },
+        {
+          "text": "Europe,",
+          "start": 191.507,
+          "end": 191.998
+        },
+        {
+          "text": "North",
+          "start": 191.998,
+          "end": 192.304
+        },
+        {
+          "text": "Africa",
+          "start": 192.304,
+          "end": 192.672
+        },
+        {
+          "text": "and",
+          "start": 192.672,
+          "end": 192.856
+        },
+        {
+          "text": "the",
+          "start": 192.856,
+          "end": 193.04
+        }
+      ]
+    },
+    {
+      "start": 193.04,
+      "end": 193.959,
+      "text": "Middle East.",
+      "words": [
+        {
+          "text": "Middle",
+          "start": 193.04,
+          "end": 193.408
+        },
+        {
+          "text": "East.",
+          "start": 193.408,
+          "end": 193.959
+        }
+      ]
+    },
+    {
+      "start": 193.959,
+      "end": 196.718,
+      "text": "The autopsy found phenobarbital and carbon monoxide",
+      "words": [
+        {
+          "text": "The",
+          "start": 193.959,
+          "end": 194.143
+        },
+        {
+          "text": "autopsy",
+          "start": 194.143,
+          "end": 194.572
+        },
+        {
+          "text": "found",
+          "start": 194.572,
+          "end": 194.879
+        },
+        {
+          "text": "phenobarbital",
+          "start": 194.879,
+          "end": 195.676
+        },
+        {
+          "text": "and",
+          "start": 195.676,
+          "end": 195.86
+        },
+        {
+          "text": "carbon",
+          "start": 195.86,
+          "end": 196.228
+        },
+        {
+          "text": "monoxide",
+          "start": 196.228,
+          "end": 196.718
+        }
+      ]
+    },
+    {
+      "start": 196.718,
+      "end": 197.576,
+      "text": "poisoning.",
+      "words": [
+        {
+          "text": "poisoning.",
+          "start": 196.718,
+          "end": 197.576
+        }
+      ]
+    },
+    {
+      "start": 197.576,
+      "end": 199.17,
+      "text": "Soot in her lungs showed she was",
+      "words": [
+        {
+          "text": "Soot",
+          "start": 197.576,
+          "end": 197.821
+        },
+        {
+          "text": "in",
+          "start": 197.821,
+          "end": 197.944
+        },
+        {
+          "text": "her",
+          "start": 197.944,
+          "end": 198.128
+        },
+        {
+          "text": "lungs",
+          "start": 198.128,
+          "end": 198.434
+        },
+        {
+          "text": "showed",
+          "start": 198.434,
+          "end": 198.802
+        },
+        {
+          "text": "she",
+          "start": 198.802,
+          "end": 198.986
+        },
+        {
+          "text": "was",
+          "start": 198.986,
+          "end": 199.17
+        }
+      ]
+    },
+    {
+      "start": 199.17,
+      "end": 200.641,
+      "text": "alive while she burned.",
+      "words": [
+        {
+          "text": "alive",
+          "start": 199.17,
+          "end": 199.477
+        },
+        {
+          "text": "while",
+          "start": 199.477,
+          "end": 199.783
+        },
+        {
+          "text": "she",
+          "start": 199.783,
+          "end": 199.967
+        },
+        {
+          "text": "burned.",
+          "start": 199.967,
+          "end": 200.641
+        }
+      ]
+    },
+    {
+      "start": 200.641,
+      "end": 202.664,
+      "text": "Her neck was bruised, possibly from a",
+      "words": [
+        {
+          "text": "Her",
+          "start": 200.641,
+          "end": 200.825
+        },
+        {
+          "text": "neck",
+          "start": 200.825,
+          "end": 201.07
+        },
+        {
+          "text": "was",
+          "start": 201.07,
+          "end": 201.254
+        },
+        {
+          "text": "bruised,",
+          "start": 201.254,
+          "end": 201.806
+        },
+        {
+          "text": "possibly",
+          "start": 201.806,
+          "end": 202.296
+        },
+        {
+          "text": "from",
+          "start": 202.296,
+          "end": 202.542
+        },
+        {
+          "text": "a",
+          "start": 202.542,
+          "end": 202.664
+        }
+      ]
+    },
+    {
+      "start": 202.664,
+      "end": 203.706,
+      "text": "fall or a blow.",
+      "words": [
+        {
+          "text": "fall",
+          "start": 202.664,
+          "end": 202.909
+        },
+        {
+          "text": "or",
+          "start": 202.909,
+          "end": 203.032
+        },
+        {
+          "text": "a",
+          "start": 203.032,
+          "end": 203.155
+        },
+        {
+          "text": "blow.",
+          "start": 203.155,
+          "end": 203.706
+        }
+      ]
+    },
+    {
+      "start": 203.706,
+      "end": 206.036,
+      "text": "Tests showed she had swallowed between fifty",
+      "words": [
+        {
+          "text": "Tests",
+          "start": 203.706,
+          "end": 204.013
+        },
+        {
+          "text": "showed",
+          "start": 204.013,
+          "end": 204.381
+        },
+        {
+          "text": "she",
+          "start": 204.381,
+          "end": 204.565
+        },
+        {
+          "text": "had",
+          "start": 204.565,
+          "end": 204.748
+        },
+        {
+          "text": "swallowed",
+          "start": 204.748,
+          "end": 205.3
+        },
+        {
+          "text": "between",
+          "start": 205.3,
+          "end": 205.729
+        },
+        {
+          "text": "fifty",
+          "start": 205.729,
+          "end": 206.036
+        }
+      ]
+    },
+    {
+      "start": 206.036,
+      "end": 208.181,
+      "text": "and seventy Fenemal sleeping pills.",
+      "words": [
+        {
+          "text": "and",
+          "start": 206.036,
+          "end": 206.22
+        },
+        {
+          "text": "seventy",
+          "start": 206.22,
+          "end": 206.649
+        },
+        {
+          "text": "Fenemal",
+          "start": 206.649,
+          "end": 207.078
+        },
+        {
+          "text": "sleeping",
+          "start": 207.078,
+          "end": 207.568
+        },
+        {
+          "text": "pills.",
+          "start": 207.568,
+          "end": 208.181
+        }
+      ]
+    },
+    {
+      "start": 208.181,
+      "end": 210.45,
+      "text": "Twelve more were found beside her body.",
+      "words": [
+        {
+          "text": "Twelve",
+          "start": 208.181,
+          "end": 208.549
+        },
+        {
+          "text": "more",
+          "start": 208.549,
+          "end": 208.794
+        },
+        {
+          "text": "were",
+          "start": 208.794,
+          "end": 209.04
+        },
+        {
+          "text": "found",
+          "start": 209.04,
+          "end": 209.346
+        },
+        {
+          "text": "beside",
+          "start": 209.346,
+          "end": 209.714
+        },
+        {
+          "text": "her",
+          "start": 209.714,
+          "end": 209.898
+        },
+        {
+          "text": "body.",
+          "start": 209.898,
+          "end": 210.45
+        }
+      ]
+    },
+    {
+      "start": 210.45,
+      "end": 213.515,
+      "text": "Despite the resources deployed, police never identified",
+      "words": [
+        {
+          "text": "Despite",
+          "start": 210.45,
+          "end": 210.879
+        },
+        {
+          "text": "the",
+          "start": 210.879,
+          "end": 211.063
+        },
+        {
+          "text": "resources",
+          "start": 211.063,
+          "end": 211.614
+        },
+        {
+          "text": "deployed,",
+          "start": 211.614,
+          "end": 212.227
+        },
+        {
+          "text": "police",
+          "start": 212.227,
+          "end": 212.595
+        },
+        {
+          "text": "never",
+          "start": 212.595,
+          "end": 212.902
+        },
+        {
+          "text": "identified",
+          "start": 212.902,
+          "end": 213.515
+        }
+      ]
+    },
+    {
+      "start": 213.515,
+      "end": 214.005,
+      "text": "her.",
+      "words": [
+        {
+          "text": "her.",
+          "start": 213.515,
+          "end": 214.005
+        }
+      ]
+    },
+    {
+      "start": 214.005,
+      "end": 215.967,
+      "text": "The case was closed, and the official",
+      "words": [
+        {
+          "text": "The",
+          "start": 214.005,
+          "end": 214.189
+        },
+        {
+          "text": "case",
+          "start": 214.189,
+          "end": 214.434
+        },
+        {
+          "text": "was",
+          "start": 214.434,
+          "end": 214.618
+        },
+        {
+          "text": "closed,",
+          "start": 214.618,
+          "end": 215.109
+        },
+        {
+          "text": "and",
+          "start": 215.109,
+          "end": 215.292
+        },
+        {
+          "text": "the",
+          "start": 215.292,
+          "end": 215.476
+        },
+        {
+          "text": "official",
+          "start": 215.476,
+          "end": 215.967
+        }
+      ]
+    },
+    {
+      "start": 215.967,
+      "end": 218.235,
+      "text": "finding was suicide by sleeping pills.",
+      "words": [
+        {
+          "text": "finding",
+          "start": 215.967,
+          "end": 216.396
+        },
+        {
+          "text": "was",
+          "start": 216.396,
+          "end": 216.58
+        },
+        {
+          "text": "suicide",
+          "start": 216.58,
+          "end": 217.009
+        },
+        {
+          "text": "by",
+          "start": 217.009,
+          "end": 217.131
+        },
+        {
+          "text": "sleeping",
+          "start": 217.131,
+          "end": 217.622
+        },
+        {
+          "text": "pills.",
+          "start": 217.622,
+          "end": 218.235
+        }
+      ]
+    },
+    {
+      "start": 218.235,
+      "end": 220.074,
+      "text": "Others who worked on it believed she",
+      "words": [
+        {
+          "text": "Others",
+          "start": 218.235,
+          "end": 218.603
+        },
+        {
+          "text": "who",
+          "start": 218.603,
+          "end": 218.787
+        },
+        {
+          "text": "worked",
+          "start": 218.787,
+          "end": 219.154
+        },
+        {
+          "text": "on",
+          "start": 219.154,
+          "end": 219.277
+        },
+        {
+          "text": "it",
+          "start": 219.277,
+          "end": 219.4
+        },
+        {
+          "text": "believed",
+          "start": 219.4,
+          "end": 219.89
+        },
+        {
+          "text": "she",
+          "start": 219.89,
+          "end": 220.074
+        }
+      ]
+    },
+    {
+      "start": 220.074,
+      "end": 221.055,
+      "text": "was murdered.",
+      "words": [
+        {
+          "text": "was",
+          "start": 220.074,
+          "end": 220.258
+        },
+        {
+          "text": "murdered.",
+          "start": 220.258,
+          "end": 221.055
+        }
+      ]
+    },
+    {
+      "start": 221.055,
+      "end": 223.629,
+      "text": "On the fifth of February, nineteen seventy-one,",
+      "words": [
+        {
+          "text": "On",
+          "start": 221.055,
+          "end": 221.177
+        },
+        {
+          "text": "the",
+          "start": 221.177,
+          "end": 221.361
+        },
+        {
+          "text": "fifth",
+          "start": 221.361,
+          "end": 221.668
+        },
+        {
+          "text": "of",
+          "start": 221.668,
+          "end": 221.79
+        },
+        {
+          "text": "February,",
+          "start": 221.79,
+          "end": 222.403
+        },
+        {
+          "text": "nineteen",
+          "start": 222.403,
+          "end": 222.894
+        },
+        {
+          "text": "seventy-one,",
+          "start": 222.894,
+          "end": 223.629
+        }
+      ]
+    },
+    {
+      "start": 223.629,
+      "end": 225.407,
+      "text": "she was given a Catholic burial in",
+      "words": [
+        {
+          "text": "she",
+          "start": 223.629,
+          "end": 223.813
+        },
+        {
+          "text": "was",
+          "start": 223.813,
+          "end": 223.997
+        },
+        {
+          "text": "given",
+          "start": 223.997,
+          "end": 224.304
+        },
+        {
+          "text": "a",
+          "start": 224.304,
+          "end": 224.426
+        },
+        {
+          "text": "Catholic",
+          "start": 224.426,
+          "end": 224.917
+        },
+        {
+          "text": "burial",
+          "start": 224.917,
+          "end": 225.285
+        },
+        {
+          "text": "in",
+          "start": 225.285,
+          "end": 225.407
+        }
+      ]
+    },
+    {
+      "start": 225.407,
+      "end": 227.798,
+      "text": "an unmarked grave at Møllendal in Bergen.",
+      "words": [
+        {
+          "text": "an",
+          "start": 225.407,
+          "end": 225.53
+        },
+        {
+          "text": "unmarked",
+          "start": 225.53,
+          "end": 226.02
+        },
+        {
+          "text": "grave",
+          "start": 226.02,
+          "end": 226.327
+        },
+        {
+          "text": "at",
+          "start": 226.327,
+          "end": 226.449
+        },
+        {
+          "text": "Møllendal",
+          "start": 226.449,
+          "end": 227.001
+        },
+        {
+          "text": "in",
+          "start": 227.001,
+          "end": 227.124
+        },
+        {
+          "text": "Bergen.",
+          "start": 227.124,
+          "end": 227.798
+        }
+      ]
+    },
+    {
+      "start": 227.798,
+      "end": 229.76,
+      "text": "Her zinc coffin was chosen to preserve",
+      "words": [
+        {
+          "text": "Her",
+          "start": 227.798,
+          "end": 227.982
+        },
+        {
+          "text": "zinc",
+          "start": 227.982,
+          "end": 228.227
+        },
+        {
+          "text": "coffin",
+          "start": 228.227,
+          "end": 228.595
+        },
+        {
+          "text": "was",
+          "start": 228.595,
+          "end": 228.779
+        },
+        {
+          "text": "chosen",
+          "start": 228.779,
+          "end": 229.147
+        },
+        {
+          "text": "to",
+          "start": 229.147,
+          "end": 229.269
+        },
+        {
+          "text": "preserve",
+          "start": 229.269,
+          "end": 229.76
+        }
+      ]
+    },
+    {
+      "start": 229.76,
+      "end": 230.679,
+      "text": "her remains.",
+      "words": [
+        {
+          "text": "her",
+          "start": 229.76,
+          "end": 229.944
+        },
+        {
+          "text": "remains.",
+          "start": 229.944,
+          "end": 230.679
+        }
+      ]
+    },
+    {
+      "start": 230.679,
+      "end": 233.193,
+      "text": "Sixteen officers attended, and the funeral was",
+      "words": [
+        {
+          "text": "Sixteen",
+          "start": 230.679,
+          "end": 231.108
+        },
+        {
+          "text": "officers",
+          "start": 231.108,
+          "end": 231.599
+        },
+        {
+          "text": "attended,",
+          "start": 231.599,
+          "end": 232.212
+        },
+        {
+          "text": "and",
+          "start": 232.212,
+          "end": 232.396
+        },
+        {
+          "text": "the",
+          "start": 232.396,
+          "end": 232.58
+        },
+        {
+          "text": "funeral",
+          "start": 232.58,
+          "end": 233.009
+        },
+        {
+          "text": "was",
+          "start": 233.009,
+          "end": 233.193
+        }
+      ]
+    },
+    {
+      "start": 233.193,
+      "end": 235.829,
+      "text": "photographed in case relatives came forward.",
+      "words": [
+        {
+          "text": "photographed",
+          "start": 233.193,
+          "end": 233.928
+        },
+        {
+          "text": "in",
+          "start": 233.928,
+          "end": 234.051
+        },
+        {
+          "text": "case",
+          "start": 234.051,
+          "end": 234.296
+        },
+        {
+          "text": "relatives",
+          "start": 234.296,
+          "end": 234.848
+        },
+        {
+          "text": "came",
+          "start": 234.848,
+          "end": 235.093
+        },
+        {
+          "text": "forward.",
+          "start": 235.093,
+          "end": 235.829
+        }
+      ]
+    },
+    {
+      "start": 235.829,
+      "end": 238.158,
+      "text": "The removed labels show a deliberate effort",
+      "words": [
+        {
+          "text": "The",
+          "start": 235.829,
+          "end": 236.012
+        },
+        {
+          "text": "removed",
+          "start": 236.012,
+          "end": 236.442
+        },
+        {
+          "text": "labels",
+          "start": 236.442,
+          "end": 236.809
+        },
+        {
+          "text": "show",
+          "start": 236.809,
+          "end": 237.055
+        },
+        {
+          "text": "a",
+          "start": 237.055,
+          "end": 237.177
+        },
+        {
+          "text": "deliberate",
+          "start": 237.177,
+          "end": 237.79
+        },
+        {
+          "text": "effort",
+          "start": 237.79,
+          "end": 238.158
+        }
+      ]
+    },
+    {
+      "start": 238.158,
+      "end": 239.384,
+      "text": "to hide who she was.",
+      "words": [
+        {
+          "text": "to",
+          "start": 238.158,
+          "end": 238.281
+        },
+        {
+          "text": "hide",
+          "start": 238.281,
+          "end": 238.526
+        },
+        {
+          "text": "who",
+          "start": 238.526,
+          "end": 238.71
+        },
+        {
+          "text": "she",
+          "start": 238.71,
+          "end": 238.894
+        },
+        {
+          "text": "was.",
+          "start": 238.894,
+          "end": 239.384
+        }
+      ]
+    },
+    {
+      "start": 239.384,
+      "end": 241.468,
+      "text": "The evidence cannot show whether she did",
+      "words": [
+        {
+          "text": "The",
+          "start": 239.384,
+          "end": 239.568
+        },
+        {
+          "text": "evidence",
+          "start": 239.568,
+          "end": 240.058
+        },
+        {
+          "text": "cannot",
+          "start": 240.058,
+          "end": 240.426
+        },
+        {
+          "text": "show",
+          "start": 240.426,
+          "end": 240.671
+        },
+        {
+          "text": "whether",
+          "start": 240.671,
+          "end": 241.101
+        },
+        {
+          "text": "she",
+          "start": 241.101,
+          "end": 241.284
+        },
+        {
+          "text": "did",
+          "start": 241.284,
+          "end": 241.468
+        }
+      ]
+    },
+    {
+      "start": 241.468,
+      "end": 243.062,
+      "text": "it herself or someone did it for",
+      "words": [
+        {
+          "text": "it",
+          "start": 241.468,
+          "end": 241.591
+        },
+        {
+          "text": "herself",
+          "start": 241.591,
+          "end": 242.02
+        },
+        {
+          "text": "or",
+          "start": 242.02,
+          "end": 242.143
+        },
+        {
+          "text": "someone",
+          "start": 242.143,
+          "end": 242.572
+        },
+        {
+          "text": "did",
+          "start": 242.572,
+          "end": 242.756
+        },
+        {
+          "text": "it",
+          "start": 242.756,
+          "end": 242.878
+        },
+        {
+          "text": "for",
+          "start": 242.878,
+          "end": 243.062
+        }
+      ]
+    },
+    {
+      "start": 243.062,
+      "end": 243.553,
+      "text": "her.",
+      "words": [
+        {
+          "text": "her.",
+          "start": 243.062,
+          "end": 243.553
+        }
+      ]
+    },
+    {
+      "start": 243.553,
+      "end": 245.085,
+      "text": "Soot in her lungs and petrol on",
+      "words": [
+        {
+          "text": "Soot",
+          "start": 243.553,
+          "end": 243.798
+        },
+        {
+          "text": "in",
+          "start": 243.798,
+          "end": 243.92
+        },
+        {
+          "text": "her",
+          "start": 243.92,
+          "end": 244.104
+        },
+        {
+          "text": "lungs",
+          "start": 244.104,
+          "end": 244.411
+        },
+        {
+          "text": "and",
+          "start": 244.411,
+          "end": 244.595
+        },
+        {
+          "text": "petrol",
+          "start": 244.595,
+          "end": 244.963
+        },
+        {
+          "text": "on",
+          "start": 244.963,
+          "end": 245.085
+        }
+      ]
+    },
+    {
+      "start": 245.085,
+      "end": 246.863,
+      "text": "the fur hat establish that fire and",
+      "words": [
+        {
+          "text": "the",
+          "start": 245.085,
+          "end": 245.269
+        },
+        {
+          "text": "fur",
+          "start": 245.269,
+          "end": 245.453
+        },
+        {
+          "text": "hat",
+          "start": 245.453,
+          "end": 245.637
+        },
+        {
+          "text": "establish",
+          "start": 245.637,
+          "end": 246.189
+        },
+        {
+          "text": "that",
+          "start": 246.189,
+          "end": 246.434
+        },
+        {
+          "text": "fire",
+          "start": 246.434,
+          "end": 246.679
+        },
+        {
+          "text": "and",
+          "start": 246.679,
+          "end": 246.863
+        }
+      ]
+    },
+    {
+      "start": 246.863,
+      "end": 248.763,
+      "text": "fuel were present when she died.",
+      "words": [
+        {
+          "text": "fuel",
+          "start": 246.863,
+          "end": 247.108
+        },
+        {
+          "text": "were",
+          "start": 247.108,
+          "end": 247.353
+        },
+        {
+          "text": "present",
+          "start": 247.353,
+          "end": 247.782
+        },
+        {
+          "text": "when",
+          "start": 247.782,
+          "end": 248.028
+        },
+        {
+          "text": "she",
+          "start": 248.028,
+          "end": 248.212
+        },
+        {
+          "text": "died.",
+          "start": 248.212,
+          "end": 248.763
+        }
+      ]
+    },
+    {
+      "start": 248.763,
+      "end": 250.418,
+      "text": "Neither tells us who lit it.",
+      "words": [
+        {
+          "text": "Neither",
+          "start": 248.763,
+          "end": 249.192
+        },
+        {
+          "text": "tells",
+          "start": 249.192,
+          "end": 249.499
+        },
+        {
+          "text": "us",
+          "start": 249.499,
+          "end": 249.622
+        },
+        {
+          "text": "who",
+          "start": 249.622,
+          "end": 249.805
+        },
+        {
+          "text": "lit",
+          "start": 249.805,
+          "end": 249.989
+        },
+        {
+          "text": "it.",
+          "start": 249.989,
+          "end": 250.418
+        }
+      ]
+    },
+    {
+      "start": 250.418,
+      "end": 252.319,
+      "text": "The pills point toward suicide.",
+      "words": [
+        {
+          "text": "The",
+          "start": 250.418,
+          "end": 250.602
+        },
+        {
+          "text": "pills",
+          "start": 250.602,
+          "end": 250.909
+        },
+        {
+          "text": "point",
+          "start": 250.909,
+          "end": 251.215
+        },
+        {
+          "text": "toward",
+          "start": 251.215,
+          "end": 251.583
+        },
+        {
+          "text": "suicide.",
+          "start": 251.583,
+          "end": 252.319
+        }
+      ]
+    },
+    {
+      "start": 252.319,
+      "end": 254.464,
+      "text": "But author Dennis Zacher Aske argues that",
+      "words": [
+        {
+          "text": "But",
+          "start": 252.319,
+          "end": 252.503
+        },
+        {
+          "text": "author",
+          "start": 252.503,
+          "end": 252.871
+        },
+        {
+          "text": "Dennis",
+          "start": 252.871,
+          "end": 253.238
+        },
+        {
+          "text": "Zacher",
+          "start": 253.238,
+          "end": 253.606
+        },
+        {
+          "text": "Aske",
+          "start": 253.606,
+          "end": 253.851
+        },
+        {
+          "text": "argues",
+          "start": 253.851,
+          "end": 254.219
+        },
+        {
+          "text": "that",
+          "start": 254.219,
+          "end": 254.464
+        }
+      ]
+    },
+    {
+      "start": 254.464,
+      "end": 256.61,
+      "text": "her drugged condition and the evidence at",
+      "words": [
+        {
+          "text": "her",
+          "start": 254.464,
+          "end": 254.648
+        },
+        {
+          "text": "drugged",
+          "start": 254.648,
+          "end": 255.077
+        },
+        {
+          "text": "condition",
+          "start": 255.077,
+          "end": 255.629
+        },
+        {
+          "text": "and",
+          "start": 255.629,
+          "end": 255.813
+        },
+        {
+          "text": "the",
+          "start": 255.813,
+          "end": 255.997
+        },
+        {
+          "text": "evidence",
+          "start": 255.997,
+          "end": 256.487
+        },
+        {
+          "text": "at",
+          "start": 256.487,
+          "end": 256.61
+        }
+      ]
+    },
+    {
+      "start": 256.61,
+      "end": 258.756,
+      "text": "the site mean another person was probably",
+      "words": [
+        {
+          "text": "the",
+          "start": 256.61,
+          "end": 256.794
+        },
+        {
+          "text": "site",
+          "start": 256.794,
+          "end": 257.039
+        },
+        {
+          "text": "mean",
+          "start": 257.039,
+          "end": 257.284
+        },
+        {
+          "text": "another",
+          "start": 257.284,
+          "end": 257.713
+        },
+        {
+          "text": "person",
+          "start": 257.713,
+          "end": 258.081
+        },
+        {
+          "text": "was",
+          "start": 258.081,
+          "end": 258.265
+        },
+        {
+          "text": "probably",
+          "start": 258.265,
+          "end": 258.756
+        }
+      ]
+    },
+    {
+      "start": 258.756,
+      "end": 259.369,
+      "text": "there.",
+      "words": [
+        {
+          "text": "there.",
+          "start": 258.756,
+          "end": 259.369
+        }
+      ]
+    },
+    {
+      "start": 259.369,
+      "end": 261.882,
+      "text": "That is his interpretation, not an established",
+      "words": [
+        {
+          "text": "That",
+          "start": 259.369,
+          "end": 259.614
+        },
+        {
+          "text": "is",
+          "start": 259.614,
+          "end": 259.736
+        },
+        {
+          "text": "his",
+          "start": 259.736,
+          "end": 259.92
+        },
+        {
+          "text": "interpretation,",
+          "start": 259.92,
+          "end": 260.901
+        },
+        {
+          "text": "not",
+          "start": 260.901,
+          "end": 261.085
+        },
+        {
+          "text": "an",
+          "start": 261.085,
+          "end": 261.208
+        },
+        {
+          "text": "established",
+          "start": 261.208,
+          "end": 261.882
+        }
+      ]
+    },
+    {
+      "start": 261.882,
+      "end": 262.618,
+      "text": "finding.",
+      "words": [
+        {
+          "text": "finding.",
+          "start": 261.882,
+          "end": 262.618
+        }
+      ]
+    },
+    {
+      "start": 262.618,
+      "end": 264.64,
+      "text": "The hidden banknotes, the wigs and the",
+      "words": [
+        {
+          "text": "The",
+          "start": 262.618,
+          "end": 262.801
+        },
+        {
+          "text": "hidden",
+          "start": 262.801,
+          "end": 263.169
+        },
+        {
+          "text": "banknotes,",
+          "start": 263.169,
+          "end": 263.844
+        },
+        {
+          "text": "the",
+          "start": 263.844,
+          "end": 264.027
+        },
+        {
+          "text": "wigs",
+          "start": 264.027,
+          "end": 264.273
+        },
+        {
+          "text": "and",
+          "start": 264.273,
+          "end": 264.457
+        },
+        {
+          "text": "the",
+          "start": 264.457,
+          "end": 264.64
+        }
+      ]
+    },
+    {
+      "start": 264.64,
+      "end": 267.276,
+      "text": "plain glasses suggest planning and disguise.",
+      "words": [
+        {
+          "text": "plain",
+          "start": 264.64,
+          "end": 264.947
+        },
+        {
+          "text": "glasses",
+          "start": 264.947,
+          "end": 265.376
+        },
+        {
+          "text": "suggest",
+          "start": 265.376,
+          "end": 265.805
+        },
+        {
+          "text": "planning",
+          "start": 265.805,
+          "end": 266.296
+        },
+        {
+          "text": "and",
+          "start": 266.296,
+          "end": 266.48
+        },
+        {
+          "text": "disguise.",
+          "start": 266.48,
+          "end": 267.276
+        }
+      ]
+    },
+    {
+      "start": 267.276,
+      "end": 268.87,
+      "text": "They do not explain what she was",
+      "words": [
+        {
+          "text": "They",
+          "start": 267.276,
+          "end": 267.522
+        },
+        {
+          "text": "do",
+          "start": 267.522,
+          "end": 267.644
+        },
+        {
+          "text": "not",
+          "start": 267.644,
+          "end": 267.828
+        },
+        {
+          "text": "explain",
+          "start": 267.828,
+          "end": 268.257
+        },
+        {
+          "text": "what",
+          "start": 268.257,
+          "end": 268.503
+        },
+        {
+          "text": "she",
+          "start": 268.503,
+          "end": 268.686
+        },
+        {
+          "text": "was",
+          "start": 268.686,
+          "end": 268.87
+        }
+      ]
+    },
+    {
+      "start": 268.87,
+      "end": 270.587,
+      "text": "hiding from, or hiding for.",
+      "words": [
+        {
+          "text": "hiding",
+          "start": 268.87,
+          "end": 269.238
+        },
+        {
+          "text": "from,",
+          "start": 269.238,
+          "end": 269.606
+        },
+        {
+          "text": "or",
+          "start": 269.606,
+          "end": 269.729
+        },
+        {
+          "text": "hiding",
+          "start": 269.729,
+          "end": 270.096
+        },
+        {
+          "text": "for.",
+          "start": 270.096,
+          "end": 270.587
+        }
+      ]
+    },
+    {
+      "start": 270.587,
+      "end": 272.978,
+      "text": "In twenty seventeen, isotope analysis of her",
+      "words": [
+        {
+          "text": "In",
+          "start": 270.587,
+          "end": 270.709
+        },
+        {
+          "text": "twenty",
+          "start": 270.709,
+          "end": 271.077
+        },
+        {
+          "text": "seventeen,",
+          "start": 271.077,
+          "end": 271.752
+        },
+        {
+          "text": "isotope",
+          "start": 271.752,
+          "end": 272.181
+        },
+        {
+          "text": "analysis",
+          "start": 272.181,
+          "end": 272.671
+        },
+        {
+          "text": "of",
+          "start": 272.671,
+          "end": 272.794
+        },
+        {
+          "text": "her",
+          "start": 272.794,
+          "end": 272.978
+        }
+      ]
+    },
+    {
+      "start": 272.978,
+      "end": 275.307,
+      "text": "teeth indicated she was born around nineteen",
+      "words": [
+        {
+          "text": "teeth",
+          "start": 272.978,
+          "end": 273.284
+        },
+        {
+          "text": "indicated",
+          "start": 273.284,
+          "end": 273.836
+        },
+        {
+          "text": "she",
+          "start": 273.836,
+          "end": 274.02
+        },
+        {
+          "text": "was",
+          "start": 274.02,
+          "end": 274.204
+        },
+        {
+          "text": "born",
+          "start": 274.204,
+          "end": 274.449
+        },
+        {
+          "text": "around",
+          "start": 274.449,
+          "end": 274.817
+        },
+        {
+          "text": "nineteen",
+          "start": 274.817,
+          "end": 275.307
+        }
+      ]
+    },
+    {
+      "start": 275.307,
+      "end": 277.207,
+      "text": "thirty, give or take four years, in",
+      "words": [
+        {
+          "text": "thirty,",
+          "start": 275.307,
+          "end": 275.797
+        },
+        {
+          "text": "give",
+          "start": 275.797,
+          "end": 276.043
+        },
+        {
+          "text": "or",
+          "start": 276.043,
+          "end": 276.165
+        },
+        {
+          "text": "take",
+          "start": 276.165,
+          "end": 276.41
+        },
+        {
+          "text": "four",
+          "start": 276.41,
+          "end": 276.656
+        },
+        {
+          "text": "years,",
+          "start": 276.656,
+          "end": 277.085
+        },
+        {
+          "text": "in",
+          "start": 277.085,
+          "end": 277.207
+        }
+      ]
+    },
+    {
+      "start": 277.207,
+      "end": 278.985,
+      "text": "or near Nuremberg, Germany.",
+      "words": [
+        {
+          "text": "or",
+          "start": 277.207,
+          "end": 277.33
+        },
+        {
+          "text": "near",
+          "start": 277.33,
+          "end": 277.575
+        },
+        {
+          "text": "Nuremberg,",
+          "start": 277.575,
+          "end": 278.25
+        },
+        {
+          "text": "Germany.",
+          "start": 278.25,
+          "end": 278.985
+        }
+      ]
+    },
+    {
+      "start": 278.985,
+      "end": 280.518,
+      "text": "As a child she moved to France",
+      "words": [
+        {
+          "text": "As",
+          "start": 278.985,
+          "end": 279.108
+        },
+        {
+          "text": "a",
+          "start": 279.108,
+          "end": 279.23
+        },
+        {
+          "text": "child",
+          "start": 279.23,
+          "end": 279.537
+        },
+        {
+          "text": "she",
+          "start": 279.537,
+          "end": 279.721
+        },
+        {
+          "text": "moved",
+          "start": 279.721,
+          "end": 280.027
+        },
+        {
+          "text": "to",
+          "start": 280.027,
+          "end": 280.15
+        },
+        {
+          "text": "France",
+          "start": 280.15,
+          "end": 280.518
+        }
+      ]
+    },
+    {
+      "start": 280.518,
+      "end": 282.602,
+      "text": "or the French-German border region.",
+      "words": [
+        {
+          "text": "or",
+          "start": 280.518,
+          "end": 280.64
+        },
+        {
+          "text": "the",
+          "start": 280.64,
+          "end": 280.824
+        },
+        {
+          "text": "French-German",
+          "start": 280.824,
+          "end": 281.56
+        },
+        {
+          "text": "border",
+          "start": 281.56,
+          "end": 281.928
+        },
+        {
+          "text": "region.",
+          "start": 281.928,
+          "end": 282.602
+        }
+      ]
+    },
+    {
+      "start": 282.602,
+      "end": 285.422,
+      "text": "Handwriting analysis had already suggested a French",
+      "words": [
+        {
+          "text": "Handwriting",
+          "start": 282.602,
+          "end": 283.276
+        },
+        {
+          "text": "analysis",
+          "start": 283.276,
+          "end": 283.767
+        },
+        {
+          "text": "had",
+          "start": 283.767,
+          "end": 283.951
+        },
+        {
+          "text": "already",
+          "start": 283.951,
+          "end": 284.38
+        },
+        {
+          "text": "suggested",
+          "start": 284.38,
+          "end": 284.931
+        },
+        {
+          "text": "a",
+          "start": 284.931,
+          "end": 285.054
+        },
+        {
+          "text": "French",
+          "start": 285.054,
+          "end": 285.422
+        }
+      ]
+    },
+    {
+      "start": 285.422,
+      "end": 287.445,
+      "text": "education, and the BBC and NRK podcast",
+      "words": [
+        {
+          "text": "education,",
+          "start": 285.422,
+          "end": 286.096
+        },
+        {
+          "text": "and",
+          "start": 286.096,
+          "end": 286.28
+        },
+        {
+          "text": "the",
+          "start": 286.28,
+          "end": 286.464
+        },
+        {
+          "text": "BBC",
+          "start": 286.464,
+          "end": 286.648
+        },
+        {
+          "text": "and",
+          "start": 286.648,
+          "end": 286.832
+        },
+        {
+          "text": "NRK",
+          "start": 286.832,
+          "end": 287.016
+        },
+        {
+          "text": "podcast",
+          "start": 287.016,
+          "end": 287.445
+        }
+      ]
+    },
+    {
+      "start": 287.445,
+      "end": 289.652,
+      "text": "later concluded she was probably raised in",
+      "words": [
+        {
+          "text": "later",
+          "start": 287.445,
+          "end": 287.751
+        },
+        {
+          "text": "concluded",
+          "start": 287.751,
+          "end": 288.303
+        },
+        {
+          "text": "she",
+          "start": 288.303,
+          "end": 288.487
+        },
+        {
+          "text": "was",
+          "start": 288.487,
+          "end": 288.671
+        },
+        {
+          "text": "probably",
+          "start": 288.671,
+          "end": 289.161
+        },
+        {
+          "text": "raised",
+          "start": 289.161,
+          "end": 289.529
+        },
+        {
+          "text": "in",
+          "start": 289.529,
+          "end": 289.652
+        }
+      ]
+    },
+    {
+      "start": 289.652,
+      "end": 291.246,
+      "text": "French-speaking Belgium.",
+      "words": [
+        {
+          "text": "French-speaking",
+          "start": 289.652,
+          "end": 290.51
+        },
+        {
+          "text": "Belgium.",
+          "start": 290.51,
+          "end": 291.246
+        }
+      ]
+    },
+    {
+      "start": 291.246,
+      "end": 294.311,
+      "text": "Her mitochondrial haplogroup, H twenty-four, points to",
+      "words": [
+        {
+          "text": "Her",
+          "start": 291.246,
+          "end": 291.429
+        },
+        {
+          "text": "mitochondrial",
+          "start": 291.429,
+          "end": 292.226
+        },
+        {
+          "text": "haplogroup,",
+          "start": 292.226,
+          "end": 292.962
+        },
+        {
+          "text": "H",
+          "start": 292.962,
+          "end": 293.085
+        },
+        {
+          "text": "twenty-four,",
+          "start": 293.085,
+          "end": 293.82
+        },
+        {
+          "text": "points",
+          "start": 293.82,
+          "end": 294.188
+        },
+        {
+          "text": "to",
+          "start": 294.188,
+          "end": 294.311
+        }
+      ]
+    },
+    {
+      "start": 294.311,
+      "end": 297.192,
+      "text": "maternal ancestry in southeastern Europe or southwest",
+      "words": [
+        {
+          "text": "maternal",
+          "start": 294.311,
+          "end": 294.801
+        },
+        {
+          "text": "ancestry",
+          "start": 294.801,
+          "end": 295.291
+        },
+        {
+          "text": "in",
+          "start": 295.291,
+          "end": 295.414
+        },
+        {
+          "text": "southeastern",
+          "start": 295.414,
+          "end": 296.15
+        },
+        {
+          "text": "Europe",
+          "start": 296.15,
+          "end": 296.517
+        },
+        {
+          "text": "or",
+          "start": 296.517,
+          "end": 296.64
+        },
+        {
+          "text": "southwest",
+          "start": 296.64,
+          "end": 297.192
+        }
+      ]
+    },
+    {
+      "start": 297.192,
+      "end": 297.744,
+      "text": "Asia.",
+      "words": [
+        {
+          "text": "Asia.",
+          "start": 297.192,
+          "end": 297.744
+        }
+      ]
+    },
+    {
+      "start": 297.744,
+      "end": 299.767,
+      "text": "The espionage theory is the most widely",
+      "words": [
+        {
+          "text": "The",
+          "start": 297.744,
+          "end": 297.927
+        },
+        {
+          "text": "espionage",
+          "start": 297.927,
+          "end": 298.479
+        },
+        {
+          "text": "theory",
+          "start": 298.479,
+          "end": 298.847
+        },
+        {
+          "text": "is",
+          "start": 298.847,
+          "end": 298.97
+        },
+        {
+          "text": "the",
+          "start": 298.97,
+          "end": 299.153
+        },
+        {
+          "text": "most",
+          "start": 299.153,
+          "end": 299.399
+        },
+        {
+          "text": "widely",
+          "start": 299.399,
+          "end": 299.767
+        }
+      ]
+    },
+    {
+      "start": 299.767,
+      "end": 300.625,
+      "text": "discussed.",
+      "words": [
+        {
+          "text": "discussed.",
+          "start": 299.767,
+          "end": 300.625
+        }
+      ]
+    },
+    {
+      "start": 300.625,
+      "end": 303.506,
+      "text": "Declassified Norwegian Armed Forces records show that",
+      "words": [
+        {
+          "text": "Declassified",
+          "start": 300.625,
+          "end": 301.36
+        },
+        {
+          "text": "Norwegian",
+          "start": 301.36,
+          "end": 301.912
+        },
+        {
+          "text": "Armed",
+          "start": 301.912,
+          "end": 302.219
+        },
+        {
+          "text": "Forces",
+          "start": 302.219,
+          "end": 302.586
+        },
+        {
+          "text": "records",
+          "start": 302.586,
+          "end": 303.016
+        },
+        {
+          "text": "show",
+          "start": 303.016,
+          "end": 303.261
+        },
+        {
+          "text": "that",
+          "start": 303.261,
+          "end": 303.506
+        }
+      ]
+    },
+    {
+      "start": 303.506,
+      "end": 305.284,
+      "text": "many of her movements seem to match",
+      "words": [
+        {
+          "text": "many",
+          "start": 303.506,
+          "end": 303.751
+        },
+        {
+          "text": "of",
+          "start": 303.751,
+          "end": 303.874
+        },
+        {
+          "text": "her",
+          "start": 303.874,
+          "end": 304.058
+        },
+        {
+          "text": "movements",
+          "start": 304.058,
+          "end": 304.609
+        },
+        {
+          "text": "seem",
+          "start": 304.609,
+          "end": 304.855
+        },
+        {
+          "text": "to",
+          "start": 304.855,
+          "end": 304.977
+        },
+        {
+          "text": "match",
+          "start": 304.977,
+          "end": 305.284
+        }
+      ]
+    },
+    {
+      "start": 305.284,
+      "end": 307.674,
+      "text": "top secret trials of the Penguin missile.",
+      "words": [
+        {
+          "text": "top",
+          "start": 305.284,
+          "end": 305.468
+        },
+        {
+          "text": "secret",
+          "start": 305.468,
+          "end": 305.835
+        },
+        {
+          "text": "trials",
+          "start": 305.835,
+          "end": 306.203
+        },
+        {
+          "text": "of",
+          "start": 306.203,
+          "end": 306.326
+        },
+        {
+          "text": "the",
+          "start": 306.326,
+          "end": 306.51
+        },
+        {
+          "text": "Penguin",
+          "start": 306.51,
+          "end": 306.939
+        },
+        {
+          "text": "missile.",
+          "start": 306.939,
+          "end": 307.674
+        }
+      ]
+    },
+    {
+      "start": 307.674,
+      "end": 309.82,
+      "text": "A fisherman reported seeing her near the",
+      "words": [
+        {
+          "text": "A",
+          "start": 307.674,
+          "end": 307.797
+        },
+        {
+          "text": "fisherman",
+          "start": 307.797,
+          "end": 308.349
+        },
+        {
+          "text": "reported",
+          "start": 308.349,
+          "end": 308.839
+        },
+        {
+          "text": "seeing",
+          "start": 308.839,
+          "end": 309.207
+        },
+        {
+          "text": "her",
+          "start": 309.207,
+          "end": 309.391
+        },
+        {
+          "text": "near",
+          "start": 309.391,
+          "end": 309.636
+        },
+        {
+          "text": "the",
+          "start": 309.636,
+          "end": 309.82
+        }
+      ]
+    },
+    {
+      "start": 309.82,
+      "end": 311.843,
+      "text": "missile test area in Stavanger, and a",
+      "words": [
+        {
+          "text": "missile",
+          "start": 309.82,
+          "end": 310.249
+        },
+        {
+          "text": "test",
+          "start": 310.249,
+          "end": 310.494
+        },
+        {
+          "text": "area",
+          "start": 310.494,
+          "end": 310.74
+        },
+        {
+          "text": "in",
+          "start": 310.74,
+          "end": 310.862
+        },
+        {
+          "text": "Stavanger,",
+          "start": 310.862,
+          "end": 311.536
+        },
+        {
+          "text": "and",
+          "start": 311.536,
+          "end": 311.72
+        },
+        {
+          "text": "a",
+          "start": 311.72,
+          "end": 311.843
+        }
+      ]
+    },
+    {
+      "start": 311.843,
+      "end": 313.682,
+      "text": "shoe salesman there said he sold her",
+      "words": [
+        {
+          "text": "shoe",
+          "start": 311.843,
+          "end": 312.088
+        },
+        {
+          "text": "salesman",
+          "start": 312.088,
+          "end": 312.579
+        },
+        {
+          "text": "there",
+          "start": 312.579,
+          "end": 312.885
+        },
+        {
+          "text": "said",
+          "start": 312.885,
+          "end": 313.13
+        },
+        {
+          "text": "he",
+          "start": 313.13,
+          "end": 313.253
+        },
+        {
+          "text": "sold",
+          "start": 313.253,
+          "end": 313.498
+        },
+        {
+          "text": "her",
+          "start": 313.498,
+          "end": 313.682
+        }
+      ]
+    },
+    {
+      "start": 313.682,
+      "end": 314.663,
+      "text": "rubber boots.",
+      "words": [
+        {
+          "text": "rubber",
+          "start": 313.682,
+          "end": 314.05
+        },
+        {
+          "text": "boots.",
+          "start": 314.05,
+          "end": 314.663
+        }
+      ]
+    },
+    {
+      "start": 314.663,
+      "end": 316.318,
+      "text": "That places her in the city.",
+      "words": [
+        {
+          "text": "That",
+          "start": 314.663,
+          "end": 314.908
+        },
+        {
+          "text": "places",
+          "start": 314.908,
+          "end": 315.276
+        },
+        {
+          "text": "her",
+          "start": 315.276,
+          "end": 315.46
+        },
+        {
+          "text": "in",
+          "start": 315.46,
+          "end": 315.582
+        },
+        {
+          "text": "the",
+          "start": 315.582,
+          "end": 315.766
+        },
+        {
+          "text": "city.",
+          "start": 315.766,
+          "end": 316.318
+        }
+      ]
+    },
+    {
+      "start": 316.318,
+      "end": 317.851,
+      "text": "It does not show who she worked",
+      "words": [
+        {
+          "text": "It",
+          "start": 316.318,
+          "end": 316.441
+        },
+        {
+          "text": "does",
+          "start": 316.441,
+          "end": 316.686
+        },
+        {
+          "text": "not",
+          "start": 316.686,
+          "end": 316.87
+        },
+        {
+          "text": "show",
+          "start": 316.87,
+          "end": 317.115
+        },
+        {
+          "text": "who",
+          "start": 317.115,
+          "end": 317.299
+        },
+        {
+          "text": "she",
+          "start": 317.299,
+          "end": 317.483
+        },
+        {
+          "text": "worked",
+          "start": 317.483,
+          "end": 317.851
+        }
+      ]
+    },
+    {
+      "start": 317.851,
+      "end": 318.954,
+      "text": "for, if anyone.",
+      "words": [
+        {
+          "text": "for,",
+          "start": 317.851,
+          "end": 318.157
+        },
+        {
+          "text": "if",
+          "start": 318.157,
+          "end": 318.28
+        },
+        {
+          "text": "anyone.",
+          "start": 318.28,
+          "end": 318.954
+        }
+      ]
+    },
+    {
+      "start": 318.954,
+      "end": 320.609,
+      "text": "The taxi driver who took her from",
+      "words": [
+        {
+          "text": "The",
+          "start": 318.954,
+          "end": 319.138
+        },
+        {
+          "text": "taxi",
+          "start": 319.138,
+          "end": 319.383
+        },
+        {
+          "text": "driver",
+          "start": 319.383,
+          "end": 319.751
+        },
+        {
+          "text": "who",
+          "start": 319.751,
+          "end": 319.935
+        },
+        {
+          "text": "took",
+          "start": 319.935,
+          "end": 320.18
+        },
+        {
+          "text": "her",
+          "start": 320.18,
+          "end": 320.364
+        },
+        {
+          "text": "from",
+          "start": 320.364,
+          "end": 320.609
+        }
+      ]
+    },
+    {
+      "start": 320.609,
+      "end": 322.326,
+      "text": "the hotel to the station was never",
+      "words": [
+        {
+          "text": "the",
+          "start": 320.609,
+          "end": 320.793
+        },
+        {
+          "text": "hotel",
+          "start": 320.793,
+          "end": 321.1
+        },
+        {
+          "text": "to",
+          "start": 321.1,
+          "end": 321.222
+        },
+        {
+          "text": "the",
+          "start": 321.222,
+          "end": 321.406
+        },
+        {
+          "text": "station",
+          "start": 321.406,
+          "end": 321.835
+        },
+        {
+          "text": "was",
+          "start": 321.835,
+          "end": 322.019
+        },
+        {
+          "text": "never",
+          "start": 322.019,
+          "end": 322.326
+        }
+      ]
+    },
+    {
+      "start": 322.326,
+      "end": 322.939,
+      "text": "found.",
+      "words": [
+        {
+          "text": "found.",
+          "start": 322.326,
+          "end": 322.939
+        }
+      ]
+    },
+    {
+      "start": 322.939,
+      "end": 325.513,
+      "text": "In nineteen ninety-one, an anonymous driver said",
+      "words": [
+        {
+          "text": "In",
+          "start": 322.939,
+          "end": 323.061
+        },
+        {
+          "text": "nineteen",
+          "start": 323.061,
+          "end": 323.552
+        },
+        {
+          "text": "ninety-one,",
+          "start": 323.552,
+          "end": 324.226
+        },
+        {
+          "text": "an",
+          "start": 324.226,
+          "end": 324.349
+        },
+        {
+          "text": "anonymous",
+          "start": 324.349,
+          "end": 324.9
+        },
+        {
+          "text": "driver",
+          "start": 324.9,
+          "end": 325.268
+        },
+        {
+          "text": "said",
+          "start": 325.268,
+          "end": 325.513
+        }
+      ]
+    },
+    {
+      "start": 325.513,
+      "end": 327.23,
+      "text": "that after picking her up, a man",
+      "words": [
+        {
+          "text": "that",
+          "start": 325.513,
+          "end": 325.759
+        },
+        {
+          "text": "after",
+          "start": 325.759,
+          "end": 326.065
+        },
+        {
+          "text": "picking",
+          "start": 326.065,
+          "end": 326.494
+        },
+        {
+          "text": "her",
+          "start": 326.494,
+          "end": 326.678
+        },
+        {
+          "text": "up,",
+          "start": 326.678,
+          "end": 326.923
+        },
+        {
+          "text": "a",
+          "start": 326.923,
+          "end": 327.046
+        },
+        {
+          "text": "man",
+          "start": 327.046,
+          "end": 327.23
+        }
+      ]
+    },
+    {
+      "start": 327.23,
+      "end": 328.762,
+      "text": "joined them for the ride.",
+      "words": [
+        {
+          "text": "joined",
+          "start": 327.23,
+          "end": 327.598
+        },
+        {
+          "text": "them",
+          "start": 327.598,
+          "end": 327.843
+        },
+        {
+          "text": "for",
+          "start": 327.843,
+          "end": 328.027
+        },
+        {
+          "text": "the",
+          "start": 328.027,
+          "end": 328.211
+        },
+        {
+          "text": "ride.",
+          "start": 328.211,
+          "end": 328.762
+        }
+      ]
+    },
+    {
+      "start": 328.762,
+      "end": 330.417,
+      "text": "In two thousand five, a man who",
+      "words": [
+        {
+          "text": "In",
+          "start": 328.762,
+          "end": 328.885
+        },
+        {
+          "text": "two",
+          "start": 328.885,
+          "end": 329.069
+        },
+        {
+          "text": "thousand",
+          "start": 329.069,
+          "end": 329.559
+        },
+        {
+          "text": "five,",
+          "start": 329.559,
+          "end": 329.927
+        },
+        {
+          "text": "a",
+          "start": 329.927,
+          "end": 330.05
+        },
+        {
+          "text": "man",
+          "start": 330.05,
+          "end": 330.234
+        },
+        {
+          "text": "who",
+          "start": 330.234,
+          "end": 330.417
+        }
+      ]
+    },
+    {
+      "start": 330.417,
+      "end": 332.563,
+      "text": "was twenty-six in nineteen seventy said he",
+      "words": [
+        {
+          "text": "was",
+          "start": 330.417,
+          "end": 330.601
+        },
+        {
+          "text": "twenty-six",
+          "start": 330.601,
+          "end": 331.153
+        },
+        {
+          "text": "in",
+          "start": 331.153,
+          "end": 331.276
+        },
+        {
+          "text": "nineteen",
+          "start": 331.276,
+          "end": 331.766
+        },
+        {
+          "text": "seventy",
+          "start": 331.766,
+          "end": 332.195
+        },
+        {
+          "text": "said",
+          "start": 332.195,
+          "end": 332.44
+        },
+        {
+          "text": "he",
+          "start": 332.44,
+          "end": 332.563
+        }
+      ]
+    },
+    {
+      "start": 332.563,
+      "end": 334.157,
+      "text": "saw a woman on Fløyen five days",
+      "words": [
+        {
+          "text": "saw",
+          "start": 332.563,
+          "end": 332.747
+        },
+        {
+          "text": "a",
+          "start": 332.747,
+          "end": 332.87
+        },
+        {
+          "text": "woman",
+          "start": 332.87,
+          "end": 333.176
+        },
+        {
+          "text": "on",
+          "start": 333.176,
+          "end": 333.299
+        },
+        {
+          "text": "Fløyen",
+          "start": 333.299,
+          "end": 333.666
+        },
+        {
+          "text": "five",
+          "start": 333.666,
+          "end": 333.912
+        },
+        {
+          "text": "days",
+          "start": 333.912,
+          "end": 334.157
+        }
+      ]
+    },
+    {
+      "start": 334.157,
+      "end": 336.425,
+      "text": "before the discovery, walking ahead of two",
+      "words": [
+        {
+          "text": "before",
+          "start": 334.157,
+          "end": 334.525
+        },
+        {
+          "text": "the",
+          "start": 334.525,
+          "end": 334.709
+        },
+        {
+          "text": "discovery,",
+          "start": 334.709,
+          "end": 335.383
+        },
+        {
+          "text": "walking",
+          "start": 335.383,
+          "end": 335.812
+        },
+        {
+          "text": "ahead",
+          "start": 335.812,
+          "end": 336.119
+        },
+        {
+          "text": "of",
+          "start": 336.119,
+          "end": 336.241
+        },
+        {
+          "text": "two",
+          "start": 336.241,
+          "end": 336.425
+        }
+      ]
+    },
+    {
+      "start": 336.425,
+      "end": 338.387,
+      "text": "men in coats who looked southern.",
+      "words": [
+        {
+          "text": "men",
+          "start": 336.425,
+          "end": 336.609
+        },
+        {
+          "text": "in",
+          "start": 336.609,
+          "end": 336.732
+        },
+        {
+          "text": "coats",
+          "start": 336.732,
+          "end": 337.038
+        },
+        {
+          "text": "who",
+          "start": 337.038,
+          "end": 337.222
+        },
+        {
+          "text": "looked",
+          "start": 337.222,
+          "end": 337.59
+        },
+        {
+          "text": "southern.",
+          "start": 337.59,
+          "end": 338.387
+        }
+      ]
+    },
+    {
+      "start": 338.387,
+      "end": 340.042,
+      "text": "Police told him to forget it, so",
+      "words": [
+        {
+          "text": "Police",
+          "start": 338.387,
+          "end": 338.755
+        },
+        {
+          "text": "told",
+          "start": 338.755,
+          "end": 339.0
+        },
+        {
+          "text": "him",
+          "start": 339.0,
+          "end": 339.184
+        },
+        {
+          "text": "to",
+          "start": 339.184,
+          "end": 339.306
+        },
+        {
+          "text": "forget",
+          "start": 339.306,
+          "end": 339.674
+        },
+        {
+          "text": "it,",
+          "start": 339.674,
+          "end": 339.919
+        },
+        {
+          "text": "so",
+          "start": 339.919,
+          "end": 340.042
+        }
+      ]
+    },
+    {
+      "start": 340.042,
+      "end": 341.452,
+      "text": "it was never recorded.",
+      "words": [
+        {
+          "text": "it",
+          "start": 340.042,
+          "end": 340.164
+        },
+        {
+          "text": "was",
+          "start": 340.164,
+          "end": 340.348
+        },
+        {
+          "text": "never",
+          "start": 340.348,
+          "end": 340.655
+        },
+        {
+          "text": "recorded.",
+          "start": 340.655,
+          "end": 341.452
+        }
+      ]
+    },
+    {
+      "start": 341.452,
+      "end": 343.965,
+      "text": "The official verdict was suicide, supported by",
+      "words": [
+        {
+          "text": "The",
+          "start": 341.452,
+          "end": 341.636
+        },
+        {
+          "text": "official",
+          "start": 341.636,
+          "end": 342.126
+        },
+        {
+          "text": "verdict",
+          "start": 342.126,
+          "end": 342.555
+        },
+        {
+          "text": "was",
+          "start": 342.555,
+          "end": 342.739
+        },
+        {
+          "text": "suicide,",
+          "start": 342.739,
+          "end": 343.291
+        },
+        {
+          "text": "supported",
+          "start": 343.291,
+          "end": 343.843
+        },
+        {
+          "text": "by",
+          "start": 343.843,
+          "end": 343.965
+        }
+      ]
+    },
+    {
+      "start": 343.965,
+      "end": 346.172,
+      "text": "the large quantity of sleeping pills.",
+      "words": [
+        {
+          "text": "the",
+          "start": 343.965,
+          "end": 344.149
+        },
+        {
+          "text": "large",
+          "start": 344.149,
+          "end": 344.456
+        },
+        {
+          "text": "quantity",
+          "start": 344.456,
+          "end": 344.946
+        },
+        {
+          "text": "of",
+          "start": 344.946,
+          "end": 345.069
+        },
+        {
+          "text": "sleeping",
+          "start": 345.069,
+          "end": 345.559
+        },
+        {
+          "text": "pills.",
+          "start": 345.559,
+          "end": 346.172
+        }
+      ]
+    },
+    {
+      "start": 346.172,
+      "end": 348.624,
+      "text": "For investigators who believed in murder, the",
+      "words": [
+        {
+          "text": "For",
+          "start": 346.172,
+          "end": 346.356
+        },
+        {
+          "text": "investigators",
+          "start": 346.356,
+          "end": 347.153
+        },
+        {
+          "text": "who",
+          "start": 347.153,
+          "end": 347.337
+        },
+        {
+          "text": "believed",
+          "start": 347.337,
+          "end": 347.827
+        },
+        {
+          "text": "in",
+          "start": 347.827,
+          "end": 347.95
+        },
+        {
+          "text": "murder,",
+          "start": 347.95,
+          "end": 348.44
+        },
+        {
+          "text": "the",
+          "start": 348.44,
+          "end": 348.624
+        }
+      ]
+    },
+    {
+      "start": 348.624,
+      "end": 350.525,
+      "text": "bruised neck, the petrol and a life",
+      "words": [
+        {
+          "text": "bruised",
+          "start": 348.624,
+          "end": 349.053
+        },
+        {
+          "text": "neck,",
+          "start": 349.053,
+          "end": 349.421
+        },
+        {
+          "text": "the",
+          "start": 349.421,
+          "end": 349.605
+        },
+        {
+          "text": "petrol",
+          "start": 349.605,
+          "end": 349.973
+        },
+        {
+          "text": "and",
+          "start": 349.973,
+          "end": 350.157
+        },
+        {
+          "text": "a",
+          "start": 350.157,
+          "end": 350.279
+        },
+        {
+          "text": "life",
+          "start": 350.279,
+          "end": 350.525
+        }
+      ]
+    },
+    {
+      "start": 350.525,
+      "end": 352.425,
+      "text": "lived under false names left too many",
+      "words": [
+        {
+          "text": "lived",
+          "start": 350.525,
+          "end": 350.831
+        },
+        {
+          "text": "under",
+          "start": 350.831,
+          "end": 351.138
+        },
+        {
+          "text": "false",
+          "start": 351.138,
+          "end": 351.444
+        },
+        {
+          "text": "names",
+          "start": 351.444,
+          "end": 351.751
+        },
+        {
+          "text": "left",
+          "start": 351.751,
+          "end": 351.996
+        },
+        {
+          "text": "too",
+          "start": 351.996,
+          "end": 352.18
+        },
+        {
+          "text": "many",
+          "start": 352.18,
+          "end": 352.425
+        }
+      ]
+    },
+    {
+      "start": 352.425,
+      "end": 353.099,
+      "text": "doubts.",
+      "words": [
+        {
+          "text": "doubts.",
+          "start": 352.425,
+          "end": 353.099
+        }
+      ]
+    },
+    {
+      "start": 353.099,
+      "end": 355.306,
+      "text": "In twenty nineteen, a man from Forbach,",
+      "words": [
+        {
+          "text": "In",
+          "start": 353.099,
+          "end": 353.222
+        },
+        {
+          "text": "twenty",
+          "start": 353.222,
+          "end": 353.59
+        },
+        {
+          "text": "nineteen,",
+          "start": 353.59,
+          "end": 354.203
+        },
+        {
+          "text": "a",
+          "start": 354.203,
+          "end": 354.325
+        },
+        {
+          "text": "man",
+          "start": 354.325,
+          "end": 354.509
+        },
+        {
+          "text": "from",
+          "start": 354.509,
+          "end": 354.754
+        },
+        {
+          "text": "Forbach,",
+          "start": 354.754,
+          "end": 355.306
+        }
+      ]
+    },
+    {
+      "start": 355.306,
+      "end": 357.145,
+      "text": "France, told a newspaper he had a",
+      "words": [
+        {
+          "text": "France,",
+          "start": 355.306,
+          "end": 355.796
+        },
+        {
+          "text": "told",
+          "start": 355.796,
+          "end": 356.042
+        },
+        {
+          "text": "a",
+          "start": 356.042,
+          "end": 356.164
+        },
+        {
+          "text": "newspaper",
+          "start": 356.164,
+          "end": 356.716
+        },
+        {
+          "text": "he",
+          "start": 356.716,
+          "end": 356.839
+        },
+        {
+          "text": "had",
+          "start": 356.839,
+          "end": 357.023
+        },
+        {
+          "text": "a",
+          "start": 357.023,
+          "end": 357.145
+        }
+      ]
+    },
+    {
+      "start": 357.145,
+      "end": 359.107,
+      "text": "relationship with her in the summer of",
+      "words": [
+        {
+          "text": "relationship",
+          "start": 357.145,
+          "end": 357.881
+        },
+        {
+          "text": "with",
+          "start": 357.881,
+          "end": 358.126
+        },
+        {
+          "text": "her",
+          "start": 358.126,
+          "end": 358.31
+        },
+        {
+          "text": "in",
+          "start": 358.31,
+          "end": 358.432
+        },
+        {
+          "text": "the",
+          "start": 358.432,
+          "end": 358.616
+        },
+        {
+          "text": "summer",
+          "start": 358.616,
+          "end": 358.984
+        },
+        {
+          "text": "of",
+          "start": 358.984,
+          "end": 359.107
+        }
+      ]
+    },
+    {
+      "start": 359.107,
+      "end": 360.333,
+      "text": "nineteen seventy.",
+      "words": [
+        {
+          "text": "nineteen",
+          "start": 359.107,
+          "end": 359.597
+        },
+        {
+          "text": "seventy.",
+          "start": 359.597,
+          "end": 360.333
+        }
+      ]
+    },
+    {
+      "start": 360.333,
+      "end": 362.356,
+      "text": "He described a polyglot with a Balkan",
+      "words": [
+        {
+          "text": "He",
+          "start": 360.333,
+          "end": 360.455
+        },
+        {
+          "text": "described",
+          "start": 360.455,
+          "end": 361.007
+        },
+        {
+          "text": "a",
+          "start": 361.007,
+          "end": 361.13
+        },
+        {
+          "text": "polyglot",
+          "start": 361.13,
+          "end": 361.62
+        },
+        {
+          "text": "with",
+          "start": 361.62,
+          "end": 361.865
+        },
+        {
+          "text": "a",
+          "start": 361.865,
+          "end": 361.988
+        },
+        {
+          "text": "Balkan",
+          "start": 361.988,
+          "end": 362.356
+        }
+      ]
+    },
+    {
+      "start": 362.356,
+      "end": 364.808,
+      "text": "accent, many wigs, and scheduled phone calls",
+      "words": [
+        {
+          "text": "accent,",
+          "start": 362.356,
+          "end": 362.846
+        },
+        {
+          "text": "many",
+          "start": 362.846,
+          "end": 363.091
+        },
+        {
+          "text": "wigs,",
+          "start": 363.091,
+          "end": 363.459
+        },
+        {
+          "text": "and",
+          "start": 363.459,
+          "end": 363.643
+        },
+        {
+          "text": "scheduled",
+          "start": 363.643,
+          "end": 364.195
+        },
+        {
+          "text": "phone",
+          "start": 364.195,
+          "end": 364.501
+        },
+        {
+          "text": "calls",
+          "start": 364.501,
+          "end": 364.808
+        }
+      ]
+    },
+    {
+      "start": 364.808,
+      "end": 365.727,
+      "text": "from abroad.",
+      "words": [
+        {
+          "text": "from",
+          "start": 364.808,
+          "end": 365.053
+        },
+        {
+          "text": "abroad.",
+          "start": 365.053,
+          "end": 365.727
+        }
+      ]
+    },
+    {
+      "start": 365.727,
+      "end": 367.812,
+      "text": "His account rests on his word alone.",
+      "words": [
+        {
+          "text": "His",
+          "start": 365.727,
+          "end": 365.911
+        },
+        {
+          "text": "account",
+          "start": 365.911,
+          "end": 366.34
+        },
+        {
+          "text": "rests",
+          "start": 366.34,
+          "end": 366.647
+        },
+        {
+          "text": "on",
+          "start": 366.647,
+          "end": 366.77
+        },
+        {
+          "text": "his",
+          "start": 366.77,
+          "end": 366.953
+        },
+        {
+          "text": "word",
+          "start": 366.953,
+          "end": 367.199
+        },
+        {
+          "text": "alone.",
+          "start": 367.199,
+          "end": 367.812
+        }
+      ]
+    },
+    {
+      "start": 367.812,
+      "end": 369.589,
+      "text": "Aske has also proposed that she may",
+      "words": [
+        {
+          "text": "Aske",
+          "start": 367.812,
+          "end": 368.057
+        },
+        {
+          "text": "has",
+          "start": 368.057,
+          "end": 368.241
+        },
+        {
+          "text": "also",
+          "start": 368.241,
+          "end": 368.486
+        },
+        {
+          "text": "proposed",
+          "start": 368.486,
+          "end": 368.976
+        },
+        {
+          "text": "that",
+          "start": 368.976,
+          "end": 369.222
+        },
+        {
+          "text": "she",
+          "start": 369.222,
+          "end": 369.406
+        },
+        {
+          "text": "may",
+          "start": 369.406,
+          "end": 369.589
+        }
+      ]
+    },
+    {
+      "start": 369.589,
+      "end": 371.061,
+      "text": "have been a sex worker.",
+      "words": [
+        {
+          "text": "have",
+          "start": 369.589,
+          "end": 369.835
+        },
+        {
+          "text": "been",
+          "start": 369.835,
+          "end": 370.08
+        },
+        {
+          "text": "a",
+          "start": 370.08,
+          "end": 370.202
+        },
+        {
+          "text": "sex",
+          "start": 370.202,
+          "end": 370.386
+        },
+        {
+          "text": "worker.",
+          "start": 370.386,
+          "end": 371.061
+        }
+      ]
+    },
+    {
+      "start": 371.061,
+      "end": 373.635,
+      "text": "In twenty twenty-three, the Neue Zürcher Zeitung",
+      "words": [
+        {
+          "text": "In",
+          "start": 371.061,
+          "end": 371.183
+        },
+        {
+          "text": "twenty",
+          "start": 371.183,
+          "end": 371.551
+        },
+        {
+          "text": "twenty-three,",
+          "start": 371.551,
+          "end": 372.348
+        },
+        {
+          "text": "the",
+          "start": 372.348,
+          "end": 372.532
+        },
+        {
+          "text": "Neue",
+          "start": 372.532,
+          "end": 372.777
+        },
+        {
+          "text": "Zürcher",
+          "start": 372.777,
+          "end": 373.206
+        },
+        {
+          "text": "Zeitung",
+          "start": 373.206,
+          "end": 373.635
+        }
+      ]
+    },
+    {
+      "start": 373.635,
+      "end": 375.536,
+      "text": "suggested a link to the Swiss banker",
+      "words": [
+        {
+          "text": "suggested",
+          "start": 373.635,
+          "end": 374.187
+        },
+        {
+          "text": "a",
+          "start": 374.187,
+          "end": 374.31
+        },
+        {
+          "text": "link",
+          "start": 374.31,
+          "end": 374.555
+        },
+        {
+          "text": "to",
+          "start": 374.555,
+          "end": 374.677
+        },
+        {
+          "text": "the",
+          "start": 374.677,
+          "end": 374.861
+        },
+        {
+          "text": "Swiss",
+          "start": 374.861,
+          "end": 375.168
+        },
+        {
+          "text": "banker",
+          "start": 375.168,
+          "end": 375.536
+        }
+      ]
+    },
+    {
+      "start": 375.536,
+      "end": 378.601,
+      "text": "François Genoud and interference by Norway's intelligence",
+      "words": [
+        {
+          "text": "François",
+          "start": 375.536,
+          "end": 376.026
+        },
+        {
+          "text": "Genoud",
+          "start": 376.026,
+          "end": 376.394
+        },
+        {
+          "text": "and",
+          "start": 376.394,
+          "end": 376.578
+        },
+        {
+          "text": "interference",
+          "start": 376.578,
+          "end": 377.313
+        },
+        {
+          "text": "by",
+          "start": 377.313,
+          "end": 377.436
+        },
+        {
+          "text": "Norway's",
+          "start": 377.436,
+          "end": 377.865
+        },
+        {
+          "text": "intelligence",
+          "start": 377.865,
+          "end": 378.601
+        }
+      ]
+    },
+    {
+      "start": 378.601,
+      "end": 379.336,
+      "text": "service.",
+      "words": [
+        {
+          "text": "service.",
+          "start": 378.601,
+          "end": 379.336
+        }
+      ]
+    },
+    {
+      "start": 379.336,
+      "end": 381.359,
+      "text": "Neither claim has been confirmed.",
+      "words": [
+        {
+          "text": "Neither",
+          "start": 379.336,
+          "end": 379.766
+        },
+        {
+          "text": "claim",
+          "start": 379.766,
+          "end": 380.072
+        },
+        {
+          "text": "has",
+          "start": 380.072,
+          "end": 380.256
+        },
+        {
+          "text": "been",
+          "start": 380.256,
+          "end": 380.501
+        },
+        {
+          "text": "confirmed.",
+          "start": 380.501,
+          "end": 381.359
+        }
+      ]
+    },
+    {
+      "start": 381.359,
+      "end": 383.015,
+      "text": "What is settled is limited.",
+      "words": [
+        {
+          "text": "What",
+          "start": 381.359,
+          "end": 381.605
+        },
+        {
+          "text": "is",
+          "start": 381.605,
+          "end": 381.727
+        },
+        {
+          "text": "settled",
+          "start": 381.727,
+          "end": 382.156
+        },
+        {
+          "text": "is",
+          "start": 382.156,
+          "end": 382.279
+        },
+        {
+          "text": "limited.",
+          "start": 382.279,
+          "end": 383.015
+        }
+      ]
+    },
+    {
+      "start": 383.015,
+      "end": 385.589,
+      "text": "She died around November nineteen seventy, aged",
+      "words": [
+        {
+          "text": "She",
+          "start": 383.015,
+          "end": 383.198
+        },
+        {
+          "text": "died",
+          "start": 383.198,
+          "end": 383.444
+        },
+        {
+          "text": "around",
+          "start": 383.444,
+          "end": 383.811
+        },
+        {
+          "text": "November",
+          "start": 383.811,
+          "end": 384.302
+        },
+        {
+          "text": "nineteen",
+          "start": 384.302,
+          "end": 384.792
+        },
+        {
+          "text": "seventy,",
+          "start": 384.792,
+          "end": 385.344
+        },
+        {
+          "text": "aged",
+          "start": 385.344,
+          "end": 385.589
+        }
+      ]
+    },
+    {
+      "start": 385.589,
+      "end": 388.47,
+      "text": "between twenty-five and forty, from phenobarbital and",
+      "words": [
+        {
+          "text": "between",
+          "start": 385.589,
+          "end": 386.018
+        },
+        {
+          "text": "twenty-five",
+          "start": 386.018,
+          "end": 386.631
+        },
+        {
+          "text": "and",
+          "start": 386.631,
+          "end": 386.815
+        },
+        {
+          "text": "forty,",
+          "start": 386.815,
+          "end": 387.244
+        },
+        {
+          "text": "from",
+          "start": 387.244,
+          "end": 387.49
+        },
+        {
+          "text": "phenobarbital",
+          "start": 387.49,
+          "end": 388.287
+        },
+        {
+          "text": "and",
+          "start": 388.287,
+          "end": 388.47
+        }
+      ]
+    },
+    {
+      "start": 388.47,
+      "end": 391.168,
+      "text": "carbon monoxide, in a valley outside Bergen.",
+      "words": [
+        {
+          "text": "carbon",
+          "start": 388.47,
+          "end": 388.838
+        },
+        {
+          "text": "monoxide,",
+          "start": 388.838,
+          "end": 389.451
+        },
+        {
+          "text": "in",
+          "start": 389.451,
+          "end": 389.574
+        },
+        {
+          "text": "a",
+          "start": 389.574,
+          "end": 389.696
+        },
+        {
+          "text": "valley",
+          "start": 389.696,
+          "end": 390.064
+        },
+        {
+          "text": "outside",
+          "start": 390.064,
+          "end": 390.493
+        },
+        {
+          "text": "Bergen.",
+          "start": 390.493,
+          "end": 391.168
+        }
+      ]
+    },
+    {
+      "start": 391.168,
+      "end": 393.742,
+      "text": "In twenty sixteen, the broadcaster NRK reopened",
+      "words": [
+        {
+          "text": "In",
+          "start": 391.168,
+          "end": 391.29
+        },
+        {
+          "text": "twenty",
+          "start": 391.29,
+          "end": 391.658
+        },
+        {
+          "text": "sixteen,",
+          "start": 391.658,
+          "end": 392.21
+        },
+        {
+          "text": "the",
+          "start": 392.21,
+          "end": 392.394
+        },
+        {
+          "text": "broadcaster",
+          "start": 392.394,
+          "end": 393.068
+        },
+        {
+          "text": "NRK",
+          "start": 393.068,
+          "end": 393.252
+        },
+        {
+          "text": "reopened",
+          "start": 393.252,
+          "end": 393.742
+        }
+      ]
+    },
+    {
+      "start": 393.742,
+      "end": 396.93,
+      "text": "the investigation with police after reporters rediscovered",
+      "words": [
+        {
+          "text": "the",
+          "start": 393.742,
+          "end": 393.926
+        },
+        {
+          "text": "investigation",
+          "start": 393.926,
+          "end": 394.723
+        },
+        {
+          "text": "with",
+          "start": 394.723,
+          "end": 394.968
+        },
+        {
+          "text": "police",
+          "start": 394.968,
+          "end": 395.336
+        },
+        {
+          "text": "after",
+          "start": 395.336,
+          "end": 395.643
+        },
+        {
+          "text": "reporters",
+          "start": 395.643,
+          "end": 396.194
+        },
+        {
+          "text": "rediscovered",
+          "start": 396.194,
+          "end": 396.93
+        }
+      ]
+    },
+    {
+      "start": 396.93,
+      "end": 398.953,
+      "text": "her jawbone in a hospital cellar.",
+      "words": [
+        {
+          "text": "her",
+          "start": 396.93,
+          "end": 397.114
+        },
+        {
+          "text": "jawbone",
+          "start": 397.114,
+          "end": 397.543
+        },
+        {
+          "text": "in",
+          "start": 397.543,
+          "end": 397.666
+        },
+        {
+          "text": "a",
+          "start": 397.666,
+          "end": 397.788
+        },
+        {
+          "text": "hospital",
+          "start": 397.788,
+          "end": 398.279
+        },
+        {
+          "text": "cellar.",
+          "start": 398.279,
+          "end": 398.953
+        }
+      ]
+    },
+    {
+      "start": 398.953,
+      "end": 401.283,
+      "text": "In twenty seventeen, Interpol issued a new",
+      "words": [
+        {
+          "text": "In",
+          "start": 398.953,
+          "end": 399.076
+        },
+        {
+          "text": "twenty",
+          "start": 399.076,
+          "end": 399.443
+        },
+        {
+          "text": "seventeen,",
+          "start": 399.443,
+          "end": 400.118
+        },
+        {
+          "text": "Interpol",
+          "start": 400.118,
+          "end": 400.608
+        },
+        {
+          "text": "issued",
+          "start": 400.608,
+          "end": 400.976
+        },
+        {
+          "text": "a",
+          "start": 400.976,
+          "end": 401.099
+        },
+        {
+          "text": "new",
+          "start": 401.099,
+          "end": 401.283
+        }
+      ]
+    },
+    {
+      "start": 401.283,
+      "end": 401.957,
+      "text": "notice.",
+      "words": [
+        {
+          "text": "notice.",
+          "start": 401.283,
+          "end": 401.957
+        }
+      ]
+    },
+    {
+      "start": 401.957,
+      "end": 403.796,
+      "text": "In twenty eighteen, NRK and the BBC",
+      "words": [
+        {
+          "text": "In",
+          "start": 401.957,
+          "end": 402.079
+        },
+        {
+          "text": "twenty",
+          "start": 402.079,
+          "end": 402.447
+        },
+        {
+          "text": "eighteen,",
+          "start": 402.447,
+          "end": 403.06
+        },
+        {
+          "text": "NRK",
+          "start": 403.06,
+          "end": 403.244
+        },
+        {
+          "text": "and",
+          "start": 403.244,
+          "end": 403.428
+        },
+        {
+          "text": "the",
+          "start": 403.428,
+          "end": 403.612
+        },
+        {
+          "text": "BBC",
+          "start": 403.612,
+          "end": 403.796
+        }
+      ]
+    },
+    {
+      "start": 403.796,
+      "end": 406.064,
+      "text": "World Service released the podcast Death in",
+      "words": [
+        {
+          "text": "World",
+          "start": 403.796,
+          "end": 404.102
+        },
+        {
+          "text": "Service",
+          "start": 404.102,
+          "end": 404.532
+        },
+        {
+          "text": "released",
+          "start": 404.532,
+          "end": 405.022
+        },
+        {
+          "text": "the",
+          "start": 405.022,
+          "end": 405.206
+        },
+        {
+          "text": "podcast",
+          "start": 405.206,
+          "end": 405.635
+        },
+        {
+          "text": "Death",
+          "start": 405.635,
+          "end": 405.941
+        },
+        {
+          "text": "in",
+          "start": 405.941,
+          "end": 406.064
+        }
+      ]
+    },
+    {
+      "start": 406.064,
+      "end": 406.922,
+      "text": "Ice Valley.",
+      "words": [
+        {
+          "text": "Ice",
+          "start": 406.064,
+          "end": 406.248
+        },
+        {
+          "text": "Valley.",
+          "start": 406.248,
+          "end": 406.922
+        }
+      ]
+    },
+    {
+      "start": 406.922,
+      "end": 409.313,
+      "text": "In twenty twenty-one, an episode examined two",
+      "words": [
+        {
+          "text": "In",
+          "start": 406.922,
+          "end": 407.045
+        },
+        {
+          "text": "twenty",
+          "start": 407.045,
+          "end": 407.413
+        },
+        {
+          "text": "twenty-one,",
+          "start": 407.413,
+          "end": 408.087
+        },
+        {
+          "text": "an",
+          "start": 408.087,
+          "end": 408.21
+        },
+        {
+          "text": "episode",
+          "start": 408.21,
+          "end": 408.639
+        },
+        {
+          "text": "examined",
+          "start": 408.639,
+          "end": 409.129
+        },
+        {
+          "text": "two",
+          "start": 409.129,
+          "end": 409.313
+        }
+      ]
+    },
+    {
+      "start": 409.313,
+      "end": 411.091,
+      "text": "women proposed by listeners.",
+      "words": [
+        {
+          "text": "women",
+          "start": 409.313,
+          "end": 409.62
+        },
+        {
+          "text": "proposed",
+          "start": 409.62,
+          "end": 410.11
+        },
+        {
+          "text": "by",
+          "start": 410.11,
+          "end": 410.233
+        },
+        {
+          "text": "listeners.",
+          "start": 410.233,
+          "end": 411.091
+        }
+      ]
+    },
+    {
+      "start": 411.091,
+      "end": 412.746,
+      "text": "It did not resolve the case, and",
+      "words": [
+        {
+          "text": "It",
+          "start": 411.091,
+          "end": 411.213
+        },
+        {
+          "text": "did",
+          "start": 411.213,
+          "end": 411.397
+        },
+        {
+          "text": "not",
+          "start": 411.397,
+          "end": 411.581
+        },
+        {
+          "text": "resolve",
+          "start": 411.581,
+          "end": 412.01
+        },
+        {
+          "text": "the",
+          "start": 412.01,
+          "end": 412.194
+        },
+        {
+          "text": "case,",
+          "start": 412.194,
+          "end": 412.562
+        },
+        {
+          "text": "and",
+          "start": 412.562,
+          "end": 412.746
+        }
+      ]
+    },
+    {
+      "start": 412.746,
+      "end": 414.401,
+      "text": "she remains unidentified.",
+      "words": [
+        {
+          "text": "she",
+          "start": 412.746,
+          "end": 412.93
+        },
+        {
+          "text": "remains",
+          "start": 412.93,
+          "end": 413.359
+        },
+        {
+          "text": "unidentified.",
+          "start": 413.359,
+          "end": 414.401
+        }
+      ]
+    },
+    {
+      "start": 414.401,
+      "end": 416.731,
+      "text": "Tore Osland, son of the Bergen investigator",
+      "words": [
+        {
+          "text": "Tore",
+          "start": 414.401,
+          "end": 414.646
+        },
+        {
+          "text": "Osland,",
+          "start": 414.646,
+          "end": 415.137
+        },
+        {
+          "text": "son",
+          "start": 415.137,
+          "end": 415.321
+        },
+        {
+          "text": "of",
+          "start": 415.321,
+          "end": 415.443
+        },
+        {
+          "text": "the",
+          "start": 415.443,
+          "end": 415.627
+        },
+        {
+          "text": "Bergen",
+          "start": 415.627,
+          "end": 415.995
+        },
+        {
+          "text": "investigator",
+          "start": 415.995,
+          "end": 416.731
+        }
+      ]
+    },
+    {
+      "start": 416.731,
+      "end": 418.999,
+      "text": "Harald Osland, said his father could never",
+      "words": [
+        {
+          "text": "Harald",
+          "start": 416.731,
+          "end": 417.098
+        },
+        {
+          "text": "Osland,",
+          "start": 417.098,
+          "end": 417.589
+        },
+        {
+          "text": "said",
+          "start": 417.589,
+          "end": 417.834
+        },
+        {
+          "text": "his",
+          "start": 417.834,
+          "end": 418.018
+        },
+        {
+          "text": "father",
+          "start": 418.018,
+          "end": 418.386
+        },
+        {
+          "text": "could",
+          "start": 418.386,
+          "end": 418.692
+        },
+        {
+          "text": "never",
+          "start": 418.692,
+          "end": 418.999
+        }
+      ]
+    },
+    {
+      "start": 418.999,
+      "end": 420.164,
+      "text": "put the case away.",
+      "words": [
+        {
+          "text": "put",
+          "start": 418.999,
+          "end": 419.183
+        },
+        {
+          "text": "the",
+          "start": 419.183,
+          "end": 419.367
+        },
+        {
+          "text": "case",
+          "start": 419.367,
+          "end": 419.612
+        },
+        {
+          "text": "away.",
+          "start": 419.612,
+          "end": 420.164
+        }
+      ]
+    },
+    {
+      "start": 420.164,
+      "end": 422.738,
+      "text": "Another officer's granddaughter said it broke her",
+      "words": [
+        {
+          "text": "Another",
+          "start": 420.164,
+          "end": 420.593
+        },
+        {
+          "text": "officer's",
+          "start": 420.593,
+          "end": 421.083
+        },
+        {
+          "text": "granddaughter",
+          "start": 421.083,
+          "end": 421.88
+        },
+        {
+          "text": "said",
+          "start": 421.88,
+          "end": 422.125
+        },
+        {
+          "text": "it",
+          "start": 422.125,
+          "end": 422.248
+        },
+        {
+          "text": "broke",
+          "start": 422.248,
+          "end": 422.554
+        },
+        {
+          "text": "her",
+          "start": 422.554,
+          "end": 422.738
+        }
+      ]
+    },
+    {
+      "start": 422.738,
+      "end": 425.006,
+      "text": "grandfather's trust in his profession.",
+      "words": [
+        {
+          "text": "grandfather's",
+          "start": 422.738,
+          "end": 423.474
+        },
+        {
+          "text": "trust",
+          "start": 423.474,
+          "end": 423.78
+        },
+        {
+          "text": "in",
+          "start": 423.78,
+          "end": 423.903
+        },
+        {
+          "text": "his",
+          "start": 423.903,
+          "end": 424.087
+        },
+        {
+          "text": "profession.",
+          "start": 424.087,
+          "end": 425.006
+        }
+      ]
+    },
+    {
+      "start": 425.006,
+      "end": 427.275,
+      "text": "Fifty-six years later, the only name Norway",
+      "words": [
+        {
+          "text": "Fifty-six",
+          "start": 425.006,
+          "end": 425.497
+        },
+        {
+          "text": "years",
+          "start": 425.497,
+          "end": 425.803
+        },
+        {
+          "text": "later,",
+          "start": 425.803,
+          "end": 426.232
+        },
+        {
+          "text": "the",
+          "start": 426.232,
+          "end": 426.416
+        },
+        {
+          "text": "only",
+          "start": 426.416,
+          "end": 426.662
+        },
+        {
+          "text": "name",
+          "start": 426.662,
+          "end": 426.907
+        },
+        {
+          "text": "Norway",
+          "start": 426.907,
+          "end": 427.275
+        }
+      ]
+    },
+    {
+      "start": 427.275,
+      "end": 428.562,
+      "text": "can give her is the one the",
+      "words": [
+        {
+          "text": "can",
+          "start": 427.275,
+          "end": 427.458
+        },
+        {
+          "text": "give",
+          "start": 427.458,
+          "end": 427.704
+        },
+        {
+          "text": "her",
+          "start": 427.704,
+          "end": 427.888
+        },
+        {
+          "text": "is",
+          "start": 427.888,
+          "end": 428.01
+        },
+        {
+          "text": "the",
+          "start": 428.01,
+          "end": 428.194
+        },
+        {
+          "text": "one",
+          "start": 428.194,
+          "end": 428.378
+        },
+        {
+          "text": "the",
+          "start": 428.378,
+          "end": 428.562
+        }
+      ]
+    },
+    {
+      "start": 428.562,
+      "end": 429.298,
+      "text": "valley gave:",
+      "words": [
+        {
+          "text": "valley",
+          "start": 428.562,
+          "end": 428.93
+        },
+        {
+          "text": "gave:",
+          "start": 428.93,
+          "end": 429.298
+        }
+      ]
+    },
+    {
+      "start": 429.298,
+      "end": 430.401,
+      "text": "the Isdal Woman.",
+      "words": [
+        {
+          "text": "the",
+          "start": 429.298,
+          "end": 429.481
+        },
+        {
+          "text": "Isdal",
+          "start": 429.481,
+          "end": 429.788
+        },
+        {
+          "text": "Woman.",
+          "start": 429.788,
+          "end": 430.401
+        }
+      ]
+    },
+    {
+      "start": 430.401,
+      "end": 432.24,
+      "text": "Her real name is still unknown.",
+      "words": [
+        {
+          "text": "Her",
+          "start": 430.401,
+          "end": 430.585
+        },
+        {
+          "text": "real",
+          "start": 430.585,
+          "end": 430.83
+        },
+        {
+          "text": "name",
+          "start": 430.83,
+          "end": 431.075
+        },
+        {
+          "text": "is",
+          "start": 431.075,
+          "end": 431.198
+        },
+        {
+          "text": "still",
+          "start": 431.198,
+          "end": 431.504
+        },
+        {
+          "text": "unknown.",
+          "start": 431.504,
+          "end": 432.24
+        }
+      ]
+    }
+  ]
+}
