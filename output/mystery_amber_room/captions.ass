@@ -1,0 +1,83 @@
+﻿[Script Info]
+Title: Cold Case Captions
+; ColdCaseCaptionFormat: steady-karaoke-v5
+; DataFingerprint: cccf8658a74972ba
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Bangers,180,&H00FFFFFF,&H00FBA018,&H000A0705,&H80000000,0,0,0,0,100,85,0,0,1,9,4,2,65,65,500,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.80,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k13}A{\k0} {\k27}ROOM{\k0} {\k27}MADE
+Dialogue: 0,0:00:00.00,0:00:00.80,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k67} {\k13}OF
+Dialogue: 0,0:00:00.80,0:00:02.00,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k33}AMBER
+Dialogue: 0,0:00:00.80,0:00:02.00,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k33} {\k53}VANISHED{\k0} {\k13}AT{\k0} {\k20}THE
+Dialogue: 0,0:00:02.00,0:00:02.87,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k20}END{\k0} {\k13}OF{\k0} {\k33}WORLD
+Dialogue: 0,0:00:02.00,0:00:02.87,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k67} {\k20}WAR
+Dialogue: 0,0:00:02.87,0:00:03.73,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k33}TWO,{\k0} {\k20}AND{\k0} {\k13}IT
+Dialogue: 0,0:00:02.87,0:00:03.73,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k67} {\k20}HAS
+Dialogue: 0,0:00:03.73,0:00:05.00,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k33}NEVER{\k0} {\k27}BEEN
+Dialogue: 0,0:00:03.73,0:00:05.00,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k60} {\k67}FOUND.
+Dialogue: 0,0:00:05.00,0:00:06.33,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k47}PRUSSIA{\k0} {\k27}GAVE
+Dialogue: 0,0:00:05.00,0:00:06.33,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k73} {\k20}THE{\k0} {\k40}PANELS
+Dialogue: 0,0:00:06.33,0:00:07.46,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k13}TO{\k0} {\k47}RUSSIA'S
+Dialogue: 0,0:00:06.33,0:00:07.46,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k60} {\k33}PETER{\k0} {\k20}THE
+Dialogue: 0,0:00:07.46,0:00:09.33,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k33}GREAT{\k0} {\k13}IN
+Dialogue: 0,0:00:07.46,0:00:09.33,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k47} {\k60}SEVENTEEN{\k0} {\k80}SIXTEEN.
+Dialogue: 0,0:00:09.33,0:00:10.39,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k27}OVER{\k0} {\k20}THE
+Dialogue: 0,0:00:09.33,0:00:10.39,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k47} {\k47}YEARS,{\k0} {\k13}IT
+Dialogue: 0,0:00:10.39,0:00:11.33,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k27}GREW{\k0} {\k27}INTO{\k0} {\k13}A
+Dialogue: 0,0:00:10.39,0:00:11.33,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k67} {\k27}ROOM
+Dialogue: 0,0:00:11.33,0:00:12.79,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k53}COVERING
+Dialogue: 0,0:00:11.33,0:00:12.79,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k53} {\k33}WALLS{\k0} {\k27}WITH{\k0} {\k33}ABOUT
+Dialogue: 0,0:00:12.79,0:00:14.06,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k20}SIX{\k0} {\k27}TONS{\k0} {\k13}OF
+Dialogue: 0,0:00:12.79,0:00:14.06,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k60} {\k67}AMBER.
+Dialogue: 0,0:00:14.06,0:00:15.79,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k13}IN{\k0} {\k53}NINETEEN
+Dialogue: 0,0:00:14.06,0:00:15.79,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k67} {\k67}FORTY-ONE,{\k0} {\k40}GERMAN
+Dialogue: 0,0:00:15.79,0:00:17.12,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k40}TROOPS
+Dialogue: 0,0:00:15.79,0:00:17.12,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k40} {\k67}DISMANTLED{\k0} {\k13}IT{\k0} {\k13}IN
+Dialogue: 0,0:00:17.12,0:00:18.72,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k33}ABOUT
+Dialogue: 0,0:00:17.12,0:00:18.72,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k33} {\k60}THIRTY-SIX{\k0} {\k67}HOURS.
+Dialogue: 0,0:00:18.72,0:00:19.72,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k27}THEY{\k0} {\k47}SHIPPED
+Dialogue: 0,0:00:18.72,0:00:19.72,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k73} {\k13}IT{\k0} {\k13}TO
+Dialogue: 0,0:00:19.72,0:00:21.19,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k80}KÖNIGSBERG,
+Dialogue: 0,0:00:19.72,0:00:21.19,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k80} {\k33}WHERE{\k0} {\k13}IT{\k0} {\k20}WAS
+Dialogue: 0,0:00:21.19,0:00:22.45,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k60}DISPLAYED{\k0} {\k13}IN
+Dialogue: 0,0:00:21.19,0:00:22.45,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k73} {\k13}A{\k0} {\k40}CASTLE
+Dialogue: 0,0:00:22.45,0:00:23.19,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k0} {\k73}MUSEUM.
+Dialogue: 0,0:00:23.19,0:00:24.39,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k33}AFTER{\k0} {\k20}THE
+Dialogue: 0,0:00:23.19,0:00:24.39,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k53} {\k47}BOMBING{\k0} {\k20}AND
+Dialogue: 0,0:00:24.39,0:00:25.79,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k47}CAPTURE{\k0} {\k13}OF
+Dialogue: 0,0:00:24.39,0:00:25.79,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k60} {\k67}KÖNIGSBERG{\k0} {\k13}IN
+Dialogue: 0,0:00:25.79,0:00:27.59,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k53}NINETEEN
+Dialogue: 0,0:00:25.79,0:00:27.59,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k53} {\k73}FORTY-FIVE,{\k0} {\k20}THE{\k0} {\k33}TRAIL
+Dialogue: 0,0:00:27.59,0:00:28.18,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k0} {\k60}ENDS.
+Dialogue: 0,0:00:28.18,0:00:29.25,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k27}SOME{\k0} {\k20}SAY{\k0} {\k20}THE
+Dialogue: 0,0:00:28.18,0:00:29.25,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k67} {\k40}PANELS
+Dialogue: 0,0:00:29.25,0:00:30.58,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k53}BURNED,{\k0} {\k27}SOME
+Dialogue: 0,0:00:29.25,0:00:30.58,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k80} {\k27}THAT{\k0} {\k27}THEY
+Dialogue: 0,0:00:30.58,0:00:31.52,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k27}WERE{\k0} {\k40}HIDDEN
+Dialogue: 0,0:00:30.58,0:00:31.52,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k67} {\k13}IN{\k0} {\k13}A
+Dialogue: 0,0:00:31.52,0:00:32.65,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k27}MINE{\k0} {\k13}OR
+Dialogue: 0,0:00:31.52,0:00:32.65,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k40} {\k73}BUNKER.
+Dialogue: 0,0:00:32.65,0:00:34.05,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k53}SEARCHES
+Dialogue: 0,0:00:32.65,0:00:34.05,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k53} {\k27}HAVE{\k0} {\k47}POINTED{\k0} {\k13}TO
+Dialogue: 0,0:00:34.05,0:00:35.71,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k60}BUNKERS,
+Dialogue: 0,0:00:34.05,0:00:35.71,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k60} {\k47}CASTLES{\k0} {\k20}AND{\k0} {\k40}SUNKEN
+Dialogue: 0,0:00:35.71,0:00:36.38,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k0} {\k67}SHIPS.
+Dialogue: 0,0:00:36.38,0:00:37.58,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k27}NONE{\k0} {\k20}HAS
+Dialogue: 0,0:00:36.38,0:00:37.58,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k47} {\k53}PRODUCED{\k0} {\k20}THE
+Dialogue: 0,0:00:37.58,0:00:38.18,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k0} {\k60}ROOM.
+Dialogue: 0,0:00:38.18,0:00:39.71,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k40}RUSSIA
+Dialogue: 0,0:00:38.18,0:00:39.71,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k40} {\k53}FINISHED{\k0} {\k13}A{\k0} {\k47}REPLICA
+Dialogue: 0,0:00:39.71,0:00:41.24,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k13}IN{\k0} {\k20}TWO
+Dialogue: 0,0:00:39.71,0:00:41.24,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k33} {\k53}THOUSAND{\k0} {\k67}THREE.
+Dialogue: 0,0:00:41.24,0:00:42.44,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k20}THE{\k0} {\k53}ORIGINAL
+Dialogue: 0,0:00:41.24,0:00:42.44,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k73} {\k13}IS{\k0} {\k33}STILL
+Dialogue: 0,0:00:42.44,0:00:43.04,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k0} {\k60}LOST.

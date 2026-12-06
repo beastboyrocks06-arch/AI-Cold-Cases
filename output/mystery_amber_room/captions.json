@@ -1,0 +1,911 @@
+{
+  "video_id": "mystery_amber_room",
+  "width": 1080,
+  "height": 1920,
+  "style_name": "streamer_dynamic",
+  "font": {
+    "filename": "Bangers-Regular.ttf",
+    "path": "/home/runner/work/AI-Cold-Cases/AI-Cold-Cases/fonts/Bangers-Regular.ttf"
+  },
+  "style": {
+    "mode": "shorts",
+    "base_font_size": 200,
+    "uppercase": true,
+    "base_color": "#FFFFFF",
+    "highlight_color": "#18A0FB",
+    "outline_color": "#000000",
+    "outline_width": 9,
+    "shadow": 4,
+    "bold": false,
+    "italic": false,
+    "pop_effect": true,
+    "position": "lower_center",
+    "font_size": 180
+  },
+  "fingerprint": "8d83b1f3d1b1c67d",
+  "caption_count": 36,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 0.736,
+      "text": "A ROOM MADE OF",
+      "words": [
+        {
+          "text": "A",
+          "start": 0.0,
+          "end": 0.123
+        },
+        {
+          "text": "ROOM",
+          "start": 0.123,
+          "end": 0.368
+        },
+        {
+          "text": "MADE",
+          "start": 0.368,
+          "end": 0.613
+        },
+        {
+          "text": "OF",
+          "start": 0.613,
+          "end": 0.736
+        }
+      ]
+    },
+    {
+      "start": 0.736,
+      "end": 1.839,
+      "text": "AMBER VANISHED AT THE",
+      "words": [
+        {
+          "text": "AMBER",
+          "start": 0.736,
+          "end": 1.042
+        },
+        {
+          "text": "VANISHED",
+          "start": 1.042,
+          "end": 1.533
+        },
+        {
+          "text": "AT",
+          "start": 1.533,
+          "end": 1.655
+        },
+        {
+          "text": "THE",
+          "start": 1.655,
+          "end": 1.839
+        }
+      ]
+    },
+    {
+      "start": 1.839,
+      "end": 2.636,
+      "text": "END OF WORLD WAR",
+      "words": [
+        {
+          "text": "END",
+          "start": 1.839,
+          "end": 2.023
+        },
+        {
+          "text": "OF",
+          "start": 2.023,
+          "end": 2.146
+        },
+        {
+          "text": "WORLD",
+          "start": 2.146,
+          "end": 2.452
+        },
+        {
+          "text": "WAR",
+          "start": 2.452,
+          "end": 2.636
+        }
+      ]
+    },
+    {
+      "start": 2.636,
+      "end": 3.433,
+      "text": "TWO, AND IT HAS",
+      "words": [
+        {
+          "text": "TWO,",
+          "start": 2.636,
+          "end": 2.942
+        },
+        {
+          "text": "AND",
+          "start": 2.942,
+          "end": 3.126
+        },
+        {
+          "text": "IT",
+          "start": 3.126,
+          "end": 3.249
+        },
+        {
+          "text": "HAS",
+          "start": 3.249,
+          "end": 3.433
+        }
+      ]
+    },
+    {
+      "start": 3.433,
+      "end": 4.598,
+      "text": "NEVER BEEN FOUND.",
+      "words": [
+        {
+          "text": "NEVER",
+          "start": 3.433,
+          "end": 3.739
+        },
+        {
+          "text": "BEEN",
+          "start": 3.739,
+          "end": 3.985
+        },
+        {
+          "text": "FOUND.",
+          "start": 3.985,
+          "end": 4.598
+        }
+      ]
+    },
+    {
+      "start": 4.598,
+      "end": 5.824,
+      "text": "PRUSSIA GAVE THE PANELS",
+      "words": [
+        {
+          "text": "PRUSSIA",
+          "start": 4.598,
+          "end": 5.027
+        },
+        {
+          "text": "GAVE",
+          "start": 5.027,
+          "end": 5.272
+        },
+        {
+          "text": "THE",
+          "start": 5.272,
+          "end": 5.456
+        },
+        {
+          "text": "PANELS",
+          "start": 5.456,
+          "end": 5.824
+        }
+      ]
+    },
+    {
+      "start": 5.824,
+      "end": 6.866,
+      "text": "TO RUSSIA'S PETER THE",
+      "words": [
+        {
+          "text": "TO",
+          "start": 5.824,
+          "end": 5.946
+        },
+        {
+          "text": "RUSSIA'S",
+          "start": 5.946,
+          "end": 6.375
+        },
+        {
+          "text": "PETER",
+          "start": 6.375,
+          "end": 6.682
+        },
+        {
+          "text": "THE",
+          "start": 6.682,
+          "end": 6.866
+        }
+      ]
+    },
+    {
+      "start": 6.866,
+      "end": 8.582,
+      "text": "GREAT IN SEVENTEEN SIXTEEN.",
+      "words": [
+        {
+          "text": "GREAT",
+          "start": 6.866,
+          "end": 7.172
+        },
+        {
+          "text": "IN",
+          "start": 7.172,
+          "end": 7.295
+        },
+        {
+          "text": "SEVENTEEN",
+          "start": 7.295,
+          "end": 7.846
+        },
+        {
+          "text": "SIXTEEN.",
+          "start": 7.846,
+          "end": 8.582
+        }
+      ]
+    },
+    {
+      "start": 8.582,
+      "end": 9.563,
+      "text": "OVER THE YEARS, IT",
+      "words": [
+        {
+          "text": "OVER",
+          "start": 8.582,
+          "end": 8.827
+        },
+        {
+          "text": "THE",
+          "start": 8.827,
+          "end": 9.011
+        },
+        {
+          "text": "YEARS,",
+          "start": 9.011,
+          "end": 9.44
+        },
+        {
+          "text": "IT",
+          "start": 9.44,
+          "end": 9.563
+        }
+      ]
+    },
+    {
+      "start": 9.563,
+      "end": 10.421,
+      "text": "GREW INTO A ROOM",
+      "words": [
+        {
+          "text": "GREW",
+          "start": 9.563,
+          "end": 9.808
+        },
+        {
+          "text": "INTO",
+          "start": 9.808,
+          "end": 10.053
+        },
+        {
+          "text": "A",
+          "start": 10.053,
+          "end": 10.176
+        },
+        {
+          "text": "ROOM",
+          "start": 10.176,
+          "end": 10.421
+        }
+      ]
+    },
+    {
+      "start": 10.421,
+      "end": 11.77,
+      "text": "COVERING WALLS WITH ABOUT",
+      "words": [
+        {
+          "text": "COVERING",
+          "start": 10.421,
+          "end": 10.911
+        },
+        {
+          "text": "WALLS",
+          "start": 10.911,
+          "end": 11.218
+        },
+        {
+          "text": "WITH",
+          "start": 11.218,
+          "end": 11.463
+        },
+        {
+          "text": "ABOUT",
+          "start": 11.463,
+          "end": 11.77
+        }
+      ]
+    },
+    {
+      "start": 11.77,
+      "end": 12.934,
+      "text": "SIX TONS OF AMBER.",
+      "words": [
+        {
+          "text": "SIX",
+          "start": 11.77,
+          "end": 11.954
+        },
+        {
+          "text": "TONS",
+          "start": 11.954,
+          "end": 12.199
+        },
+        {
+          "text": "OF",
+          "start": 12.199,
+          "end": 12.321
+        },
+        {
+          "text": "AMBER.",
+          "start": 12.321,
+          "end": 12.934
+        }
+      ]
+    },
+    {
+      "start": 12.934,
+      "end": 14.528,
+      "text": "IN NINETEEN FORTY-ONE, GERMAN",
+      "words": [
+        {
+          "text": "IN",
+          "start": 12.934,
+          "end": 13.057
+        },
+        {
+          "text": "NINETEEN",
+          "start": 13.057,
+          "end": 13.547
+        },
+        {
+          "text": "FORTY-ONE,",
+          "start": 13.547,
+          "end": 14.16
+        },
+        {
+          "text": "GERMAN",
+          "start": 14.16,
+          "end": 14.528
+        }
+      ]
+    },
+    {
+      "start": 14.528,
+      "end": 15.754,
+      "text": "TROOPS DISMANTLED IT IN",
+      "words": [
+        {
+          "text": "TROOPS",
+          "start": 14.528,
+          "end": 14.896
+        },
+        {
+          "text": "DISMANTLED",
+          "start": 14.896,
+          "end": 15.509
+        },
+        {
+          "text": "IT",
+          "start": 15.509,
+          "end": 15.632
+        },
+        {
+          "text": "IN",
+          "start": 15.632,
+          "end": 15.754
+        }
+      ]
+    },
+    {
+      "start": 15.754,
+      "end": 17.225,
+      "text": "ABOUT THIRTY-SIX HOURS.",
+      "words": [
+        {
+          "text": "ABOUT",
+          "start": 15.754,
+          "end": 16.061
+        },
+        {
+          "text": "THIRTY-SIX",
+          "start": 16.061,
+          "end": 16.612
+        },
+        {
+          "text": "HOURS.",
+          "start": 16.612,
+          "end": 17.225
+        }
+      ]
+    },
+    {
+      "start": 17.225,
+      "end": 18.145,
+      "text": "THEY SHIPPED IT TO",
+      "words": [
+        {
+          "text": "THEY",
+          "start": 17.225,
+          "end": 17.471
+        },
+        {
+          "text": "SHIPPED",
+          "start": 17.471,
+          "end": 17.9
+        },
+        {
+          "text": "IT",
+          "start": 17.9,
+          "end": 18.022
+        },
+        {
+          "text": "TO",
+          "start": 18.022,
+          "end": 18.145
+        }
+      ]
+    },
+    {
+      "start": 18.145,
+      "end": 19.493,
+      "text": "KÖNIGSBERG, WHERE IT WAS",
+      "words": [
+        {
+          "text": "KÖNIGSBERG,",
+          "start": 18.145,
+          "end": 18.88
+        },
+        {
+          "text": "WHERE",
+          "start": 18.88,
+          "end": 19.187
+        },
+        {
+          "text": "IT",
+          "start": 19.187,
+          "end": 19.31
+        },
+        {
+          "text": "WAS",
+          "start": 19.31,
+          "end": 19.493
+        }
+      ]
+    },
+    {
+      "start": 19.493,
+      "end": 20.658,
+      "text": "DISPLAYED IN A CASTLE",
+      "words": [
+        {
+          "text": "DISPLAYED",
+          "start": 19.493,
+          "end": 20.045
+        },
+        {
+          "text": "IN",
+          "start": 20.045,
+          "end": 20.168
+        },
+        {
+          "text": "A",
+          "start": 20.168,
+          "end": 20.29
+        },
+        {
+          "text": "CASTLE",
+          "start": 20.29,
+          "end": 20.658
+        }
+      ]
+    },
+    {
+      "start": 20.658,
+      "end": 21.333,
+      "text": "MUSEUM.",
+      "words": [
+        {
+          "text": "MUSEUM.",
+          "start": 20.658,
+          "end": 21.333
+        }
+      ]
+    },
+    {
+      "start": 21.333,
+      "end": 22.436,
+      "text": "AFTER THE BOMBING AND",
+      "words": [
+        {
+          "text": "AFTER",
+          "start": 21.333,
+          "end": 21.639
+        },
+        {
+          "text": "THE",
+          "start": 21.639,
+          "end": 21.823
+        },
+        {
+          "text": "BOMBING",
+          "start": 21.823,
+          "end": 22.252
+        },
+        {
+          "text": "AND",
+          "start": 22.252,
+          "end": 22.436
+        }
+      ]
+    },
+    {
+      "start": 22.436,
+      "end": 23.723,
+      "text": "CAPTURE OF KÖNIGSBERG IN",
+      "words": [
+        {
+          "text": "CAPTURE",
+          "start": 22.436,
+          "end": 22.865
+        },
+        {
+          "text": "OF",
+          "start": 22.865,
+          "end": 22.988
+        },
+        {
+          "text": "KÖNIGSBERG",
+          "start": 22.988,
+          "end": 23.601
+        },
+        {
+          "text": "IN",
+          "start": 23.601,
+          "end": 23.723
+        }
+      ]
+    },
+    {
+      "start": 23.723,
+      "end": 25.378,
+      "text": "NINETEEN FORTY-FIVE, THE TRAIL",
+      "words": [
+        {
+          "text": "NINETEEN",
+          "start": 23.723,
+          "end": 24.214
+        },
+        {
+          "text": "FORTY-FIVE,",
+          "start": 24.214,
+          "end": 24.888
+        },
+        {
+          "text": "THE",
+          "start": 24.888,
+          "end": 25.072
+        },
+        {
+          "text": "TRAIL",
+          "start": 25.072,
+          "end": 25.378
+        }
+      ]
+    },
+    {
+      "start": 25.378,
+      "end": 25.93,
+      "text": "ENDS.",
+      "words": [
+        {
+          "text": "ENDS.",
+          "start": 25.378,
+          "end": 25.93
+        }
+      ]
+    },
+    {
+      "start": 25.93,
+      "end": 26.911,
+      "text": "SOME SAY THE PANELS",
+      "words": [
+        {
+          "text": "SOME",
+          "start": 25.93,
+          "end": 26.175
+        },
+        {
+          "text": "SAY",
+          "start": 26.175,
+          "end": 26.359
+        },
+        {
+          "text": "THE",
+          "start": 26.359,
+          "end": 26.543
+        },
+        {
+          "text": "PANELS",
+          "start": 26.543,
+          "end": 26.911
+        }
+      ]
+    },
+    {
+      "start": 26.911,
+      "end": 28.137,
+      "text": "BURNED, SOME THAT THEY",
+      "words": [
+        {
+          "text": "BURNED,",
+          "start": 26.911,
+          "end": 27.401
+        },
+        {
+          "text": "SOME",
+          "start": 27.401,
+          "end": 27.646
+        },
+        {
+          "text": "THAT",
+          "start": 27.646,
+          "end": 27.892
+        },
+        {
+          "text": "THEY",
+          "start": 27.892,
+          "end": 28.137
+        }
+      ]
+    },
+    {
+      "start": 28.137,
+      "end": 28.995,
+      "text": "WERE HIDDEN IN A",
+      "words": [
+        {
+          "text": "WERE",
+          "start": 28.137,
+          "end": 28.382
+        },
+        {
+          "text": "HIDDEN",
+          "start": 28.382,
+          "end": 28.75
+        },
+        {
+          "text": "IN",
+          "start": 28.75,
+          "end": 28.872
+        },
+        {
+          "text": "A",
+          "start": 28.872,
+          "end": 28.995
+        }
+      ]
+    },
+    {
+      "start": 28.995,
+      "end": 30.037,
+      "text": "MINE OR BUNKER.",
+      "words": [
+        {
+          "text": "MINE",
+          "start": 28.995,
+          "end": 29.24
+        },
+        {
+          "text": "OR",
+          "start": 29.24,
+          "end": 29.363
+        },
+        {
+          "text": "BUNKER.",
+          "start": 29.363,
+          "end": 30.037
+        }
+      ]
+    },
+    {
+      "start": 30.037,
+      "end": 31.324,
+      "text": "SEARCHES HAVE POINTED TO",
+      "words": [
+        {
+          "text": "SEARCHES",
+          "start": 30.037,
+          "end": 30.528
+        },
+        {
+          "text": "HAVE",
+          "start": 30.528,
+          "end": 30.773
+        },
+        {
+          "text": "POINTED",
+          "start": 30.773,
+          "end": 31.202
+        },
+        {
+          "text": "TO",
+          "start": 31.202,
+          "end": 31.324
+        }
+      ]
+    },
+    {
+      "start": 31.324,
+      "end": 32.857,
+      "text": "BUNKERS, CASTLES AND SUNKEN",
+      "words": [
+        {
+          "text": "BUNKERS,",
+          "start": 31.324,
+          "end": 31.876
+        },
+        {
+          "text": "CASTLES",
+          "start": 31.876,
+          "end": 32.305
+        },
+        {
+          "text": "AND",
+          "start": 32.305,
+          "end": 32.489
+        },
+        {
+          "text": "SUNKEN",
+          "start": 32.489,
+          "end": 32.857
+        }
+      ]
+    },
+    {
+      "start": 32.857,
+      "end": 33.47,
+      "text": "SHIPS.",
+      "words": [
+        {
+          "text": "SHIPS.",
+          "start": 32.857,
+          "end": 33.47
+        }
+      ]
+    },
+    {
+      "start": 33.47,
+      "end": 34.573,
+      "text": "NONE HAS PRODUCED THE",
+      "words": [
+        {
+          "text": "NONE",
+          "start": 33.47,
+          "end": 33.715
+        },
+        {
+          "text": "HAS",
+          "start": 33.715,
+          "end": 33.899
+        },
+        {
+          "text": "PRODUCED",
+          "start": 33.899,
+          "end": 34.389
+        },
+        {
+          "text": "THE",
+          "start": 34.389,
+          "end": 34.573
+        }
+      ]
+    },
+    {
+      "start": 34.573,
+      "end": 35.125,
+      "text": "ROOM.",
+      "words": [
+        {
+          "text": "ROOM.",
+          "start": 34.573,
+          "end": 35.125
+        }
+      ]
+    },
+    {
+      "start": 35.125,
+      "end": 36.535,
+      "text": "RUSSIA FINISHED A REPLICA",
+      "words": [
+        {
+          "text": "RUSSIA",
+          "start": 35.125,
+          "end": 35.493
+        },
+        {
+          "text": "FINISHED",
+          "start": 35.493,
+          "end": 35.983
+        },
+        {
+          "text": "A",
+          "start": 35.983,
+          "end": 36.106
+        },
+        {
+          "text": "REPLICA",
+          "start": 36.106,
+          "end": 36.535
+        }
+      ]
+    },
+    {
+      "start": 36.535,
+      "end": 37.945,
+      "text": "IN TWO THOUSAND THREE.",
+      "words": [
+        {
+          "text": "IN",
+          "start": 36.535,
+          "end": 36.658
+        },
+        {
+          "text": "TWO",
+          "start": 36.658,
+          "end": 36.841
+        },
+        {
+          "text": "THOUSAND",
+          "start": 36.841,
+          "end": 37.332
+        },
+        {
+          "text": "THREE.",
+          "start": 37.332,
+          "end": 37.945
+        }
+      ]
+    },
+    {
+      "start": 37.945,
+      "end": 39.048,
+      "text": "THE ORIGINAL IS STILL",
+      "words": [
+        {
+          "text": "THE",
+          "start": 37.945,
+          "end": 38.129
+        },
+        {
+          "text": "ORIGINAL",
+          "start": 38.129,
+          "end": 38.619
+        },
+        {
+          "text": "IS",
+          "start": 38.619,
+          "end": 38.742
+        },
+        {
+          "text": "STILL",
+          "start": 38.742,
+          "end": 39.048
+        }
+      ]
+    },
+    {
+      "start": 39.048,
+      "end": 39.6,
+      "text": "LOST.",
+      "words": [
+        {
+          "text": "LOST.",
+          "start": 39.048,
+          "end": 39.6
+        }
+      ]
+    }
+  ]
+}
