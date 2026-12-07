@@ -3,3 +3,4 @@
 *.tmp.mp4
 __pycache__/
 *.py[cod]
+coldcase_token.json
