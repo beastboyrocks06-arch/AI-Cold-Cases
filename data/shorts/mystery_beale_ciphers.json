@@ -18,7 +18,7 @@
       "image_prompt": "Three yellowed blank paper sheets fanned out on an old wooden desk beside a candle, warm light",
       "visual_spec": null,
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 2,
@@ -27,7 +27,7 @@
       "image_prompt": "Wide shot of a quiet nineteenth-century Virginia town street at dusk, gas lamps glowing, empty road",
       "visual_spec": null,
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 3,
@@ -36,7 +36,7 @@
       "image_prompt": "Silhouette of a man in a long coat and hat burying a small iron box at the foot of a hill, wide shot",
       "visual_spec": null,
       "duration": 7,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 4,
@@ -45,7 +45,7 @@
       "image_prompt": "Extreme close-up of an old parchment with dense rows of handwritten-style marks, no readable words, soft side light",
       "visual_spec": null,
       "duration": 5,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 5,
@@ -54,7 +54,7 @@
       "image_prompt": "Close-up of rough gold nuggets and dull silver bars piled in an open leather bag, lamp light",
       "visual_spec": null,
       "duration": 5,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 6,
@@ -63,7 +63,7 @@
       "image_prompt": "Aerial view of rolling wooded Virginia hills under heavy fog, a single winding dirt road",
       "visual_spec": null,
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 7,
@@ -72,7 +72,7 @@
       "image_prompt": "Silhouetted figure with a shovel and lantern climbing a forested hill at night, side view",
       "visual_spec": null,
       "duration": 5,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 8,
@@ -81,7 +81,7 @@
       "image_prompt": "Wide shot of freshly dug holes scattered across a wooded hillside at dawn, mist",
       "visual_spec": null,
       "duration": 3,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 9,
@@ -90,11 +90,11 @@
       "image_prompt": "Close-up of a brass key lying on a blank folded paper, shallow depth of field, dim light",
       "visual_spec": null,
       "duration": 4,
-      "image_generated": false
+      "image_generated": true
     }
   ],
   "voiceover_generated": false,
-  "slides_generated": false,
+  "slides_generated": true,
   "video_generated": false,
   "uploaded": false,
   "captions_generated": false,
