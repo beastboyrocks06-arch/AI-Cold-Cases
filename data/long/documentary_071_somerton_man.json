@@ -327,7 +327,7 @@
       "archive_query": null,
       "scene_id": 21,
       "duration": 17,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "chapter": "THE EVIDENCE",
@@ -361,7 +361,7 @@
       "archive_query": null,
       "scene_id": 22,
       "duration": 14,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "chapter": "THE EVIDENCE",
@@ -579,7 +579,7 @@
     }
   ],
   "voiceover_generated": false,
-  "slides_generated": false,
+  "slides_generated": true,
   "video_generated": false,
   "uploaded": false,
   "youtube_id": null,

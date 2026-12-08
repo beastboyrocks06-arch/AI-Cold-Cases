@@ -339,7 +339,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 16,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 21,
@@ -350,7 +350,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 15,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 22,
@@ -372,7 +372,7 @@
       },
       "archive_query": null,
       "duration": 14,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 23,
@@ -383,7 +383,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 24,
@@ -394,7 +394,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 15,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 25,
@@ -405,7 +405,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 26,
@@ -416,7 +416,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 27,
@@ -427,7 +427,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 28,
@@ -438,7 +438,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 16,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 29,
@@ -449,7 +449,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 15,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 30,
@@ -460,7 +460,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 31,
@@ -471,7 +471,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 32,
@@ -482,7 +482,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 15,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 33,
@@ -493,7 +493,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 34,
@@ -504,7 +504,7 @@
       "visual_spec": null,
       "archive_query": "Strand Magazine 1913 Abel Fosdyk Mary Celeste",
       "duration": 14,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 35,
@@ -515,7 +515,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 36,
@@ -537,7 +537,7 @@
       },
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 37,
@@ -560,7 +560,7 @@
       },
       "archive_query": null,
       "duration": 14,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 38,
@@ -571,7 +571,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 15,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 39,
@@ -582,7 +582,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 10,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 40,
@@ -593,11 +593,11 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": true
     }
   ],
   "voiceover_generated": false,
-  "slides_generated": false,
+  "slides_generated": true,
   "video_generated": false,
   "uploaded": false,
   "youtube_id": null,
