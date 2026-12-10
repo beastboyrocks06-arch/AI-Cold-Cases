@@ -1,0 +1,80 @@
+﻿[Script Info]
+Title: Cold Case Captions
+; ColdCaseCaptionFormat: steady-karaoke-v5
+; DataFingerprint: 60ec2b4093095620
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Bangers,180,&H00FFFFFF,&H00FBA018,&H000A0705,&H80000000,0,0,0,0,100,85,0,0,1,9,4,2,65,65,500,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.15,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k13}A{\k0} {\k51}CORRODED
+Dialogue: 0,0:00:00.00,0:00:01.15,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k64} {\k26}LUMP{\k0} {\k25}FROM
+Dialogue: 0,0:00:01.15,0:00:02.43,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k13}A{\k0} {\k57}SHIPWRECK
+Dialogue: 0,0:00:01.15,0:00:02.43,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k70} {\k26}HELD{\k0} {\k32}GEARS
+Dialogue: 0,0:00:02.43,0:00:03.96,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k26}THAT
+Dialogue: 0,0:00:02.43,0:00:03.96,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k26} {\k57}PREDICTED{\k0} {\k51}ECLIPSES{\k0} {\k19}TWO
+Dialogue: 0,0:00:03.96,0:00:05.30,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k51}THOUSAND
+Dialogue: 0,0:00:03.96,0:00:05.30,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k51} {\k32}YEARS{\k0} {\k51}AGO.
+Dialogue: 0,0:00:05.30,0:00:06.77,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k13}IN{\k0} {\k51}NINETEEN
+Dialogue: 0,0:00:05.30,0:00:06.77,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k64} {\k45}OH-ONE,{\k0} {\k38}SPONGE
+Dialogue: 0,0:00:06.77,0:00:08.56,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k38}DIVERS
+Dialogue: 0,0:00:06.77,0:00:08.56,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k38} {\k57}RECOVERED{\k0} {\k58}TREASURES{\k0} {\k26}FROM
+Dialogue: 0,0:00:08.56,0:00:09.39,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k13}A{\k0} {\k32}WRECK{\k0} {\k19}OFF
+Dialogue: 0,0:00:08.56,0:00:09.39,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k64} {\k19}THE
+Dialogue: 0,0:00:09.39,0:00:11.25,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k32}GREEK{\k0} {\k38}ISLAND
+Dialogue: 0,0:00:09.39,0:00:11.25,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k70} {\k13}OF{\k0} {\k102}ANTIKYTHERA.
+Dialogue: 0,0:00:11.25,0:00:12.40,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k32}AMONG{\k0} {\k19}THE
+Dialogue: 0,0:00:11.25,0:00:12.40,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k51} {\k45}STATUES{\k0} {\k19}AND
+Dialogue: 0,0:00:12.40,0:00:13.87,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k58}JEWELLERY
+Dialogue: 0,0:00:12.40,0:00:13.87,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k58} {\k19}LAY{\k0} {\k19}ONE{\k0} {\k51}CORRODED
+Dialogue: 0,0:00:13.87,0:00:15.02,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k26}LUMP{\k0} {\k26}THAT
+Dialogue: 0,0:00:13.87,0:00:15.02,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k51} {\k38}LOOKED{\k0} {\k25}LIKE
+Dialogue: 0,0:00:15.02,0:00:15.78,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k0} {\k77}NOTHING.
+Dialogue: 0,0:00:15.78,0:00:17.13,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k32}X-RAYS{\k0} {\k19}AND
+Dialogue: 0,0:00:15.78,0:00:17.13,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k51} {\k32}SCANS{\k0} {\k51}REVEALED
+Dialogue: 0,0:00:17.13,0:00:18.34,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k13}AT{\k0} {\k32}LEAST
+Dialogue: 0,0:00:17.13,0:00:18.34,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k45} {\k38}THIRTY{\k0} {\k38}BRONZE
+Dialogue: 0,0:00:18.34,0:00:19.75,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k32}GEARS{\k0} {\k38}HIDDEN
+Dialogue: 0,0:00:18.34,0:00:19.75,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k70} {\k70}INSIDE.
+Dialogue: 0,0:00:19.75,0:00:20.77,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k13}A{\k0} {\k32}CRANK
+Dialogue: 0,0:00:19.75,0:00:20.77,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k45} {\k38}TURNED{\k0} {\k19}THE
+Dialogue: 0,0:00:20.77,0:00:22.24,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k45}GEARS,
+Dialogue: 0,0:00:20.77,0:00:22.24,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k45} {\k51}TRACKING{\k0} {\k19}THE{\k0} {\k32}SUN,
+Dialogue: 0,0:00:22.24,0:00:23.20,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k19}THE{\k0} {\k38}MOON,
+Dialogue: 0,0:00:22.24,0:00:23.20,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k57} {\k19}AND{\k0} {\k19}THE
+Dialogue: 0,0:00:23.20,0:00:24.54,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k38}TIMING{\k0} {\k13}OF
+Dialogue: 0,0:00:23.20,0:00:24.54,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k51} {\k83}ECLIPSES.
+Dialogue: 0,0:00:24.54,0:00:25.56,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k13}IT{\k0} {\k26}EVEN
+Dialogue: 0,0:00:24.54,0:00:25.56,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k38} {\k45}TRACKED{\k0} {\k19}THE
+Dialogue: 0,0:00:25.56,0:00:26.71,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k51}FOUR-YEAR
+Dialogue: 0,0:00:25.56,0:00:26.71,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k51} {\k32}CYCLE{\k0} {\k13}OF{\k0} {\k19}THE
+Dialogue: 0,0:00:26.71,0:00:28.25,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k45}ANCIENT
+Dialogue: 0,0:00:26.71,0:00:28.25,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k45} {\k45}OLYMPIC{\k0} {\k64}GAMES.
+Dialogue: 0,0:00:28.25,0:00:29.59,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k45}NOTHING{\k0} {\k26}THIS
+Dialogue: 0,0:00:28.25,0:00:29.59,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k70} {\k51}ADVANCED{\k0} {\k13}IS
+Dialogue: 0,0:00:29.59,0:00:30.67,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k32}KNOWN{\k0} {\k32}AGAIN
+Dialogue: 0,0:00:29.59,0:00:30.67,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k64} {\k19}FOR{\k0} {\k26}MORE
+Dialogue: 0,0:00:30.67,0:00:32.21,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k25}THAN{\k0} {\k13}A
+Dialogue: 0,0:00:30.67,0:00:32.21,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k38} {\k51}THOUSAND{\k0} {\k64}YEARS.
+Dialogue: 0,0:00:32.21,0:00:33.74,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k70}RESEARCHERS
+Dialogue: 0,0:00:32.21,0:00:33.74,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k70} {\k32}STILL{\k0} {\k26}DON'T{\k0} {\k26}KNOW
+Dialogue: 0,0:00:33.74,0:00:34.64,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k19}WHO{\k0} {\k32}BUILT
+Dialogue: 0,0:00:33.74,0:00:34.64,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k51} {\k26}IT,{\k0} {\k13}OR
+Dialogue: 0,0:00:34.64,0:00:35.59,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k45}WHETHER{\k0} {\k13}IT
+Dialogue: 0,0:00:34.64,0:00:35.59,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k57} {\k19}WAS{\k0} {\k19}THE
+Dialogue: 0,0:00:35.59,0:00:36.36,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k0} {\k26}ONLY{\k0} {\k51}ONE.
+Dialogue: 0,0:00:36.36,0:00:37.83,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k51}SCHOLARS{\k0} {\k19}ARE
+Dialogue: 0,0:00:36.36,0:00:37.83,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k70} {\k32}STILL{\k0} {\k45}READING
+Dialogue: 0,0:00:37.83,0:00:38.92,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k19}ITS
+Dialogue: 0,0:00:37.83,0:00:38.92,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k19} {\k90}FRAGMENTS.
+Dialogue: 0,0:00:38.92,0:00:39.81,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k26}WHAT{\k0} {\k25}ELSE
+Dialogue: 0,0:00:38.92,0:00:39.81,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k51} {\k19}DID{\k0} {\k19}THE
+Dialogue: 0,0:00:39.81,0:00:41.22,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k45}ANCIENT
+Dialogue: 0,0:00:39.81,0:00:41.22,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k45} {\k32}WORLD{\k0} {\k64}BUILD?
