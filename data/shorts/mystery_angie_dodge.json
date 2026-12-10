@@ -18,7 +18,7 @@
       "image_prompt": "Wide low-angle shot of a prison perimeter fence at dusk, razor wire silhouetted against an orange sky",
       "visual_spec": null,
       "duration": 7,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 2,
@@ -39,7 +39,7 @@
         "route": null
       },
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 3,
@@ -48,7 +48,7 @@
       "image_prompt": "A young man silhouetted behind a frosted glass interview room door, medium shot, harsh light",
       "visual_spec": null,
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 4,
@@ -57,7 +57,7 @@
       "image_prompt": "Macro shot of a laboratory test tube rack with a single tube highlighted, cold light",
       "visual_spec": null,
       "duration": 4,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 5,
@@ -66,7 +66,7 @@
       "image_prompt": "A woman's hands resting on a stack of plain case folders on a kitchen table, warm lamp light",
       "visual_spec": null,
       "duration": 5,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 6,
@@ -75,7 +75,7 @@
       "image_prompt": "A prison gate opening onto an empty road at dawn, wide shot, pale light",
       "visual_spec": null,
       "duration": 4,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 7,
@@ -84,7 +84,7 @@
       "image_prompt": "Simple clean graphic of a branching family tree growing from a glowing double helix, muted tones",
       "visual_spec": null,
       "duration": 5,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 8,
@@ -93,7 +93,7 @@
       "image_prompt": "A courtroom interior with an empty witness stand and a high bench, wide shot, grey light",
       "visual_spec": null,
       "duration": 4,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 9,
@@ -102,11 +102,11 @@
       "image_prompt": "Evening street scene in a small American city with lit windows and long shadows, wide shot",
       "visual_spec": null,
       "duration": 4,
-      "image_generated": false
+      "image_generated": true
     }
   ],
   "voiceover_generated": false,
-  "slides_generated": false,
+  "slides_generated": true,
   "video_generated": false,
   "uploaded": false,
   "captions_generated": false,
