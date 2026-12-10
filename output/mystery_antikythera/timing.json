@@ -1,0 +1,602 @@
+[
+  {
+    "word": "A",
+    "start": 0,
+    "end": 0.118
+  },
+  {
+    "word": "corroded",
+    "start": 0.118,
+    "end": 0.588
+  },
+  {
+    "word": "lump",
+    "start": 0.588,
+    "end": 0.823
+  },
+  {
+    "word": "from",
+    "start": 0.823,
+    "end": 1.058
+  },
+  {
+    "word": "a",
+    "start": 1.058,
+    "end": 1.176
+  },
+  {
+    "word": "shipwreck",
+    "start": 1.176,
+    "end": 1.705
+  },
+  {
+    "word": "held",
+    "start": 1.705,
+    "end": 1.94
+  },
+  {
+    "word": "gears",
+    "start": 1.94,
+    "end": 2.234
+  },
+  {
+    "word": "that",
+    "start": 2.234,
+    "end": 2.469
+  },
+  {
+    "word": "predicted",
+    "start": 2.469,
+    "end": 2.998
+  },
+  {
+    "word": "eclipses",
+    "start": 2.998,
+    "end": 3.469
+  },
+  {
+    "word": "two",
+    "start": 3.469,
+    "end": 3.645
+  },
+  {
+    "word": "thousand",
+    "start": 3.645,
+    "end": 4.115
+  },
+  {
+    "word": "years",
+    "start": 4.115,
+    "end": 4.409
+  },
+  {
+    "word": "ago.",
+    "start": 4.409,
+    "end": 4.88
+  },
+  {
+    "word": "In",
+    "start": 4.88,
+    "end": 4.997
+  },
+  {
+    "word": "nineteen",
+    "start": 4.997,
+    "end": 5.468
+  },
+  {
+    "word": "oh-one,",
+    "start": 5.468,
+    "end": 5.879
+  },
+  {
+    "word": "sponge",
+    "start": 5.879,
+    "end": 6.232
+  },
+  {
+    "word": "divers",
+    "start": 6.232,
+    "end": 6.585
+  },
+  {
+    "word": "recovered",
+    "start": 6.585,
+    "end": 7.114
+  },
+  {
+    "word": "treasures",
+    "start": 7.114,
+    "end": 7.643
+  },
+  {
+    "word": "from",
+    "start": 7.643,
+    "end": 7.878
+  },
+  {
+    "word": "a",
+    "start": 7.878,
+    "end": 7.996
+  },
+  {
+    "word": "wreck",
+    "start": 7.996,
+    "end": 8.289
+  },
+  {
+    "word": "off",
+    "start": 8.289,
+    "end": 8.466
+  },
+  {
+    "word": "the",
+    "start": 8.466,
+    "end": 8.642
+  },
+  {
+    "word": "Greek",
+    "start": 8.642,
+    "end": 8.936
+  },
+  {
+    "word": "island",
+    "start": 8.936,
+    "end": 9.289
+  },
+  {
+    "word": "of",
+    "start": 9.289,
+    "end": 9.407
+  },
+  {
+    "word": "Antikythera.",
+    "start": 9.407,
+    "end": 10.347
+  },
+  {
+    "word": "Among",
+    "start": 10.347,
+    "end": 10.641
+  },
+  {
+    "word": "the",
+    "start": 10.641,
+    "end": 10.817
+  },
+  {
+    "word": "statues",
+    "start": 10.817,
+    "end": 11.229
+  },
+  {
+    "word": "and",
+    "start": 11.229,
+    "end": 11.405
+  },
+  {
+    "word": "jewellery",
+    "start": 11.405,
+    "end": 11.935
+  },
+  {
+    "word": "lay",
+    "start": 11.935,
+    "end": 12.111
+  },
+  {
+    "word": "one",
+    "start": 12.111,
+    "end": 12.287
+  },
+  {
+    "word": "corroded",
+    "start": 12.287,
+    "end": 12.758
+  },
+  {
+    "word": "lump",
+    "start": 12.758,
+    "end": 12.993
+  },
+  {
+    "word": "that",
+    "start": 12.993,
+    "end": 13.228
+  },
+  {
+    "word": "looked",
+    "start": 13.228,
+    "end": 13.581
+  },
+  {
+    "word": "like",
+    "start": 13.581,
+    "end": 13.816
+  },
+  {
+    "word": "nothing.",
+    "start": 13.816,
+    "end": 14.521
+  },
+  {
+    "word": "X-rays",
+    "start": 14.521,
+    "end": 14.815
+  },
+  {
+    "word": "and",
+    "start": 14.815,
+    "end": 14.992
+  },
+  {
+    "word": "scans",
+    "start": 14.992,
+    "end": 15.286
+  },
+  {
+    "word": "revealed",
+    "start": 15.286,
+    "end": 15.756
+  },
+  {
+    "word": "at",
+    "start": 15.756,
+    "end": 15.873
+  },
+  {
+    "word": "least",
+    "start": 15.873,
+    "end": 16.167
+  },
+  {
+    "word": "thirty",
+    "start": 16.167,
+    "end": 16.52
+  },
+  {
+    "word": "bronze",
+    "start": 16.52,
+    "end": 16.873
+  },
+  {
+    "word": "gears",
+    "start": 16.873,
+    "end": 17.167
+  },
+  {
+    "word": "hidden",
+    "start": 17.167,
+    "end": 17.52
+  },
+  {
+    "word": "inside.",
+    "start": 17.52,
+    "end": 18.166
+  },
+  {
+    "word": "A",
+    "start": 18.166,
+    "end": 18.284
+  },
+  {
+    "word": "crank",
+    "start": 18.284,
+    "end": 18.578
+  },
+  {
+    "word": "turned",
+    "start": 18.578,
+    "end": 18.931
+  },
+  {
+    "word": "the",
+    "start": 18.931,
+    "end": 19.107
+  },
+  {
+    "word": "gears,",
+    "start": 19.107,
+    "end": 19.519
+  },
+  {
+    "word": "tracking",
+    "start": 19.519,
+    "end": 19.989
+  },
+  {
+    "word": "the",
+    "start": 19.989,
+    "end": 20.165
+  },
+  {
+    "word": "sun,",
+    "start": 20.165,
+    "end": 20.459
+  },
+  {
+    "word": "the",
+    "start": 20.459,
+    "end": 20.636
+  },
+  {
+    "word": "moon,",
+    "start": 20.636,
+    "end": 20.988
+  },
+  {
+    "word": "and",
+    "start": 20.988,
+    "end": 21.165
+  },
+  {
+    "word": "the",
+    "start": 21.165,
+    "end": 21.341
+  },
+  {
+    "word": "timing",
+    "start": 21.341,
+    "end": 21.694
+  },
+  {
+    "word": "of",
+    "start": 21.694,
+    "end": 21.811
+  },
+  {
+    "word": "eclipses.",
+    "start": 21.811,
+    "end": 22.576
+  },
+  {
+    "word": "It",
+    "start": 22.576,
+    "end": 22.693
+  },
+  {
+    "word": "even",
+    "start": 22.693,
+    "end": 22.928
+  },
+  {
+    "word": "tracked",
+    "start": 22.928,
+    "end": 23.34
+  },
+  {
+    "word": "the",
+    "start": 23.34,
+    "end": 23.516
+  },
+  {
+    "word": "four-year",
+    "start": 23.516,
+    "end": 23.987
+  },
+  {
+    "word": "cycle",
+    "start": 23.987,
+    "end": 24.281
+  },
+  {
+    "word": "of",
+    "start": 24.281,
+    "end": 24.398
+  },
+  {
+    "word": "the",
+    "start": 24.398,
+    "end": 24.575
+  },
+  {
+    "word": "ancient",
+    "start": 24.575,
+    "end": 24.986
+  },
+  {
+    "word": "Olympic",
+    "start": 24.986,
+    "end": 25.398
+  },
+  {
+    "word": "Games.",
+    "start": 25.398,
+    "end": 25.985
+  },
+  {
+    "word": "Nothing",
+    "start": 25.985,
+    "end": 26.397
+  },
+  {
+    "word": "this",
+    "start": 26.397,
+    "end": 26.632
+  },
+  {
+    "word": "advanced",
+    "start": 26.632,
+    "end": 27.103
+  },
+  {
+    "word": "is",
+    "start": 27.103,
+    "end": 27.22
+  },
+  {
+    "word": "known",
+    "start": 27.22,
+    "end": 27.514
+  },
+  {
+    "word": "again",
+    "start": 27.514,
+    "end": 27.808
+  },
+  {
+    "word": "for",
+    "start": 27.808,
+    "end": 27.984
+  },
+  {
+    "word": "more",
+    "start": 27.984,
+    "end": 28.22
+  },
+  {
+    "word": "than",
+    "start": 28.22,
+    "end": 28.455
+  },
+  {
+    "word": "a",
+    "start": 28.455,
+    "end": 28.572
+  },
+  {
+    "word": "thousand",
+    "start": 28.572,
+    "end": 29.043
+  },
+  {
+    "word": "years.",
+    "start": 29.043,
+    "end": 29.631
+  },
+  {
+    "word": "Researchers",
+    "start": 29.631,
+    "end": 30.277
+  },
+  {
+    "word": "still",
+    "start": 30.277,
+    "end": 30.571
+  },
+  {
+    "word": "don't",
+    "start": 30.571,
+    "end": 30.806
+  },
+  {
+    "word": "know",
+    "start": 30.806,
+    "end": 31.041
+  },
+  {
+    "word": "who",
+    "start": 31.041,
+    "end": 31.218
+  },
+  {
+    "word": "built",
+    "start": 31.218,
+    "end": 31.512
+  },
+  {
+    "word": "it,",
+    "start": 31.512,
+    "end": 31.747
+  },
+  {
+    "word": "or",
+    "start": 31.747,
+    "end": 31.865
+  },
+  {
+    "word": "whether",
+    "start": 31.865,
+    "end": 32.276
+  },
+  {
+    "word": "it",
+    "start": 32.276,
+    "end": 32.394
+  },
+  {
+    "word": "was",
+    "start": 32.394,
+    "end": 32.57
+  },
+  {
+    "word": "the",
+    "start": 32.57,
+    "end": 32.746
+  },
+  {
+    "word": "only",
+    "start": 32.746,
+    "end": 32.982
+  },
+  {
+    "word": "one.",
+    "start": 32.982,
+    "end": 33.452
+  },
+  {
+    "word": "Scholars",
+    "start": 33.452,
+    "end": 33.922
+  },
+  {
+    "word": "are",
+    "start": 33.922,
+    "end": 34.099
+  },
+  {
+    "word": "still",
+    "start": 34.099,
+    "end": 34.393
+  },
+  {
+    "word": "reading",
+    "start": 34.393,
+    "end": 34.804
+  },
+  {
+    "word": "its",
+    "start": 34.804,
+    "end": 34.98
+  },
+  {
+    "word": "fragments.",
+    "start": 34.98,
+    "end": 35.804
+  },
+  {
+    "word": "What",
+    "start": 35.804,
+    "end": 36.039
+  },
+  {
+    "word": "else",
+    "start": 36.039,
+    "end": 36.274
+  },
+  {
+    "word": "did",
+    "start": 36.274,
+    "end": 36.45
+  },
+  {
+    "word": "the",
+    "start": 36.45,
+    "end": 36.627
+  },
+  {
+    "word": "ancient",
+    "start": 36.627,
+    "end": 37.038
+  },
+  {
+    "word": "world",
+    "start": 37.038,
+    "end": 37.332
+  },
+  {
+    "word": "build?",
+    "start": 37.332,
+    "end": 37.92
+  }
+]

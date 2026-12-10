@@ -1,0 +1,627 @@
+[
+  {
+    "word": "Three",
+    "start": 0,
+    "end": 0.305
+  },
+  {
+    "word": "coded",
+    "start": 0.305,
+    "end": 0.61
+  },
+  {
+    "word": "pages",
+    "start": 0.61,
+    "end": 0.914
+  },
+  {
+    "word": "describe",
+    "start": 0.914,
+    "end": 1.402
+  },
+  {
+    "word": "gold",
+    "start": 1.402,
+    "end": 1.646
+  },
+  {
+    "word": "and",
+    "start": 1.646,
+    "end": 1.829
+  },
+  {
+    "word": "silver",
+    "start": 1.829,
+    "end": 2.194
+  },
+  {
+    "word": "buried",
+    "start": 2.194,
+    "end": 2.56
+  },
+  {
+    "word": "in",
+    "start": 2.56,
+    "end": 2.682
+  },
+  {
+    "word": "Virginia,",
+    "start": 2.682,
+    "end": 3.291
+  },
+  {
+    "word": "and",
+    "start": 3.291,
+    "end": 3.474
+  },
+  {
+    "word": "only",
+    "start": 3.474,
+    "end": 3.718
+  },
+  {
+    "word": "one",
+    "start": 3.718,
+    "end": 3.901
+  },
+  {
+    "word": "has",
+    "start": 3.901,
+    "end": 4.084
+  },
+  {
+    "word": "been",
+    "start": 4.084,
+    "end": 4.328
+  },
+  {
+    "word": "solved.",
+    "start": 4.328,
+    "end": 4.998
+  },
+  {
+    "word": "Eighteen",
+    "start": 4.998,
+    "end": 5.486
+  },
+  {
+    "word": "eighty-five.",
+    "start": 5.486,
+    "end": 6.4
+  },
+  {
+    "word": "A",
+    "start": 6.4,
+    "end": 6.522
+  },
+  {
+    "word": "pamphlet",
+    "start": 6.522,
+    "end": 7.009
+  },
+  {
+    "word": "appears",
+    "start": 7.009,
+    "end": 7.436
+  },
+  {
+    "word": "in",
+    "start": 7.436,
+    "end": 7.558
+  },
+  {
+    "word": "Lynchburg,",
+    "start": 7.558,
+    "end": 8.228
+  },
+  {
+    "word": "Virginia,",
+    "start": 8.228,
+    "end": 8.838
+  },
+  {
+    "word": "claiming",
+    "start": 8.838,
+    "end": 9.326
+  },
+  {
+    "word": "to",
+    "start": 9.326,
+    "end": 9.448
+  },
+  {
+    "word": "tell",
+    "start": 9.448,
+    "end": 9.691
+  },
+  {
+    "word": "a",
+    "start": 9.691,
+    "end": 9.813
+  },
+  {
+    "word": "story",
+    "start": 9.813,
+    "end": 10.118
+  },
+  {
+    "word": "from",
+    "start": 10.118,
+    "end": 10.362
+  },
+  {
+    "word": "the",
+    "start": 10.362,
+    "end": 10.545
+  },
+  {
+    "word": "eighteen-twenties.",
+    "start": 10.545,
+    "end": 11.825
+  },
+  {
+    "word": "It",
+    "start": 11.825,
+    "end": 11.947
+  },
+  {
+    "word": "says",
+    "start": 11.947,
+    "end": 12.19
+  },
+  {
+    "word": "a",
+    "start": 12.19,
+    "end": 12.312
+  },
+  {
+    "word": "man",
+    "start": 12.312,
+    "end": 12.495
+  },
+  {
+    "word": "named",
+    "start": 12.495,
+    "end": 12.8
+  },
+  {
+    "word": "Thomas",
+    "start": 12.8,
+    "end": 13.166
+  },
+  {
+    "word": "Beale",
+    "start": 13.166,
+    "end": 13.47
+  },
+  {
+    "word": "buried",
+    "start": 13.47,
+    "end": 13.836
+  },
+  {
+    "word": "a",
+    "start": 13.836,
+    "end": 13.958
+  },
+  {
+    "word": "fortune",
+    "start": 13.958,
+    "end": 14.385
+  },
+  {
+    "word": "in",
+    "start": 14.385,
+    "end": 14.507
+  },
+  {
+    "word": "Bedford",
+    "start": 14.507,
+    "end": 14.933
+  },
+  {
+    "word": "County,",
+    "start": 14.933,
+    "end": 15.421
+  },
+  {
+    "word": "and",
+    "start": 15.421,
+    "end": 15.604
+  },
+  {
+    "word": "left",
+    "start": 15.604,
+    "end": 15.847
+  },
+  {
+    "word": "locked",
+    "start": 15.847,
+    "end": 16.213
+  },
+  {
+    "word": "messages",
+    "start": 16.213,
+    "end": 16.701
+  },
+  {
+    "word": "behind.",
+    "start": 16.701,
+    "end": 17.371
+  },
+  {
+    "word": "The",
+    "start": 17.371,
+    "end": 17.554
+  },
+  {
+    "word": "second",
+    "start": 17.554,
+    "end": 17.92
+  },
+  {
+    "word": "cipher",
+    "start": 17.92,
+    "end": 18.286
+  },
+  {
+    "word": "was",
+    "start": 18.286,
+    "end": 18.468
+  },
+  {
+    "word": "cracked",
+    "start": 18.468,
+    "end": 18.895
+  },
+  {
+    "word": "using",
+    "start": 18.895,
+    "end": 19.2
+  },
+  {
+    "word": "the",
+    "start": 19.2,
+    "end": 19.383
+  },
+  {
+    "word": "Declaration",
+    "start": 19.383,
+    "end": 20.053
+  },
+  {
+    "word": "of",
+    "start": 20.053,
+    "end": 20.175
+  },
+  {
+    "word": "Independence",
+    "start": 20.175,
+    "end": 20.906
+  },
+  {
+    "word": "as",
+    "start": 20.906,
+    "end": 21.028
+  },
+  {
+    "word": "the",
+    "start": 21.028,
+    "end": 21.211
+  },
+  {
+    "word": "key.",
+    "start": 21.211,
+    "end": 21.699
+  },
+  {
+    "word": "It",
+    "start": 21.699,
+    "end": 21.821
+  },
+  {
+    "word": "describes",
+    "start": 21.821,
+    "end": 22.369
+  },
+  {
+    "word": "nearly",
+    "start": 22.369,
+    "end": 22.735
+  },
+  {
+    "word": "three",
+    "start": 22.735,
+    "end": 23.04
+  },
+  {
+    "word": "thousand",
+    "start": 23.04,
+    "end": 23.527
+  },
+  {
+    "word": "pounds",
+    "start": 23.527,
+    "end": 23.893
+  },
+  {
+    "word": "of",
+    "start": 23.893,
+    "end": 24.015
+  },
+  {
+    "word": "gold",
+    "start": 24.015,
+    "end": 24.259
+  },
+  {
+    "word": "and",
+    "start": 24.259,
+    "end": 24.442
+  },
+  {
+    "word": "five",
+    "start": 24.442,
+    "end": 24.685
+  },
+  {
+    "word": "thousand",
+    "start": 24.685,
+    "end": 25.173
+  },
+  {
+    "word": "pounds",
+    "start": 25.173,
+    "end": 25.539
+  },
+  {
+    "word": "of",
+    "start": 25.539,
+    "end": 25.661
+  },
+  {
+    "word": "silver.",
+    "start": 25.661,
+    "end": 26.331
+  },
+  {
+    "word": "The",
+    "start": 26.331,
+    "end": 26.514
+  },
+  {
+    "word": "other",
+    "start": 26.514,
+    "end": 26.819
+  },
+  {
+    "word": "two",
+    "start": 26.819,
+    "end": 27.002
+  },
+  {
+    "word": "ciphers,",
+    "start": 27.002,
+    "end": 27.55
+  },
+  {
+    "word": "locating",
+    "start": 27.55,
+    "end": 28.038
+  },
+  {
+    "word": "the",
+    "start": 28.038,
+    "end": 28.221
+  },
+  {
+    "word": "vault",
+    "start": 28.221,
+    "end": 28.525
+  },
+  {
+    "word": "and",
+    "start": 28.525,
+    "end": 28.708
+  },
+  {
+    "word": "naming",
+    "start": 28.708,
+    "end": 29.074
+  },
+  {
+    "word": "the",
+    "start": 29.074,
+    "end": 29.257
+  },
+  {
+    "word": "owners,",
+    "start": 29.257,
+    "end": 29.744
+  },
+  {
+    "word": "have",
+    "start": 29.744,
+    "end": 29.988
+  },
+  {
+    "word": "never",
+    "start": 29.988,
+    "end": 30.293
+  },
+  {
+    "word": "been",
+    "start": 30.293,
+    "end": 30.537
+  },
+  {
+    "word": "solved.",
+    "start": 30.537,
+    "end": 31.207
+  },
+  {
+    "word": "Many",
+    "start": 31.207,
+    "end": 31.451
+  },
+  {
+    "word": "researchers",
+    "start": 31.451,
+    "end": 32.122
+  },
+  {
+    "word": "think",
+    "start": 32.122,
+    "end": 32.426
+  },
+  {
+    "word": "the",
+    "start": 32.426,
+    "end": 32.609
+  },
+  {
+    "word": "whole",
+    "start": 32.609,
+    "end": 32.914
+  },
+  {
+    "word": "story",
+    "start": 32.914,
+    "end": 33.219
+  },
+  {
+    "word": "is",
+    "start": 33.219,
+    "end": 33.341
+  },
+  {
+    "word": "a",
+    "start": 33.341,
+    "end": 33.463
+  },
+  {
+    "word": "hoax.",
+    "start": 33.463,
+    "end": 34.011
+  },
+  {
+    "word": "Treasure",
+    "start": 34.011,
+    "end": 34.499
+  },
+  {
+    "word": "hunters",
+    "start": 34.499,
+    "end": 34.925
+  },
+  {
+    "word": "keep",
+    "start": 34.925,
+    "end": 35.169
+  },
+  {
+    "word": "digging",
+    "start": 35.169,
+    "end": 35.596
+  },
+  {
+    "word": "anyway.",
+    "start": 35.596,
+    "end": 36.266
+  },
+  {
+    "word": "Treasure",
+    "start": 36.266,
+    "end": 36.754
+  },
+  {
+    "word": "hunters",
+    "start": 36.754,
+    "end": 37.181
+  },
+  {
+    "word": "have",
+    "start": 37.181,
+    "end": 37.424
+  },
+  {
+    "word": "dug",
+    "start": 37.424,
+    "end": 37.607
+  },
+  {
+    "word": "across",
+    "start": 37.607,
+    "end": 37.973
+  },
+  {
+    "word": "Bedford",
+    "start": 37.973,
+    "end": 38.4
+  },
+  {
+    "word": "County",
+    "start": 38.4,
+    "end": 38.765
+  },
+  {
+    "word": "for",
+    "start": 38.765,
+    "end": 38.948
+  },
+  {
+    "word": "generations.",
+    "start": 38.948,
+    "end": 39.923
+  },
+  {
+    "word": "Real",
+    "start": 39.923,
+    "end": 40.167
+  },
+  {
+    "word": "or",
+    "start": 40.167,
+    "end": 40.289
+  },
+  {
+    "word": "hoax,",
+    "start": 40.289,
+    "end": 40.655
+  },
+  {
+    "word": "two",
+    "start": 40.655,
+    "end": 40.838
+  },
+  {
+    "word": "of",
+    "start": 40.838,
+    "end": 40.96
+  },
+  {
+    "word": "the",
+    "start": 40.96,
+    "end": 41.142
+  },
+  {
+    "word": "three",
+    "start": 41.142,
+    "end": 41.447
+  },
+  {
+    "word": "ciphers",
+    "start": 41.447,
+    "end": 41.874
+  },
+  {
+    "word": "remain",
+    "start": 41.874,
+    "end": 42.24
+  },
+  {
+    "word": "unbroken.",
+    "start": 42.24,
+    "end": 43.032
+  }
+]
