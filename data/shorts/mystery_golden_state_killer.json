@@ -1,0 +1,125 @@
+{
+  "video_id": "mystery_golden_state_killer",
+  "title": "Caught 40 Years Later by a Relative's DNA",
+  "description": "In 2018, a former police officer was arrested as the Golden State Killer after decades of unsolved crimes, found through genetic genealogy.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "A killer terrorised California for a decade, then vanished, and was caught forty years later through a relative's DNA.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide low-angle shot of a quiet 1970s California suburban street at night, one porch light glowing, long shadows on the lawns",
+      "visual_spec": null,
+      "duration": 8,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "He was linked to at least thirteen murders, fifty rapes and one hundred and twenty burglaries.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of sprawling California suburbs at dusk with a long highway, soft haze",
+      "visual_spec": {
+        "highlight": [
+          "California"
+        ],
+        "markers": [
+          {
+            "label": "Sacramento",
+            "lat": 38.58,
+            "lon": -121.49
+          }
+        ],
+        "route": null
+      },
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "Police knew him as the East Area Rapist and the Original Night Stalker.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a dark window latch on a house at night, faint moonlight, shallow depth of field",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "Writer Michelle McNamara gave him a single name in twenty thirteen: the Golden State Killer.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of a typewriter with a blank sheet of paper in it, warm desk lamp, shallow focus",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "His last known killing was Janelle Cruz, aged eighteen, in nineteen eighty-six.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Silhouette of a lone person in a dark hallway lit by a thin line of light under a door, medium shot",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "narration": "Investigators had his DNA, but no match in any criminal database.",
+      "visual_type": "DIAGRAM",
+      "image_prompt": "Simple clean graphic of a double helix strand glowing against a dark background, cool blue tones, extreme close-up",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "narration": "In twenty eighteen, detectives compared it with relatives in public ancestry databases.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a laptop screen glowing in a dark room with a branching tree-shaped pattern, no readable words, over-the-shoulder view",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "narration": "The family tree led them to Joseph James DeAngelo, a former police officer.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "A man in a dark jacket seen from behind walking up a suburban driveway at dusk, wide shot",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "narration": "He was arrested in twenty eighteen, and sentenced to life in prison.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of a grey concrete prison wall with a floodlight at dusk, low angle, heavy clouds",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 10,
+      "narration": "A killer who evaded police for four decades was found through distant relatives.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of a single strand of hair on a clean laboratory slide, cold clinical light",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null
+}

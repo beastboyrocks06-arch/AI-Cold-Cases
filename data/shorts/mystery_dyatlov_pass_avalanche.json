@@ -1,0 +1,116 @@
+{
+  "video_id": "mystery_dyatlov_pass_avalanche",
+  "title": "Nine Hikers, One Torn Tent, and a New Answer",
+  "description": "In 1959 nine hikers died in the Ural Mountains. A 2020 study attributed the incident to a slab avalanche, but debate continues.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "Nine hikers cut their way out of their own tent at night, and died in the snow.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of a lone tent partly buried in snow on a bleak mountain slope at dusk, blue light",
+      "visual_spec": null,
+      "duration": 7,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "Ural Mountains, Soviet Union, February nineteen fifty-nine. A group of experienced hikers led by Igor Dyatlov.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of a snow-covered Ural mountain range under a pale winter sky",
+      "visual_spec": {
+        "highlight": [
+          "Russia: Sverdlovsk Oblast"
+        ],
+        "markers": [
+          {
+            "label": "Dyatlov Pass",
+            "lat": 61.75,
+            "lon": 59.45
+          }
+        ],
+        "route": null
+      },
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "Search teams found their tent, torn open from the inside, with most belongings still in it.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a canvas tent wall with a long ragged slit, snow clinging to the fabric, hard light",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "Footprints led away toward the forest. Some hikers were found barefoot or in socks.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of a line of footprints in deep snow leading downhill toward a dark treeline, low sun",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "The Soviet inquiry blamed a compelling natural force, and closed the case.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "A 1959 official in a heavy coat at a desk in a small hut, over-the-shoulder view, warm lamp light",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "narration": "For decades, theories ranged from avalanche to secret weapons tests to a military accident.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "A dark pine forest edge in heavy snow at night, one faint light in the distance, wide shot",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "narration": "In twenty twenty, a study attributed the incident to a slab avalanche.",
+      "visual_type": "DIAGRAM",
+      "image_prompt": "Simple clean graphic of a snow slab sliding on a steep slope beside a small tent, muted blue tones",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "narration": "Critics point out that the slope was gentle, and the injuries are hard to explain.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of a gloved hand brushing snow from a tilted slab edge, hard light, shallow focus",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "narration": "So is it solved? The official answer is an avalanche. The question has not gone away.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "A single wind-swept mountain pass at dawn with golden light on the peaks, wide shot",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null
+}

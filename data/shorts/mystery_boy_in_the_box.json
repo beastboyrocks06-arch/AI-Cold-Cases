@@ -1,0 +1,116 @@
+{
+  "video_id": "mystery_boy_in_the_box",
+  "title": "Nameless for 65 Years",
+  "description": "In 1957 a boy was found in a cardboard box in Philadelphia. In 2022 he was identified as Joseph Augustus Zarelli.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "A boy was found in a cardboard box in nineteen fifty-seven, and stayed nameless for sixty-five years.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a plain brown cardboard box in dry grass beside a quiet country road, grey winter light",
+      "visual_spec": null,
+      "duration": 7,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "On the twenty-fifth of February, he was found in Northeast Philadelphia, wrapped in a blanket inside the box.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of a wooded edge of a large American city under pale winter sky",
+      "visual_spec": {
+        "highlight": [
+          "Pennsylvania"
+        ],
+        "markers": [
+          {
+            "label": "Philadelphia",
+            "lat": 40.0,
+            "lon": -75.1
+          }
+        ],
+        "route": null
+      },
+      "duration": 7,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "He was about four to six years old. No missing person report ever matched him.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "A bare winter roadside with leafless trees and a single empty path, low light, wide shot",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "For decades, police circulated his photograph and chased tips across the country.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "A pile of old plain case folders on a detective's desk, lamp light, shallow depth of field",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "He became known only as America's Unknown Child, one of the nation's most famous cold cases.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "A small child's silhouette standing at the end of a long empty road at dusk, far away, wide shot",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "narration": "In twenty twenty-two, investigators extracted DNA from his remains and used genealogy matching to find family.",
+      "visual_type": "DIAGRAM",
+      "image_prompt": "Simple clean graphic of a double helix with a branching family tree beside it, soft muted colours",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "narration": "He was identified as Joseph Augustus Zarelli. He was only four years old.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A small worn child's wool coat folded on a wooden table, soft side light, close-up",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "narration": "A birth certificate listed his possible father, and relatives helped confirm the name.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of an aged paper folded on a table with a faint seal stamp, warm light, no writing visible",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "narration": "His name is known now. Who killed him, and why, remains unanswered.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "A quiet cemetery in morning mist with a single small stone, wide shot, soft pale light",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null
+}

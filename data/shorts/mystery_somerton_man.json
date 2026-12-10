@@ -1,0 +1,116 @@
+{
+  "video_id": "mystery_somerton_man",
+  "title": "The Man Nobody Could Name for 74 Years",
+  "description": "In 1948 an unidentified man was found on an Adelaide beach. In 2022, DNA research identified him as Carl Webb.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "A dead man on an Adelaide beach carried a scrap reading Tamam Shud. His name took seventy-four years.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of an empty Australian beach at dawn with a lone dark shape near the waterline, soft grey light",
+      "visual_spec": null,
+      "duration": 7,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "He was found on Somerton Beach on the first of December, nineteen forty-eight.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of a long sandy beach next to a suburban coast, pale morning light",
+      "visual_spec": {
+        "highlight": [
+          "Australia: South Australia"
+        ],
+        "markers": [
+          {
+            "label": "Somerton Beach",
+            "lat": -34.99,
+            "lon": 138.51
+          }
+        ],
+        "route": null
+      },
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "His clothes were American, and one item was embroidered with the name Keane.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a folded 1940s wool jacket on a plain table, soft light, no tags visible",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "In his pocket was a torn scrap of paper with two Persian words, meaning finished.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Extreme close-up of a small torn scrap of old paper on a dark surface, side light, no writing visible",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "Investigators traced it to a book, and found cryptic writing on its cover.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A worn small hardback book lying closed on a wooden desk, warm lamp light, close-up",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "narration": "Plaster casts were made of his head and shoulders, and a worldwide search began.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "A plain plaster bust cast of a man's head and shoulders on a workshop table, side light, medium shot",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "narration": "For decades, nobody could name him. Theories ranged from spy to jilted lover.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "A foggy Adelaide street at night with a single lit window, wide shot, cool blue light",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "narration": "In twenty twenty-two, DNA research identified him as Carl Webb, an electrical engineer.",
+      "visual_type": "DIAGRAM",
+      "image_prompt": "Simple clean graphic of a glowing double helix against a dark background, soft blue tones",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "narration": "His name is known now. How he died has still never been officially explained.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "The same empty beach at sunset, small waves on wet sand, long shadows, wide shot",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null
+}

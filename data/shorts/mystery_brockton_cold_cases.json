@@ -1,0 +1,116 @@
+{
+  "video_id": "mystery_brockton_cold_cases",
+  "title": "One DNA Profile, Two Brockton Crimes",
+  "description": "In April 2026 prosecutors said genetic genealogy identified Robert Carey as the perpetrator in a 1991 killing and a 1993 rape in Brockton.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "A killer left DNA at two crime scenes in Brockton, and stayed unnamed for decades.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of a quiet Massachusetts city street at night, wet pavement, one streetlamp",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "In June nineteen ninety-one, twenty-eight-year-old Cherie Bishop was found strangled in woods near her apartment.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of a small wooded patch beside apartment buildings in a New England city, grey light",
+      "visual_spec": {
+        "highlight": [
+          "Massachusetts"
+        ],
+        "markers": [
+          {
+            "label": "Brockton",
+            "lat": 42.08,
+            "lon": -71.02
+          }
+        ],
+        "route": null
+      },
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "Two years later, a woman named Donna Bell was raped in the same city.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "A woman's silhouette in a dark apartment window at night, seen from the street, wide shot",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "Investigators collected DNA in both cases, but nobody matched.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of a sealed evidence envelope beside a swab on a clean white surface, cold light",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "By twenty sixteen, they knew the two cases were connected.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Two plain case folders laid side by side on a desk under a lamp, overhead view, shallow depth of field",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "narration": "Still, the DNA identified no suspect, and Donna Bell died in twenty twenty-one.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "An empty autumn park bench under bare trees at dusk, wide shot, soft light",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "narration": "In twenty twenty-six, a Texas lab, Othram, identified a likely relative of the suspect.",
+      "visual_type": "DIAGRAM",
+      "image_prompt": "Simple clean graphic of a branching family tree growing from a glowing double helix, muted tones",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "narration": "That led to Robert Carey, named by prosecutors as the perpetrator in both cases.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "A man seen from behind walking through a dim hallway toward a door, medium shot, cold light",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "narration": "Both families waited decades for the full story. One victim did not live to hear it.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A framed small photograph turned face-down on a wooden table with a candle beside it, soft light",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null
+}

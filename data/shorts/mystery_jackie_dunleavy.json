@@ -1,0 +1,116 @@
+{
+  "video_id": "mystery_jackie_dunleavy",
+  "title": "Named 58 Years Later, 8 Years After His Death",
+  "description": "In November 2026 London Police in Ontario named Michael Joseph Moore as the suspect in the 1968 murder of Jackie Dunleavy.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "He was named as a killer fifty-eight years later, eight years after his own death.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of a quiet Ontario town street in late autumn, bare trees and a lone lamp post at dusk",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "In nineteen sixty-eight, sixteen-year-old Jacqueline Dunleavy was murdered in London, Ontario.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of a mid-sized Canadian city with a river and autumn trees, soft light",
+      "visual_spec": {
+        "highlight": [
+          "Canada: Ontario"
+        ],
+        "markers": [
+          {
+            "label": "London, Ontario",
+            "lat": 42.98,
+            "lon": -81.25
+          }
+        ],
+        "route": null
+      },
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "The case stayed unsolved for more than half a century.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "An aged cardboard case box with a faded edge on a metal shelf, shallow depth of field, dim light",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "But investigators had preserved biological evidence from the original investigation.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A small sealed evidence envelope in a clear plastic sleeve on a steel table, cold clinical light",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "A genetic testing lab, Othram, found distant genetic relationships linked to the unknown DNA profile.",
+      "visual_type": "DIAGRAM",
+      "image_prompt": "Simple clean graphic of a double helix with faint branching lines connecting small circles, soft blue tones",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "narration": "Genealogy research supported by Toronto police narrowed the search to one possible suspect.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Two researchers at a long table with a laptop and papers, seen from behind, warm lamp light",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "narration": "Additional DNA comparisons were carried out at the Centre of Forensic Sciences.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "A modern forensic laboratory with benches and equipment, wide shot, cool white light",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "narration": "On the twenty-third of November, twenty twenty-six, police named Michael Joseph Moore as the suspect.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of a hand placing a final plain paper into a case folder, soft desk light",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "narration": "Moore died in twenty eighteen, so there will be no trial. The evidence outlasted him.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "A quiet cemetery in light snow at dusk, rows of small stones, wide shot",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null
+}

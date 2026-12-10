@@ -1,0 +1,116 @@
+{
+  "video_id": "mystery_angie_dodge",
+  "title": "20 Years in Prison for a Crime DNA Disproved",
+  "description": "In 1996 Angie Dodge was killed in Idaho. A man spent 20 years in prison before genetic genealogy led to another suspect.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "An innocent man spent twenty years in prison for a murder that DNA said he did not commit.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide low-angle shot of a prison perimeter fence at dusk, razor wire silhouetted against an orange sky",
+      "visual_spec": null,
+      "duration": 7,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "Angie Dodge was eighteen when she was killed in her Idaho Falls apartment in nineteen ninety-six.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of a small Idaho city beside a wide river at dusk, soft light",
+      "visual_spec": {
+        "highlight": [
+          "Idaho"
+        ],
+        "markers": [
+          {
+            "label": "Idaho Falls",
+            "lat": 43.49,
+            "lon": -112.03
+          }
+        ],
+        "route": null
+      },
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "Police arrested Christopher Tapp, a friend of Angie's, and he was convicted in nineteen ninety-eight.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "A young man silhouetted behind a frosted glass interview room door, medium shot, harsh light",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "But the DNA found at the scene never matched him.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of a laboratory test tube rack with a single tube highlighted, cold light",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "Angie's mother refused to accept the verdict, and kept pushing for more testing.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A woman's hands resting on a stack of plain case folders on a kitchen table, warm lamp light",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "narration": "Tapp was released in twenty seventeen, after serving twenty years.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "A prison gate opening onto an empty road at dawn, wide shot, pale light",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "narration": "In twenty nineteen, genetic genealogy led police to Brian Dripps, a local man.",
+      "visual_type": "DIAGRAM",
+      "image_prompt": "Simple clean graphic of a branching family tree growing from a glowing double helix, muted tones",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "narration": "Dripps pleaded guilty, and Tapp's conviction was later overturned.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "A courtroom interior with an empty witness stand and a high bench, wide shot, grey light",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "narration": "The real killer, reportedly, lived in the same city all along.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Evening street scene in a small American city with lit windows and long shadows, wide shot",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null
+}

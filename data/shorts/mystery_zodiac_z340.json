@@ -1,0 +1,116 @@
+{
+  "video_id": "mystery_zodiac_z340",
+  "title": "The Zodiac's Code Took 51 Years to Break",
+  "description": "In 1969 the Zodiac Killer mailed a 340-character cipher. It was decoded in December 2020, but the killer remains unnamed.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "A code mailed by a serial killer went unbroken for fifty-one years.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Extreme close-up of a sheet of graph paper covered in rows of abstract unlabeled symbols under a desk lamp, shallow focus",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "In November nineteen sixty-nine, the Zodiac mailed a three hundred and forty character cipher to a newspaper.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of San Francisco Bay at dusk with a bridge and city lights, soft haze",
+      "visual_spec": {
+        "highlight": [
+          "California"
+        ],
+        "markers": [
+          {
+            "label": "San Francisco",
+            "lat": 37.77,
+            "lon": -122.42
+          }
+        ],
+        "route": null
+      },
+      "duration": 7,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "It became known as the Z three-forty, one of the most famous unsolved codes.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of a pencil beside a grid of tiny unlabeled marks on paper, cool side light",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "Amateurs and professionals tried for decades, and failed.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "A dim study at night with stacks of paper and a single glowing lamp, wide shot",
+      "visual_spec": null,
+      "duration": 3,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "In December twenty twenty, three people cracked it: David Oranchak, Sam Blake and Jarl Van Eycke.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Three silhouetted figures around a table lit by a laptop glow, over-the-shoulder view, dark room",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "narration": "The trick was a transposition, with the symbols rearranged before the cipher was applied.",
+      "visual_type": "DIAGRAM",
+      "image_prompt": "Clean graphic of a grid of small geometric shapes being reordered along diagonal lines, muted colours",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "narration": "The FBI later confirmed that their solution was correct.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "A grey federal government building exterior under a pale morning sky, low angle, wide shot",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "narration": "But the decoded message did not reveal who the Zodiac was.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of a dark empty paper surface with faint creases, harsh side light",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "narration": "The code is broken. The man behind it is still unknown.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A single locked padlock on an old wooden door, shallow depth of field, dim light",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null
+}
