@@ -1,0 +1,104 @@
+{
+  "video_id": "mystery_tylenol_murders",
+  "title": "Seven Deaths, One Painkiller, No Conviction",
+  "description": "In 1982, seven people in the Chicago area died after taking cyanide-laced Tylenol capsules. No one was ever convicted of the murders.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "Seven people died after taking the same painkiller, and the poisoner was never convicted.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Extreme close-up of a single white and red capsule resting on a bathroom shelf, harsh overhead light, shallow depth of field",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "Chicago area, September nineteen eighty-two. Twelve-year-old Mary Kellerman woke with a cold, and took one Tylenol capsule.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Medium shot of a child's bedroom at dawn with a small hand reaching for a glass of water on a nightstand, soft window light",
+      "visual_spec": null,
+      "duration": 7,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "She died within hours. Within days, six more people nearby were dead.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of quiet 1980s suburban houses on a grey morning, one ambulance light glowing in the distance, low angle",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "Investigators found the capsules had been laced with potassium cyanide.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of an opened capsule with fine white powder spilling onto a laboratory dish, cold clinical light",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "Because the poisoned bottles came from different factories, the tampering must have happened after they reached stores.",
+      "visual_type": "DIAGRAM",
+      "image_prompt": "Simple diagram-like scene of two separate factory buildings with a single store shelf between them, flat clean graphic style, muted colours",
+      "visual_spec": null,
+      "duration": 7,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "narration": "Johnson and Johnson pulled about thirty-one million bottles off shelves across the country.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Overhead shot of a long supermarket aisle with empty shelves under fluorescent light, wide angle, faint reflections on the floor",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "narration": "Then a man named James Lewis sent the company a demand for one million dollars.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a plain envelope and a pen on a dark wooden desk, single lamp, shallow depth of field",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "narration": "He was convicted of extortion and served more than a decade. He was never charged with the murders.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Silhouetted man seen from behind standing at a barred window in a prison corridor, hard side light, wide shot",
+      "visual_spec": null,
+      "duration": 7,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "narration": "The case brought tamper-resistant packaging to every medicine shelf. The poisoner is still officially unknown.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a sealed medicine bottle with a foil seal beside a plastic wrap, clean white background, soft light",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null
+}

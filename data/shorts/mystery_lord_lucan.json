@@ -1,0 +1,133 @@
+{
+  "video_id": "mystery_lord_lucan",
+  "title": "The Earl Who Vanished After a Murder",
+  "description": "In November 1974, a nanny was murdered in London and her employer, Lord Lucan, disappeared. He has never been found.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [
+    {
+      "name": "Lord Lucan",
+      "description": "a tall man in his late thirties in a dark overcoat, shown only from behind or as a silhouette under a street lamp, never his face"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "A British earl vanished the night his children's nanny was murdered, and has never been found.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of a quiet London street of tall white townhouses at night, wet pavement, a single street lamp glowing",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "London, seventh of November, nineteen seventy-four. Nanny Sandra Rivett was killed in a Belgravia house.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of a central London district of elegant squares and terraces at dusk, soft light",
+      "visual_spec": {
+        "highlight": [
+          "United Kingdom: London"
+        ],
+        "markers": [
+          {
+            "label": "Belgravia",
+            "lat": 51.499,
+            "lon": -0.152
+          }
+        ],
+        "route": null
+      },
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "Lady Lucan ran bleeding into a nearby pub, and said her husband had attacked her.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "A woman in a coat silhouetted in the lit doorway of a pub at night, rain falling, wide shot",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "Richard Bingham, the seventh Earl of Lucan, phoned his mother, then drove away into the night.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "A tall man in a dark overcoat seen from behind beside a parked car under a street lamp, rain, medium shot",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "His borrowed car was found at Newhaven, with a bloodstained length of lead pipe inside.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a section of old lead pipe lying in a car boot, dim light, dark stains suggested, no people",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "narration": "Letters he wrote to friends that night spoke of a terrible situation. He was not seen again.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "A pen and a sheet of blank paper on a dark wooden desk, lamp glow, shallow depth of field",
+      "visual_spec": null,
+      "duration": 7,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "narration": "In nineteen seventy-five, a coroner's jury named him as the killer.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Interior of a hushed old court room with empty wooden benches and a high bench, wide shot, grey window light",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "narration": "Sightings were reported in several countries over the years, but none was ever confirmed.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of a rugged coastline with a distant ferry port, hazy light, wide shot",
+      "visual_spec": {
+        "highlight": [
+          "United Kingdom"
+        ],
+        "markers": [
+          {
+            "label": "Newhaven",
+            "lat": 50.79,
+            "lon": 0.05
+          }
+        ],
+        "route": null
+      },
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "narration": "A court issued a death certificate in twenty sixteen. His body has never been found.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of a plain folded sheet of paper with a red wax seal on a dark table, side light",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null
+}

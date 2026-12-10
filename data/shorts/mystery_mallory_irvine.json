@@ -1,0 +1,109 @@
+{
+  "video_id": "mystery_mallory_irvine",
+  "title": "Did They Reach the Top of Everest in 1924?",
+  "description": "In June 1924, George Mallory and Andrew Irvine vanished near the summit of Everest. Whether they reached it is still unknown.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [
+    {
+      "name": "The two climbers",
+      "description": "two climbers in heavy 1920s wool jackets, leather boots and rope, goggles on their caps, seen only as small distant silhouettes or from behind"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "Two climbers vanished near the top of Everest in nineteen twenty-four. Did they reach the summit first?",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide low-angle shot of the summit pyramid of Everest at dawn, wind-blown snow plumes from the ridge, deep blue sky",
+      "visual_spec": null,
+      "duration": 7,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "George Mallory and Andrew Irvine left their high camp on the eighth of June.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Two climbers in heavy 1920s wool jackets, leather boots and rope, goggles on their caps, small silhouettes on a steep snow ridge, wide shot",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "A teammate below watched them climbing strongly toward the summit. Then clouds closed in.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Dense white cloud swallowing a mountain ridge, one tiny dark figure fading in the mist, wide shot, cold light",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "They were never seen alive again. The clouds kept their secret.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a worn wooden ice axe lying in snow, wind-blown powder around the shaft, harsh side light",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "In nineteen thirty-three, climbers found an ice axe on the slope, believed to be Irvine's.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of a weathered ice axe head and wooden shaft in packed snow, shallow focus, low sun",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "narration": "In nineteen ninety-nine, a search team found Mallory's body high on the north face, preserved by the cold.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Aerial view of a steep rocky mountain face with scattered snow patches and one tiny dark shape, wide shot, pale light",
+      "visual_spec": null,
+      "duration": 7,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "narration": "His camera was missing. It might hold the answer, if the film survived.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Extreme close-up of an old folding camera with a leather case lying on rock, frost on the lens, hard light",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "narration": "Mallory reportedly planned to leave a photo of his wife on the summit. It was not on him.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of a pair of gloved hands holding a small blank photograph in the snow, shallow depth of field, cold light",
+      "visual_spec": null,
+      "duration": 7,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "narration": "Everest was first confirmed climbed in nineteen fifty-three. Whether these two got there first is still unknown.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of the Everest summit ridge at sunset, long shadows on the snow, orange and violet sky",
+      "visual_spec": null,
+      "duration": 7,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null
+}

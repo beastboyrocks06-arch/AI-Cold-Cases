@@ -1,0 +1,121 @@
+{
+  "video_id": "mystery_max_headroom",
+  "title": "The Masked Hacker Who Hijacked Chicago TV",
+  "description": "In November 1987, two Chicago television stations were hijacked in one night by a masked figure. The person was never identified.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [
+    {
+      "name": "The masked figure",
+      "description": "a figure in a glossy plastic human-head mask with dark sunglasses and slicked hair, shown only as a silhouette against a swirling metallic backdrop, never a real face"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "A masked hacker hijacked two Chicago television stations in one night, and was never found.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide low-angle shot of the Chicago skyline at night, a tall dark skyscraper with a lit antenna crowning it, light rain, deep blue tones",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "Sunday night, the twenty-second of November, nineteen eighty-seven. A normal evening on Chicago television.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of a lakeside American city at night with a dense glowing downtown, wide shot, soft haze",
+      "visual_spec": {
+        "highlight": [
+          "Illinois"
+        ],
+        "markers": [
+          {
+            "label": "Chicago",
+            "lat": 41.88,
+            "lon": -87.63
+          }
+        ],
+        "route": null
+      },
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "At nine o'clock, during the sports segment on the WGN news, the picture suddenly cut away.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of an old curved television screen filled with grey static, dark room, flickering glow on the wall",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "For roughly half a minute, viewers saw a figure in a plastic head mask against a swirling backdrop.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "The figure in a glossy plastic human-head mask with dark sunglasses and slicked hair, silhouetted against a swirling metallic backdrop, medium shot, harsh light",
+      "visual_spec": null,
+      "duration": 7,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "Two hours later, during a Doctor Who episode on public station WTTW, it happened again.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Dim empty television studio control room with banks of dark monitors, wide shot from the doorway, cold blue light",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "narration": "This time there was sound. A muffled, rambling monologue, ending with a staged spanking using a fly swatter.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Extreme close-up of a yellow plastic fly swatter held in a gloved hand against a dark metallic backdrop, hard light",
+      "visual_spec": null,
+      "duration": 7,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "narration": "To do it, someone overpowered each station's broadcast relay signal with a stronger one.",
+      "visual_type": "DIAGRAM",
+      "image_prompt": "A tall rooftop broadcast antenna tower at dusk with faint radio waves suggested by a soft glow, low angle, hazy sky",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "narration": "The FCC and the FBI investigated. Nobody was ever charged.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of a dusty metal reel of old tape on a investigator's desk beside a plain folder, lamp light, shallow depth of field",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "narration": "More than thirty-nine years later, the person under the mask is still unknown.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "A silhouetted figure in a glossy plastic head mask standing alone in a dark room lit by a single flickering screen, wide shot",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null
+}

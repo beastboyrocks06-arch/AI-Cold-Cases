@@ -1,0 +1,116 @@
+{
+  "video_id": "mystery_oak_island",
+  "title": "The Hole Dug for Over 200 Years",
+  "description": "On a small island in Nova Scotia, treasure hunters have dug the Money Pit since the 1790s. No treasure has been confirmed.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "Treasure hunters have been digging the same hole in Nova Scotia for over two hundred years.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Aerial view of a small wooded island off a rocky coast with a clearing and a dark shaft opening, grey overcast",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "Oak Island, Nova Scotia, seventeen ninety-five. A teenager, Daniel McGinnis, found a strange circular depression.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of a tree-covered island in a calm bay on the Atlantic coast, soft light",
+      "visual_spec": {
+        "highlight": [
+          "Canada: Nova Scotia"
+        ],
+        "markers": [
+          {
+            "label": "Oak Island",
+            "lat": 44.52,
+            "lon": -64.29
+          }
+        ],
+        "route": null
+      },
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "Digging down, the first searchers reportedly hit layers of logs every ten feet.",
+      "visual_type": "DIAGRAM",
+      "image_prompt": "Cross-section style view of a deep earthen shaft with horizontal wooden platforms at even intervals, flat clean graphic, earth tones",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "Later diggers claimed to find a stone inscribed with symbols. It has since vanished.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of a flat grey stone covered with faint scratches lying in damp mud, hard side light",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "Every deep shaft flooded. Searchers suspected hidden channels feeding sea water into the pit.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Low-angle shot of dark water rising in a timber-lined shaft, torch glow on the walls, wet earth",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "narration": "In nineteen sixty-five, four men died from fumes in a shaft.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Silhouette of a rescue rope hanging down into a dark square shaft opening, lantern glow, wide shot, tense mood",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "narration": "At least six people have died in the search.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a weathered wooden cross standing in grass beside the shore, soft grey light",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "narration": "Geologists say the pit could be a natural sinkhole. Believers say something was buried.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Macro shot of layered limestone and clay in a freshly cut earth wall, cold even light",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "narration": "No treasure has ever been confirmed. The pit remains unsolved.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of a muddy excavation pit with a wooden crane, mist over the island at dawn",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null
+}

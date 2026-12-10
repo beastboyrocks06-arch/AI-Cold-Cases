@@ -1,0 +1,121 @@
+{
+  "video_id": "mystery_jim_thompson",
+  "title": "The Silk King Who Walked Into the Jungle",
+  "description": "In March 1967, American businessman Jim Thompson disappeared while on holiday in Malaysia's Cameron Highlands. He was never found.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [
+    {
+      "name": "Jim Thompson",
+      "description": "a slim man in his sixties with white hair, wearing a light short-sleeved shirt and trousers, shown only from behind or as a small silhouette on a jungle path"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "A silk millionaire went for a walk in the Malaysian jungle, and nobody ever saw him again.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide low-angle shot of misty tropical highland jungle with tall trees and hanging vines at midday, green light",
+      "visual_spec": null,
+      "duration": 7,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "Jim Thompson revived the Thai silk industry. In nineteen sixty-seven, he was on holiday in Malaysia.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of green mountain highlands with tea slopes and a small road, soft haze",
+      "visual_spec": {
+        "highlight": [
+          "Malaysia"
+        ],
+        "markers": [
+          {
+            "label": "Cameron Highlands",
+            "lat": 4.47,
+            "lon": 101.38
+          }
+        ],
+        "route": null
+      },
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "On Easter Sunday, the twenty-sixth of March, he left a friend's cottage after lunch to take a walk.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "A slim white-haired man in a light shirt walking away along a jungle path, seen from behind, wide shot, dappled light",
+      "visual_spec": null,
+      "duration": 7,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "He did not return for dinner, and a search began.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A neatly laid dining table for four in a mountain cottage, one empty chair, warm lamp light, close-up",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "Hundreds of police, soldiers and local trackers searched the jungle for weeks.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Aerial view of a long line of small figures moving through dense jungle undergrowth, mist between trees",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "narration": "They found no clothing, no footprints, and no body.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of damp jungle leaf litter with a single faint boot-shaped hollow, shallow focus, green light",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "narration": "Thompson had worked for American wartime intelligence, which fuelled theories of a political kidnapping.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A faded old military cap resting on a wooden table beside a brass compass, side light, close-up",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "narration": "In August that year, his sister was murdered in the United States. No link has ever been proved.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "A small silhouetted house at night with one lit window under rain, wide shot, blue tones",
+      "visual_spec": null,
+      "duration": 7,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "narration": "His Bangkok house is now a museum. The man who built it has never been found.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of a traditional Thai wooden house with a steep roof among tropical garden trees at dusk, warm lights",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null
+}

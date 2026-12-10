@@ -1,0 +1,121 @@
+{
+  "video_id": "mystery_sodder_children",
+  "title": "Five Children Vanished in a Christmas Eve Fire",
+  "description": "On Christmas Eve 1945, a house fire in West Virginia killed no one, officially, but five children were never found.",
+  "category": "mystery",
+  "aspect_ratio": "9:16",
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
+  "characters": [
+    {
+      "name": "The Sodder family",
+      "description": "a rural 1940s American couple and several small children in worn winter coats, shown only as distant silhouettes or from behind, standing in snow"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "Five children vanished from a burning house on Christmas Eve, and no remains were ever found.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of a ruined wooden farmhouse in deep snow at dawn, scorched beams and drifting smoke, grey sky",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 2,
+      "narration": "Fayetteville, West Virginia, nineteen forty-five. George and Jennie Sodder had ten children.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of a green Appalachian valley with a small town and winding road, soft winter light",
+      "visual_spec": {
+        "highlight": [
+          "West Virginia"
+        ],
+        "markers": [
+          {
+            "label": "Fayetteville",
+            "lat": 38.05,
+            "lon": -81.1
+          }
+        ],
+        "route": null
+      },
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "narration": "After midnight, Jennie woke to smoke. The house was already burning.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "A woman in a long nightgown silhouetted in a hallway filled with orange glow and smoke, medium shot, tense mood",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "narration": "Four children escaped. Five did not: Maurice, Martha, Louis, Jennie and Betty.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Five small pairs of children's boots lined up on a snowy porch step, soft cold light, close-up",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "narration": "The family said the phone was dead, and later believed the line had been cut.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of a severed black telephone wire hanging from a wooden pole, frost on the cable, cold light",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "narration": "They also said a ladder they kept near the house had been moved.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Low-angle shot of the side wall of a farmhouse with an empty spot in the snow where a ladder might lean, dawn light",
+      "visual_spec": null,
+      "duration": 5,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "narration": "Officials ruled it an electrical fire. The family never accepted that the children died inside.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Two silhouetted figures sifting through blackened ruins at dusk, shovels in hand, wide shot, low sun",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "narration": "In nineteen sixty-eight, Jennie received a photograph in the mail, showing a man the family thought resembled Louis.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Close-up of a small faded black and white photograph in a woman's hands, soft kitchen light, no faces visible",
+      "visual_spec": null,
+      "duration": 7,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "narration": "The Sodders searched for the rest of their lives. The five children were never found.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "A lone small empty house in snow at dusk, one lit window, wide shot, long blue shadows",
+      "visual_spec": null,
+      "duration": 6,
+      "image_generated": false
+    }
+  ],
+  "voiceover_generated": false,
+  "slides_generated": false,
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false,
+  "youtube_id": null,
+  "video_url": null,
+  "uploaded_at": null
+}

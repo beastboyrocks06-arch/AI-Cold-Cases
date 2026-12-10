@@ -1,7 +1,7 @@
 {
   "video_id": "mystery_phaistos_disc",
   "title": "The Clay Disc Nobody Can Read",
-  "description": "Found in 1908 on Crete, the Phaistos Disc is covered in stamped symbols and remains undeciphered.",
+  "description": "A clay disc found in Crete in 1908 is covered in stamped symbols from the Bronze Age. It remains undeciphered.",
   "category": "mystery",
   "aspect_ratio": "9:16",
   "voice": {
@@ -13,83 +13,95 @@
   "scenes": [
     {
       "scene_id": 1,
-      "narration": "A clay disc covered in strange symbols has defeated every codebreaker for over a century.",
+      "narration": "A clay disc from Crete carries a message that nobody has read in over three thousand years.",
       "visual_type": "OBJECT",
-      "image_prompt": "Close-up of a round fired clay disc with spiral rows of stamped pictographs of birds and heads, museum spotlight",
+      "image_prompt": "A round fired clay disc with spiral rows of small stamped symbols resting on dark velvet, overhead lamp, close-up",
       "visual_spec": null,
-      "duration": 6,
+      "duration": 7,
       "image_generated": false
     },
     {
       "scene_id": 2,
-      "narration": "Nineteen oh-eight. Italian archaeologists dug in a Minoan palace at Phaistos, on Crete.",
-      "visual_type": "ENVIRONMENT",
-      "image_prompt": "Wide shot of ancient stone palace ruins on a sunny Greek hillside, blue sky, dry grass",
-      "visual_spec": null,
-      "duration": 5,
+      "narration": "It was found in nineteen oh eight at the Minoan palace of Phaistos, by archaeologist Luigi Pernier.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of ancient ruins on a sunlit hill above a Mediterranean plain, warm light",
+      "visual_spec": {
+        "highlight": [
+          "Greece: Crete"
+        ],
+        "markers": [
+          {
+            "label": "Phaistos",
+            "lat": 35.05,
+            "lon": 24.81
+          }
+        ],
+        "route": null
+      },
+      "duration": 7,
       "image_generated": false
     },
     {
       "scene_id": 3,
-      "narration": "Both faces carry a spiral of stamped symbols: heads, birds, a shield, and a ship.",
+      "narration": "The disc is about six inches wide, with symbols spiralling inward on both sides.",
       "visual_type": "EVIDENCE_CLOSEUP",
-      "image_prompt": "Macro shot of tiny stamped pictograph impressions in baked clay, raking side light",
+      "image_prompt": "Macro shot of a clay surface with a spiral groove and tiny pressed pictorial marks, raking light",
       "visual_spec": null,
       "duration": 6,
       "image_generated": false
     },
     {
       "scene_id": 4,
-      "narration": "There are forty-five different signs, pressed into wet clay with individual stamps.",
-      "visual_type": "OBJECT",
-      "image_prompt": "Close-up of small carved wooden stamps lined up beside a lump of wet clay on a table",
+      "narration": "There are two hundred and forty-one stamps, made from forty-five different symbols.",
+      "visual_type": "DIAGRAM",
+      "image_prompt": "Overhead view of rows of small bronze stamps with simple relief shapes laid out on a stone table, even light",
       "visual_spec": null,
       "duration": 5,
       "image_generated": false
     },
     {
       "scene_id": 5,
-      "narration": "Some call it one of the earliest examples of movable type.",
-      "visual_type": "ENVIRONMENT",
-      "image_prompt": "Wide shot of an ancient potter's workshop with clay jars and a kiln, warm lamp light",
+      "narration": "They were pressed into soft clay with stamps, an early example of something like movable type.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "A craftsperson's hands pressing a small carved stamp into soft clay, side view, warm torchlight",
       "visual_spec": null,
-      "duration": 4,
+      "duration": 6,
       "image_generated": false
     },
     {
       "scene_id": 6,
-      "narration": "The disc is about thirty-seven hundred years old.",
-      "visual_type": "RECONSTRUCTION",
-      "image_prompt": "Silhouette of a Minoan craftsperson seen from behind, pressing a stamp into clay at a stone table, firelight",
-      "visual_spec": null,
-      "duration": 3,
-      "image_generated": false
-    },
-    {
-      "scene_id": 7,
-      "narration": "Nothing else written in this script has ever been found.",
+      "narration": "The pictures include a plumed head, a shield, and a fish.",
       "visual_type": "EVIDENCE_CLOSEUP",
-      "image_prompt": "Extreme close-up of a clay fragment with faint scratches, dust motes in the light",
+      "image_prompt": "Extreme close-up of tiny pressed pictures of a feathered head and a round shield in grey clay, shallow focus",
       "visual_spec": null,
       "duration": 4,
       "image_generated": false
     },
     {
-      "scene_id": 8,
-      "narration": "Proposed readings include a hymn, a prayer, a calendar, and a board game.",
-      "visual_type": "OBJECT",
-      "image_prompt": "Close-up of flat river stones arranged in a spiral on a wooden board, soft side light",
+      "scene_id": 7,
+      "narration": "It dates to the second millennium BC, when Minoan palaces ruled Crete.",
+      "visual_type": "ENVIRONMENT",
+      "image_prompt": "Wide shot of a restored stone Minoan courtyard with red columns under a clear blue sky, midday sun",
       "visual_spec": null,
       "duration": 5,
       "image_generated": false
     },
     {
-      "scene_id": 9,
-      "narration": "None can be proven from a single object. The disc is still silent.",
-      "visual_type": "ENVIRONMENT",
-      "image_prompt": "Quiet museum gallery at night with one glass case lit from above, empty floor",
+      "scene_id": 8,
+      "narration": "No other example of this script has been found, so there is little to compare it with.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A single clay tablet fragment alone on a clean museum shelf, soft spotlight, shallow depth of field",
       "visual_spec": null,
-      "duration": 5,
+      "duration": 7,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "narration": "A few have called it a forgery, but most scholars accept it as genuine.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of a magnifying lens over an ancient clay surface with fine cracks, cool laboratory light",
+      "visual_spec": null,
+      "duration": 6,
       "image_generated": false
     }
   ],

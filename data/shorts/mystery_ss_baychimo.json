@@ -1,7 +1,7 @@
 {
   "video_id": "mystery_ss_baychimo",
-  "title": "The Ghost Ship That Sailed for 38 Years",
-  "description": "In 1931 the cargo ship Baychimo was abandoned in Arctic ice off Alaska. It was reportedly seen drifting, crewless, for decades, with the last report in 1969.",
+  "title": "The Ghost Ship of the Arctic",
+  "description": "In 1931 the cargo ship Baychimo was abandoned in Arctic ice. She was seen drifting for decades afterward.",
   "category": "mystery",
   "aspect_ratio": "9:16",
   "voice": {
@@ -13,93 +13,93 @@
   "scenes": [
     {
       "scene_id": 1,
-      "narration": "A ship abandoned in the Arctic kept drifting for decades, with nobody aboard.",
+      "narration": "A ghost ship drifted through Arctic ice for decades after her crew abandoned her.",
       "visual_type": "ENVIRONMENT",
-      "image_prompt": "Wide shot of a lone old cargo steamship drifting through broken sea ice, side view, grey sky, no people on deck, cold pale light",
+      "image_prompt": "Low-angle shot of a lone old steamship drifting among pack ice at dusk, no smoke, pale grey sky",
       "visual_spec": null,
-      "duration": 5,
+      "duration": 6,
       "image_generated": false
     },
     {
       "scene_id": 2,
-      "narration": "She was the Baychimo, a Hudson's Bay Company steamer, hauling furs along Alaska's coast in nineteen thirty-one.",
-      "visual_type": "MAP",
-      "image_prompt": "Aerial view of a frozen Arctic coastline with drifting ice floes and a flat grey sea, overcast",
-      "visual_spec": {
-        "highlight": [
-          "Alaska"
-        ],
-        "markers": [
-          {
-            "label": "Utqiagvik",
-            "lat": 71.29,
-            "lon": -156.79
-          }
-        ],
-        "route": null
-      },
+      "narration": "The SS Baychimo was a steel cargo steamer owned by the Hudson's Bay Company.",
+      "visual_type": "OBJECT",
+      "image_prompt": "Side view of a rust-streaked black steam cargo ship docked in a cold northern harbour, overcast light",
+      "visual_spec": null,
       "duration": 6,
       "image_generated": false
     },
     {
       "scene_id": 3,
-      "narration": "That October, pack ice trapped her, and the crew abandoned ship.",
-      "visual_type": "RECONSTRUCTION",
-      "image_prompt": "Distant wide shot of tiny dark figures walking across white sea ice away from a large steamship trapped in the ice, cold dusk light",
-      "visual_spec": null,
-      "duration": 4,
+      "narration": "In October nineteen thirty-one, off Alaska, she was trapped in pack ice, carrying a valuable cargo of furs.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of a jagged Arctic coastline of ice floes and dark water, pale light",
+      "visual_spec": {
+        "highlight": [
+          "United States: Alaska"
+        ],
+        "markers": [
+          {
+            "label": "Beaufort Sea coast",
+            "lat": 71.3,
+            "lon": -156.8
+          }
+        ],
+        "route": null
+      },
+      "duration": 7,
       "image_generated": false
     },
     {
       "scene_id": 4,
-      "narration": "A blizzard hid her. When it cleared, she was still afloat, miles away.",
-      "visual_type": "OBJECT",
-      "image_prompt": "Close-up of an empty ship's wooden wheel on a frosted deck, ice on the spokes, grey light",
-      "visual_spec": null,
-      "duration": 5,
-      "image_generated": false
-    },
-    {
-      "scene_id": 5,
-      "narration": "Her cargo of furs was still aboard. The company eventually left her to the ice.",
-      "visual_type": "EVIDENCE_CLOSEUP",
-      "image_prompt": "Macro shot of thick dark fur bundles tied with rope, frost crystals on the hair, cold blue light",
+      "narration": "The crew abandoned ship, and some camped on the ice nearby, hoping to save her.",
+      "visual_type": "RECONSTRUCTION",
+      "image_prompt": "Small dark tents on a wide expanse of sea ice beside a stranded ship, wide shot, low sun",
       "visual_spec": null,
       "duration": 6,
       "image_generated": false
     },
     {
-      "scene_id": 6,
-      "narration": "Trappers, hunters and sailors kept reporting her, drifting across the Arctic.",
+      "scene_id": 5,
+      "narration": "Then a blizzard struck. When it cleared, the ship had vanished.",
       "visual_type": "ENVIRONMENT",
-      "image_prompt": "Low shot of a distant steamship silhouette half hidden in Arctic fog over ice, muted grey tones",
+      "image_prompt": "Wide shot of a white-out snowstorm over frozen water with a faint dark shape fading in the blowing snow",
+      "visual_spec": null,
+      "duration": 4,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "narration": "Days later, a hunter saw her afloat, miles away.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Close-up of a rusted porthole in a steel hull covered with frost, side light, ice crystals",
       "visual_spec": null,
       "duration": 4,
       "image_generated": false
     },
     {
       "scene_id": 7,
-      "narration": "A salvage party boarded her in nineteen thirty-three, but the ice forced them off.",
+      "narration": "For decades, sailors and Inuit hunters reported seeing her drifting off the Alaskan coast.",
       "visual_type": "RECONSTRUCTION",
-      "image_prompt": "Medium shot of three bundled figures in heavy coats climbing a rope ladder up the side of an ice-bound steamship, wind-blown snow",
+      "image_prompt": "A fur-clad hunter on an ice floe seen from behind, pointing toward a distant dark ship on the horizon, wide shot",
       "visual_spec": null,
-      "duration": 5,
+      "duration": 6,
       "image_generated": false
     },
     {
       "scene_id": 8,
-      "narration": "Her last reported sighting was in nineteen sixty-nine.",
+      "narration": "The last confirmed sighting was in nineteen sixty-nine, thirty-eight years after she was abandoned.",
       "visual_type": "ENVIRONMENT",
-      "image_prompt": "Wide shot of empty grey Arctic sea with scattered ice floes, a tiny dark smudge on the horizon, low sun",
+      "image_prompt": "Wide shot of a distant dark ship silhouette between white ice and a thin line of orange horizon, still air",
       "visual_spec": null,
-      "duration": 3,
+      "duration": 6,
       "image_generated": false
     },
     {
       "scene_id": 9,
-      "narration": "No wreck has been found. Is the Baychimo still out there somewhere?",
+      "narration": "No wreck has ever been found. She may still be adrift.",
       "visual_type": "OBJECT",
-      "image_prompt": "Close-up of a rusted ship's anchor chain half buried in snow on a frozen shore, pale light",
+      "image_prompt": "Close-up of a rusted ship's wheel half buried in snow, frost on the spokes, cold dawn light",
       "visual_spec": null,
       "duration": 4,
       "image_generated": false
