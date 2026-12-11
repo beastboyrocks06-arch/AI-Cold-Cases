@@ -1,0 +1,5647 @@
+[
+  {
+    "word": "On",
+    "start": 0,
+    "end": 0.124
+  },
+  {
+    "word": "the",
+    "start": 0.124,
+    "end": 0.31
+  },
+  {
+    "word": "first",
+    "start": 0.31,
+    "end": 0.621
+  },
+  {
+    "word": "of",
+    "start": 0.621,
+    "end": 0.745
+  },
+  {
+    "word": "August,",
+    "start": 0.745,
+    "end": 1.242
+  },
+  {
+    "word": "nineteen",
+    "start": 1.242,
+    "end": 1.739
+  },
+  {
+    "word": "sixty-nine,",
+    "start": 1.739,
+    "end": 2.422
+  },
+  {
+    "word": "three",
+    "start": 2.422,
+    "end": 2.732
+  },
+  {
+    "word": "newspapers",
+    "start": 2.732,
+    "end": 3.353
+  },
+  {
+    "word": "in",
+    "start": 3.353,
+    "end": 3.478
+  },
+  {
+    "word": "the",
+    "start": 3.478,
+    "end": 3.664
+  },
+  {
+    "word": "San",
+    "start": 3.664,
+    "end": 3.85
+  },
+  {
+    "word": "Francisco",
+    "start": 3.85,
+    "end": 4.409
+  },
+  {
+    "word": "Bay",
+    "start": 4.409,
+    "end": 4.595
+  },
+  {
+    "word": "Area",
+    "start": 4.595,
+    "end": 4.844
+  },
+  {
+    "word": "each",
+    "start": 4.844,
+    "end": 5.092
+  },
+  {
+    "word": "received",
+    "start": 5.092,
+    "end": 5.589
+  },
+  {
+    "word": "an",
+    "start": 5.589,
+    "end": 5.713
+  },
+  {
+    "word": "anonymous",
+    "start": 5.713,
+    "end": 6.272
+  },
+  {
+    "word": "letter.",
+    "start": 6.272,
+    "end": 6.955
+  },
+  {
+    "word": "Each",
+    "start": 6.955,
+    "end": 7.204
+  },
+  {
+    "word": "contained",
+    "start": 7.204,
+    "end": 7.762
+  },
+  {
+    "word": "a",
+    "start": 7.762,
+    "end": 7.887
+  },
+  {
+    "word": "third",
+    "start": 7.887,
+    "end": 8.197
+  },
+  {
+    "word": "of",
+    "start": 8.197,
+    "end": 8.321
+  },
+  {
+    "word": "a",
+    "start": 8.321,
+    "end": 8.446
+  },
+  {
+    "word": "coded",
+    "start": 8.446,
+    "end": 8.756
+  },
+  {
+    "word": "message,",
+    "start": 8.756,
+    "end": 9.315
+  },
+  {
+    "word": "and",
+    "start": 9.315,
+    "end": 9.501
+  },
+  {
+    "word": "each",
+    "start": 9.501,
+    "end": 9.75
+  },
+  {
+    "word": "demanded",
+    "start": 9.75,
+    "end": 10.246
+  },
+  {
+    "word": "that",
+    "start": 10.246,
+    "end": 10.495
+  },
+  {
+    "word": "it",
+    "start": 10.495,
+    "end": 10.619
+  },
+  {
+    "word": "be",
+    "start": 10.619,
+    "end": 10.743
+  },
+  {
+    "word": "printed",
+    "start": 10.743,
+    "end": 11.178
+  },
+  {
+    "word": "on",
+    "start": 11.178,
+    "end": 11.302
+  },
+  {
+    "word": "the",
+    "start": 11.302,
+    "end": 11.488
+  },
+  {
+    "word": "front",
+    "start": 11.488,
+    "end": 11.799
+  },
+  {
+    "word": "page.",
+    "start": 11.799,
+    "end": 12.358
+  },
+  {
+    "word": "The",
+    "start": 12.358,
+    "end": 12.544
+  },
+  {
+    "word": "writer",
+    "start": 12.544,
+    "end": 12.917
+  },
+  {
+    "word": "threatened",
+    "start": 12.917,
+    "end": 13.538
+  },
+  {
+    "word": "to",
+    "start": 13.538,
+    "end": 13.662
+  },
+  {
+    "word": "kill",
+    "start": 13.662,
+    "end": 13.91
+  },
+  {
+    "word": "more",
+    "start": 13.91,
+    "end": 14.159
+  },
+  {
+    "word": "people",
+    "start": 14.159,
+    "end": 14.531
+  },
+  {
+    "word": "if",
+    "start": 14.531,
+    "end": 14.655
+  },
+  {
+    "word": "the",
+    "start": 14.655,
+    "end": 14.842
+  },
+  {
+    "word": "demand",
+    "start": 14.842,
+    "end": 15.214
+  },
+  {
+    "word": "was",
+    "start": 15.214,
+    "end": 15.401
+  },
+  {
+    "word": "refused.",
+    "start": 15.401,
+    "end": 16.146
+  },
+  {
+    "word": "The",
+    "start": 16.146,
+    "end": 16.332
+  },
+  {
+    "word": "papers",
+    "start": 16.332,
+    "end": 16.705
+  },
+  {
+    "word": "printed",
+    "start": 16.705,
+    "end": 17.139
+  },
+  {
+    "word": "the",
+    "start": 17.139,
+    "end": 17.326
+  },
+  {
+    "word": "codes.",
+    "start": 17.326,
+    "end": 17.947
+  },
+  {
+    "word": "Within",
+    "start": 17.947,
+    "end": 18.319
+  },
+  {
+    "word": "days,",
+    "start": 18.319,
+    "end": 18.692
+  },
+  {
+    "word": "a",
+    "start": 18.692,
+    "end": 18.816
+  },
+  {
+    "word": "schoolteacher",
+    "start": 18.816,
+    "end": 19.623
+  },
+  {
+    "word": "and",
+    "start": 19.623,
+    "end": 19.81
+  },
+  {
+    "word": "his",
+    "start": 19.81,
+    "end": 19.996
+  },
+  {
+    "word": "wife",
+    "start": 19.996,
+    "end": 20.244
+  },
+  {
+    "word": "had",
+    "start": 20.244,
+    "end": 20.431
+  },
+  {
+    "word": "solved",
+    "start": 20.431,
+    "end": 20.803
+  },
+  {
+    "word": "the",
+    "start": 20.803,
+    "end": 20.99
+  },
+  {
+    "word": "first",
+    "start": 20.99,
+    "end": 21.3
+  },
+  {
+    "word": "of",
+    "start": 21.3,
+    "end": 21.424
+  },
+  {
+    "word": "them.",
+    "start": 21.424,
+    "end": 21.983
+  },
+  {
+    "word": "The",
+    "start": 21.983,
+    "end": 22.17
+  },
+  {
+    "word": "writer",
+    "start": 22.17,
+    "end": 22.542
+  },
+  {
+    "word": "was",
+    "start": 22.542,
+    "end": 22.728
+  },
+  {
+    "word": "soon",
+    "start": 22.728,
+    "end": 22.977
+  },
+  {
+    "word": "calling",
+    "start": 22.977,
+    "end": 23.412
+  },
+  {
+    "word": "himself",
+    "start": 23.412,
+    "end": 23.846
+  },
+  {
+    "word": "the",
+    "start": 23.846,
+    "end": 24.033
+  },
+  {
+    "word": "Zodiac.",
+    "start": 24.033,
+    "end": 24.716
+  },
+  {
+    "word": "He",
+    "start": 24.716,
+    "end": 24.84
+  },
+  {
+    "word": "claimed",
+    "start": 24.84,
+    "end": 25.274
+  },
+  {
+    "word": "more",
+    "start": 25.274,
+    "end": 25.523
+  },
+  {
+    "word": "victims",
+    "start": 25.523,
+    "end": 25.958
+  },
+  {
+    "word": "than",
+    "start": 25.958,
+    "end": 26.206
+  },
+  {
+    "word": "police",
+    "start": 26.206,
+    "end": 26.579
+  },
+  {
+    "word": "could",
+    "start": 26.579,
+    "end": 26.889
+  },
+  {
+    "word": "confirm,",
+    "start": 26.889,
+    "end": 27.448
+  },
+  {
+    "word": "and",
+    "start": 27.448,
+    "end": 27.634
+  },
+  {
+    "word": "he",
+    "start": 27.634,
+    "end": 27.758
+  },
+  {
+    "word": "was",
+    "start": 27.758,
+    "end": 27.945
+  },
+  {
+    "word": "never",
+    "start": 27.945,
+    "end": 28.255
+  },
+  {
+    "word": "identified.",
+    "start": 28.255,
+    "end": 29.187
+  },
+  {
+    "word": "Who",
+    "start": 29.187,
+    "end": 29.373
+  },
+  {
+    "word": "was",
+    "start": 29.373,
+    "end": 29.559
+  },
+  {
+    "word": "he,",
+    "start": 29.559,
+    "end": 29.808
+  },
+  {
+    "word": "and",
+    "start": 29.808,
+    "end": 29.994
+  },
+  {
+    "word": "why",
+    "start": 29.994,
+    "end": 30.18
+  },
+  {
+    "word": "did",
+    "start": 30.18,
+    "end": 30.367
+  },
+  {
+    "word": "he",
+    "start": 30.367,
+    "end": 30.491
+  },
+  {
+    "word": "stop?",
+    "start": 30.491,
+    "end": 31.05
+  },
+  {
+    "word": "In",
+    "start": 31.05,
+    "end": 31.174
+  },
+  {
+    "word": "the",
+    "start": 31.174,
+    "end": 31.36
+  },
+  {
+    "word": "late",
+    "start": 31.36,
+    "end": 31.609
+  },
+  {
+    "word": "nineteen",
+    "start": 31.609,
+    "end": 32.105
+  },
+  {
+    "word": "sixties,",
+    "start": 32.105,
+    "end": 32.664
+  },
+  {
+    "word": "the",
+    "start": 32.664,
+    "end": 32.851
+  },
+  {
+    "word": "San",
+    "start": 32.851,
+    "end": 33.037
+  },
+  {
+    "word": "Francisco",
+    "start": 33.037,
+    "end": 33.596
+  },
+  {
+    "word": "Bay",
+    "start": 33.596,
+    "end": 33.782
+  },
+  {
+    "word": "Area",
+    "start": 33.782,
+    "end": 34.031
+  },
+  {
+    "word": "was",
+    "start": 34.031,
+    "end": 34.217
+  },
+  {
+    "word": "a",
+    "start": 34.217,
+    "end": 34.341
+  },
+  {
+    "word": "place",
+    "start": 34.341,
+    "end": 34.652
+  },
+  {
+    "word": "of",
+    "start": 34.652,
+    "end": 34.776
+  },
+  {
+    "word": "change",
+    "start": 34.776,
+    "end": 35.148
+  },
+  {
+    "word": "and",
+    "start": 35.148,
+    "end": 35.335
+  },
+  {
+    "word": "anxiety.",
+    "start": 35.335,
+    "end": 36.08
+  },
+  {
+    "word": "Newspapers",
+    "start": 36.08,
+    "end": 36.701
+  },
+  {
+    "word": "were",
+    "start": 36.701,
+    "end": 36.949
+  },
+  {
+    "word": "thick",
+    "start": 36.949,
+    "end": 37.26
+  },
+  {
+    "word": "with",
+    "start": 37.26,
+    "end": 37.508
+  },
+  {
+    "word": "crime,",
+    "start": 37.508,
+    "end": 37.943
+  },
+  {
+    "word": "and",
+    "start": 37.943,
+    "end": 38.129
+  },
+  {
+    "word": "police",
+    "start": 38.129,
+    "end": 38.502
+  },
+  {
+    "word": "departments",
+    "start": 38.502,
+    "end": 39.185
+  },
+  {
+    "word": "in",
+    "start": 39.185,
+    "end": 39.309
+  },
+  {
+    "word": "small",
+    "start": 39.309,
+    "end": 39.619
+  },
+  {
+    "word": "counties",
+    "start": 39.619,
+    "end": 40.116
+  },
+  {
+    "word": "handled",
+    "start": 40.116,
+    "end": 40.551
+  },
+  {
+    "word": "serious",
+    "start": 40.551,
+    "end": 40.986
+  },
+  {
+    "word": "cases",
+    "start": 40.986,
+    "end": 41.296
+  },
+  {
+    "word": "with",
+    "start": 41.296,
+    "end": 41.545
+  },
+  {
+    "word": "few",
+    "start": 41.545,
+    "end": 41.731
+  },
+  {
+    "word": "resources.",
+    "start": 41.731,
+    "end": 42.6
+  },
+  {
+    "word": "The",
+    "start": 42.6,
+    "end": 42.787
+  },
+  {
+    "word": "Zodiac",
+    "start": 42.787,
+    "end": 43.159
+  },
+  {
+    "word": "cases",
+    "start": 43.159,
+    "end": 43.47
+  },
+  {
+    "word": "crossed",
+    "start": 43.47,
+    "end": 43.904
+  },
+  {
+    "word": "jurisdictions.",
+    "start": 43.904,
+    "end": 45.022
+  },
+  {
+    "word": "The",
+    "start": 45.022,
+    "end": 45.208
+  },
+  {
+    "word": "attacks",
+    "start": 45.208,
+    "end": 45.643
+  },
+  {
+    "word": "happened",
+    "start": 45.643,
+    "end": 46.14
+  },
+  {
+    "word": "in",
+    "start": 46.14,
+    "end": 46.264
+  },
+  {
+    "word": "Benicia,",
+    "start": 46.264,
+    "end": 46.823
+  },
+  {
+    "word": "Vallejo,",
+    "start": 46.823,
+    "end": 47.382
+  },
+  {
+    "word": "Lake",
+    "start": 47.382,
+    "end": 47.63
+  },
+  {
+    "word": "Berryessa",
+    "start": 47.63,
+    "end": 48.189
+  },
+  {
+    "word": "and",
+    "start": 48.189,
+    "end": 48.376
+  },
+  {
+    "word": "San",
+    "start": 48.376,
+    "end": 48.562
+  },
+  {
+    "word": "Francisco,",
+    "start": 48.562,
+    "end": 49.245
+  },
+  {
+    "word": "each",
+    "start": 49.245,
+    "end": 49.493
+  },
+  {
+    "word": "under",
+    "start": 49.493,
+    "end": 49.804
+  },
+  {
+    "word": "a",
+    "start": 49.804,
+    "end": 49.928
+  },
+  {
+    "word": "different",
+    "start": 49.928,
+    "end": 50.487
+  },
+  {
+    "word": "police",
+    "start": 50.487,
+    "end": 50.859
+  },
+  {
+    "word": "force,",
+    "start": 50.859,
+    "end": 51.294
+  },
+  {
+    "word": "and",
+    "start": 51.294,
+    "end": 51.48
+  },
+  {
+    "word": "early",
+    "start": 51.48,
+    "end": 51.791
+  },
+  {
+    "word": "cooperation",
+    "start": 51.791,
+    "end": 52.474
+  },
+  {
+    "word": "was",
+    "start": 52.474,
+    "end": 52.66
+  },
+  {
+    "word": "limited.",
+    "start": 52.66,
+    "end": 53.406
+  },
+  {
+    "word": "On",
+    "start": 53.406,
+    "end": 53.53
+  },
+  {
+    "word": "the",
+    "start": 53.53,
+    "end": 53.716
+  },
+  {
+    "word": "twentieth",
+    "start": 53.716,
+    "end": 54.275
+  },
+  {
+    "word": "of",
+    "start": 54.275,
+    "end": 54.399
+  },
+  {
+    "word": "December,",
+    "start": 54.399,
+    "end": 55.02
+  },
+  {
+    "word": "nineteen",
+    "start": 55.02,
+    "end": 55.517
+  },
+  {
+    "word": "sixty-eight,",
+    "start": 55.517,
+    "end": 56.262
+  },
+  {
+    "word": "two",
+    "start": 56.262,
+    "end": 56.448
+  },
+  {
+    "word": "teenagers,",
+    "start": 56.448,
+    "end": 57.132
+  },
+  {
+    "word": "David",
+    "start": 57.132,
+    "end": 57.442
+  },
+  {
+    "word": "Faraday",
+    "start": 57.442,
+    "end": 57.877
+  },
+  {
+    "word": "and",
+    "start": 57.877,
+    "end": 58.063
+  },
+  {
+    "word": "Betty",
+    "start": 58.063,
+    "end": 58.374
+  },
+  {
+    "word": "Lou",
+    "start": 58.374,
+    "end": 58.56
+  },
+  {
+    "word": "Jensen,",
+    "start": 58.56,
+    "end": 59.057
+  },
+  {
+    "word": "were",
+    "start": 59.057,
+    "end": 59.305
+  },
+  {
+    "word": "shot",
+    "start": 59.305,
+    "end": 59.553
+  },
+  {
+    "word": "dead",
+    "start": 59.553,
+    "end": 59.802
+  },
+  {
+    "word": "on",
+    "start": 59.802,
+    "end": 59.926
+  },
+  {
+    "word": "Lake",
+    "start": 59.926,
+    "end": 60.174
+  },
+  {
+    "word": "Herman",
+    "start": 60.174,
+    "end": 60.547
+  },
+  {
+    "word": "Road",
+    "start": 60.547,
+    "end": 60.795
+  },
+  {
+    "word": "near",
+    "start": 60.795,
+    "end": 61.044
+  },
+  {
+    "word": "Benicia.",
+    "start": 61.044,
+    "end": 61.789
+  },
+  {
+    "word": "It",
+    "start": 61.789,
+    "end": 61.913
+  },
+  {
+    "word": "is",
+    "start": 61.913,
+    "end": 62.037
+  },
+  {
+    "word": "the",
+    "start": 62.037,
+    "end": 62.224
+  },
+  {
+    "word": "first",
+    "start": 62.224,
+    "end": 62.534
+  },
+  {
+    "word": "attack",
+    "start": 62.534,
+    "end": 62.907
+  },
+  {
+    "word": "attributed",
+    "start": 62.907,
+    "end": 63.528
+  },
+  {
+    "word": "to",
+    "start": 63.528,
+    "end": 63.652
+  },
+  {
+    "word": "the",
+    "start": 63.652,
+    "end": 63.838
+  },
+  {
+    "word": "Zodiac.",
+    "start": 63.838,
+    "end": 64.521
+  },
+  {
+    "word": "On",
+    "start": 64.521,
+    "end": 64.646
+  },
+  {
+    "word": "the",
+    "start": 64.646,
+    "end": 64.832
+  },
+  {
+    "word": "fourth",
+    "start": 64.832,
+    "end": 65.204
+  },
+  {
+    "word": "of",
+    "start": 65.204,
+    "end": 65.329
+  },
+  {
+    "word": "July,",
+    "start": 65.329,
+    "end": 65.701
+  },
+  {
+    "word": "nineteen",
+    "start": 65.701,
+    "end": 66.198
+  },
+  {
+    "word": "sixty-nine,",
+    "start": 66.198,
+    "end": 66.881
+  },
+  {
+    "word": "Darlene",
+    "start": 66.881,
+    "end": 67.316
+  },
+  {
+    "word": "Ferrin",
+    "start": 67.316,
+    "end": 67.688
+  },
+  {
+    "word": "and",
+    "start": 67.688,
+    "end": 67.875
+  },
+  {
+    "word": "Michael",
+    "start": 67.875,
+    "end": 68.309
+  },
+  {
+    "word": "Mageau",
+    "start": 68.309,
+    "end": 68.682
+  },
+  {
+    "word": "were",
+    "start": 68.682,
+    "end": 68.93
+  },
+  {
+    "word": "shot",
+    "start": 68.93,
+    "end": 69.179
+  },
+  {
+    "word": "in",
+    "start": 69.179,
+    "end": 69.303
+  },
+  {
+    "word": "a",
+    "start": 69.303,
+    "end": 69.427
+  },
+  {
+    "word": "parking",
+    "start": 69.427,
+    "end": 69.862
+  },
+  {
+    "word": "lot",
+    "start": 69.862,
+    "end": 70.048
+  },
+  {
+    "word": "at",
+    "start": 70.048,
+    "end": 70.172
+  },
+  {
+    "word": "Blue",
+    "start": 70.172,
+    "end": 70.421
+  },
+  {
+    "word": "Rock",
+    "start": 70.421,
+    "end": 70.669
+  },
+  {
+    "word": "Springs",
+    "start": 70.669,
+    "end": 71.104
+  },
+  {
+    "word": "in",
+    "start": 71.104,
+    "end": 71.228
+  },
+  {
+    "word": "Vallejo.",
+    "start": 71.228,
+    "end": 71.973
+  },
+  {
+    "word": "Ferrin",
+    "start": 71.973,
+    "end": 72.346
+  },
+  {
+    "word": "died.",
+    "start": 72.346,
+    "end": 72.905
+  },
+  {
+    "word": "Mageau",
+    "start": 72.905,
+    "end": 73.277
+  },
+  {
+    "word": "survived.",
+    "start": 73.277,
+    "end": 74.085
+  },
+  {
+    "word": "A",
+    "start": 74.085,
+    "end": 74.209
+  },
+  {
+    "word": "man",
+    "start": 74.209,
+    "end": 74.395
+  },
+  {
+    "word": "later",
+    "start": 74.395,
+    "end": 74.706
+  },
+  {
+    "word": "phoned",
+    "start": 74.706,
+    "end": 75.078
+  },
+  {
+    "word": "police",
+    "start": 75.078,
+    "end": 75.451
+  },
+  {
+    "word": "and",
+    "start": 75.451,
+    "end": 75.637
+  },
+  {
+    "word": "claimed",
+    "start": 75.637,
+    "end": 76.072
+  },
+  {
+    "word": "the",
+    "start": 76.072,
+    "end": 76.258
+  },
+  {
+    "word": "attack.",
+    "start": 76.258,
+    "end": 76.941
+  },
+  {
+    "word": "On",
+    "start": 76.941,
+    "end": 77.065
+  },
+  {
+    "word": "the",
+    "start": 77.065,
+    "end": 77.252
+  },
+  {
+    "word": "twenty-seventh",
+    "start": 77.252,
+    "end": 78.059
+  },
+  {
+    "word": "of",
+    "start": 78.059,
+    "end": 78.183
+  },
+  {
+    "word": "September,",
+    "start": 78.183,
+    "end": 78.866
+  },
+  {
+    "word": "nineteen",
+    "start": 78.866,
+    "end": 79.363
+  },
+  {
+    "word": "sixty-nine,",
+    "start": 79.363,
+    "end": 80.046
+  },
+  {
+    "word": "a",
+    "start": 80.046,
+    "end": 80.17
+  },
+  {
+    "word": "hooded",
+    "start": 80.17,
+    "end": 80.543
+  },
+  {
+    "word": "man",
+    "start": 80.543,
+    "end": 80.729
+  },
+  {
+    "word": "approached",
+    "start": 80.729,
+    "end": 81.35
+  },
+  {
+    "word": "Bryan",
+    "start": 81.35,
+    "end": 81.661
+  },
+  {
+    "word": "Hartnell",
+    "start": 81.661,
+    "end": 82.158
+  },
+  {
+    "word": "and",
+    "start": 82.158,
+    "end": 82.344
+  },
+  {
+    "word": "Cecelia",
+    "start": 82.344,
+    "end": 82.779
+  },
+  {
+    "word": "Shepard",
+    "start": 82.779,
+    "end": 83.213
+  },
+  {
+    "word": "at",
+    "start": 83.213,
+    "end": 83.338
+  },
+  {
+    "word": "Lake",
+    "start": 83.338,
+    "end": 83.586
+  },
+  {
+    "word": "Berryessa",
+    "start": 83.586,
+    "end": 84.145
+  },
+  {
+    "word": "and",
+    "start": 84.145,
+    "end": 84.331
+  },
+  {
+    "word": "tied",
+    "start": 84.331,
+    "end": 84.58
+  },
+  {
+    "word": "them",
+    "start": 84.58,
+    "end": 84.828
+  },
+  {
+    "word": "up.",
+    "start": 84.828,
+    "end": 85.263
+  },
+  {
+    "word": "He",
+    "start": 85.263,
+    "end": 85.387
+  },
+  {
+    "word": "stabbed",
+    "start": 85.387,
+    "end": 85.822
+  },
+  {
+    "word": "them",
+    "start": 85.822,
+    "end": 86.07
+  },
+  {
+    "word": "both.",
+    "start": 86.07,
+    "end": 86.629
+  },
+  {
+    "word": "Hartnell",
+    "start": 86.629,
+    "end": 87.126
+  },
+  {
+    "word": "survived.",
+    "start": 87.126,
+    "end": 87.933
+  },
+  {
+    "word": "Shepard",
+    "start": 87.933,
+    "end": 88.368
+  },
+  {
+    "word": "died",
+    "start": 88.368,
+    "end": 88.616
+  },
+  {
+    "word": "two",
+    "start": 88.616,
+    "end": 88.802
+  },
+  {
+    "word": "days",
+    "start": 88.802,
+    "end": 89.051
+  },
+  {
+    "word": "later.",
+    "start": 89.051,
+    "end": 89.672
+  },
+  {
+    "word": "The",
+    "start": 89.672,
+    "end": 89.858
+  },
+  {
+    "word": "attacker",
+    "start": 89.858,
+    "end": 90.355
+  },
+  {
+    "word": "wore",
+    "start": 90.355,
+    "end": 90.603
+  },
+  {
+    "word": "a",
+    "start": 90.603,
+    "end": 90.727
+  },
+  {
+    "word": "dark",
+    "start": 90.727,
+    "end": 90.976
+  },
+  {
+    "word": "hooded",
+    "start": 90.976,
+    "end": 91.348
+  },
+  {
+    "word": "costume",
+    "start": 91.348,
+    "end": 91.783
+  },
+  {
+    "word": "with",
+    "start": 91.783,
+    "end": 92.031
+  },
+  {
+    "word": "a",
+    "start": 92.031,
+    "end": 92.156
+  },
+  {
+    "word": "crossed",
+    "start": 92.156,
+    "end": 92.59
+  },
+  {
+    "word": "circle",
+    "start": 92.59,
+    "end": 92.963
+  },
+  {
+    "word": "on",
+    "start": 92.963,
+    "end": 93.087
+  },
+  {
+    "word": "the",
+    "start": 93.087,
+    "end": 93.273
+  },
+  {
+    "word": "chest.",
+    "start": 93.273,
+    "end": 93.894
+  },
+  {
+    "word": "He",
+    "start": 93.894,
+    "end": 94.019
+  },
+  {
+    "word": "told",
+    "start": 94.019,
+    "end": 94.267
+  },
+  {
+    "word": "the",
+    "start": 94.267,
+    "end": 94.453
+  },
+  {
+    "word": "couple",
+    "start": 94.453,
+    "end": 94.826
+  },
+  {
+    "word": "he",
+    "start": 94.826,
+    "end": 94.95
+  },
+  {
+    "word": "was",
+    "start": 94.95,
+    "end": 95.136
+  },
+  {
+    "word": "an",
+    "start": 95.136,
+    "end": 95.261
+  },
+  {
+    "word": "escaped",
+    "start": 95.261,
+    "end": 95.695
+  },
+  {
+    "word": "convict",
+    "start": 95.695,
+    "end": 96.13
+  },
+  {
+    "word": "who",
+    "start": 96.13,
+    "end": 96.316
+  },
+  {
+    "word": "needed",
+    "start": 96.316,
+    "end": 96.689
+  },
+  {
+    "word": "money",
+    "start": 96.689,
+    "end": 96.999
+  },
+  {
+    "word": "and",
+    "start": 96.999,
+    "end": 97.186
+  },
+  {
+    "word": "a",
+    "start": 97.186,
+    "end": 97.31
+  },
+  {
+    "word": "car,",
+    "start": 97.31,
+    "end": 97.62
+  },
+  {
+    "word": "and",
+    "start": 97.62,
+    "end": 97.807
+  },
+  {
+    "word": "then",
+    "start": 97.807,
+    "end": 98.055
+  },
+  {
+    "word": "he",
+    "start": 98.055,
+    "end": 98.179
+  },
+  {
+    "word": "bound",
+    "start": 98.179,
+    "end": 98.49
+  },
+  {
+    "word": "them",
+    "start": 98.49,
+    "end": 98.738
+  },
+  {
+    "word": "with",
+    "start": 98.738,
+    "end": 98.987
+  },
+  {
+    "word": "cord.",
+    "start": 98.987,
+    "end": 99.546
+  },
+  {
+    "word": "A",
+    "start": 99.546,
+    "end": 99.67
+  },
+  {
+    "word": "man",
+    "start": 99.67,
+    "end": 99.856
+  },
+  {
+    "word": "later",
+    "start": 99.856,
+    "end": 100.167
+  },
+  {
+    "word": "telephoned",
+    "start": 100.167,
+    "end": 100.787
+  },
+  {
+    "word": "police",
+    "start": 100.787,
+    "end": 101.16
+  },
+  {
+    "word": "in",
+    "start": 101.16,
+    "end": 101.284
+  },
+  {
+    "word": "Napa",
+    "start": 101.284,
+    "end": 101.533
+  },
+  {
+    "word": "to",
+    "start": 101.533,
+    "end": 101.657
+  },
+  {
+    "word": "report",
+    "start": 101.657,
+    "end": 102.029
+  },
+  {
+    "word": "the",
+    "start": 102.029,
+    "end": 102.216
+  },
+  {
+    "word": "attack.",
+    "start": 102.216,
+    "end": 102.899
+  },
+  {
+    "word": "The",
+    "start": 102.899,
+    "end": 103.085
+  },
+  {
+    "word": "receiver",
+    "start": 103.085,
+    "end": 103.582
+  },
+  {
+    "word": "was",
+    "start": 103.582,
+    "end": 103.768
+  },
+  {
+    "word": "afterwards",
+    "start": 103.768,
+    "end": 104.389
+  },
+  {
+    "word": "found",
+    "start": 104.389,
+    "end": 104.7
+  },
+  {
+    "word": "hanging",
+    "start": 104.7,
+    "end": 105.134
+  },
+  {
+    "word": "off",
+    "start": 105.134,
+    "end": 105.321
+  },
+  {
+    "word": "the",
+    "start": 105.321,
+    "end": 105.507
+  },
+  {
+    "word": "hook,",
+    "start": 105.507,
+    "end": 105.88
+  },
+  {
+    "word": "and",
+    "start": 105.88,
+    "end": 106.066
+  },
+  {
+    "word": "investigators",
+    "start": 106.066,
+    "end": 106.873
+  },
+  {
+    "word": "lifted",
+    "start": 106.873,
+    "end": 107.246
+  },
+  {
+    "word": "prints",
+    "start": 107.246,
+    "end": 107.618
+  },
+  {
+    "word": "from",
+    "start": 107.618,
+    "end": 107.867
+  },
+  {
+    "word": "the",
+    "start": 107.867,
+    "end": 108.053
+  },
+  {
+    "word": "phone,",
+    "start": 108.053,
+    "end": 108.488
+  },
+  {
+    "word": "but",
+    "start": 108.488,
+    "end": 108.674
+  },
+  {
+    "word": "they",
+    "start": 108.674,
+    "end": 108.923
+  },
+  {
+    "word": "did",
+    "start": 108.923,
+    "end": 109.109
+  },
+  {
+    "word": "not",
+    "start": 109.109,
+    "end": 109.295
+  },
+  {
+    "word": "lead",
+    "start": 109.295,
+    "end": 109.544
+  },
+  {
+    "word": "to",
+    "start": 109.544,
+    "end": 109.668
+  },
+  {
+    "word": "a",
+    "start": 109.668,
+    "end": 109.792
+  },
+  {
+    "word": "suspect.",
+    "start": 109.792,
+    "end": 110.537
+  },
+  {
+    "word": "At",
+    "start": 110.537,
+    "end": 110.661
+  },
+  {
+    "word": "the",
+    "start": 110.661,
+    "end": 110.848
+  },
+  {
+    "word": "lake,",
+    "start": 110.848,
+    "end": 111.22
+  },
+  {
+    "word": "the",
+    "start": 111.22,
+    "end": 111.407
+  },
+  {
+    "word": "attacker",
+    "start": 111.407,
+    "end": 111.903
+  },
+  {
+    "word": "left",
+    "start": 111.903,
+    "end": 112.152
+  },
+  {
+    "word": "a",
+    "start": 112.152,
+    "end": 112.276
+  },
+  {
+    "word": "message",
+    "start": 112.276,
+    "end": 112.711
+  },
+  {
+    "word": "on",
+    "start": 112.711,
+    "end": 112.835
+  },
+  {
+    "word": "the",
+    "start": 112.835,
+    "end": 113.021
+  },
+  {
+    "word": "door",
+    "start": 113.021,
+    "end": 113.269
+  },
+  {
+    "word": "of",
+    "start": 113.269,
+    "end": 113.394
+  },
+  {
+    "word": "the",
+    "start": 113.394,
+    "end": 113.58
+  },
+  {
+    "word": "victims'",
+    "start": 113.58,
+    "end": 114.015
+  },
+  {
+    "word": "car.",
+    "start": 114.015,
+    "end": 114.511
+  },
+  {
+    "word": "It",
+    "start": 114.511,
+    "end": 114.636
+  },
+  {
+    "word": "listed",
+    "start": 114.636,
+    "end": 115.008
+  },
+  {
+    "word": "the",
+    "start": 115.008,
+    "end": 115.195
+  },
+  {
+    "word": "dates",
+    "start": 115.195,
+    "end": 115.505
+  },
+  {
+    "word": "of",
+    "start": 115.505,
+    "end": 115.629
+  },
+  {
+    "word": "earlier",
+    "start": 115.629,
+    "end": 116.064
+  },
+  {
+    "word": "attacks,",
+    "start": 116.064,
+    "end": 116.623
+  },
+  {
+    "word": "and",
+    "start": 116.623,
+    "end": 116.809
+  },
+  {
+    "word": "it",
+    "start": 116.809,
+    "end": 116.933
+  },
+  {
+    "word": "was",
+    "start": 116.933,
+    "end": 117.12
+  },
+  {
+    "word": "signed",
+    "start": 117.12,
+    "end": 117.492
+  },
+  {
+    "word": "with",
+    "start": 117.492,
+    "end": 117.741
+  },
+  {
+    "word": "a",
+    "start": 117.741,
+    "end": 117.865
+  },
+  {
+    "word": "circle",
+    "start": 117.865,
+    "end": 118.237
+  },
+  {
+    "word": "crossed",
+    "start": 118.237,
+    "end": 118.672
+  },
+  {
+    "word": "by",
+    "start": 118.672,
+    "end": 118.796
+  },
+  {
+    "word": "a",
+    "start": 118.796,
+    "end": 118.921
+  },
+  {
+    "word": "vertical",
+    "start": 118.921,
+    "end": 119.417
+  },
+  {
+    "word": "and",
+    "start": 119.417,
+    "end": 119.604
+  },
+  {
+    "word": "horizontal",
+    "start": 119.604,
+    "end": 120.225
+  },
+  {
+    "word": "line.",
+    "start": 120.225,
+    "end": 120.784
+  },
+  {
+    "word": "On",
+    "start": 120.784,
+    "end": 120.908
+  },
+  {
+    "word": "the",
+    "start": 120.908,
+    "end": 121.094
+  },
+  {
+    "word": "eleventh",
+    "start": 121.094,
+    "end": 121.591
+  },
+  {
+    "word": "of",
+    "start": 121.591,
+    "end": 121.715
+  },
+  {
+    "word": "October,",
+    "start": 121.715,
+    "end": 122.274
+  },
+  {
+    "word": "nineteen",
+    "start": 122.274,
+    "end": 122.771
+  },
+  {
+    "word": "sixty-nine,",
+    "start": 122.771,
+    "end": 123.454
+  },
+  {
+    "word": "taxi",
+    "start": 123.454,
+    "end": 123.702
+  },
+  {
+    "word": "driver",
+    "start": 123.702,
+    "end": 124.075
+  },
+  {
+    "word": "Paul",
+    "start": 124.075,
+    "end": 124.323
+  },
+  {
+    "word": "Stine",
+    "start": 124.323,
+    "end": 124.634
+  },
+  {
+    "word": "was",
+    "start": 124.634,
+    "end": 124.82
+  },
+  {
+    "word": "shot",
+    "start": 124.82,
+    "end": 125.068
+  },
+  {
+    "word": "in",
+    "start": 125.068,
+    "end": 125.193
+  },
+  {
+    "word": "the",
+    "start": 125.193,
+    "end": 125.379
+  },
+  {
+    "word": "Presidio",
+    "start": 125.379,
+    "end": 125.876
+  },
+  {
+    "word": "Heights",
+    "start": 125.876,
+    "end": 126.31
+  },
+  {
+    "word": "district",
+    "start": 126.31,
+    "end": 126.807
+  },
+  {
+    "word": "of",
+    "start": 126.807,
+    "end": 126.931
+  },
+  {
+    "word": "San",
+    "start": 126.931,
+    "end": 127.118
+  },
+  {
+    "word": "Francisco.",
+    "start": 127.118,
+    "end": 127.987
+  },
+  {
+    "word": "Witnesses",
+    "start": 127.987,
+    "end": 128.546
+  },
+  {
+    "word": "described",
+    "start": 128.546,
+    "end": 129.105
+  },
+  {
+    "word": "a",
+    "start": 129.105,
+    "end": 129.229
+  },
+  {
+    "word": "man",
+    "start": 129.229,
+    "end": 129.415
+  },
+  {
+    "word": "walking",
+    "start": 129.415,
+    "end": 129.85
+  },
+  {
+    "word": "away",
+    "start": 129.85,
+    "end": 130.098
+  },
+  {
+    "word": "from",
+    "start": 130.098,
+    "end": 130.347
+  },
+  {
+    "word": "the",
+    "start": 130.347,
+    "end": 130.533
+  },
+  {
+    "word": "area.",
+    "start": 130.533,
+    "end": 131.092
+  },
+  {
+    "word": "Soon",
+    "start": 131.092,
+    "end": 131.34
+  },
+  {
+    "word": "after,",
+    "start": 131.34,
+    "end": 131.775
+  },
+  {
+    "word": "a",
+    "start": 131.775,
+    "end": 131.899
+  },
+  {
+    "word": "letter",
+    "start": 131.899,
+    "end": 132.272
+  },
+  {
+    "word": "to",
+    "start": 132.272,
+    "end": 132.396
+  },
+  {
+    "word": "the",
+    "start": 132.396,
+    "end": 132.582
+  },
+  {
+    "word": "Chronicle",
+    "start": 132.582,
+    "end": 133.141
+  },
+  {
+    "word": "enclosed",
+    "start": 133.141,
+    "end": 133.638
+  },
+  {
+    "word": "a",
+    "start": 133.638,
+    "end": 133.762
+  },
+  {
+    "word": "piece",
+    "start": 133.762,
+    "end": 134.073
+  },
+  {
+    "word": "of",
+    "start": 134.073,
+    "end": 134.197
+  },
+  {
+    "word": "the",
+    "start": 134.197,
+    "end": 134.383
+  },
+  {
+    "word": "driver's",
+    "start": 134.383,
+    "end": 134.818
+  },
+  {
+    "word": "shirt.",
+    "start": 134.818,
+    "end": 135.439
+  },
+  {
+    "word": "Police",
+    "start": 135.439,
+    "end": 135.812
+  },
+  {
+    "word": "and",
+    "start": 135.812,
+    "end": 135.998
+  },
+  {
+    "word": "the",
+    "start": 135.998,
+    "end": 136.184
+  },
+  {
+    "word": "press",
+    "start": 136.184,
+    "end": 136.495
+  },
+  {
+    "word": "received",
+    "start": 136.495,
+    "end": 136.992
+  },
+  {
+    "word": "a",
+    "start": 136.992,
+    "end": 137.116
+  },
+  {
+    "word": "stream",
+    "start": 137.116,
+    "end": 137.488
+  },
+  {
+    "word": "of",
+    "start": 137.488,
+    "end": 137.613
+  },
+  {
+    "word": "letters,",
+    "start": 137.613,
+    "end": 138.171
+  },
+  {
+    "word": "many",
+    "start": 138.171,
+    "end": 138.42
+  },
+  {
+    "word": "signed",
+    "start": 138.42,
+    "end": 138.792
+  },
+  {
+    "word": "with",
+    "start": 138.792,
+    "end": 139.041
+  },
+  {
+    "word": "the",
+    "start": 139.041,
+    "end": 139.227
+  },
+  {
+    "word": "same",
+    "start": 139.227,
+    "end": 139.475
+  },
+  {
+    "word": "crossed",
+    "start": 139.475,
+    "end": 139.91
+  },
+  {
+    "word": "circle.",
+    "start": 139.91,
+    "end": 140.593
+  },
+  {
+    "word": "Some",
+    "start": 140.593,
+    "end": 140.842
+  },
+  {
+    "word": "carried",
+    "start": 140.842,
+    "end": 141.276
+  },
+  {
+    "word": "ciphers.",
+    "start": 141.276,
+    "end": 142.022
+  },
+  {
+    "word": "Others",
+    "start": 142.022,
+    "end": 142.394
+  },
+  {
+    "word": "mocked",
+    "start": 142.394,
+    "end": 142.767
+  },
+  {
+    "word": "the",
+    "start": 142.767,
+    "end": 142.953
+  },
+  {
+    "word": "police,",
+    "start": 142.953,
+    "end": 143.45
+  },
+  {
+    "word": "and",
+    "start": 143.45,
+    "end": 143.636
+  },
+  {
+    "word": "one",
+    "start": 143.636,
+    "end": 143.822
+  },
+  {
+    "word": "threatened",
+    "start": 143.822,
+    "end": 144.443
+  },
+  {
+    "word": "to",
+    "start": 144.443,
+    "end": 144.568
+  },
+  {
+    "word": "shoot",
+    "start": 144.568,
+    "end": 144.878
+  },
+  {
+    "word": "children",
+    "start": 144.878,
+    "end": 145.375
+  },
+  {
+    "word": "on",
+    "start": 145.375,
+    "end": 145.499
+  },
+  {
+    "word": "a",
+    "start": 145.499,
+    "end": 145.623
+  },
+  {
+    "word": "school",
+    "start": 145.623,
+    "end": 145.996
+  },
+  {
+    "word": "bus.",
+    "start": 145.996,
+    "end": 146.493
+  },
+  {
+    "word": "According",
+    "start": 146.493,
+    "end": 147.052
+  },
+  {
+    "word": "to",
+    "start": 147.052,
+    "end": 147.176
+  },
+  {
+    "word": "widely",
+    "start": 147.176,
+    "end": 147.548
+  },
+  {
+    "word": "repeated",
+    "start": 147.548,
+    "end": 148.045
+  },
+  {
+    "word": "accounts,",
+    "start": 148.045,
+    "end": 148.666
+  },
+  {
+    "word": "a",
+    "start": 148.666,
+    "end": 148.79
+  },
+  {
+    "word": "dispatch",
+    "start": 148.79,
+    "end": 149.287
+  },
+  {
+    "word": "description",
+    "start": 149.287,
+    "end": 149.97
+  },
+  {
+    "word": "of",
+    "start": 149.97,
+    "end": 150.095
+  },
+  {
+    "word": "the",
+    "start": 150.095,
+    "end": 150.281
+  },
+  {
+    "word": "suspect",
+    "start": 150.281,
+    "end": 150.716
+  },
+  {
+    "word": "in",
+    "start": 150.716,
+    "end": 150.84
+  },
+  {
+    "word": "the",
+    "start": 150.84,
+    "end": 151.026
+  },
+  {
+    "word": "Stine",
+    "start": 151.026,
+    "end": 151.336
+  },
+  {
+    "word": "shooting",
+    "start": 151.336,
+    "end": 151.833
+  },
+  {
+    "word": "was",
+    "start": 151.833,
+    "end": 152.02
+  },
+  {
+    "word": "wrong,",
+    "start": 152.02,
+    "end": 152.454
+  },
+  {
+    "word": "and",
+    "start": 152.454,
+    "end": 152.641
+  },
+  {
+    "word": "two",
+    "start": 152.641,
+    "end": 152.827
+  },
+  {
+    "word": "officers",
+    "start": 152.827,
+    "end": 153.324
+  },
+  {
+    "word": "who",
+    "start": 153.324,
+    "end": 153.51
+  },
+  {
+    "word": "passed",
+    "start": 153.51,
+    "end": 153.883
+  },
+  {
+    "word": "a",
+    "start": 153.883,
+    "end": 154.007
+  },
+  {
+    "word": "man",
+    "start": 154.007,
+    "end": 154.193
+  },
+  {
+    "word": "walking",
+    "start": 154.193,
+    "end": 154.628
+  },
+  {
+    "word": "away",
+    "start": 154.628,
+    "end": 154.876
+  },
+  {
+    "word": "from",
+    "start": 154.876,
+    "end": 155.125
+  },
+  {
+    "word": "the",
+    "start": 155.125,
+    "end": 155.311
+  },
+  {
+    "word": "area",
+    "start": 155.311,
+    "end": 155.559
+  },
+  {
+    "word": "did",
+    "start": 155.559,
+    "end": 155.746
+  },
+  {
+    "word": "not",
+    "start": 155.746,
+    "end": 155.932
+  },
+  {
+    "word": "stop",
+    "start": 155.932,
+    "end": 156.18
+  },
+  {
+    "word": "him.",
+    "start": 156.18,
+    "end": 156.677
+  },
+  {
+    "word": "A",
+    "start": 156.677,
+    "end": 156.801
+  },
+  {
+    "word": "brief",
+    "start": 156.801,
+    "end": 157.112
+  },
+  {
+    "word": "moment",
+    "start": 157.112,
+    "end": 157.484
+  },
+  {
+    "word": "may",
+    "start": 157.484,
+    "end": 157.671
+  },
+  {
+    "word": "have",
+    "start": 157.671,
+    "end": 157.919
+  },
+  {
+    "word": "cost",
+    "start": 157.919,
+    "end": 158.167
+  },
+  {
+    "word": "the",
+    "start": 158.167,
+    "end": 158.354
+  },
+  {
+    "word": "investigation",
+    "start": 158.354,
+    "end": 159.161
+  },
+  {
+    "word": "its",
+    "start": 159.161,
+    "end": 159.347
+  },
+  {
+    "word": "best",
+    "start": 159.347,
+    "end": 159.596
+  },
+  {
+    "word": "chance.",
+    "start": 159.596,
+    "end": 160.279
+  },
+  {
+    "word": "The",
+    "start": 160.279,
+    "end": 160.465
+  },
+  {
+    "word": "confirmed",
+    "start": 160.465,
+    "end": 161.024
+  },
+  {
+    "word": "victims",
+    "start": 161.024,
+    "end": 161.459
+  },
+  {
+    "word": "number",
+    "start": 161.459,
+    "end": 161.831
+  },
+  {
+    "word": "five.",
+    "start": 161.831,
+    "end": 162.39
+  },
+  {
+    "word": "The",
+    "start": 162.39,
+    "end": 162.577
+  },
+  {
+    "word": "writer",
+    "start": 162.577,
+    "end": 162.949
+  },
+  {
+    "word": "claimed",
+    "start": 162.949,
+    "end": 163.384
+  },
+  {
+    "word": "thirty-seven.",
+    "start": 163.384,
+    "end": 164.377
+  },
+  {
+    "word": "The",
+    "start": 164.377,
+    "end": 164.564
+  },
+  {
+    "word": "last",
+    "start": 164.564,
+    "end": 164.812
+  },
+  {
+    "word": "letters",
+    "start": 164.812,
+    "end": 165.247
+  },
+  {
+    "word": "believed",
+    "start": 165.247,
+    "end": 165.744
+  },
+  {
+    "word": "to",
+    "start": 165.744,
+    "end": 165.868
+  },
+  {
+    "word": "be",
+    "start": 165.868,
+    "end": 165.992
+  },
+  {
+    "word": "genuine",
+    "start": 165.992,
+    "end": 166.427
+  },
+  {
+    "word": "arrived",
+    "start": 166.427,
+    "end": 166.861
+  },
+  {
+    "word": "in",
+    "start": 166.861,
+    "end": 166.986
+  },
+  {
+    "word": "the",
+    "start": 166.986,
+    "end": 167.172
+  },
+  {
+    "word": "first",
+    "start": 167.172,
+    "end": 167.482
+  },
+  {
+    "word": "half",
+    "start": 167.482,
+    "end": 167.731
+  },
+  {
+    "word": "of",
+    "start": 167.731,
+    "end": 167.855
+  },
+  {
+    "word": "the",
+    "start": 167.855,
+    "end": 168.041
+  },
+  {
+    "word": "nineteen",
+    "start": 168.041,
+    "end": 168.538
+  },
+  {
+    "word": "seventies,",
+    "start": 168.538,
+    "end": 169.221
+  },
+  {
+    "word": "and",
+    "start": 169.221,
+    "end": 169.407
+  },
+  {
+    "word": "the",
+    "start": 169.407,
+    "end": 169.594
+  },
+  {
+    "word": "Zodiac",
+    "start": 169.594,
+    "end": 169.966
+  },
+  {
+    "word": "then",
+    "start": 169.966,
+    "end": 170.215
+  },
+  {
+    "word": "went",
+    "start": 170.215,
+    "end": 170.463
+  },
+  {
+    "word": "silent.",
+    "start": 170.463,
+    "end": 171.146
+  },
+  {
+    "word": "Investigators",
+    "start": 171.146,
+    "end": 171.954
+  },
+  {
+    "word": "had",
+    "start": 171.954,
+    "end": 172.14
+  },
+  {
+    "word": "few",
+    "start": 172.14,
+    "end": 172.326
+  },
+  {
+    "word": "leads.",
+    "start": 172.326,
+    "end": 172.947
+  },
+  {
+    "word": "Witness",
+    "start": 172.947,
+    "end": 173.382
+  },
+  {
+    "word": "descriptions",
+    "start": 173.382,
+    "end": 174.127
+  },
+  {
+    "word": "varied,",
+    "start": 174.127,
+    "end": 174.624
+  },
+  {
+    "word": "and",
+    "start": 174.624,
+    "end": 174.81
+  },
+  {
+    "word": "the",
+    "start": 174.81,
+    "end": 174.996
+  },
+  {
+    "word": "letters",
+    "start": 174.996,
+    "end": 175.431
+  },
+  {
+    "word": "offered",
+    "start": 175.431,
+    "end": 175.866
+  },
+  {
+    "word": "no",
+    "start": 175.866,
+    "end": 175.99
+  },
+  {
+    "word": "clear",
+    "start": 175.99,
+    "end": 176.3
+  },
+  {
+    "word": "name.",
+    "start": 176.3,
+    "end": 176.859
+  },
+  {
+    "word": "The",
+    "start": 176.859,
+    "end": 177.046
+  },
+  {
+    "word": "Vallejo",
+    "start": 177.046,
+    "end": 177.48
+  },
+  {
+    "word": "police",
+    "start": 177.48,
+    "end": 177.853
+  },
+  {
+    "word": "chief",
+    "start": 177.853,
+    "end": 178.163
+  },
+  {
+    "word": "and",
+    "start": 178.163,
+    "end": 178.35
+  },
+  {
+    "word": "the",
+    "start": 178.35,
+    "end": 178.536
+  },
+  {
+    "word": "San",
+    "start": 178.536,
+    "end": 178.722
+  },
+  {
+    "word": "Francisco",
+    "start": 178.722,
+    "end": 179.281
+  },
+  {
+    "word": "inspectors",
+    "start": 179.281,
+    "end": 179.902
+  },
+  {
+    "word": "were",
+    "start": 179.902,
+    "end": 180.151
+  },
+  {
+    "word": "among",
+    "start": 180.151,
+    "end": 180.461
+  },
+  {
+    "word": "the",
+    "start": 180.461,
+    "end": 180.647
+  },
+  {
+    "word": "investigators,",
+    "start": 180.647,
+    "end": 181.579
+  },
+  {
+    "word": "working",
+    "start": 181.579,
+    "end": 182.014
+  },
+  {
+    "word": "in",
+    "start": 182.014,
+    "end": 182.138
+  },
+  {
+    "word": "separate",
+    "start": 182.138,
+    "end": 182.635
+  },
+  {
+    "word": "jurisdictions.",
+    "start": 182.635,
+    "end": 183.752
+  },
+  {
+    "word": "The",
+    "start": 183.752,
+    "end": 183.939
+  },
+  {
+    "word": "first",
+    "start": 183.939,
+    "end": 184.249
+  },
+  {
+    "word": "cipher,",
+    "start": 184.249,
+    "end": 184.746
+  },
+  {
+    "word": "called",
+    "start": 184.746,
+    "end": 185.119
+  },
+  {
+    "word": "the",
+    "start": 185.119,
+    "end": 185.305
+  },
+  {
+    "word": "Z408,",
+    "start": 185.305,
+    "end": 185.678
+  },
+  {
+    "word": "was",
+    "start": 185.678,
+    "end": 185.864
+  },
+  {
+    "word": "solved",
+    "start": 185.864,
+    "end": 186.236
+  },
+  {
+    "word": "by",
+    "start": 186.236,
+    "end": 186.361
+  },
+  {
+    "word": "a",
+    "start": 186.361,
+    "end": 186.485
+  },
+  {
+    "word": "schoolteacher,",
+    "start": 186.485,
+    "end": 187.416
+  },
+  {
+    "word": "Donald",
+    "start": 187.416,
+    "end": 187.789
+  },
+  {
+    "word": "Harden,",
+    "start": 187.789,
+    "end": 188.286
+  },
+  {
+    "word": "and",
+    "start": 188.286,
+    "end": 188.472
+  },
+  {
+    "word": "his",
+    "start": 188.472,
+    "end": 188.658
+  },
+  {
+    "word": "wife",
+    "start": 188.658,
+    "end": 188.907
+  },
+  {
+    "word": "Bettye,",
+    "start": 188.907,
+    "end": 189.403
+  },
+  {
+    "word": "in",
+    "start": 189.403,
+    "end": 189.528
+  },
+  {
+    "word": "Salinas,",
+    "start": 189.528,
+    "end": 190.087
+  },
+  {
+    "word": "within",
+    "start": 190.087,
+    "end": 190.459
+  },
+  {
+    "word": "about",
+    "start": 190.459,
+    "end": 190.77
+  },
+  {
+    "word": "a",
+    "start": 190.77,
+    "end": 190.894
+  },
+  {
+    "word": "week.",
+    "start": 190.894,
+    "end": 191.453
+  },
+  {
+    "word": "The",
+    "start": 191.453,
+    "end": 191.639
+  },
+  {
+    "word": "plain",
+    "start": 191.639,
+    "end": 191.95
+  },
+  {
+    "word": "text",
+    "start": 191.95,
+    "end": 192.198
+  },
+  {
+    "word": "described",
+    "start": 192.198,
+    "end": 192.757
+  },
+  {
+    "word": "the",
+    "start": 192.757,
+    "end": 192.943
+  },
+  {
+    "word": "writer's",
+    "start": 192.943,
+    "end": 193.378
+  },
+  {
+    "word": "pleasure",
+    "start": 193.378,
+    "end": 193.875
+  },
+  {
+    "word": "in",
+    "start": 193.875,
+    "end": 193.999
+  },
+  {
+    "word": "killing,",
+    "start": 193.999,
+    "end": 194.558
+  },
+  {
+    "word": "and",
+    "start": 194.558,
+    "end": 194.744
+  },
+  {
+    "word": "it",
+    "start": 194.744,
+    "end": 194.868
+  },
+  {
+    "word": "ended",
+    "start": 194.868,
+    "end": 195.179
+  },
+  {
+    "word": "with",
+    "start": 195.179,
+    "end": 195.427
+  },
+  {
+    "word": "a",
+    "start": 195.427,
+    "end": 195.551
+  },
+  {
+    "word": "string",
+    "start": 195.551,
+    "end": 195.924
+  },
+  {
+    "word": "of",
+    "start": 195.924,
+    "end": 196.048
+  },
+  {
+    "word": "nonsense",
+    "start": 196.048,
+    "end": 196.545
+  },
+  {
+    "word": "symbols.",
+    "start": 196.545,
+    "end": 197.29
+  },
+  {
+    "word": "The",
+    "start": 197.29,
+    "end": 197.476
+  },
+  {
+    "word": "signature",
+    "start": 197.476,
+    "end": 198.035
+  },
+  {
+    "word": "symbol",
+    "start": 198.035,
+    "end": 198.408
+  },
+  {
+    "word": "and",
+    "start": 198.408,
+    "end": 198.594
+  },
+  {
+    "word": "the",
+    "start": 198.594,
+    "end": 198.781
+  },
+  {
+    "word": "name",
+    "start": 198.781,
+    "end": 199.029
+  },
+  {
+    "word": "Zodiac",
+    "start": 199.029,
+    "end": 199.402
+  },
+  {
+    "word": "were",
+    "start": 199.402,
+    "end": 199.65
+  },
+  {
+    "word": "chosen",
+    "start": 199.65,
+    "end": 200.023
+  },
+  {
+    "word": "by",
+    "start": 200.023,
+    "end": 200.147
+  },
+  {
+    "word": "the",
+    "start": 200.147,
+    "end": 200.333
+  },
+  {
+    "word": "writer.",
+    "start": 200.333,
+    "end": 201.016
+  },
+  {
+    "word": "The",
+    "start": 201.016,
+    "end": 201.202
+  },
+  {
+    "word": "letters",
+    "start": 201.202,
+    "end": 201.637
+  },
+  {
+    "word": "also",
+    "start": 201.637,
+    "end": 201.885
+  },
+  {
+    "word": "used",
+    "start": 201.885,
+    "end": 202.134
+  },
+  {
+    "word": "phrases",
+    "start": 202.134,
+    "end": 202.569
+  },
+  {
+    "word": "and",
+    "start": 202.569,
+    "end": 202.755
+  },
+  {
+    "word": "misspellings",
+    "start": 202.755,
+    "end": 203.5
+  },
+  {
+    "word": "that",
+    "start": 203.5,
+    "end": 203.748
+  },
+  {
+    "word": "investigators",
+    "start": 203.748,
+    "end": 204.556
+  },
+  {
+    "word": "studied",
+    "start": 204.556,
+    "end": 204.99
+  },
+  {
+    "word": "for",
+    "start": 204.99,
+    "end": 205.177
+  },
+  {
+    "word": "clues,",
+    "start": 205.177,
+    "end": 205.611
+  },
+  {
+    "word": "and",
+    "start": 205.611,
+    "end": 205.798
+  },
+  {
+    "word": "handwriting",
+    "start": 205.798,
+    "end": 206.481
+  },
+  {
+    "word": "experts",
+    "start": 206.481,
+    "end": 206.916
+  },
+  {
+    "word": "compared",
+    "start": 206.916,
+    "end": 207.412
+  },
+  {
+    "word": "them",
+    "start": 207.412,
+    "end": 207.661
+  },
+  {
+    "word": "with",
+    "start": 207.661,
+    "end": 207.909
+  },
+  {
+    "word": "those",
+    "start": 207.909,
+    "end": 208.22
+  },
+  {
+    "word": "of",
+    "start": 208.22,
+    "end": 208.344
+  },
+  {
+    "word": "many",
+    "start": 208.344,
+    "end": 208.592
+  },
+  {
+    "word": "suspects.",
+    "start": 208.592,
+    "end": 209.4
+  },
+  {
+    "word": "The",
+    "start": 209.4,
+    "end": 209.586
+  },
+  {
+    "word": "main",
+    "start": 209.586,
+    "end": 209.834
+  },
+  {
+    "word": "suspect",
+    "start": 209.834,
+    "end": 210.269
+  },
+  {
+    "word": "for",
+    "start": 210.269,
+    "end": 210.455
+  },
+  {
+    "word": "many",
+    "start": 210.455,
+    "end": 210.704
+  },
+  {
+    "word": "years",
+    "start": 210.704,
+    "end": 211.014
+  },
+  {
+    "word": "was",
+    "start": 211.014,
+    "end": 211.2
+  },
+  {
+    "word": "Arthur",
+    "start": 211.2,
+    "end": 211.573
+  },
+  {
+    "word": "Leigh",
+    "start": 211.573,
+    "end": 211.884
+  },
+  {
+    "word": "Allen,",
+    "start": 211.884,
+    "end": 212.318
+  },
+  {
+    "word": "a",
+    "start": 212.318,
+    "end": 212.442
+  },
+  {
+    "word": "Vallejo",
+    "start": 212.442,
+    "end": 212.877
+  },
+  {
+    "word": "man.",
+    "start": 212.877,
+    "end": 213.374
+  },
+  {
+    "word": "Police",
+    "start": 213.374,
+    "end": 213.746
+  },
+  {
+    "word": "searched",
+    "start": 213.746,
+    "end": 214.243
+  },
+  {
+    "word": "his",
+    "start": 214.243,
+    "end": 214.43
+  },
+  {
+    "word": "home",
+    "start": 214.43,
+    "end": 214.678
+  },
+  {
+    "word": "in",
+    "start": 214.678,
+    "end": 214.802
+  },
+  {
+    "word": "nineteen",
+    "start": 214.802,
+    "end": 215.299
+  },
+  {
+    "word": "sixty-nine,",
+    "start": 215.299,
+    "end": 215.982
+  },
+  {
+    "word": "but",
+    "start": 215.982,
+    "end": 216.168
+  },
+  {
+    "word": "he",
+    "start": 216.168,
+    "end": 216.293
+  },
+  {
+    "word": "was",
+    "start": 216.293,
+    "end": 216.479
+  },
+  {
+    "word": "never",
+    "start": 216.479,
+    "end": 216.789
+  },
+  {
+    "word": "charged,",
+    "start": 216.789,
+    "end": 217.348
+  },
+  {
+    "word": "and",
+    "start": 217.348,
+    "end": 217.535
+  },
+  {
+    "word": "he",
+    "start": 217.535,
+    "end": 217.659
+  },
+  {
+    "word": "died",
+    "start": 217.659,
+    "end": 217.907
+  },
+  {
+    "word": "in",
+    "start": 217.907,
+    "end": 218.031
+  },
+  {
+    "word": "nineteen",
+    "start": 218.031,
+    "end": 218.528
+  },
+  {
+    "word": "ninety-two.",
+    "start": 218.528,
+    "end": 219.398
+  },
+  {
+    "word": "DNA",
+    "start": 219.398,
+    "end": 219.584
+  },
+  {
+    "word": "analysis",
+    "start": 219.584,
+    "end": 220.081
+  },
+  {
+    "word": "in",
+    "start": 220.081,
+    "end": 220.205
+  },
+  {
+    "word": "the",
+    "start": 220.205,
+    "end": 220.391
+  },
+  {
+    "word": "early",
+    "start": 220.391,
+    "end": 220.702
+  },
+  {
+    "word": "two",
+    "start": 220.702,
+    "end": 220.888
+  },
+  {
+    "word": "thousands",
+    "start": 220.888,
+    "end": 221.447
+  },
+  {
+    "word": "did",
+    "start": 221.447,
+    "end": 221.633
+  },
+  {
+    "word": "not",
+    "start": 221.633,
+    "end": 221.819
+  },
+  {
+    "word": "match",
+    "start": 221.819,
+    "end": 222.13
+  },
+  {
+    "word": "Allen.",
+    "start": 222.13,
+    "end": 222.751
+  },
+  {
+    "word": "San",
+    "start": 222.751,
+    "end": 222.937
+  },
+  {
+    "word": "Francisco",
+    "start": 222.937,
+    "end": 223.496
+  },
+  {
+    "word": "police",
+    "start": 223.496,
+    "end": 223.869
+  },
+  {
+    "word": "placed",
+    "start": 223.869,
+    "end": 224.241
+  },
+  {
+    "word": "their",
+    "start": 224.241,
+    "end": 224.552
+  },
+  {
+    "word": "file",
+    "start": 224.552,
+    "end": 224.8
+  },
+  {
+    "word": "on",
+    "start": 224.8,
+    "end": 224.924
+  },
+  {
+    "word": "inactive",
+    "start": 224.924,
+    "end": 225.421
+  },
+  {
+    "word": "status",
+    "start": 225.421,
+    "end": 225.794
+  },
+  {
+    "word": "in",
+    "start": 225.794,
+    "end": 225.918
+  },
+  {
+    "word": "two",
+    "start": 225.918,
+    "end": 226.104
+  },
+  {
+    "word": "thousand",
+    "start": 226.104,
+    "end": 226.601
+  },
+  {
+    "word": "four,",
+    "start": 226.601,
+    "end": 226.974
+  },
+  {
+    "word": "then",
+    "start": 226.974,
+    "end": 227.222
+  },
+  {
+    "word": "reopened",
+    "start": 227.222,
+    "end": 227.719
+  },
+  {
+    "word": "it",
+    "start": 227.719,
+    "end": 227.843
+  },
+  {
+    "word": "in",
+    "start": 227.843,
+    "end": 227.967
+  },
+  {
+    "word": "two",
+    "start": 227.967,
+    "end": 228.154
+  },
+  {
+    "word": "thousand",
+    "start": 228.154,
+    "end": 228.65
+  },
+  {
+    "word": "seven,",
+    "start": 228.65,
+    "end": 229.085
+  },
+  {
+    "word": "and",
+    "start": 229.085,
+    "end": 229.271
+  },
+  {
+    "word": "other",
+    "start": 229.271,
+    "end": 229.582
+  },
+  {
+    "word": "agencies",
+    "start": 229.582,
+    "end": 230.079
+  },
+  {
+    "word": "continue",
+    "start": 230.079,
+    "end": 230.575
+  },
+  {
+    "word": "to",
+    "start": 230.575,
+    "end": 230.7
+  },
+  {
+    "word": "hold",
+    "start": 230.7,
+    "end": 230.948
+  },
+  {
+    "word": "evidence.",
+    "start": 230.948,
+    "end": 231.755
+  },
+  {
+    "word": "The",
+    "start": 231.755,
+    "end": 231.942
+  },
+  {
+    "word": "ciphers",
+    "start": 231.942,
+    "end": 232.376
+  },
+  {
+    "word": "are",
+    "start": 232.376,
+    "end": 232.563
+  },
+  {
+    "word": "the",
+    "start": 232.563,
+    "end": 232.749
+  },
+  {
+    "word": "most",
+    "start": 232.749,
+    "end": 232.997
+  },
+  {
+    "word": "distinctive",
+    "start": 232.997,
+    "end": 233.68
+  },
+  {
+    "word": "evidence.",
+    "start": 233.68,
+    "end": 234.488
+  },
+  {
+    "word": "The",
+    "start": 234.488,
+    "end": 234.674
+  },
+  {
+    "word": "Z408",
+    "start": 234.674,
+    "end": 234.922
+  },
+  {
+    "word": "was",
+    "start": 234.922,
+    "end": 235.109
+  },
+  {
+    "word": "solved",
+    "start": 235.109,
+    "end": 235.481
+  },
+  {
+    "word": "in",
+    "start": 235.481,
+    "end": 235.606
+  },
+  {
+    "word": "nineteen",
+    "start": 235.606,
+    "end": 236.102
+  },
+  {
+    "word": "sixty-nine.",
+    "start": 236.102,
+    "end": 236.972
+  },
+  {
+    "word": "The",
+    "start": 236.972,
+    "end": 237.158
+  },
+  {
+    "word": "next",
+    "start": 237.158,
+    "end": 237.406
+  },
+  {
+    "word": "cipher,",
+    "start": 237.406,
+    "end": 237.903
+  },
+  {
+    "word": "the",
+    "start": 237.903,
+    "end": 238.09
+  },
+  {
+    "word": "Z340,",
+    "start": 238.09,
+    "end": 238.462
+  },
+  {
+    "word": "mailed",
+    "start": 238.462,
+    "end": 238.835
+  },
+  {
+    "word": "in",
+    "start": 238.835,
+    "end": 238.959
+  },
+  {
+    "word": "November",
+    "start": 238.959,
+    "end": 239.456
+  },
+  {
+    "word": "of",
+    "start": 239.456,
+    "end": 239.58
+  },
+  {
+    "word": "that",
+    "start": 239.58,
+    "end": 239.828
+  },
+  {
+    "word": "year,",
+    "start": 239.828,
+    "end": 240.201
+  },
+  {
+    "word": "resisted",
+    "start": 240.201,
+    "end": 240.698
+  },
+  {
+    "word": "solution",
+    "start": 240.698,
+    "end": 241.194
+  },
+  {
+    "word": "for",
+    "start": 241.194,
+    "end": 241.381
+  },
+  {
+    "word": "more",
+    "start": 241.381,
+    "end": 241.629
+  },
+  {
+    "word": "than",
+    "start": 241.629,
+    "end": 241.878
+  },
+  {
+    "word": "half",
+    "start": 241.878,
+    "end": 242.126
+  },
+  {
+    "word": "a",
+    "start": 242.126,
+    "end": 242.25
+  },
+  {
+    "word": "century.",
+    "start": 242.25,
+    "end": 242.995
+  },
+  {
+    "word": "In",
+    "start": 242.995,
+    "end": 243.12
+  },
+  {
+    "word": "December",
+    "start": 243.12,
+    "end": 243.616
+  },
+  {
+    "word": "twenty",
+    "start": 243.616,
+    "end": 243.989
+  },
+  {
+    "word": "twenty,",
+    "start": 243.989,
+    "end": 244.486
+  },
+  {
+    "word": "a",
+    "start": 244.486,
+    "end": 244.61
+  },
+  {
+    "word": "code-breaking",
+    "start": 244.61,
+    "end": 245.355
+  },
+  {
+    "word": "team",
+    "start": 245.355,
+    "end": 245.604
+  },
+  {
+    "word": "of",
+    "start": 245.604,
+    "end": 245.728
+  },
+  {
+    "word": "David",
+    "start": 245.728,
+    "end": 246.038
+  },
+  {
+    "word": "Oranchak,",
+    "start": 246.038,
+    "end": 246.659
+  },
+  {
+    "word": "Sam",
+    "start": 246.659,
+    "end": 246.846
+  },
+  {
+    "word": "Blake",
+    "start": 246.846,
+    "end": 247.156
+  },
+  {
+    "word": "and",
+    "start": 247.156,
+    "end": 247.342
+  },
+  {
+    "word": "Jarl",
+    "start": 247.342,
+    "end": 247.591
+  },
+  {
+    "word": "Van",
+    "start": 247.591,
+    "end": 247.777
+  },
+  {
+    "word": "Eycke",
+    "start": 247.777,
+    "end": 248.088
+  },
+  {
+    "word": "solved",
+    "start": 248.088,
+    "end": 248.46
+  },
+  {
+    "word": "the",
+    "start": 248.46,
+    "end": 248.646
+  },
+  {
+    "word": "Z340.",
+    "start": 248.646,
+    "end": 249.205
+  },
+  {
+    "word": "The",
+    "start": 249.205,
+    "end": 249.392
+  },
+  {
+    "word": "FBI",
+    "start": 249.392,
+    "end": 249.578
+  },
+  {
+    "word": "confirmed",
+    "start": 249.578,
+    "end": 250.137
+  },
+  {
+    "word": "the",
+    "start": 250.137,
+    "end": 250.323
+  },
+  {
+    "word": "solution.",
+    "start": 250.323,
+    "end": 251.13
+  },
+  {
+    "word": "The",
+    "start": 251.13,
+    "end": 251.317
+  },
+  {
+    "word": "message",
+    "start": 251.317,
+    "end": 251.751
+  },
+  {
+    "word": "did",
+    "start": 251.751,
+    "end": 251.938
+  },
+  {
+    "word": "not",
+    "start": 251.938,
+    "end": 252.124
+  },
+  {
+    "word": "reveal",
+    "start": 252.124,
+    "end": 252.497
+  },
+  {
+    "word": "the",
+    "start": 252.497,
+    "end": 252.683
+  },
+  {
+    "word": "writer's",
+    "start": 252.683,
+    "end": 253.118
+  },
+  {
+    "word": "name.",
+    "start": 253.118,
+    "end": 253.676
+  },
+  {
+    "word": "Two",
+    "start": 253.676,
+    "end": 253.863
+  },
+  {
+    "word": "shorter",
+    "start": 253.863,
+    "end": 254.297
+  },
+  {
+    "word": "pieces,",
+    "start": 254.297,
+    "end": 254.794
+  },
+  {
+    "word": "the",
+    "start": 254.794,
+    "end": 254.981
+  },
+  {
+    "word": "Z13",
+    "start": 254.981,
+    "end": 255.167
+  },
+  {
+    "word": "and",
+    "start": 255.167,
+    "end": 255.353
+  },
+  {
+    "word": "the",
+    "start": 255.353,
+    "end": 255.539
+  },
+  {
+    "word": "Z32,",
+    "start": 255.539,
+    "end": 255.85
+  },
+  {
+    "word": "remain",
+    "start": 255.85,
+    "end": 256.223
+  },
+  {
+    "word": "unsolved.",
+    "start": 256.223,
+    "end": 257.03
+  },
+  {
+    "word": "Some",
+    "start": 257.03,
+    "end": 257.278
+  },
+  {
+    "word": "researchers",
+    "start": 257.278,
+    "end": 257.961
+  },
+  {
+    "word": "think",
+    "start": 257.961,
+    "end": 258.272
+  },
+  {
+    "word": "the",
+    "start": 258.272,
+    "end": 258.458
+  },
+  {
+    "word": "thirteen-character",
+    "start": 258.458,
+    "end": 259.514
+  },
+  {
+    "word": "cipher",
+    "start": 259.514,
+    "end": 259.886
+  },
+  {
+    "word": "may",
+    "start": 259.886,
+    "end": 260.073
+  },
+  {
+    "word": "contain",
+    "start": 260.073,
+    "end": 260.507
+  },
+  {
+    "word": "the",
+    "start": 260.507,
+    "end": 260.694
+  },
+  {
+    "word": "writer's",
+    "start": 260.694,
+    "end": 261.128
+  },
+  {
+    "word": "name,",
+    "start": 261.128,
+    "end": 261.501
+  },
+  {
+    "word": "but",
+    "start": 261.501,
+    "end": 261.687
+  },
+  {
+    "word": "there",
+    "start": 261.687,
+    "end": 261.998
+  },
+  {
+    "word": "is",
+    "start": 261.998,
+    "end": 262.122
+  },
+  {
+    "word": "no",
+    "start": 262.122,
+    "end": 262.246
+  },
+  {
+    "word": "agreed",
+    "start": 262.246,
+    "end": 262.619
+  },
+  {
+    "word": "solution.",
+    "start": 262.619,
+    "end": 263.426
+  },
+  {
+    "word": "Physical",
+    "start": 263.426,
+    "end": 263.923
+  },
+  {
+    "word": "evidence",
+    "start": 263.923,
+    "end": 264.42
+  },
+  {
+    "word": "includes",
+    "start": 264.42,
+    "end": 264.916
+  },
+  {
+    "word": "fingerprints",
+    "start": 264.916,
+    "end": 265.662
+  },
+  {
+    "word": "and",
+    "start": 265.662,
+    "end": 265.848
+  },
+  {
+    "word": "partial",
+    "start": 265.848,
+    "end": 266.283
+  },
+  {
+    "word": "prints",
+    "start": 266.283,
+    "end": 266.655
+  },
+  {
+    "word": "from",
+    "start": 266.655,
+    "end": 266.904
+  },
+  {
+    "word": "the",
+    "start": 266.904,
+    "end": 267.09
+  },
+  {
+    "word": "Stine",
+    "start": 267.09,
+    "end": 267.4
+  },
+  {
+    "word": "case.",
+    "start": 267.4,
+    "end": 267.959
+  },
+  {
+    "word": "Some",
+    "start": 267.959,
+    "end": 268.208
+  },
+  {
+    "word": "palm",
+    "start": 268.208,
+    "end": 268.456
+  },
+  {
+    "word": "prints",
+    "start": 268.456,
+    "end": 268.829
+  },
+  {
+    "word": "were",
+    "start": 268.829,
+    "end": 269.077
+  },
+  {
+    "word": "taken",
+    "start": 269.077,
+    "end": 269.388
+  },
+  {
+    "word": "from",
+    "start": 269.388,
+    "end": 269.636
+  },
+  {
+    "word": "the",
+    "start": 269.636,
+    "end": 269.822
+  },
+  {
+    "word": "taxi.",
+    "start": 269.822,
+    "end": 270.381
+  },
+  {
+    "word": "None",
+    "start": 270.381,
+    "end": 270.63
+  },
+  {
+    "word": "of",
+    "start": 270.63,
+    "end": 270.754
+  },
+  {
+    "word": "the",
+    "start": 270.754,
+    "end": 270.94
+  },
+  {
+    "word": "prints",
+    "start": 270.94,
+    "end": 271.313
+  },
+  {
+    "word": "has",
+    "start": 271.313,
+    "end": 271.499
+  },
+  {
+    "word": "been",
+    "start": 271.499,
+    "end": 271.747
+  },
+  {
+    "word": "matched",
+    "start": 271.747,
+    "end": 272.182
+  },
+  {
+    "word": "to",
+    "start": 272.182,
+    "end": 272.306
+  },
+  {
+    "word": "a",
+    "start": 272.306,
+    "end": 272.431
+  },
+  {
+    "word": "named",
+    "start": 272.431,
+    "end": 272.741
+  },
+  {
+    "word": "suspect.",
+    "start": 272.741,
+    "end": 273.486
+  },
+  {
+    "word": "Descriptions",
+    "start": 273.486,
+    "end": 274.231
+  },
+  {
+    "word": "of",
+    "start": 274.231,
+    "end": 274.356
+  },
+  {
+    "word": "the",
+    "start": 274.356,
+    "end": 274.542
+  },
+  {
+    "word": "killer",
+    "start": 274.542,
+    "end": 274.915
+  },
+  {
+    "word": "varied,",
+    "start": 274.915,
+    "end": 275.411
+  },
+  {
+    "word": "but",
+    "start": 275.411,
+    "end": 275.598
+  },
+  {
+    "word": "several",
+    "start": 275.598,
+    "end": 276.032
+  },
+  {
+    "word": "witnesses",
+    "start": 276.032,
+    "end": 276.591
+  },
+  {
+    "word": "described",
+    "start": 276.591,
+    "end": 277.15
+  },
+  {
+    "word": "a",
+    "start": 277.15,
+    "end": 277.274
+  },
+  {
+    "word": "heavyset",
+    "start": 277.274,
+    "end": 277.771
+  },
+  {
+    "word": "man",
+    "start": 277.771,
+    "end": 277.957
+  },
+  {
+    "word": "in",
+    "start": 277.957,
+    "end": 278.082
+  },
+  {
+    "word": "his",
+    "start": 278.082,
+    "end": 278.268
+  },
+  {
+    "word": "twenties",
+    "start": 278.268,
+    "end": 278.765
+  },
+  {
+    "word": "or",
+    "start": 278.765,
+    "end": 278.889
+  },
+  {
+    "word": "thirties.",
+    "start": 278.889,
+    "end": 279.696
+  },
+  {
+    "word": "A",
+    "start": 279.696,
+    "end": 279.82
+  },
+  {
+    "word": "police",
+    "start": 279.82,
+    "end": 280.193
+  },
+  {
+    "word": "sketch",
+    "start": 280.193,
+    "end": 280.566
+  },
+  {
+    "word": "was",
+    "start": 280.566,
+    "end": 280.752
+  },
+  {
+    "word": "circulated",
+    "start": 280.752,
+    "end": 281.373
+  },
+  {
+    "word": "widely,",
+    "start": 281.373,
+    "end": 281.87
+  },
+  {
+    "word": "and",
+    "start": 281.87,
+    "end": 282.056
+  },
+  {
+    "word": "hundreds",
+    "start": 282.056,
+    "end": 282.553
+  },
+  {
+    "word": "of",
+    "start": 282.553,
+    "end": 282.677
+  },
+  {
+    "word": "tips",
+    "start": 282.677,
+    "end": 282.925
+  },
+  {
+    "word": "arrived,",
+    "start": 282.925,
+    "end": 283.484
+  },
+  {
+    "word": "none",
+    "start": 283.484,
+    "end": 283.733
+  },
+  {
+    "word": "conclusive.",
+    "start": 283.733,
+    "end": 284.664
+  },
+  {
+    "word": "Arthur",
+    "start": 284.664,
+    "end": 285.037
+  },
+  {
+    "word": "Leigh",
+    "start": 285.037,
+    "end": 285.347
+  },
+  {
+    "word": "Allen",
+    "start": 285.347,
+    "end": 285.658
+  },
+  {
+    "word": "has",
+    "start": 285.658,
+    "end": 285.844
+  },
+  {
+    "word": "the",
+    "start": 285.844,
+    "end": 286.03
+  },
+  {
+    "word": "longest",
+    "start": 286.03,
+    "end": 286.465
+  },
+  {
+    "word": "record",
+    "start": 286.465,
+    "end": 286.838
+  },
+  {
+    "word": "as",
+    "start": 286.838,
+    "end": 286.962
+  },
+  {
+    "word": "a",
+    "start": 286.962,
+    "end": 287.086
+  },
+  {
+    "word": "suspect.",
+    "start": 287.086,
+    "end": 287.831
+  },
+  {
+    "word": "He",
+    "start": 287.831,
+    "end": 287.955
+  },
+  {
+    "word": "lived",
+    "start": 287.955,
+    "end": 288.266
+  },
+  {
+    "word": "in",
+    "start": 288.266,
+    "end": 288.39
+  },
+  {
+    "word": "Vallejo,",
+    "start": 288.39,
+    "end": 288.949
+  },
+  {
+    "word": "owned",
+    "start": 288.949,
+    "end": 289.259
+  },
+  {
+    "word": "a",
+    "start": 289.259,
+    "end": 289.384
+  },
+  {
+    "word": "watch",
+    "start": 289.384,
+    "end": 289.694
+  },
+  {
+    "word": "with",
+    "start": 289.694,
+    "end": 289.943
+  },
+  {
+    "word": "the",
+    "start": 289.943,
+    "end": 290.129
+  },
+  {
+    "word": "crossed",
+    "start": 290.129,
+    "end": 290.564
+  },
+  {
+    "word": "circle",
+    "start": 290.564,
+    "end": 290.936
+  },
+  {
+    "word": "symbol,",
+    "start": 290.936,
+    "end": 291.433
+  },
+  {
+    "word": "and",
+    "start": 291.433,
+    "end": 291.619
+  },
+  {
+    "word": "was",
+    "start": 291.619,
+    "end": 291.806
+  },
+  {
+    "word": "questioned",
+    "start": 291.806,
+    "end": 292.427
+  },
+  {
+    "word": "in",
+    "start": 292.427,
+    "end": 292.551
+  },
+  {
+    "word": "nineteen",
+    "start": 292.551,
+    "end": 293.048
+  },
+  {
+    "word": "sixty-nine.",
+    "start": 293.048,
+    "end": 293.917
+  },
+  {
+    "word": "Against",
+    "start": 293.917,
+    "end": 294.352
+  },
+  {
+    "word": "him,",
+    "start": 294.352,
+    "end": 294.662
+  },
+  {
+    "word": "fingerprints",
+    "start": 294.662,
+    "end": 295.407
+  },
+  {
+    "word": "and",
+    "start": 295.407,
+    "end": 295.594
+  },
+  {
+    "word": "handwriting",
+    "start": 295.594,
+    "end": 296.277
+  },
+  {
+    "word": "did",
+    "start": 296.277,
+    "end": 296.463
+  },
+  {
+    "word": "not",
+    "start": 296.463,
+    "end": 296.649
+  },
+  {
+    "word": "match,",
+    "start": 296.649,
+    "end": 297.084
+  },
+  {
+    "word": "and",
+    "start": 297.084,
+    "end": 297.27
+  },
+  {
+    "word": "the",
+    "start": 297.27,
+    "end": 297.457
+  },
+  {
+    "word": "DNA",
+    "start": 297.457,
+    "end": 297.643
+  },
+  {
+    "word": "did",
+    "start": 297.643,
+    "end": 297.829
+  },
+  {
+    "word": "not",
+    "start": 297.829,
+    "end": 298.016
+  },
+  {
+    "word": "match.",
+    "start": 298.016,
+    "end": 298.637
+  },
+  {
+    "word": "Other",
+    "start": 298.637,
+    "end": 298.947
+  },
+  {
+    "word": "names",
+    "start": 298.947,
+    "end": 299.258
+  },
+  {
+    "word": "have",
+    "start": 299.258,
+    "end": 299.506
+  },
+  {
+    "word": "been",
+    "start": 299.506,
+    "end": 299.754
+  },
+  {
+    "word": "put",
+    "start": 299.754,
+    "end": 299.941
+  },
+  {
+    "word": "forward",
+    "start": 299.941,
+    "end": 300.375
+  },
+  {
+    "word": "by",
+    "start": 300.375,
+    "end": 300.5
+  },
+  {
+    "word": "authors",
+    "start": 300.5,
+    "end": 300.934
+  },
+  {
+    "word": "and",
+    "start": 300.934,
+    "end": 301.121
+  },
+  {
+    "word": "amateur",
+    "start": 301.121,
+    "end": 301.555
+  },
+  {
+    "word": "investigators.",
+    "start": 301.555,
+    "end": 302.673
+  },
+  {
+    "word": "None",
+    "start": 302.673,
+    "end": 302.921
+  },
+  {
+    "word": "of",
+    "start": 302.921,
+    "end": 303.046
+  },
+  {
+    "word": "those",
+    "start": 303.046,
+    "end": 303.356
+  },
+  {
+    "word": "theories",
+    "start": 303.356,
+    "end": 303.853
+  },
+  {
+    "word": "has",
+    "start": 303.853,
+    "end": 304.039
+  },
+  {
+    "word": "been",
+    "start": 304.039,
+    "end": 304.288
+  },
+  {
+    "word": "confirmed",
+    "start": 304.288,
+    "end": 304.846
+  },
+  {
+    "word": "by",
+    "start": 304.846,
+    "end": 304.971
+  },
+  {
+    "word": "police,",
+    "start": 304.971,
+    "end": 305.467
+  },
+  {
+    "word": "and",
+    "start": 305.467,
+    "end": 305.654
+  },
+  {
+    "word": "several",
+    "start": 305.654,
+    "end": 306.088
+  },
+  {
+    "word": "rest",
+    "start": 306.088,
+    "end": 306.337
+  },
+  {
+    "word": "on",
+    "start": 306.337,
+    "end": 306.461
+  },
+  {
+    "word": "interpreting",
+    "start": 306.461,
+    "end": 307.206
+  },
+  {
+    "word": "ciphers",
+    "start": 307.206,
+    "end": 307.641
+  },
+  {
+    "word": "and",
+    "start": 307.641,
+    "end": 307.827
+  },
+  {
+    "word": "letters,",
+    "start": 307.827,
+    "end": 308.386
+  },
+  {
+    "word": "which",
+    "start": 308.386,
+    "end": 308.697
+  },
+  {
+    "word": "can",
+    "start": 308.697,
+    "end": 308.883
+  },
+  {
+    "word": "be",
+    "start": 308.883,
+    "end": 309.007
+  },
+  {
+    "word": "shaped",
+    "start": 309.007,
+    "end": 309.38
+  },
+  {
+    "word": "to",
+    "start": 309.38,
+    "end": 309.504
+  },
+  {
+    "word": "fit.",
+    "start": 309.504,
+    "end": 310.001
+  },
+  {
+    "word": "Some",
+    "start": 310.001,
+    "end": 310.249
+  },
+  {
+    "word": "researchers",
+    "start": 310.249,
+    "end": 310.932
+  },
+  {
+    "word": "suspect",
+    "start": 310.932,
+    "end": 311.367
+  },
+  {
+    "word": "the",
+    "start": 311.367,
+    "end": 311.553
+  },
+  {
+    "word": "Zodiac",
+    "start": 311.553,
+    "end": 311.926
+  },
+  {
+    "word": "killed",
+    "start": 311.926,
+    "end": 312.298
+  },
+  {
+    "word": "more",
+    "start": 312.298,
+    "end": 312.547
+  },
+  {
+    "word": "people",
+    "start": 312.547,
+    "end": 312.919
+  },
+  {
+    "word": "than",
+    "start": 312.919,
+    "end": 313.168
+  },
+  {
+    "word": "the",
+    "start": 313.168,
+    "end": 313.354
+  },
+  {
+    "word": "five",
+    "start": 313.354,
+    "end": 313.603
+  },
+  {
+    "word": "confirmed.",
+    "start": 313.603,
+    "end": 314.472
+  },
+  {
+    "word": "The",
+    "start": 314.472,
+    "end": 314.658
+  },
+  {
+    "word": "writer",
+    "start": 314.658,
+    "end": 315.031
+  },
+  {
+    "word": "claimed",
+    "start": 315.031,
+    "end": 315.465
+  },
+  {
+    "word": "thirty-seven,",
+    "start": 315.465,
+    "end": 316.273
+  },
+  {
+    "word": "but",
+    "start": 316.273,
+    "end": 316.459
+  },
+  {
+    "word": "police",
+    "start": 316.459,
+    "end": 316.832
+  },
+  {
+    "word": "could",
+    "start": 316.832,
+    "end": 317.142
+  },
+  {
+    "word": "not",
+    "start": 317.142,
+    "end": 317.328
+  },
+  {
+    "word": "tie",
+    "start": 317.328,
+    "end": 317.515
+  },
+  {
+    "word": "any",
+    "start": 317.515,
+    "end": 317.701
+  },
+  {
+    "word": "further",
+    "start": 317.701,
+    "end": 318.136
+  },
+  {
+    "word": "murders",
+    "start": 318.136,
+    "end": 318.57
+  },
+  {
+    "word": "to",
+    "start": 318.57,
+    "end": 318.695
+  },
+  {
+    "word": "him",
+    "start": 318.695,
+    "end": 318.881
+  },
+  {
+    "word": "with",
+    "start": 318.881,
+    "end": 319.129
+  },
+  {
+    "word": "confidence.",
+    "start": 319.129,
+    "end": 320.061
+  },
+  {
+    "word": "Another",
+    "start": 320.061,
+    "end": 320.496
+  },
+  {
+    "word": "view",
+    "start": 320.496,
+    "end": 320.744
+  },
+  {
+    "word": "is",
+    "start": 320.744,
+    "end": 320.868
+  },
+  {
+    "word": "that",
+    "start": 320.868,
+    "end": 321.117
+  },
+  {
+    "word": "the",
+    "start": 321.117,
+    "end": 321.303
+  },
+  {
+    "word": "Zodiac",
+    "start": 321.303,
+    "end": 321.675
+  },
+  {
+    "word": "was",
+    "start": 321.675,
+    "end": 321.862
+  },
+  {
+    "word": "a",
+    "start": 321.862,
+    "end": 321.986
+  },
+  {
+    "word": "single",
+    "start": 321.986,
+    "end": 322.359
+  },
+  {
+    "word": "man",
+    "start": 322.359,
+    "end": 322.545
+  },
+  {
+    "word": "who",
+    "start": 322.545,
+    "end": 322.731
+  },
+  {
+    "word": "stopped",
+    "start": 322.731,
+    "end": 323.166
+  },
+  {
+    "word": "because",
+    "start": 323.166,
+    "end": 323.601
+  },
+  {
+    "word": "of",
+    "start": 323.601,
+    "end": 323.725
+  },
+  {
+    "word": "illness,",
+    "start": 323.725,
+    "end": 324.284
+  },
+  {
+    "word": "imprisonment",
+    "start": 324.284,
+    "end": 325.029
+  },
+  {
+    "word": "or",
+    "start": 325.029,
+    "end": 325.153
+  },
+  {
+    "word": "death.",
+    "start": 325.153,
+    "end": 325.774
+  },
+  {
+    "word": "There",
+    "start": 325.774,
+    "end": 326.085
+  },
+  {
+    "word": "is",
+    "start": 326.085,
+    "end": 326.209
+  },
+  {
+    "word": "no",
+    "start": 326.209,
+    "end": 326.333
+  },
+  {
+    "word": "evidence",
+    "start": 326.333,
+    "end": 326.83
+  },
+  {
+    "word": "for",
+    "start": 326.83,
+    "end": 327.016
+  },
+  {
+    "word": "any",
+    "start": 327.016,
+    "end": 327.202
+  },
+  {
+    "word": "of",
+    "start": 327.202,
+    "end": 327.326
+  },
+  {
+    "word": "these,",
+    "start": 327.326,
+    "end": 327.761
+  },
+  {
+    "word": "and",
+    "start": 327.761,
+    "end": 327.947
+  },
+  {
+    "word": "the",
+    "start": 327.947,
+    "end": 328.134
+  },
+  {
+    "word": "silence",
+    "start": 328.134,
+    "end": 328.568
+  },
+  {
+    "word": "after",
+    "start": 328.568,
+    "end": 328.879
+  },
+  {
+    "word": "the",
+    "start": 328.879,
+    "end": 329.065
+  },
+  {
+    "word": "first",
+    "start": 329.065,
+    "end": 329.376
+  },
+  {
+    "word": "half",
+    "start": 329.376,
+    "end": 329.624
+  },
+  {
+    "word": "of",
+    "start": 329.624,
+    "end": 329.748
+  },
+  {
+    "word": "the",
+    "start": 329.748,
+    "end": 329.935
+  },
+  {
+    "word": "nineteen",
+    "start": 329.935,
+    "end": 330.431
+  },
+  {
+    "word": "seventies",
+    "start": 330.431,
+    "end": 330.99
+  },
+  {
+    "word": "remains",
+    "start": 330.99,
+    "end": 331.425
+  },
+  {
+    "word": "unexplained.",
+    "start": 331.425,
+    "end": 332.419
+  },
+  {
+    "word": "What",
+    "start": 332.419,
+    "end": 332.667
+  },
+  {
+    "word": "is",
+    "start": 332.667,
+    "end": 332.791
+  },
+  {
+    "word": "settled",
+    "start": 332.791,
+    "end": 333.226
+  },
+  {
+    "word": "is",
+    "start": 333.226,
+    "end": 333.35
+  },
+  {
+    "word": "limited.",
+    "start": 333.35,
+    "end": 334.095
+  },
+  {
+    "word": "Five",
+    "start": 334.095,
+    "end": 334.344
+  },
+  {
+    "word": "murders",
+    "start": 334.344,
+    "end": 334.778
+  },
+  {
+    "word": "are",
+    "start": 334.778,
+    "end": 334.965
+  },
+  {
+    "word": "attributed",
+    "start": 334.965,
+    "end": 335.586
+  },
+  {
+    "word": "to",
+    "start": 335.586,
+    "end": 335.71
+  },
+  {
+    "word": "the",
+    "start": 335.71,
+    "end": 335.896
+  },
+  {
+    "word": "Zodiac,",
+    "start": 335.896,
+    "end": 336.393
+  },
+  {
+    "word": "and",
+    "start": 336.393,
+    "end": 336.579
+  },
+  {
+    "word": "two",
+    "start": 336.579,
+    "end": 336.766
+  },
+  {
+    "word": "people",
+    "start": 336.766,
+    "end": 337.138
+  },
+  {
+    "word": "survived",
+    "start": 337.138,
+    "end": 337.635
+  },
+  {
+    "word": "attacks.",
+    "start": 337.635,
+    "end": 338.38
+  },
+  {
+    "word": "The",
+    "start": 338.38,
+    "end": 338.567
+  },
+  {
+    "word": "Z408",
+    "start": 338.567,
+    "end": 338.815
+  },
+  {
+    "word": "and",
+    "start": 338.815,
+    "end": 339.001
+  },
+  {
+    "word": "Z340",
+    "start": 339.001,
+    "end": 339.25
+  },
+  {
+    "word": "ciphers",
+    "start": 339.25,
+    "end": 339.684
+  },
+  {
+    "word": "have",
+    "start": 339.684,
+    "end": 339.933
+  },
+  {
+    "word": "been",
+    "start": 339.933,
+    "end": 340.181
+  },
+  {
+    "word": "solved,",
+    "start": 340.181,
+    "end": 340.678
+  },
+  {
+    "word": "and",
+    "start": 340.678,
+    "end": 340.864
+  },
+  {
+    "word": "neither",
+    "start": 340.864,
+    "end": 341.299
+  },
+  {
+    "word": "named",
+    "start": 341.299,
+    "end": 341.609
+  },
+  {
+    "word": "the",
+    "start": 341.609,
+    "end": 341.796
+  },
+  {
+    "word": "killer.",
+    "start": 341.796,
+    "end": 342.479
+  },
+  {
+    "word": "Cases",
+    "start": 342.479,
+    "end": 342.789
+  },
+  {
+    "word": "like",
+    "start": 342.789,
+    "end": 343.038
+  },
+  {
+    "word": "this",
+    "start": 343.038,
+    "end": 343.286
+  },
+  {
+    "word": "have",
+    "start": 343.286,
+    "end": 343.534
+  },
+  {
+    "word": "been",
+    "start": 343.534,
+    "end": 343.783
+  },
+  {
+    "word": "reopened",
+    "start": 343.783,
+    "end": 344.28
+  },
+  {
+    "word": "as",
+    "start": 344.28,
+    "end": 344.404
+  },
+  {
+    "word": "DNA",
+    "start": 344.404,
+    "end": 344.59
+  },
+  {
+    "word": "techniques",
+    "start": 344.59,
+    "end": 345.211
+  },
+  {
+    "word": "improve.",
+    "start": 345.211,
+    "end": 345.956
+  },
+  {
+    "word": "Law",
+    "start": 345.956,
+    "end": 346.143
+  },
+  {
+    "word": "enforcement",
+    "start": 346.143,
+    "end": 346.826
+  },
+  {
+    "word": "has",
+    "start": 346.826,
+    "end": 347.012
+  },
+  {
+    "word": "said",
+    "start": 347.012,
+    "end": 347.26
+  },
+  {
+    "word": "evidence",
+    "start": 347.26,
+    "end": 347.757
+  },
+  {
+    "word": "is",
+    "start": 347.757,
+    "end": 347.881
+  },
+  {
+    "word": "still",
+    "start": 347.881,
+    "end": 348.192
+  },
+  {
+    "word": "preserved,",
+    "start": 348.192,
+    "end": 348.875
+  },
+  {
+    "word": "and",
+    "start": 348.875,
+    "end": 349.061
+  },
+  {
+    "word": "amateur",
+    "start": 349.061,
+    "end": 349.496
+  },
+  {
+    "word": "and",
+    "start": 349.496,
+    "end": 349.682
+  },
+  {
+    "word": "professional",
+    "start": 349.682,
+    "end": 350.428
+  },
+  {
+    "word": "investigators",
+    "start": 350.428,
+    "end": 351.235
+  },
+  {
+    "word": "continue",
+    "start": 351.235,
+    "end": 351.732
+  },
+  {
+    "word": "to",
+    "start": 351.732,
+    "end": 351.856
+  },
+  {
+    "word": "work",
+    "start": 351.856,
+    "end": 352.104
+  },
+  {
+    "word": "on",
+    "start": 352.104,
+    "end": 352.228
+  },
+  {
+    "word": "the",
+    "start": 352.228,
+    "end": 352.415
+  },
+  {
+    "word": "unsolved",
+    "start": 352.415,
+    "end": 352.911
+  },
+  {
+    "word": "ciphers.",
+    "start": 352.911,
+    "end": 353.657
+  },
+  {
+    "word": "Whether",
+    "start": 353.657,
+    "end": 354.091
+  },
+  {
+    "word": "the",
+    "start": 354.091,
+    "end": 354.278
+  },
+  {
+    "word": "Zodiac",
+    "start": 354.278,
+    "end": 354.65
+  },
+  {
+    "word": "was",
+    "start": 354.65,
+    "end": 354.837
+  },
+  {
+    "word": "ever",
+    "start": 354.837,
+    "end": 355.085
+  },
+  {
+    "word": "caught,",
+    "start": 355.085,
+    "end": 355.582
+  },
+  {
+    "word": "or",
+    "start": 355.582,
+    "end": 355.706
+  },
+  {
+    "word": "ever",
+    "start": 355.706,
+    "end": 355.954
+  },
+  {
+    "word": "interviewed,",
+    "start": 355.954,
+    "end": 356.762
+  },
+  {
+    "word": "is",
+    "start": 356.762,
+    "end": 356.886
+  },
+  {
+    "word": "unknown.",
+    "start": 356.886,
+    "end": 357.631
+  },
+  {
+    "word": "Nobody",
+    "start": 357.631,
+    "end": 358.004
+  },
+  {
+    "word": "has",
+    "start": 358.004,
+    "end": 358.19
+  },
+  {
+    "word": "confessed,",
+    "start": 358.19,
+    "end": 358.873
+  },
+  {
+    "word": "and",
+    "start": 358.873,
+    "end": 359.059
+  },
+  {
+    "word": "no",
+    "start": 359.059,
+    "end": 359.184
+  },
+  {
+    "word": "suspect",
+    "start": 359.184,
+    "end": 359.618
+  },
+  {
+    "word": "has",
+    "start": 359.618,
+    "end": 359.805
+  },
+  {
+    "word": "been",
+    "start": 359.805,
+    "end": 360.053
+  },
+  {
+    "word": "proven.",
+    "start": 360.053,
+    "end": 360.736
+  },
+  {
+    "word": "The",
+    "start": 360.736,
+    "end": 360.922
+  },
+  {
+    "word": "Zodiac",
+    "start": 360.922,
+    "end": 361.295
+  },
+  {
+    "word": "wanted",
+    "start": 361.295,
+    "end": 361.668
+  },
+  {
+    "word": "to",
+    "start": 361.668,
+    "end": 361.792
+  },
+  {
+    "word": "be",
+    "start": 361.792,
+    "end": 361.916
+  },
+  {
+    "word": "known,",
+    "start": 361.916,
+    "end": 362.351
+  },
+  {
+    "word": "and",
+    "start": 362.351,
+    "end": 362.537
+  },
+  {
+    "word": "he",
+    "start": 362.537,
+    "end": 362.661
+  },
+  {
+    "word": "built",
+    "start": 362.661,
+    "end": 362.972
+  },
+  {
+    "word": "a",
+    "start": 362.972,
+    "end": 363.096
+  },
+  {
+    "word": "name",
+    "start": 363.096,
+    "end": 363.344
+  },
+  {
+    "word": "and",
+    "start": 363.344,
+    "end": 363.531
+  },
+  {
+    "word": "a",
+    "start": 363.531,
+    "end": 363.655
+  },
+  {
+    "word": "symbol",
+    "start": 363.655,
+    "end": 364.027
+  },
+  {
+    "word": "for",
+    "start": 364.027,
+    "end": 364.214
+  },
+  {
+    "word": "himself.",
+    "start": 364.214,
+    "end": 364.959
+  },
+  {
+    "word": "But",
+    "start": 364.959,
+    "end": 365.145
+  },
+  {
+    "word": "he",
+    "start": 365.145,
+    "end": 365.269
+  },
+  {
+    "word": "never",
+    "start": 365.269,
+    "end": 365.58
+  },
+  {
+    "word": "gave",
+    "start": 365.58,
+    "end": 365.828
+  },
+  {
+    "word": "the",
+    "start": 365.828,
+    "end": 366.014
+  },
+  {
+    "word": "one",
+    "start": 366.014,
+    "end": 366.201
+  },
+  {
+    "word": "thing",
+    "start": 366.201,
+    "end": 366.511
+  },
+  {
+    "word": "the",
+    "start": 366.511,
+    "end": 366.698
+  },
+  {
+    "word": "police",
+    "start": 366.698,
+    "end": 367.07
+  },
+  {
+    "word": "needed,",
+    "start": 367.07,
+    "end": 367.567
+  },
+  {
+    "word": "which",
+    "start": 367.567,
+    "end": 367.877
+  },
+  {
+    "word": "was",
+    "start": 367.877,
+    "end": 368.064
+  },
+  {
+    "word": "his",
+    "start": 368.064,
+    "end": 368.25
+  },
+  {
+    "word": "own.",
+    "start": 368.25,
+    "end": 368.747
+  },
+  {
+    "word": "More",
+    "start": 368.747,
+    "end": 368.995
+  },
+  {
+    "word": "than",
+    "start": 368.995,
+    "end": 369.244
+  },
+  {
+    "word": "fifty",
+    "start": 369.244,
+    "end": 369.554
+  },
+  {
+    "word": "years",
+    "start": 369.554,
+    "end": 369.865
+  },
+  {
+    "word": "later,",
+    "start": 369.865,
+    "end": 370.299
+  },
+  {
+    "word": "the",
+    "start": 370.299,
+    "end": 370.486
+  },
+  {
+    "word": "codes",
+    "start": 370.486,
+    "end": 370.796
+  },
+  {
+    "word": "have",
+    "start": 370.796,
+    "end": 371.045
+  },
+  {
+    "word": "been",
+    "start": 371.045,
+    "end": 371.293
+  },
+  {
+    "word": "broken",
+    "start": 371.293,
+    "end": 371.666
+  },
+  {
+    "word": "and",
+    "start": 371.666,
+    "end": 371.852
+  },
+  {
+    "word": "the",
+    "start": 371.852,
+    "end": 372.038
+  },
+  {
+    "word": "case",
+    "start": 372.038,
+    "end": 372.287
+  },
+  {
+    "word": "is",
+    "start": 372.287,
+    "end": 372.411
+  },
+  {
+    "word": "still",
+    "start": 372.411,
+    "end": 372.721
+  },
+  {
+    "word": "open.",
+    "start": 372.721,
+    "end": 373.28
+  },
+  {
+    "word": "The",
+    "start": 373.28,
+    "end": 373.466
+  },
+  {
+    "word": "Zodiac's",
+    "start": 373.466,
+    "end": 373.901
+  },
+  {
+    "word": "voice",
+    "start": 373.901,
+    "end": 374.212
+  },
+  {
+    "word": "is",
+    "start": 374.212,
+    "end": 374.336
+  },
+  {
+    "word": "on",
+    "start": 374.336,
+    "end": 374.46
+  },
+  {
+    "word": "paper,",
+    "start": 374.46,
+    "end": 374.895
+  },
+  {
+    "word": "but",
+    "start": 374.895,
+    "end": 375.081
+  },
+  {
+    "word": "his",
+    "start": 375.081,
+    "end": 375.267
+  },
+  {
+    "word": "identity",
+    "start": 375.267,
+    "end": 375.764
+  },
+  {
+    "word": "remains",
+    "start": 375.764,
+    "end": 376.199
+  },
+  {
+    "word": "unknown.",
+    "start": 376.199,
+    "end": 376.944
+  }
+]
