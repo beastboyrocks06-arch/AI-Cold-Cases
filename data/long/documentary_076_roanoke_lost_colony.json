@@ -55,7 +55,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 17,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 2,
@@ -66,7 +66,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 10,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 3,
@@ -77,7 +77,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 4,
@@ -88,7 +88,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 5,
@@ -111,7 +111,7 @@
       },
       "archive_query": null,
       "duration": 14,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 6,
@@ -141,7 +141,7 @@
       },
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 7,
@@ -152,7 +152,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 8,
@@ -163,7 +163,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 9,
@@ -174,7 +174,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 10,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 10,
@@ -185,7 +185,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 15,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 11,
@@ -196,7 +196,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 12,
@@ -226,7 +226,7 @@
       },
       "archive_query": null,
       "duration": 9,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 13,
@@ -237,7 +237,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 16,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 14,
@@ -248,7 +248,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 15,
@@ -276,7 +276,7 @@
       },
       "archive_query": null,
       "duration": 14,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 16,
@@ -287,7 +287,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 15,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 17,
@@ -298,7 +298,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 18,
@@ -309,7 +309,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 19,
@@ -320,7 +320,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 20,
@@ -331,7 +331,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 15,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 21,
@@ -342,7 +342,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 15,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 22,
@@ -353,7 +353,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 23,
@@ -364,7 +364,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 15,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 24,
@@ -375,7 +375,7 @@
       "visual_spec": null,
       "archive_query": "John White La Virginea Pars map British Museum patch fort symbol",
       "duration": 14,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 25,
@@ -386,7 +386,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 15,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 26,
@@ -409,7 +409,7 @@
       },
       "archive_query": null,
       "duration": 16,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 27,
@@ -420,7 +420,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 18,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 28,
@@ -431,7 +431,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 16,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 29,
@@ -442,7 +442,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 30,
@@ -453,7 +453,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 31,
@@ -475,7 +475,7 @@
       },
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 32,
@@ -486,7 +486,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 33,
@@ -497,7 +497,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 34,
@@ -508,11 +508,11 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": true
     }
   ],
   "voiceover_generated": false,
-  "slides_generated": false,
+  "slides_generated": true,
   "video_generated": false,
   "uploaded": false,
   "youtube_id": null,
