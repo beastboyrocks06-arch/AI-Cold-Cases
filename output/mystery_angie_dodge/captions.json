@@ -1,0 +1,835 @@
+{
+  "video_id": "mystery_angie_dodge",
+  "width": 1080,
+  "height": 1920,
+  "style_name": "streamer_dynamic",
+  "font": {
+    "filename": "Bangers-Regular.ttf",
+    "path": "/home/runner/work/AI-Cold-Cases/AI-Cold-Cases/fonts/Bangers-Regular.ttf"
+  },
+  "style": {
+    "mode": "shorts",
+    "base_font_size": 200,
+    "uppercase": true,
+    "base_color": "#FFFFFF",
+    "highlight_color": "#18A0FB",
+    "outline_color": "#000000",
+    "outline_width": 9,
+    "shadow": 4,
+    "bold": false,
+    "italic": false,
+    "pop_effect": true,
+    "position": "lower_center",
+    "font_size": 180
+  },
+  "fingerprint": "26e4905a3869f82a",
+  "caption_count": 33,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 1.112,
+      "text": "AN INNOCENT MAN SPENT",
+      "words": [
+        {
+          "text": "AN",
+          "start": 0.0,
+          "end": 0.124
+        },
+        {
+          "text": "INNOCENT",
+          "start": 0.124,
+          "end": 0.618
+        },
+        {
+          "text": "MAN",
+          "start": 0.618,
+          "end": 0.803
+        },
+        {
+          "text": "SPENT",
+          "start": 0.803,
+          "end": 1.112
+        }
+      ]
+    },
+    {
+      "start": 1.112,
+      "end": 2.287,
+      "text": "TWENTY YEARS IN PRISON",
+      "words": [
+        {
+          "text": "TWENTY",
+          "start": 1.112,
+          "end": 1.483
+        },
+        {
+          "text": "YEARS",
+          "start": 1.483,
+          "end": 1.792
+        },
+        {
+          "text": "IN",
+          "start": 1.792,
+          "end": 1.916
+        },
+        {
+          "text": "PRISON",
+          "start": 1.916,
+          "end": 2.287
+        }
+      ]
+    },
+    {
+      "start": 2.287,
+      "end": 3.214,
+      "text": "FOR A MURDER THAT",
+      "words": [
+        {
+          "text": "FOR",
+          "start": 2.287,
+          "end": 2.472
+        },
+        {
+          "text": "A",
+          "start": 2.472,
+          "end": 2.596
+        },
+        {
+          "text": "MURDER",
+          "start": 2.596,
+          "end": 2.966
+        },
+        {
+          "text": "THAT",
+          "start": 2.966,
+          "end": 3.214
+        }
+      ]
+    },
+    {
+      "start": 3.214,
+      "end": 3.955,
+      "text": "DNA SAID HE DID",
+      "words": [
+        {
+          "text": "DNA",
+          "start": 3.214,
+          "end": 3.399
+        },
+        {
+          "text": "SAID",
+          "start": 3.399,
+          "end": 3.646
+        },
+        {
+          "text": "HE",
+          "start": 3.646,
+          "end": 3.77
+        },
+        {
+          "text": "DID",
+          "start": 3.77,
+          "end": 3.955
+        }
+      ]
+    },
+    {
+      "start": 3.955,
+      "end": 4.821,
+      "text": "NOT COMMIT.",
+      "words": [
+        {
+          "text": "NOT",
+          "start": 3.955,
+          "end": 4.141
+        },
+        {
+          "text": "COMMIT.",
+          "start": 4.141,
+          "end": 4.821
+        }
+      ]
+    },
+    {
+      "start": 4.821,
+      "end": 6.118,
+      "text": "ANGIE DODGE WAS EIGHTEEN",
+      "words": [
+        {
+          "text": "ANGIE",
+          "start": 4.821,
+          "end": 5.13
+        },
+        {
+          "text": "DODGE",
+          "start": 5.13,
+          "end": 5.439
+        },
+        {
+          "text": "WAS",
+          "start": 5.439,
+          "end": 5.624
+        },
+        {
+          "text": "EIGHTEEN",
+          "start": 5.624,
+          "end": 6.118
+        }
+      ]
+    },
+    {
+      "start": 6.118,
+      "end": 7.107,
+      "text": "WHEN SHE WAS KILLED",
+      "words": [
+        {
+          "text": "WHEN",
+          "start": 6.118,
+          "end": 6.366
+        },
+        {
+          "text": "SHE",
+          "start": 6.366,
+          "end": 6.551
+        },
+        {
+          "text": "WAS",
+          "start": 6.551,
+          "end": 6.736
+        },
+        {
+          "text": "KILLED",
+          "start": 6.736,
+          "end": 7.107
+        }
+      ]
+    },
+    {
+      "start": 7.107,
+      "end": 8.034,
+      "text": "IN HER IDAHO FALLS",
+      "words": [
+        {
+          "text": "IN",
+          "start": 7.107,
+          "end": 7.231
+        },
+        {
+          "text": "HER",
+          "start": 7.231,
+          "end": 7.416
+        },
+        {
+          "text": "IDAHO",
+          "start": 7.416,
+          "end": 7.725
+        },
+        {
+          "text": "FALLS",
+          "start": 7.725,
+          "end": 8.034
+        }
+      ]
+    },
+    {
+      "start": 8.034,
+      "end": 10.074,
+      "text": "APARTMENT IN NINETEEN NINETY-SIX.",
+      "words": [
+        {
+          "text": "APARTMENT",
+          "start": 8.034,
+          "end": 8.59
+        },
+        {
+          "text": "IN",
+          "start": 8.59,
+          "end": 8.714
+        },
+        {
+          "text": "NINETEEN",
+          "start": 8.714,
+          "end": 9.208
+        },
+        {
+          "text": "NINETY-SIX.",
+          "start": 9.208,
+          "end": 10.074
+        }
+      ]
+    },
+    {
+      "start": 10.074,
+      "end": 11.99,
+      "text": "POLICE ARRESTED CHRISTOPHER TAPP,",
+      "words": [
+        {
+          "text": "POLICE",
+          "start": 10.074,
+          "end": 10.445
+        },
+        {
+          "text": "ARRESTED",
+          "start": 10.445,
+          "end": 10.939
+        },
+        {
+          "text": "CHRISTOPHER",
+          "start": 10.939,
+          "end": 11.619
+        },
+        {
+          "text": "TAPP,",
+          "start": 11.619,
+          "end": 11.99
+        }
+      ]
+    },
+    {
+      "start": 11.99,
+      "end": 13.102,
+      "text": "A FRIEND OF ANGIE'S,",
+      "words": [
+        {
+          "text": "A",
+          "start": 11.99,
+          "end": 12.113
+        },
+        {
+          "text": "FRIEND",
+          "start": 12.113,
+          "end": 12.484
+        },
+        {
+          "text": "OF",
+          "start": 12.484,
+          "end": 12.608
+        },
+        {
+          "text": "ANGIE'S,",
+          "start": 12.608,
+          "end": 13.102
+        }
+      ]
+    },
+    {
+      "start": 13.102,
+      "end": 14.153,
+      "text": "AND HE WAS CONVICTED",
+      "words": [
+        {
+          "text": "AND",
+          "start": 13.102,
+          "end": 13.287
+        },
+        {
+          "text": "HE",
+          "start": 13.287,
+          "end": 13.411
+        },
+        {
+          "text": "WAS",
+          "start": 13.411,
+          "end": 13.596
+        },
+        {
+          "text": "CONVICTED",
+          "start": 13.596,
+          "end": 14.153
+        }
+      ]
+    },
+    {
+      "start": 14.153,
+      "end": 15.759,
+      "text": "IN NINETEEN NINETY-EIGHT.",
+      "words": [
+        {
+          "text": "IN",
+          "start": 14.153,
+          "end": 14.276
+        },
+        {
+          "text": "NINETEEN",
+          "start": 14.276,
+          "end": 14.771
+        },
+        {
+          "text": "NINETY-EIGHT.",
+          "start": 14.771,
+          "end": 15.759
+        }
+      ]
+    },
+    {
+      "start": 15.759,
+      "end": 16.625,
+      "text": "BUT THE DNA FOUND",
+      "words": [
+        {
+          "text": "BUT",
+          "start": 15.759,
+          "end": 15.945
+        },
+        {
+          "text": "THE",
+          "start": 15.945,
+          "end": 16.13
+        },
+        {
+          "text": "DNA",
+          "start": 16.13,
+          "end": 16.316
+        },
+        {
+          "text": "FOUND",
+          "start": 16.316,
+          "end": 16.625
+        }
+      ]
+    },
+    {
+      "start": 16.625,
+      "end": 17.552,
+      "text": "AT THE SCENE NEVER",
+      "words": [
+        {
+          "text": "AT",
+          "start": 16.625,
+          "end": 16.748
+        },
+        {
+          "text": "THE",
+          "start": 16.748,
+          "end": 16.934
+        },
+        {
+          "text": "SCENE",
+          "start": 16.934,
+          "end": 17.243
+        },
+        {
+          "text": "NEVER",
+          "start": 17.243,
+          "end": 17.552
+        }
+      ]
+    },
+    {
+      "start": 17.552,
+      "end": 18.479,
+      "text": "MATCHED HIM.",
+      "words": [
+        {
+          "text": "MATCHED",
+          "start": 17.552,
+          "end": 17.984
+        },
+        {
+          "text": "HIM.",
+          "start": 17.984,
+          "end": 18.479
+        }
+      ]
+    },
+    {
+      "start": 18.479,
+      "end": 19.777,
+      "text": "ANGIE'S MOTHER REFUSED TO",
+      "words": [
+        {
+          "text": "ANGIE'S",
+          "start": 18.479,
+          "end": 18.85
+        },
+        {
+          "text": "MOTHER",
+          "start": 18.85,
+          "end": 19.22
+        },
+        {
+          "text": "REFUSED",
+          "start": 19.22,
+          "end": 19.653
+        },
+        {
+          "text": "TO",
+          "start": 19.653,
+          "end": 19.777
+        }
+      ]
+    },
+    {
+      "start": 19.777,
+      "end": 21.074,
+      "text": "ACCEPT THE VERDICT, AND",
+      "words": [
+        {
+          "text": "ACCEPT",
+          "start": 19.777,
+          "end": 20.147
+        },
+        {
+          "text": "THE",
+          "start": 20.147,
+          "end": 20.333
+        },
+        {
+          "text": "VERDICT,",
+          "start": 20.333,
+          "end": 20.889
+        },
+        {
+          "text": "AND",
+          "start": 20.889,
+          "end": 21.074
+        }
+      ]
+    },
+    {
+      "start": 21.074,
+      "end": 22.187,
+      "text": "KEPT PUSHING FOR MORE",
+      "words": [
+        {
+          "text": "KEPT",
+          "start": 21.074,
+          "end": 21.322
+        },
+        {
+          "text": "PUSHING",
+          "start": 21.322,
+          "end": 21.754
+        },
+        {
+          "text": "FOR",
+          "start": 21.754,
+          "end": 21.94
+        },
+        {
+          "text": "MORE",
+          "start": 21.94,
+          "end": 22.187
+        }
+      ]
+    },
+    {
+      "start": 22.187,
+      "end": 22.929,
+      "text": "TESTING.",
+      "words": [
+        {
+          "text": "TESTING.",
+          "start": 22.187,
+          "end": 22.929
+        }
+      ]
+    },
+    {
+      "start": 22.929,
+      "end": 23.979,
+      "text": "TAPP WAS RELEASED IN",
+      "words": [
+        {
+          "text": "TAPP",
+          "start": 22.929,
+          "end": 23.176
+        },
+        {
+          "text": "WAS",
+          "start": 23.176,
+          "end": 23.361
+        },
+        {
+          "text": "RELEASED",
+          "start": 23.361,
+          "end": 23.856
+        },
+        {
+          "text": "IN",
+          "start": 23.856,
+          "end": 23.979
+        }
+      ]
+    },
+    {
+      "start": 23.979,
+      "end": 25.771,
+      "text": "TWENTY SEVENTEEN, AFTER SERVING",
+      "words": [
+        {
+          "text": "TWENTY",
+          "start": 23.979,
+          "end": 24.35
+        },
+        {
+          "text": "SEVENTEEN,",
+          "start": 24.35,
+          "end": 25.03
+        },
+        {
+          "text": "AFTER",
+          "start": 25.03,
+          "end": 25.339
+        },
+        {
+          "text": "SERVING",
+          "start": 25.339,
+          "end": 25.771
+        }
+      ]
+    },
+    {
+      "start": 25.771,
+      "end": 26.76,
+      "text": "TWENTY YEARS.",
+      "words": [
+        {
+          "text": "TWENTY",
+          "start": 25.771,
+          "end": 26.142
+        },
+        {
+          "text": "YEARS.",
+          "start": 26.142,
+          "end": 26.76
+        }
+      ]
+    },
+    {
+      "start": 26.76,
+      "end": 28.305,
+      "text": "IN TWENTY NINETEEN, GENETIC",
+      "words": [
+        {
+          "text": "IN",
+          "start": 26.76,
+          "end": 26.884
+        },
+        {
+          "text": "TWENTY",
+          "start": 26.884,
+          "end": 27.255
+        },
+        {
+          "text": "NINETEEN,",
+          "start": 27.255,
+          "end": 27.873
+        },
+        {
+          "text": "GENETIC",
+          "start": 27.873,
+          "end": 28.305
+        }
+      ]
+    },
+    {
+      "start": 28.305,
+      "end": 29.541,
+      "text": "GENEALOGY LED POLICE TO",
+      "words": [
+        {
+          "text": "GENEALOGY",
+          "start": 28.305,
+          "end": 28.861
+        },
+        {
+          "text": "LED",
+          "start": 28.861,
+          "end": 29.047
+        },
+        {
+          "text": "POLICE",
+          "start": 29.047,
+          "end": 29.418
+        },
+        {
+          "text": "TO",
+          "start": 29.418,
+          "end": 29.541
+        }
+      ]
+    },
+    {
+      "start": 29.541,
+      "end": 30.777,
+      "text": "BRIAN DRIPPS, A LOCAL",
+      "words": [
+        {
+          "text": "BRIAN",
+          "start": 29.541,
+          "end": 29.85
+        },
+        {
+          "text": "DRIPPS,",
+          "start": 29.85,
+          "end": 30.345
+        },
+        {
+          "text": "A",
+          "start": 30.345,
+          "end": 30.468
+        },
+        {
+          "text": "LOCAL",
+          "start": 30.468,
+          "end": 30.777
+        }
+      ]
+    },
+    {
+      "start": 30.777,
+      "end": 31.272,
+      "text": "MAN.",
+      "words": [
+        {
+          "text": "MAN.",
+          "start": 30.777,
+          "end": 31.272
+        }
+      ]
+    },
+    {
+      "start": 31.272,
+      "end": 32.755,
+      "text": "DRIPPS PLEADED GUILTY, AND",
+      "words": [
+        {
+          "text": "DRIPPS",
+          "start": 31.272,
+          "end": 31.643
+        },
+        {
+          "text": "PLEADED",
+          "start": 31.643,
+          "end": 32.075
+        },
+        {
+          "text": "GUILTY,",
+          "start": 32.075,
+          "end": 32.57
+        },
+        {
+          "text": "AND",
+          "start": 32.57,
+          "end": 32.755
+        }
+      ]
+    },
+    {
+      "start": 32.755,
+      "end": 34.176,
+      "text": "TAPP'S CONVICTION WAS LATER",
+      "words": [
+        {
+          "text": "TAPP'S",
+          "start": 32.755,
+          "end": 33.064
+        },
+        {
+          "text": "CONVICTION",
+          "start": 33.064,
+          "end": 33.682
+        },
+        {
+          "text": "WAS",
+          "start": 33.682,
+          "end": 33.867
+        },
+        {
+          "text": "LATER",
+          "start": 33.867,
+          "end": 34.176
+        }
+      ]
+    },
+    {
+      "start": 34.176,
+      "end": 35.103,
+      "text": "OVERTURNED.",
+      "words": [
+        {
+          "text": "OVERTURNED.",
+          "start": 34.176,
+          "end": 35.103
+        }
+      ]
+    },
+    {
+      "start": 35.103,
+      "end": 36.772,
+      "text": "THE REAL KILLER, REPORTEDLY,",
+      "words": [
+        {
+          "text": "THE",
+          "start": 35.103,
+          "end": 35.289
+        },
+        {
+          "text": "REAL",
+          "start": 35.289,
+          "end": 35.536
+        },
+        {
+          "text": "KILLER,",
+          "start": 35.536,
+          "end": 36.031
+        },
+        {
+          "text": "REPORTEDLY,",
+          "start": 36.031,
+          "end": 36.772
+        }
+      ]
+    },
+    {
+      "start": 36.772,
+      "end": 37.637,
+      "text": "LIVED IN THE SAME",
+      "words": [
+        {
+          "text": "LIVED",
+          "start": 36.772,
+          "end": 37.081
+        },
+        {
+          "text": "IN",
+          "start": 37.081,
+          "end": 37.205
+        },
+        {
+          "text": "THE",
+          "start": 37.205,
+          "end": 37.39
+        },
+        {
+          "text": "SAME",
+          "start": 37.39,
+          "end": 37.637
+        }
+      ]
+    },
+    {
+      "start": 37.637,
+      "end": 38.688,
+      "text": "CITY ALL ALONG.",
+      "words": [
+        {
+          "text": "CITY",
+          "start": 37.637,
+          "end": 37.885
+        },
+        {
+          "text": "ALL",
+          "start": 37.885,
+          "end": 38.07
+        },
+        {
+          "text": "ALONG.",
+          "start": 38.07,
+          "end": 38.688
+        }
+      ]
+    }
+  ]
+}
