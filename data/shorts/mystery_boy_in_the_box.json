@@ -18,7 +18,7 @@
       "image_prompt": "Close-up of a plain brown cardboard box in dry grass beside a quiet country road, grey winter light",
       "visual_spec": null,
       "duration": 7,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 2,
@@ -39,7 +39,7 @@
         "route": null
       },
       "duration": 7,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 3,
@@ -48,7 +48,7 @@
       "image_prompt": "A bare winter roadside with leafless trees and a single empty path, low light, wide shot",
       "visual_spec": null,
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 4,
@@ -57,7 +57,7 @@
       "image_prompt": "A pile of old plain case folders on a detective's desk, lamp light, shallow depth of field",
       "visual_spec": null,
       "duration": 5,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 5,
@@ -66,7 +66,7 @@
       "image_prompt": "A small child's silhouette standing at the end of a long empty road at dusk, far away, wide shot",
       "visual_spec": null,
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 6,
@@ -75,7 +75,7 @@
       "image_prompt": "Simple clean graphic of a double helix with a branching family tree beside it, soft muted colours",
       "visual_spec": null,
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 7,
@@ -84,7 +84,7 @@
       "image_prompt": "A small worn child's wool coat folded on a wooden table, soft side light, close-up",
       "visual_spec": null,
       "duration": 5,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 8,
@@ -93,7 +93,7 @@
       "image_prompt": "Macro shot of an aged paper folded on a table with a faint seal stamp, warm light, no writing visible",
       "visual_spec": null,
       "duration": 5,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 9,
@@ -102,11 +102,11 @@
       "image_prompt": "A quiet cemetery in morning mist with a single small stone, wide shot, soft pale light",
       "visual_spec": null,
       "duration": 5,
-      "image_generated": false
+      "image_generated": true
     }
   ],
   "voiceover_generated": false,
-  "slides_generated": false,
+  "slides_generated": true,
   "video_generated": false,
   "uploaded": false,
   "captions_generated": false,

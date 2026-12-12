@@ -18,7 +18,7 @@
       "image_prompt": "Extreme close-up of an aged sheet of paper covered in rows of faint numerals, held flat under a lamp, shallow depth of field",
       "visual_spec": null,
       "duration": 7,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 2,
@@ -27,7 +27,7 @@
       "image_prompt": "Wide shot of a quiet nineteenth century Virginia town street with brick buildings and a lamp post at dusk",
       "visual_spec": null,
       "duration": 5,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 3,
@@ -48,7 +48,7 @@
         "route": null
       },
       "duration": 7,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 4,
@@ -57,7 +57,7 @@
       "image_prompt": "A battered iron-banded wooden box with a heavy padlock on a plank floor, dim lamp light, close-up",
       "visual_spec": null,
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 5,
@@ -66,7 +66,7 @@
       "image_prompt": "Over-the-shoulder view of a man in nineteenth century clothes lifting a lid on a box in candlelight, warm shadows",
       "visual_spec": null,
       "duration": 5,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 6,
@@ -75,7 +75,7 @@
       "image_prompt": "Overhead view of two sheets of aged paper side by side with a magnifying glass and a pencil, even lamp light",
       "visual_spec": null,
       "duration": 5,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 7,
@@ -84,7 +84,7 @@
       "image_prompt": "Low-angle shot inside a narrow stone cellar with an arched ceiling and one shaft of light, dust in the air",
       "visual_spec": null,
       "duration": 4,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 8,
@@ -93,7 +93,7 @@
       "image_prompt": "Macro shot of a handwritten-looking column of numerals under a magnifying glass, cold side light",
       "visual_spec": null,
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 9,
@@ -102,11 +102,11 @@
       "image_prompt": "Misty Virginia hillside with a lone old oak tree and a faint dirt path, dawn light, wide shot",
       "visual_spec": null,
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     }
   ],
   "voiceover_generated": false,
-  "slides_generated": false,
+  "slides_generated": true,
   "video_generated": false,
   "uploaded": false,
   "captions_generated": false,
