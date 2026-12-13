@@ -1,0 +1,899 @@
+{
+  "video_id": "mystery_april_tinsley",
+  "width": 1080,
+  "height": 1920,
+  "style_name": "streamer_dynamic",
+  "font": {
+    "filename": "Bangers-Regular.ttf",
+    "path": "/home/runner/work/AI-Cold-Cases/AI-Cold-Cases/fonts/Bangers-Regular.ttf"
+  },
+  "style": {
+    "mode": "shorts",
+    "base_font_size": 200,
+    "uppercase": true,
+    "base_color": "#FFFFFF",
+    "highlight_color": "#18A0FB",
+    "outline_color": "#000000",
+    "outline_width": 9,
+    "shadow": 4,
+    "bold": false,
+    "italic": false,
+    "pop_effect": true,
+    "position": "lower_center",
+    "font_size": 180
+  },
+  "fingerprint": "cdcb3463622888c5",
+  "caption_count": 35,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 1.07,
+      "text": "A KILLER TAUNTED A",
+      "words": [
+        {
+          "text": "A",
+          "start": 0.0,
+          "end": 0.126
+        },
+        {
+          "text": "KILLER",
+          "start": 0.126,
+          "end": 0.503
+        },
+        {
+          "text": "TAUNTED",
+          "start": 0.503,
+          "end": 0.944
+        },
+        {
+          "text": "A",
+          "start": 0.944,
+          "end": 1.07
+        }
+      ]
+    },
+    {
+      "start": 1.07,
+      "end": 2.328,
+      "text": "TOWN FOR THIRTY YEARS,",
+      "words": [
+        {
+          "text": "TOWN",
+          "start": 1.07,
+          "end": 1.321
+        },
+        {
+          "text": "FOR",
+          "start": 1.321,
+          "end": 1.51
+        },
+        {
+          "text": "THIRTY",
+          "start": 1.51,
+          "end": 1.888
+        },
+        {
+          "text": "YEARS,",
+          "start": 1.888,
+          "end": 2.328
+        }
+      ]
+    },
+    {
+      "start": 2.328,
+      "end": 3.523,
+      "text": "AND WAS FINALLY CAUGHT",
+      "words": [
+        {
+          "text": "AND",
+          "start": 2.328,
+          "end": 2.517
+        },
+        {
+          "text": "WAS",
+          "start": 2.517,
+          "end": 2.706
+        },
+        {
+          "text": "FINALLY",
+          "start": 2.706,
+          "end": 3.146
+        },
+        {
+          "text": "CAUGHT",
+          "start": 3.146,
+          "end": 3.523
+        }
+      ]
+    },
+    {
+      "start": 3.523,
+      "end": 4.404,
+      "text": "BY HIS OWN FAMILY",
+      "words": [
+        {
+          "text": "BY",
+          "start": 3.523,
+          "end": 3.649
+        },
+        {
+          "text": "HIS",
+          "start": 3.649,
+          "end": 3.838
+        },
+        {
+          "text": "OWN",
+          "start": 3.838,
+          "end": 4.027
+        },
+        {
+          "text": "FAMILY",
+          "start": 4.027,
+          "end": 4.404
+        }
+      ]
+    },
+    {
+      "start": 4.404,
+      "end": 4.971,
+      "text": "TREE.",
+      "words": [
+        {
+          "text": "TREE.",
+          "start": 4.404,
+          "end": 4.971
+        }
+      ]
+    },
+    {
+      "start": 4.971,
+      "end": 6.418,
+      "text": "IN NINETEEN EIGHTY-EIGHT,",
+      "words": [
+        {
+          "text": "IN",
+          "start": 4.971,
+          "end": 5.096
+        },
+        {
+          "text": "NINETEEN",
+          "start": 5.096,
+          "end": 5.6
+        },
+        {
+          "text": "EIGHTY-EIGHT,",
+          "start": 5.6,
+          "end": 6.418
+        }
+      ]
+    },
+    {
+      "start": 6.418,
+      "end": 8.431,
+      "text": "EIGHT-YEAR-OLD APRIL TINSLEY VANISHED",
+      "words": [
+        {
+          "text": "EIGHT-YEAR-OLD",
+          "start": 6.418,
+          "end": 7.173
+        },
+        {
+          "text": "APRIL",
+          "start": 7.173,
+          "end": 7.487
+        },
+        {
+          "text": "TINSLEY",
+          "start": 7.487,
+          "end": 7.928
+        },
+        {
+          "text": "VANISHED",
+          "start": 7.928,
+          "end": 8.431
+        }
+      ]
+    },
+    {
+      "start": 8.431,
+      "end": 9.249,
+      "text": "NEAR HER HOME IN",
+      "words": [
+        {
+          "text": "NEAR",
+          "start": 8.431,
+          "end": 8.683
+        },
+        {
+          "text": "HER",
+          "start": 8.683,
+          "end": 8.872
+        },
+        {
+          "text": "HOME",
+          "start": 8.872,
+          "end": 9.123
+        },
+        {
+          "text": "IN",
+          "start": 9.123,
+          "end": 9.249
+        }
+      ]
+    },
+    {
+      "start": 9.249,
+      "end": 10.696,
+      "text": "FORT WAYNE, INDIANA.",
+      "words": [
+        {
+          "text": "FORT",
+          "start": 9.249,
+          "end": 9.501
+        },
+        {
+          "text": "WAYNE,",
+          "start": 9.501,
+          "end": 9.941
+        },
+        {
+          "text": "INDIANA.",
+          "start": 9.941,
+          "end": 10.696
+        }
+      ]
+    },
+    {
+      "start": 10.696,
+      "end": 11.64,
+      "text": "HER BODY WAS FOUND",
+      "words": [
+        {
+          "text": "HER",
+          "start": 10.696,
+          "end": 10.885
+        },
+        {
+          "text": "BODY",
+          "start": 10.885,
+          "end": 11.137
+        },
+        {
+          "text": "WAS",
+          "start": 11.137,
+          "end": 11.325
+        },
+        {
+          "text": "FOUND",
+          "start": 11.325,
+          "end": 11.64
+        }
+      ]
+    },
+    {
+      "start": 11.64,
+      "end": 12.521,
+      "text": "DAYS LATER.",
+      "words": [
+        {
+          "text": "DAYS",
+          "start": 11.64,
+          "end": 11.892
+        },
+        {
+          "text": "LATER.",
+          "start": 11.892,
+          "end": 12.521
+        }
+      ]
+    },
+    {
+      "start": 12.521,
+      "end": 13.402,
+      "text": "POLICE HAD A DNA",
+      "words": [
+        {
+          "text": "POLICE",
+          "start": 12.521,
+          "end": 12.898
+        },
+        {
+          "text": "HAD",
+          "start": 12.898,
+          "end": 13.087
+        },
+        {
+          "text": "A",
+          "start": 13.087,
+          "end": 13.213
+        },
+        {
+          "text": "DNA",
+          "start": 13.213,
+          "end": 13.402
+        }
+      ]
+    },
+    {
+      "start": 13.402,
+      "end": 14.849,
+      "text": "PROFILE, BUT NO NAME.",
+      "words": [
+        {
+          "text": "PROFILE,",
+          "start": 13.402,
+          "end": 13.968
+        },
+        {
+          "text": "BUT",
+          "start": 13.968,
+          "end": 14.157
+        },
+        {
+          "text": "NO",
+          "start": 14.157,
+          "end": 14.283
+        },
+        {
+          "text": "NAME.",
+          "start": 14.283,
+          "end": 14.849
+        }
+      ]
+    },
+    {
+      "start": 14.849,
+      "end": 15.918,
+      "text": "OVER THE YEARS, THE",
+      "words": [
+        {
+          "text": "OVER",
+          "start": 14.849,
+          "end": 15.101
+        },
+        {
+          "text": "THE",
+          "start": 15.101,
+          "end": 15.289
+        },
+        {
+          "text": "YEARS,",
+          "start": 15.289,
+          "end": 15.73
+        },
+        {
+          "text": "THE",
+          "start": 15.73,
+          "end": 15.918
+        }
+      ]
+    },
+    {
+      "start": 15.918,
+      "end": 17.68,
+      "text": "KILLER REPORTEDLY LEFT TAUNTING",
+      "words": [
+        {
+          "text": "KILLER",
+          "start": 15.918,
+          "end": 16.296
+        },
+        {
+          "text": "REPORTEDLY",
+          "start": 16.296,
+          "end": 16.925
+        },
+        {
+          "text": "LEFT",
+          "start": 16.925,
+          "end": 17.177
+        },
+        {
+          "text": "TAUNTING",
+          "start": 17.177,
+          "end": 17.68
+        }
+      ]
+    },
+    {
+      "start": 17.68,
+      "end": 19.442,
+      "text": "MESSAGES FOR THE COMMUNITY.",
+      "words": [
+        {
+          "text": "MESSAGES",
+          "start": 17.68,
+          "end": 18.184
+        },
+        {
+          "text": "FOR",
+          "start": 18.184,
+          "end": 18.372
+        },
+        {
+          "text": "THE",
+          "start": 18.372,
+          "end": 18.561
+        },
+        {
+          "text": "COMMUNITY.",
+          "start": 18.561,
+          "end": 19.442
+        }
+      ]
+    },
+    {
+      "start": 19.442,
+      "end": 20.512,
+      "text": "TIPS CAME AND WENT,",
+      "words": [
+        {
+          "text": "TIPS",
+          "start": 19.442,
+          "end": 19.694
+        },
+        {
+          "text": "CAME",
+          "start": 19.694,
+          "end": 19.945
+        },
+        {
+          "text": "AND",
+          "start": 19.945,
+          "end": 20.134
+        },
+        {
+          "text": "WENT,",
+          "start": 20.134,
+          "end": 20.512
+        }
+      ]
+    },
+    {
+      "start": 20.512,
+      "end": 21.455,
+      "text": "BUT NO ONE MATCHED",
+      "words": [
+        {
+          "text": "BUT",
+          "start": 20.512,
+          "end": 20.7
+        },
+        {
+          "text": "NO",
+          "start": 20.7,
+          "end": 20.826
+        },
+        {
+          "text": "ONE",
+          "start": 20.826,
+          "end": 21.015
+        },
+        {
+          "text": "MATCHED",
+          "start": 21.015,
+          "end": 21.455
+        }
+      ]
+    },
+    {
+      "start": 21.455,
+      "end": 22.147,
+      "text": "THE DNA.",
+      "words": [
+        {
+          "text": "THE",
+          "start": 21.455,
+          "end": 21.644
+        },
+        {
+          "text": "DNA.",
+          "start": 21.644,
+          "end": 22.147
+        }
+      ]
+    },
+    {
+      "start": 22.147,
+      "end": 24.098,
+      "text": "IN TWENTY EIGHTEEN, INVESTIGATORS",
+      "words": [
+        {
+          "text": "IN",
+          "start": 22.147,
+          "end": 22.273
+        },
+        {
+          "text": "TWENTY",
+          "start": 22.273,
+          "end": 22.651
+        },
+        {
+          "text": "EIGHTEEN,",
+          "start": 22.651,
+          "end": 23.28
+        },
+        {
+          "text": "INVESTIGATORS",
+          "start": 23.28,
+          "end": 24.098
+        }
+      ]
+    },
+    {
+      "start": 24.098,
+      "end": 25.482,
+      "text": "USED GENETIC GENEALOGY TO",
+      "words": [
+        {
+          "text": "USED",
+          "start": 24.098,
+          "end": 24.35
+        },
+        {
+          "text": "GENETIC",
+          "start": 24.35,
+          "end": 24.79
+        },
+        {
+          "text": "GENEALOGY",
+          "start": 24.79,
+          "end": 25.356
+        },
+        {
+          "text": "TO",
+          "start": 25.356,
+          "end": 25.482
+        }
+      ]
+    },
+    {
+      "start": 25.482,
+      "end": 26.741,
+      "text": "BUILD FAMILY TREES FROM",
+      "words": [
+        {
+          "text": "BUILD",
+          "start": 25.482,
+          "end": 25.797
+        },
+        {
+          "text": "FAMILY",
+          "start": 25.797,
+          "end": 26.174
+        },
+        {
+          "text": "TREES",
+          "start": 26.174,
+          "end": 26.489
+        },
+        {
+          "text": "FROM",
+          "start": 26.489,
+          "end": 26.741
+        }
+      ]
+    },
+    {
+      "start": 26.741,
+      "end": 28.062,
+      "text": "THE DNA'S RELATIVES.",
+      "words": [
+        {
+          "text": "THE",
+          "start": 26.741,
+          "end": 26.929
+        },
+        {
+          "text": "DNA'S",
+          "start": 26.929,
+          "end": 27.181
+        },
+        {
+          "text": "RELATIVES.",
+          "start": 27.181,
+          "end": 28.062
+        }
+      ]
+    },
+    {
+      "start": 28.062,
+      "end": 29.006,
+      "text": "THAT WORK LED THEM",
+      "words": [
+        {
+          "text": "THAT",
+          "start": 28.062,
+          "end": 28.314
+        },
+        {
+          "text": "WORK",
+          "start": 28.314,
+          "end": 28.565
+        },
+        {
+          "text": "LED",
+          "start": 28.565,
+          "end": 28.754
+        },
+        {
+          "text": "THEM",
+          "start": 28.754,
+          "end": 29.006
+        }
+      ]
+    },
+    {
+      "start": 29.006,
+      "end": 29.824,
+      "text": "TO JOHN D.",
+      "words": [
+        {
+          "text": "TO",
+          "start": 29.006,
+          "end": 29.131
+        },
+        {
+          "text": "JOHN",
+          "start": 29.131,
+          "end": 29.383
+        },
+        {
+          "text": "D.",
+          "start": 29.383,
+          "end": 29.824
+        }
+      ]
+    },
+    {
+      "start": 29.824,
+      "end": 30.893,
+      "text": "MILLER, A MAN FROM",
+      "words": [
+        {
+          "text": "MILLER,",
+          "start": 29.824,
+          "end": 30.327
+        },
+        {
+          "text": "A",
+          "start": 30.327,
+          "end": 30.453
+        },
+        {
+          "text": "MAN",
+          "start": 30.453,
+          "end": 30.642
+        },
+        {
+          "text": "FROM",
+          "start": 30.642,
+          "end": 30.893
+        }
+      ]
+    },
+    {
+      "start": 30.893,
+      "end": 32.214,
+      "text": "THE FORT WAYNE AREA.",
+      "words": [
+        {
+          "text": "THE",
+          "start": 30.893,
+          "end": 31.082
+        },
+        {
+          "text": "FORT",
+          "start": 31.082,
+          "end": 31.334
+        },
+        {
+          "text": "WAYNE",
+          "start": 31.334,
+          "end": 31.648
+        },
+        {
+          "text": "AREA.",
+          "start": 31.648,
+          "end": 32.214
+        }
+      ]
+    },
+    {
+      "start": 32.214,
+      "end": 33.158,
+      "text": "HE WAS ARRESTED IN",
+      "words": [
+        {
+          "text": "HE",
+          "start": 32.214,
+          "end": 32.34
+        },
+        {
+          "text": "WAS",
+          "start": 32.34,
+          "end": 32.529
+        },
+        {
+          "text": "ARRESTED",
+          "start": 32.529,
+          "end": 33.032
+        },
+        {
+          "text": "IN",
+          "start": 33.032,
+          "end": 33.158
+        }
+      ]
+    },
+    {
+      "start": 33.158,
+      "end": 35.109,
+      "text": "TWENTY EIGHTEEN, PLEADED GUILTY,",
+      "words": [
+        {
+          "text": "TWENTY",
+          "start": 33.158,
+          "end": 33.536
+        },
+        {
+          "text": "EIGHTEEN,",
+          "start": 33.536,
+          "end": 34.165
+        },
+        {
+          "text": "PLEADED",
+          "start": 34.165,
+          "end": 34.605
+        },
+        {
+          "text": "GUILTY,",
+          "start": 34.605,
+          "end": 35.109
+        }
+      ]
+    },
+    {
+      "start": 35.109,
+      "end": 36.178,
+      "text": "AND RECEIVED A LONG",
+      "words": [
+        {
+          "text": "AND",
+          "start": 35.109,
+          "end": 35.298
+        },
+        {
+          "text": "RECEIVED",
+          "start": 35.298,
+          "end": 35.801
+        },
+        {
+          "text": "A",
+          "start": 35.801,
+          "end": 35.927
+        },
+        {
+          "text": "LONG",
+          "start": 35.927,
+          "end": 36.178
+        }
+      ]
+    },
+    {
+      "start": 36.178,
+      "end": 37.374,
+      "text": "PRISON SENTENCE.",
+      "words": [
+        {
+          "text": "PRISON",
+          "start": 36.178,
+          "end": 36.556
+        },
+        {
+          "text": "SENTENCE.",
+          "start": 36.556,
+          "end": 37.374
+        }
+      ]
+    },
+    {
+      "start": 37.374,
+      "end": 38.506,
+      "text": "APRIL WAS EIGHT.",
+      "words": [
+        {
+          "text": "APRIL",
+          "start": 37.374,
+          "end": 37.688
+        },
+        {
+          "text": "WAS",
+          "start": 37.688,
+          "end": 37.877
+        },
+        {
+          "text": "EIGHT.",
+          "start": 37.877,
+          "end": 38.506
+        }
+      ]
+    },
+    {
+      "start": 38.506,
+      "end": 39.702,
+      "text": "HER CASE WAITED THIRTY",
+      "words": [
+        {
+          "text": "HER",
+          "start": 38.506,
+          "end": 38.695
+        },
+        {
+          "text": "CASE",
+          "start": 38.695,
+          "end": 38.947
+        },
+        {
+          "text": "WAITED",
+          "start": 38.947,
+          "end": 39.324
+        },
+        {
+          "text": "THIRTY",
+          "start": 39.324,
+          "end": 39.702
+        }
+      ]
+    },
+    {
+      "start": 39.702,
+      "end": 41.023,
+      "text": "YEARS FOR THE TECHNOLOGY",
+      "words": [
+        {
+          "text": "YEARS",
+          "start": 39.702,
+          "end": 40.016
+        },
+        {
+          "text": "FOR",
+          "start": 40.016,
+          "end": 40.205
+        },
+        {
+          "text": "THE",
+          "start": 40.205,
+          "end": 40.394
+        },
+        {
+          "text": "TECHNOLOGY",
+          "start": 40.394,
+          "end": 41.023
+        }
+      ]
+    },
+    {
+      "start": 41.023,
+      "end": 41.904,
+      "text": "TO CATCH UP.",
+      "words": [
+        {
+          "text": "TO",
+          "start": 41.023,
+          "end": 41.149
+        },
+        {
+          "text": "CATCH",
+          "start": 41.149,
+          "end": 41.464
+        },
+        {
+          "text": "UP.",
+          "start": 41.464,
+          "end": 41.904
+        }
+      ]
+    }
+  ]
+}
