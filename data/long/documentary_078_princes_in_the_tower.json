@@ -433,10 +433,10 @@
   ],
   "voiceover_generated": true,
   "slides_generated": true,
-  "video_generated": false,
-  "uploaded": false,
-  "youtube_id": null,
-  "video_url": null,
-  "uploaded_at": null,
-  "captions_generated": false
+  "video_generated": true,
+  "uploaded": true,
+  "youtube_id": "L5JiLwkmQho",
+  "video_url": "https://www.youtube.com/watch?v=L5JiLwkmQho",
+  "uploaded_at": "2026-12-14T04:34:58.843131+00:00",
+  "captions_generated": true
 }
