@@ -1,0 +1,662 @@
+[
+  {
+    "word": "A",
+    "start": 0,
+    "end": 0.125
+  },
+  {
+    "word": "boy",
+    "start": 0.125,
+    "end": 0.311
+  },
+  {
+    "word": "was",
+    "start": 0.311,
+    "end": 0.498
+  },
+  {
+    "word": "found",
+    "start": 0.498,
+    "end": 0.81
+  },
+  {
+    "word": "in",
+    "start": 0.81,
+    "end": 0.934
+  },
+  {
+    "word": "a",
+    "start": 0.934,
+    "end": 1.059
+  },
+  {
+    "word": "cardboard",
+    "start": 1.059,
+    "end": 1.619
+  },
+  {
+    "word": "box",
+    "start": 1.619,
+    "end": 1.806
+  },
+  {
+    "word": "in",
+    "start": 1.806,
+    "end": 1.931
+  },
+  {
+    "word": "nineteen",
+    "start": 1.931,
+    "end": 2.429
+  },
+  {
+    "word": "fifty-seven,",
+    "start": 2.429,
+    "end": 3.177
+  },
+  {
+    "word": "and",
+    "start": 3.177,
+    "end": 3.364
+  },
+  {
+    "word": "stayed",
+    "start": 3.364,
+    "end": 3.737
+  },
+  {
+    "word": "nameless",
+    "start": 3.737,
+    "end": 4.236
+  },
+  {
+    "word": "for",
+    "start": 4.236,
+    "end": 4.422
+  },
+  {
+    "word": "sixty-five",
+    "start": 4.422,
+    "end": 4.983
+  },
+  {
+    "word": "years.",
+    "start": 4.983,
+    "end": 5.606
+  },
+  {
+    "word": "On",
+    "start": 5.606,
+    "end": 5.731
+  },
+  {
+    "word": "the",
+    "start": 5.731,
+    "end": 5.917
+  },
+  {
+    "word": "twenty-fifth",
+    "start": 5.917,
+    "end": 6.603
+  },
+  {
+    "word": "of",
+    "start": 6.603,
+    "end": 6.727
+  },
+  {
+    "word": "February,",
+    "start": 6.727,
+    "end": 7.35
+  },
+  {
+    "word": "he",
+    "start": 7.35,
+    "end": 7.475
+  },
+  {
+    "word": "was",
+    "start": 7.475,
+    "end": 7.661
+  },
+  {
+    "word": "found",
+    "start": 7.661,
+    "end": 7.973
+  },
+  {
+    "word": "in",
+    "start": 7.973,
+    "end": 8.097
+  },
+  {
+    "word": "Northeast",
+    "start": 8.097,
+    "end": 8.658
+  },
+  {
+    "word": "Philadelphia,",
+    "start": 8.658,
+    "end": 9.53
+  },
+  {
+    "word": "wrapped",
+    "start": 9.53,
+    "end": 9.966
+  },
+  {
+    "word": "in",
+    "start": 9.966,
+    "end": 10.091
+  },
+  {
+    "word": "a",
+    "start": 10.091,
+    "end": 10.215
+  },
+  {
+    "word": "blanket",
+    "start": 10.215,
+    "end": 10.651
+  },
+  {
+    "word": "inside",
+    "start": 10.651,
+    "end": 11.025
+  },
+  {
+    "word": "the",
+    "start": 11.025,
+    "end": 11.212
+  },
+  {
+    "word": "box.",
+    "start": 11.212,
+    "end": 11.71
+  },
+  {
+    "word": "He",
+    "start": 11.71,
+    "end": 11.835
+  },
+  {
+    "word": "was",
+    "start": 11.835,
+    "end": 12.022
+  },
+  {
+    "word": "about",
+    "start": 12.022,
+    "end": 12.333
+  },
+  {
+    "word": "four",
+    "start": 12.333,
+    "end": 12.582
+  },
+  {
+    "word": "to",
+    "start": 12.582,
+    "end": 12.707
+  },
+  {
+    "word": "six",
+    "start": 12.707,
+    "end": 12.894
+  },
+  {
+    "word": "years",
+    "start": 12.894,
+    "end": 13.205
+  },
+  {
+    "word": "old.",
+    "start": 13.205,
+    "end": 13.703
+  },
+  {
+    "word": "No",
+    "start": 13.703,
+    "end": 13.828
+  },
+  {
+    "word": "missing",
+    "start": 13.828,
+    "end": 14.264
+  },
+  {
+    "word": "person",
+    "start": 14.264,
+    "end": 14.638
+  },
+  {
+    "word": "report",
+    "start": 14.638,
+    "end": 15.011
+  },
+  {
+    "word": "ever",
+    "start": 15.011,
+    "end": 15.261
+  },
+  {
+    "word": "matched",
+    "start": 15.261,
+    "end": 15.697
+  },
+  {
+    "word": "him.",
+    "start": 15.697,
+    "end": 16.195
+  },
+  {
+    "word": "For",
+    "start": 16.195,
+    "end": 16.382
+  },
+  {
+    "word": "decades,",
+    "start": 16.382,
+    "end": 16.942
+  },
+  {
+    "word": "police",
+    "start": 16.942,
+    "end": 17.316
+  },
+  {
+    "word": "circulated",
+    "start": 17.316,
+    "end": 17.939
+  },
+  {
+    "word": "his",
+    "start": 17.939,
+    "end": 18.126
+  },
+  {
+    "word": "photograph",
+    "start": 18.126,
+    "end": 18.749
+  },
+  {
+    "word": "and",
+    "start": 18.749,
+    "end": 18.936
+  },
+  {
+    "word": "chased",
+    "start": 18.936,
+    "end": 19.309
+  },
+  {
+    "word": "tips",
+    "start": 19.309,
+    "end": 19.558
+  },
+  {
+    "word": "across",
+    "start": 19.558,
+    "end": 19.932
+  },
+  {
+    "word": "the",
+    "start": 19.932,
+    "end": 20.119
+  },
+  {
+    "word": "country.",
+    "start": 20.119,
+    "end": 20.867
+  },
+  {
+    "word": "He",
+    "start": 20.867,
+    "end": 20.991
+  },
+  {
+    "word": "became",
+    "start": 20.991,
+    "end": 21.365
+  },
+  {
+    "word": "known",
+    "start": 21.365,
+    "end": 21.676
+  },
+  {
+    "word": "only",
+    "start": 21.676,
+    "end": 21.925
+  },
+  {
+    "word": "as",
+    "start": 21.925,
+    "end": 22.05
+  },
+  {
+    "word": "America's",
+    "start": 22.05,
+    "end": 22.548
+  },
+  {
+    "word": "Unknown",
+    "start": 22.548,
+    "end": 22.984
+  },
+  {
+    "word": "Child,",
+    "start": 22.984,
+    "end": 23.42
+  },
+  {
+    "word": "one",
+    "start": 23.42,
+    "end": 23.607
+  },
+  {
+    "word": "of",
+    "start": 23.607,
+    "end": 23.732
+  },
+  {
+    "word": "the",
+    "start": 23.732,
+    "end": 23.919
+  },
+  {
+    "word": "nation's",
+    "start": 23.919,
+    "end": 24.355
+  },
+  {
+    "word": "most",
+    "start": 24.355,
+    "end": 24.604
+  },
+  {
+    "word": "famous",
+    "start": 24.604,
+    "end": 24.978
+  },
+  {
+    "word": "cold",
+    "start": 24.978,
+    "end": 25.227
+  },
+  {
+    "word": "cases.",
+    "start": 25.227,
+    "end": 25.85
+  },
+  {
+    "word": "In",
+    "start": 25.85,
+    "end": 25.974
+  },
+  {
+    "word": "twenty",
+    "start": 25.974,
+    "end": 26.348
+  },
+  {
+    "word": "twenty-two,",
+    "start": 26.348,
+    "end": 27.033
+  },
+  {
+    "word": "investigators",
+    "start": 27.033,
+    "end": 27.843
+  },
+  {
+    "word": "extracted",
+    "start": 27.843,
+    "end": 28.403
+  },
+  {
+    "word": "DNA",
+    "start": 28.403,
+    "end": 28.59
+  },
+  {
+    "word": "from",
+    "start": 28.59,
+    "end": 28.839
+  },
+  {
+    "word": "his",
+    "start": 28.839,
+    "end": 29.026
+  },
+  {
+    "word": "remains",
+    "start": 29.026,
+    "end": 29.462
+  },
+  {
+    "word": "and",
+    "start": 29.462,
+    "end": 29.649
+  },
+  {
+    "word": "used",
+    "start": 29.649,
+    "end": 29.898
+  },
+  {
+    "word": "genealogy",
+    "start": 29.898,
+    "end": 30.459
+  },
+  {
+    "word": "matching",
+    "start": 30.459,
+    "end": 30.957
+  },
+  {
+    "word": "to",
+    "start": 30.957,
+    "end": 31.082
+  },
+  {
+    "word": "find",
+    "start": 31.082,
+    "end": 31.331
+  },
+  {
+    "word": "family.",
+    "start": 31.331,
+    "end": 32.016
+  },
+  {
+    "word": "He",
+    "start": 32.016,
+    "end": 32.141
+  },
+  {
+    "word": "was",
+    "start": 32.141,
+    "end": 32.328
+  },
+  {
+    "word": "identified",
+    "start": 32.328,
+    "end": 32.95
+  },
+  {
+    "word": "as",
+    "start": 32.95,
+    "end": 33.075
+  },
+  {
+    "word": "Joseph",
+    "start": 33.075,
+    "end": 33.449
+  },
+  {
+    "word": "Augustus",
+    "start": 33.449,
+    "end": 33.947
+  },
+  {
+    "word": "Zarelli.",
+    "start": 33.947,
+    "end": 34.694
+  },
+  {
+    "word": "He",
+    "start": 34.694,
+    "end": 34.819
+  },
+  {
+    "word": "was",
+    "start": 34.819,
+    "end": 35.006
+  },
+  {
+    "word": "only",
+    "start": 35.006,
+    "end": 35.255
+  },
+  {
+    "word": "four",
+    "start": 35.255,
+    "end": 35.504
+  },
+  {
+    "word": "years",
+    "start": 35.504,
+    "end": 35.816
+  },
+  {
+    "word": "old.",
+    "start": 35.816,
+    "end": 36.314
+  },
+  {
+    "word": "A",
+    "start": 36.314,
+    "end": 36.439
+  },
+  {
+    "word": "birth",
+    "start": 36.439,
+    "end": 36.75
+  },
+  {
+    "word": "certificate",
+    "start": 36.75,
+    "end": 37.435
+  },
+  {
+    "word": "listed",
+    "start": 37.435,
+    "end": 37.809
+  },
+  {
+    "word": "his",
+    "start": 37.809,
+    "end": 37.996
+  },
+  {
+    "word": "possible",
+    "start": 37.996,
+    "end": 38.494
+  },
+  {
+    "word": "father,",
+    "start": 38.494,
+    "end": 38.992
+  },
+  {
+    "word": "and",
+    "start": 38.992,
+    "end": 39.179
+  },
+  {
+    "word": "relatives",
+    "start": 39.179,
+    "end": 39.74
+  },
+  {
+    "word": "helped",
+    "start": 39.74,
+    "end": 40.114
+  },
+  {
+    "word": "confirm",
+    "start": 40.114,
+    "end": 40.55
+  },
+  {
+    "word": "the",
+    "start": 40.55,
+    "end": 40.736
+  },
+  {
+    "word": "name.",
+    "start": 40.736,
+    "end": 41.297
+  },
+  {
+    "word": "His",
+    "start": 41.297,
+    "end": 41.484
+  },
+  {
+    "word": "name",
+    "start": 41.484,
+    "end": 41.733
+  },
+  {
+    "word": "is",
+    "start": 41.733,
+    "end": 41.858
+  },
+  {
+    "word": "known",
+    "start": 41.858,
+    "end": 42.169
+  },
+  {
+    "word": "now.",
+    "start": 42.169,
+    "end": 42.667
+  },
+  {
+    "word": "Who",
+    "start": 42.667,
+    "end": 42.854
+  },
+  {
+    "word": "killed",
+    "start": 42.854,
+    "end": 43.228
+  },
+  {
+    "word": "him,",
+    "start": 43.228,
+    "end": 43.539
+  },
+  {
+    "word": "and",
+    "start": 43.539,
+    "end": 43.726
+  },
+  {
+    "word": "why,",
+    "start": 43.726,
+    "end": 44.038
+  },
+  {
+    "word": "remains",
+    "start": 44.038,
+    "end": 44.474
+  },
+  {
+    "word": "unanswered.",
+    "start": 44.474,
+    "end": 45.408
+  }
+]
