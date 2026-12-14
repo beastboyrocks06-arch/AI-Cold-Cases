@@ -1,0 +1,83 @@
+﻿[Script Info]
+Title: Cold Case Captions
+; ColdCaseCaptionFormat: steady-karaoke-v5
+; DataFingerprint: bcd8b592665a9393
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Bangers,180,&H00FFFFFF,&H00FBA018,&H000A0705,&H80000000,0,0,0,0,100,85,0,0,1,9,4,2,65,65,500,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.31,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k33}THREE{\k0} {\k33}CODED
+Dialogue: 0,0:00:00.00,0:00:01.31,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k66} {\k33}PAGES{\k0} {\k33}CLAIM
+Dialogue: 0,0:00:01.31,0:00:02.29,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k13}TO{\k0} {\k33}POINT{\k0} {\k13}TO
+Dialogue: 0,0:00:01.31,0:00:02.29,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k59} {\k39}BURIED
+Dialogue: 0,0:00:02.29,0:00:04.00,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k52}TREASURE
+Dialogue: 0,0:00:02.29,0:00:04.00,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k52} {\k33}WORTH{\k0} {\k66}MILLIONS,{\k0} {\k20}AND
+Dialogue: 0,0:00:04.00,0:00:04.92,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k26}ONLY{\k0} {\k20}ONE{\k0} {\k20}HAS
+Dialogue: 0,0:00:04.00,0:00:04.92,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k65} {\k26}BEEN
+Dialogue: 0,0:00:04.92,0:00:05.64,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k0} {\k72}SOLVED.
+Dialogue: 0,0:00:05.64,0:00:06.88,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k26}THEY{\k0} {\k33}FIRST
+Dialogue: 0,0:00:05.64,0:00:06.88,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k59} {\k52}APPEARED{\k0} {\k13}IN
+Dialogue: 0,0:00:06.88,0:00:08.26,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k13}A{\k0} {\k53}PAMPHLET
+Dialogue: 0,0:00:06.88,0:00:08.26,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k66} {\k59}PUBLISHED{\k0} {\k13}IN
+Dialogue: 0,0:00:08.26,0:00:10.42,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k52}VIRGINIA{\k0} {\k13}IN
+Dialogue: 0,0:00:08.26,0:00:10.42,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k65} {\k52}EIGHTEEN{\k0} {\k98}EIGHTY-FIVE.
+Dialogue: 0,0:00:10.42,0:00:11.34,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k13}IT{\k0} {\k26}TOLD{\k0} {\k13}OF
+Dialogue: 0,0:00:10.42,0:00:11.34,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k52} {\k39}THOMAS
+Dialogue: 0,0:00:11.34,0:00:12.65,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k46}BEALE,{\k0} {\k20}WHO
+Dialogue: 0,0:00:11.34,0:00:12.65,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k66} {\k39}BURIED{\k0} {\k26}GOLD
+Dialogue: 0,0:00:12.65,0:00:13.83,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k20}AND{\k0} {\k39}SILVER
+Dialogue: 0,0:00:12.65,0:00:13.83,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k59} {\k13}IN{\k0} {\k46}BEDFORD
+Dialogue: 0,0:00:13.83,0:00:15.07,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k39}COUNTY{\k0} {\k13}IN
+Dialogue: 0,0:00:13.83,0:00:15.07,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k52} {\k20}THE{\k0} {\k52}EIGHTEEN
+Dialogue: 0,0:00:15.07,0:00:15.93,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k0} {\k85}TWENTIES.
+Dialogue: 0,0:00:15.93,0:00:17.04,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k33}BEALE{\k0} {\k26}LEFT{\k0} {\k13}A
+Dialogue: 0,0:00:15.93,0:00:17.04,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k72} {\k39}LOCKED
+Dialogue: 0,0:00:17.04,0:00:17.89,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k26}IRON{\k0} {\k20}BOX
+Dialogue: 0,0:00:17.04,0:00:17.89,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k46} {\k26}WITH{\k0} {\k13}AN
+Dialogue: 0,0:00:17.89,0:00:19.53,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k59}INNKEEPER{\k0} {\k13}IN
+Dialogue: 0,0:00:17.89,0:00:19.53,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k72} {\k72}LYNCHBURG,{\k0} {\k20}AND
+Dialogue: 0,0:00:19.53,0:00:20.84,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k26}THEN
+Dialogue: 0,0:00:19.53,0:00:20.84,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k26} {\k105}DISAPPEARED.
+Dialogue: 0,0:00:20.84,0:00:22.42,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k33}YEARS{\k0} {\k46}LATER,
+Dialogue: 0,0:00:20.84,0:00:22.42,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k79} {\k20}THE{\k0} {\k59}INNKEEPER
+Dialogue: 0,0:00:22.42,0:00:23.27,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k0} {\k39}OPENED{\k0} {\k46}IT.
+Dialogue: 0,0:00:23.27,0:00:24.64,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k39}INSIDE{\k0} {\k26}WERE
+Dialogue: 0,0:00:23.27,0:00:24.64,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k66} {\k33}THREE{\k0} {\k39}SHEETS
+Dialogue: 0,0:00:24.64,0:00:25.56,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k0} {\k13}OF{\k0} {\k79}NUMBERS.
+Dialogue: 0,0:00:25.56,0:00:26.68,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k20}THE{\k0} {\k39}SECOND
+Dialogue: 0,0:00:25.56,0:00:26.68,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k59} {\k33}SHEET{\k0} {\k20}WAS
+Dialogue: 0,0:00:26.68,0:00:28.38,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k46}DECODED
+Dialogue: 0,0:00:26.68,0:00:28.38,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k46} {\k33}USING{\k0} {\k20}THE{\k0} {\k72}DECLARATION
+Dialogue: 0,0:00:28.38,0:00:29.63,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k13}OF
+Dialogue: 0,0:00:28.38,0:00:29.63,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k13} {\k79}INDEPENDENCE{\k0} {\k13}AS{\k0} {\k20}THE
+Dialogue: 0,0:00:29.63,0:00:30.15,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k0} {\k52}KEY.
+Dialogue: 0,0:00:30.15,0:00:31.66,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k13}IT{\k0} {\k59}DESCRIBED
+Dialogue: 0,0:00:30.15,0:00:31.66,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k72} {\k39}GOLD,{\k0} {\k39}SILVER
+Dialogue: 0,0:00:31.66,0:00:32.90,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k20}AND{\k0} {\k52}JEWELS,
+Dialogue: 0,0:00:31.66,0:00:32.90,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k72} {\k39}HIDDEN{\k0} {\k13}IN
+Dialogue: 0,0:00:32.90,0:00:34.41,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k13}A{\k0} {\k33}VAULT
+Dialogue: 0,0:00:32.90,0:00:34.41,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k46} {\k105}UNDERGROUND.
+Dialogue: 0,0:00:34.41,0:00:35.52,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k20}THE{\k0} {\k33}OTHER
+Dialogue: 0,0:00:34.41,0:00:35.52,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k52} {\k20}TWO{\k0} {\k39}SHEETS
+Dialogue: 0,0:00:35.52,0:00:37.16,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k26}HAVE{\k0} {\k33}NEVER
+Dialogue: 0,0:00:35.52,0:00:37.16,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k59} {\k26}BEEN{\k0} {\k79}DECODED.
+Dialogue: 0,0:00:37.16,0:00:38.41,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k52}SKEPTICS{\k0} {\k20}SAY
+Dialogue: 0,0:00:37.16,0:00:38.41,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k72} {\k20}THE{\k0} {\k33}WHOLE
+Dialogue: 0,0:00:38.41,0:00:39.59,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k33}STORY{\k0} {\k13}IS{\k0} {\k13}A
+Dialogue: 0,0:00:38.41,0:00:39.59,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k59} {\k59}HOAX.
+Dialogue: 0,0:00:39.59,0:00:40.70,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k13}NO{\k0} {\k52}TREASURE
+Dialogue: 0,0:00:39.59,0:00:40.70,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k66} {\k20}HAS{\k0} {\k26}EVER
+Dialogue: 0,0:00:40.70,0:00:41.62,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k0} {\k26}BEEN{\k0} {\k66}FOUND.
+Dialogue: 0,0:00:41.62,0:00:42.93,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k26}WERE{\k0} {\k20}THE
+Dialogue: 0,0:00:41.62,0:00:42.93,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k46} {\k46}CIPHERS{\k0} {\k39}REAL,
+Dialogue: 0,0:00:42.93,0:00:43.72,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k13}OR{\k0} {\k26}JUST{\k0} {\k13}A
+Dialogue: 0,0:00:42.93,0:00:43.72,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k52} {\k26}GOOD
+Dialogue: 0,0:00:43.72,0:00:44.37,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k0} {\k66}STORY?

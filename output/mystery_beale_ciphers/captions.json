@@ -1,0 +1,923 @@
+{
+  "video_id": "mystery_beale_ciphers",
+  "width": 1080,
+  "height": 1920,
+  "style_name": "streamer_dynamic",
+  "font": {
+    "filename": "Bangers-Regular.ttf",
+    "path": "/home/runner/work/AI-Cold-Cases/AI-Cold-Cases/fonts/Bangers-Regular.ttf"
+  },
+  "style": {
+    "mode": "shorts",
+    "base_font_size": 200,
+    "uppercase": true,
+    "base_color": "#FFFFFF",
+    "highlight_color": "#18A0FB",
+    "outline_color": "#000000",
+    "outline_width": 9,
+    "shadow": 4,
+    "bold": false,
+    "italic": false,
+    "pop_effect": true,
+    "position": "lower_center",
+    "font_size": 180
+  },
+  "fingerprint": "e4d7f729f66e8f22",
+  "caption_count": 37,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 1.206,
+      "text": "THREE CODED PAGES CLAIM",
+      "words": [
+        {
+          "text": "THREE",
+          "start": 0.0,
+          "end": 0.302
+        },
+        {
+          "text": "CODED",
+          "start": 0.302,
+          "end": 0.603
+        },
+        {
+          "text": "PAGES",
+          "start": 0.603,
+          "end": 0.905
+        },
+        {
+          "text": "CLAIM",
+          "start": 0.905,
+          "end": 1.206
+        }
+      ]
+    },
+    {
+      "start": 1.206,
+      "end": 2.111,
+      "text": "TO POINT TO BURIED",
+      "words": [
+        {
+          "text": "TO",
+          "start": 1.206,
+          "end": 1.327
+        },
+        {
+          "text": "POINT",
+          "start": 1.327,
+          "end": 1.628
+        },
+        {
+          "text": "TO",
+          "start": 1.628,
+          "end": 1.749
+        },
+        {
+          "text": "BURIED",
+          "start": 1.749,
+          "end": 2.111
+        }
+      ]
+    },
+    {
+      "start": 2.111,
+      "end": 3.678,
+      "text": "TREASURE WORTH MILLIONS, AND",
+      "words": [
+        {
+          "text": "TREASURE",
+          "start": 2.111,
+          "end": 2.593
+        },
+        {
+          "text": "WORTH",
+          "start": 2.593,
+          "end": 2.894
+        },
+        {
+          "text": "MILLIONS,",
+          "start": 2.894,
+          "end": 3.497
+        },
+        {
+          "text": "AND",
+          "start": 3.497,
+          "end": 3.678
+        }
+      ]
+    },
+    {
+      "start": 3.678,
+      "end": 4.523,
+      "text": "ONLY ONE HAS BEEN",
+      "words": [
+        {
+          "text": "ONLY",
+          "start": 3.678,
+          "end": 3.92
+        },
+        {
+          "text": "ONE",
+          "start": 3.92,
+          "end": 4.1
+        },
+        {
+          "text": "HAS",
+          "start": 4.1,
+          "end": 4.281
+        },
+        {
+          "text": "BEEN",
+          "start": 4.281,
+          "end": 4.523
+        }
+      ]
+    },
+    {
+      "start": 4.523,
+      "end": 5.186,
+      "text": "SOLVED.",
+      "words": [
+        {
+          "text": "SOLVED.",
+          "start": 4.523,
+          "end": 5.186
+        }
+      ]
+    },
+    {
+      "start": 5.186,
+      "end": 6.332,
+      "text": "THEY FIRST APPEARED IN",
+      "words": [
+        {
+          "text": "THEY",
+          "start": 5.186,
+          "end": 5.427
+        },
+        {
+          "text": "FIRST",
+          "start": 5.427,
+          "end": 5.729
+        },
+        {
+          "text": "APPEARED",
+          "start": 5.729,
+          "end": 6.211
+        },
+        {
+          "text": "IN",
+          "start": 6.211,
+          "end": 6.332
+        }
+      ]
+    },
+    {
+      "start": 6.332,
+      "end": 7.598,
+      "text": "A PAMPHLET PUBLISHED IN",
+      "words": [
+        {
+          "text": "A",
+          "start": 6.332,
+          "end": 6.452
+        },
+        {
+          "text": "PAMPHLET",
+          "start": 6.452,
+          "end": 6.935
+        },
+        {
+          "text": "PUBLISHED",
+          "start": 6.935,
+          "end": 7.477
+        },
+        {
+          "text": "IN",
+          "start": 7.477,
+          "end": 7.598
+        }
+      ]
+    },
+    {
+      "start": 7.598,
+      "end": 9.588,
+      "text": "VIRGINIA IN EIGHTEEN EIGHTY-FIVE.",
+      "words": [
+        {
+          "text": "VIRGINIA",
+          "start": 7.598,
+          "end": 8.08
+        },
+        {
+          "text": "IN",
+          "start": 8.08,
+          "end": 8.201
+        },
+        {
+          "text": "EIGHTEEN",
+          "start": 8.201,
+          "end": 8.683
+        },
+        {
+          "text": "EIGHTY-FIVE.",
+          "start": 8.683,
+          "end": 9.588
+        }
+      ]
+    },
+    {
+      "start": 9.588,
+      "end": 10.432,
+      "text": "IT TOLD OF THOMAS",
+      "words": [
+        {
+          "text": "IT",
+          "start": 9.588,
+          "end": 9.709
+        },
+        {
+          "text": "TOLD",
+          "start": 9.709,
+          "end": 9.95
+        },
+        {
+          "text": "OF",
+          "start": 9.95,
+          "end": 10.07
+        },
+        {
+          "text": "THOMAS",
+          "start": 10.07,
+          "end": 10.432
+        }
+      ]
+    },
+    {
+      "start": 10.432,
+      "end": 11.638,
+      "text": "BEALE, WHO BURIED GOLD",
+      "words": [
+        {
+          "text": "BEALE,",
+          "start": 10.432,
+          "end": 10.854
+        },
+        {
+          "text": "WHO",
+          "start": 10.854,
+          "end": 11.035
+        },
+        {
+          "text": "BURIED",
+          "start": 11.035,
+          "end": 11.397
+        },
+        {
+          "text": "GOLD",
+          "start": 11.397,
+          "end": 11.638
+        }
+      ]
+    },
+    {
+      "start": 11.638,
+      "end": 12.724,
+      "text": "AND SILVER IN BEDFORD",
+      "words": [
+        {
+          "text": "AND",
+          "start": 11.638,
+          "end": 11.819
+        },
+        {
+          "text": "SILVER",
+          "start": 11.819,
+          "end": 12.181
+        },
+        {
+          "text": "IN",
+          "start": 12.181,
+          "end": 12.301
+        },
+        {
+          "text": "BEDFORD",
+          "start": 12.301,
+          "end": 12.724
+        }
+      ]
+    },
+    {
+      "start": 12.724,
+      "end": 13.869,
+      "text": "COUNTY IN THE EIGHTEEN",
+      "words": [
+        {
+          "text": "COUNTY",
+          "start": 12.724,
+          "end": 13.085
+        },
+        {
+          "text": "IN",
+          "start": 13.085,
+          "end": 13.206
+        },
+        {
+          "text": "THE",
+          "start": 13.206,
+          "end": 13.387
+        },
+        {
+          "text": "EIGHTEEN",
+          "start": 13.387,
+          "end": 13.869
+        }
+      ]
+    },
+    {
+      "start": 13.869,
+      "end": 14.653,
+      "text": "TWENTIES.",
+      "words": [
+        {
+          "text": "TWENTIES.",
+          "start": 13.869,
+          "end": 14.653
+        }
+      ]
+    },
+    {
+      "start": 14.653,
+      "end": 15.678,
+      "text": "BEALE LEFT A LOCKED",
+      "words": [
+        {
+          "text": "BEALE",
+          "start": 14.653,
+          "end": 14.955
+        },
+        {
+          "text": "LEFT",
+          "start": 14.955,
+          "end": 15.196
+        },
+        {
+          "text": "A",
+          "start": 15.196,
+          "end": 15.317
+        },
+        {
+          "text": "LOCKED",
+          "start": 15.317,
+          "end": 15.678
+        }
+      ]
+    },
+    {
+      "start": 15.678,
+      "end": 16.462,
+      "text": "IRON BOX WITH AN",
+      "words": [
+        {
+          "text": "IRON",
+          "start": 15.678,
+          "end": 15.92
+        },
+        {
+          "text": "BOX",
+          "start": 15.92,
+          "end": 16.1
+        },
+        {
+          "text": "WITH",
+          "start": 16.1,
+          "end": 16.342
+        },
+        {
+          "text": "AN",
+          "start": 16.342,
+          "end": 16.462
+        }
+      ]
+    },
+    {
+      "start": 16.462,
+      "end": 17.97,
+      "text": "INNKEEPER IN LYNCHBURG, AND",
+      "words": [
+        {
+          "text": "INNKEEPER",
+          "start": 16.462,
+          "end": 17.005
+        },
+        {
+          "text": "IN",
+          "start": 17.005,
+          "end": 17.126
+        },
+        {
+          "text": "LYNCHBURG,",
+          "start": 17.126,
+          "end": 17.789
+        },
+        {
+          "text": "AND",
+          "start": 17.789,
+          "end": 17.97
+        }
+      ]
+    },
+    {
+      "start": 17.97,
+      "end": 19.176,
+      "text": "THEN DISAPPEARED.",
+      "words": [
+        {
+          "text": "THEN",
+          "start": 17.97,
+          "end": 18.211
+        },
+        {
+          "text": "DISAPPEARED.",
+          "start": 18.211,
+          "end": 19.176
+        }
+      ]
+    },
+    {
+      "start": 19.176,
+      "end": 20.623,
+      "text": "YEARS LATER, THE INNKEEPER",
+      "words": [
+        {
+          "text": "YEARS",
+          "start": 19.176,
+          "end": 19.477
+        },
+        {
+          "text": "LATER,",
+          "start": 19.477,
+          "end": 19.899
+        },
+        {
+          "text": "THE",
+          "start": 19.899,
+          "end": 20.08
+        },
+        {
+          "text": "INNKEEPER",
+          "start": 20.08,
+          "end": 20.623
+        }
+      ]
+    },
+    {
+      "start": 20.623,
+      "end": 21.407,
+      "text": "OPENED IT.",
+      "words": [
+        {
+          "text": "OPENED",
+          "start": 20.623,
+          "end": 20.985
+        },
+        {
+          "text": "IT.",
+          "start": 20.985,
+          "end": 21.407
+        }
+      ]
+    },
+    {
+      "start": 21.407,
+      "end": 22.673,
+      "text": "INSIDE WERE THREE SHEETS",
+      "words": [
+        {
+          "text": "INSIDE",
+          "start": 21.407,
+          "end": 21.769
+        },
+        {
+          "text": "WERE",
+          "start": 21.769,
+          "end": 22.01
+        },
+        {
+          "text": "THREE",
+          "start": 22.01,
+          "end": 22.311
+        },
+        {
+          "text": "SHEETS",
+          "start": 22.311,
+          "end": 22.673
+        }
+      ]
+    },
+    {
+      "start": 22.673,
+      "end": 23.518,
+      "text": "OF NUMBERS.",
+      "words": [
+        {
+          "text": "OF",
+          "start": 22.673,
+          "end": 22.794
+        },
+        {
+          "text": "NUMBERS.",
+          "start": 22.794,
+          "end": 23.518
+        }
+      ]
+    },
+    {
+      "start": 23.518,
+      "end": 24.543,
+      "text": "THE SECOND SHEET WAS",
+      "words": [
+        {
+          "text": "THE",
+          "start": 23.518,
+          "end": 23.698
+        },
+        {
+          "text": "SECOND",
+          "start": 23.698,
+          "end": 24.06
+        },
+        {
+          "text": "SHEET",
+          "start": 24.06,
+          "end": 24.362
+        },
+        {
+          "text": "WAS",
+          "start": 24.362,
+          "end": 24.543
+        }
+      ]
+    },
+    {
+      "start": 24.543,
+      "end": 26.11,
+      "text": "DECODED USING THE DECLARATION",
+      "words": [
+        {
+          "text": "DECODED",
+          "start": 24.543,
+          "end": 24.965
+        },
+        {
+          "text": "USING",
+          "start": 24.965,
+          "end": 25.266
+        },
+        {
+          "text": "THE",
+          "start": 25.266,
+          "end": 25.447
+        },
+        {
+          "text": "DECLARATION",
+          "start": 25.447,
+          "end": 26.11
+        }
+      ]
+    },
+    {
+      "start": 26.11,
+      "end": 27.256,
+      "text": "OF INDEPENDENCE AS THE",
+      "words": [
+        {
+          "text": "OF",
+          "start": 26.11,
+          "end": 26.231
+        },
+        {
+          "text": "INDEPENDENCE",
+          "start": 26.231,
+          "end": 26.955
+        },
+        {
+          "text": "AS",
+          "start": 26.955,
+          "end": 27.075
+        },
+        {
+          "text": "THE",
+          "start": 27.075,
+          "end": 27.256
+        }
+      ]
+    },
+    {
+      "start": 27.256,
+      "end": 27.739,
+      "text": "KEY.",
+      "words": [
+        {
+          "text": "KEY.",
+          "start": 27.256,
+          "end": 27.739
+        }
+      ]
+    },
+    {
+      "start": 27.739,
+      "end": 29.126,
+      "text": "IT DESCRIBED GOLD, SILVER",
+      "words": [
+        {
+          "text": "IT",
+          "start": 27.739,
+          "end": 27.859
+        },
+        {
+          "text": "DESCRIBED",
+          "start": 27.859,
+          "end": 28.402
+        },
+        {
+          "text": "GOLD,",
+          "start": 28.402,
+          "end": 28.764
+        },
+        {
+          "text": "SILVER",
+          "start": 28.764,
+          "end": 29.126
+        }
+      ]
+    },
+    {
+      "start": 29.126,
+      "end": 30.271,
+      "text": "AND JEWELS, HIDDEN IN",
+      "words": [
+        {
+          "text": "AND",
+          "start": 29.126,
+          "end": 29.306
+        },
+        {
+          "text": "JEWELS,",
+          "start": 29.306,
+          "end": 29.789
+        },
+        {
+          "text": "HIDDEN",
+          "start": 29.789,
+          "end": 30.151
+        },
+        {
+          "text": "IN",
+          "start": 30.151,
+          "end": 30.271
+        }
+      ]
+    },
+    {
+      "start": 30.271,
+      "end": 31.658,
+      "text": "A VAULT UNDERGROUND.",
+      "words": [
+        {
+          "text": "A",
+          "start": 30.271,
+          "end": 30.392
+        },
+        {
+          "text": "VAULT",
+          "start": 30.392,
+          "end": 30.693
+        },
+        {
+          "text": "UNDERGROUND.",
+          "start": 30.693,
+          "end": 31.658
+        }
+      ]
+    },
+    {
+      "start": 31.658,
+      "end": 32.683,
+      "text": "THE OTHER TWO SHEETS",
+      "words": [
+        {
+          "text": "THE",
+          "start": 31.658,
+          "end": 31.839
+        },
+        {
+          "text": "OTHER",
+          "start": 31.839,
+          "end": 32.141
+        },
+        {
+          "text": "TWO",
+          "start": 32.141,
+          "end": 32.322
+        },
+        {
+          "text": "SHEETS",
+          "start": 32.322,
+          "end": 32.683
+        }
+      ]
+    },
+    {
+      "start": 32.683,
+      "end": 34.191,
+      "text": "HAVE NEVER BEEN DECODED.",
+      "words": [
+        {
+          "text": "HAVE",
+          "start": 32.683,
+          "end": 32.925
+        },
+        {
+          "text": "NEVER",
+          "start": 32.925,
+          "end": 33.226
+        },
+        {
+          "text": "BEEN",
+          "start": 33.226,
+          "end": 33.467
+        },
+        {
+          "text": "DECODED.",
+          "start": 33.467,
+          "end": 34.191
+        }
+      ]
+    },
+    {
+      "start": 34.191,
+      "end": 35.337,
+      "text": "SKEPTICS SAY THE WHOLE",
+      "words": [
+        {
+          "text": "SKEPTICS",
+          "start": 34.191,
+          "end": 34.673
+        },
+        {
+          "text": "SAY",
+          "start": 34.673,
+          "end": 34.854
+        },
+        {
+          "text": "THE",
+          "start": 34.854,
+          "end": 35.035
+        },
+        {
+          "text": "WHOLE",
+          "start": 35.035,
+          "end": 35.337
+        }
+      ]
+    },
+    {
+      "start": 35.337,
+      "end": 36.422,
+      "text": "STORY IS A HOAX.",
+      "words": [
+        {
+          "text": "STORY",
+          "start": 35.337,
+          "end": 35.638
+        },
+        {
+          "text": "IS",
+          "start": 35.638,
+          "end": 35.759
+        },
+        {
+          "text": "A",
+          "start": 35.759,
+          "end": 35.879
+        },
+        {
+          "text": "HOAX.",
+          "start": 35.879,
+          "end": 36.422
+        }
+      ]
+    },
+    {
+      "start": 36.422,
+      "end": 37.447,
+      "text": "NO TREASURE HAS EVER",
+      "words": [
+        {
+          "text": "NO",
+          "start": 36.422,
+          "end": 36.543
+        },
+        {
+          "text": "TREASURE",
+          "start": 36.543,
+          "end": 37.025
+        },
+        {
+          "text": "HAS",
+          "start": 37.025,
+          "end": 37.206
+        },
+        {
+          "text": "EVER",
+          "start": 37.206,
+          "end": 37.447
+        }
+      ]
+    },
+    {
+      "start": 37.447,
+      "end": 38.291,
+      "text": "BEEN FOUND.",
+      "words": [
+        {
+          "text": "BEEN",
+          "start": 37.447,
+          "end": 37.688
+        },
+        {
+          "text": "FOUND.",
+          "start": 37.688,
+          "end": 38.291
+        }
+      ]
+    },
+    {
+      "start": 38.291,
+      "end": 39.497,
+      "text": "WERE THE CIPHERS REAL,",
+      "words": [
+        {
+          "text": "WERE",
+          "start": 38.291,
+          "end": 38.533
+        },
+        {
+          "text": "THE",
+          "start": 38.533,
+          "end": 38.713
+        },
+        {
+          "text": "CIPHERS",
+          "start": 38.713,
+          "end": 39.136
+        },
+        {
+          "text": "REAL,",
+          "start": 39.136,
+          "end": 39.497
+        }
+      ]
+    },
+    {
+      "start": 39.497,
+      "end": 40.221,
+      "text": "OR JUST A GOOD",
+      "words": [
+        {
+          "text": "OR",
+          "start": 39.497,
+          "end": 39.618
+        },
+        {
+          "text": "JUST",
+          "start": 39.618,
+          "end": 39.859
+        },
+        {
+          "text": "A",
+          "start": 39.859,
+          "end": 39.98
+        },
+        {
+          "text": "GOOD",
+          "start": 39.98,
+          "end": 40.221
+        }
+      ]
+    },
+    {
+      "start": 40.221,
+      "end": 40.824,
+      "text": "STORY?",
+      "words": [
+        {
+          "text": "STORY?",
+          "start": 40.221,
+          "end": 40.824
+        }
+      ]
+    }
+  ]
+}
