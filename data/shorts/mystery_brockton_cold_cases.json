@@ -18,7 +18,7 @@
       "image_prompt": "Wide shot of a quiet Massachusetts city street at night, wet pavement, one streetlamp",
       "visual_spec": null,
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 2,
@@ -39,7 +39,7 @@
         "route": null
       },
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 3,
@@ -48,7 +48,7 @@
       "image_prompt": "A woman's silhouette in a dark apartment window at night, seen from the street, wide shot",
       "visual_spec": null,
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 4,
@@ -57,7 +57,7 @@
       "image_prompt": "Macro shot of a sealed evidence envelope beside a swab on a clean white surface, cold light",
       "visual_spec": null,
       "duration": 4,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 5,
@@ -66,7 +66,7 @@
       "image_prompt": "Two plain case folders laid side by side on a desk under a lamp, overhead view, shallow depth of field",
       "visual_spec": null,
       "duration": 4,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 6,
@@ -75,7 +75,7 @@
       "image_prompt": "An empty autumn park bench under bare trees at dusk, wide shot, soft light",
       "visual_spec": null,
       "duration": 5,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 7,
@@ -84,7 +84,7 @@
       "image_prompt": "Simple clean graphic of a branching family tree growing from a glowing double helix, muted tones",
       "visual_spec": null,
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 8,
@@ -93,7 +93,7 @@
       "image_prompt": "A man seen from behind walking through a dim hallway toward a door, medium shot, cold light",
       "visual_spec": null,
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 9,
@@ -102,11 +102,11 @@
       "image_prompt": "A framed small photograph turned face-down on a wooden table with a candle beside it, soft light",
       "visual_spec": null,
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     }
   ],
   "voiceover_generated": false,
-  "slides_generated": false,
+  "slides_generated": true,
   "video_generated": false,
   "uploaded": false,
   "captions_generated": false,
