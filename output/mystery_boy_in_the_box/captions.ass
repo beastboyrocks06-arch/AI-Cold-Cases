@@ -1,0 +1,85 @@
+﻿[Script Info]
+Title: Cold Case Captions
+; ColdCaseCaptionFormat: steady-karaoke-v5
+; DataFingerprint: b4d71ab148305b8b
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Bangers,180,&H00FFFFFF,&H00FBA018,&H000A0705,&H80000000,0,0,0,0,100,85,0,0,1,9,4,2,65,65,500,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.88,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k14}A{\k0} {\k20}BOY{\k0} {\k20}WAS
+Dialogue: 0,0:00:00.00,0:00:00.88,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k54} {\k34}FOUND
+Dialogue: 0,0:00:00.88,0:00:01.96,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k13}IN{\k0} {\k14}A
+Dialogue: 0,0:00:00.88,0:00:01.96,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k27} {\k61}CARDBOARD{\k0} {\k20}BOX
+Dialogue: 0,0:00:01.96,0:00:03.66,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k14}IN{\k0} {\k54}NINETEEN
+Dialogue: 0,0:00:01.96,0:00:03.66,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k68} {\k81}FIFTY-SEVEN,{\k0} {\k20}AND
+Dialogue: 0,0:00:03.66,0:00:05.42,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k41}STAYED
+Dialogue: 0,0:00:03.66,0:00:05.42,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k41} {\k54}NAMELESS{\k0} {\k20}FOR{\k0} {\k61}SIXTY-FIVE
+Dialogue: 0,0:00:05.42,0:00:06.09,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k0} {\k68}YEARS.
+Dialogue: 0,0:00:06.09,0:00:07.31,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k14}ON{\k0} {\k20}THE
+Dialogue: 0,0:00:06.09,0:00:07.31,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k34} {\k74}TWENTY-FIFTH{\k0} {\k14}OF
+Dialogue: 0,0:00:07.31,0:00:08.67,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k68}FEBRUARY,{\k0} {\k14}HE
+Dialogue: 0,0:00:07.31,0:00:08.67,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k81} {\k20}WAS{\k0} {\k34}FOUND
+Dialogue: 0,0:00:08.67,0:00:10.83,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k13}IN{\k0} {\k61}NORTHEAST
+Dialogue: 0,0:00:08.67,0:00:10.83,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k74} {\k95}PHILADELPHIA,{\k0} {\k47}WRAPPED
+Dialogue: 0,0:00:10.83,0:00:11.98,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k13}IN{\k0} {\k13}A{\k0} {\k47}BLANKET
+Dialogue: 0,0:00:10.83,0:00:11.98,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k74} {\k41}INSIDE
+Dialogue: 0,0:00:11.98,0:00:12.73,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k0} {\k20}THE{\k0} {\k54}BOX.
+Dialogue: 0,0:00:12.73,0:00:13.68,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k14}HE{\k0} {\k20}WAS{\k0} {\k34}ABOUT
+Dialogue: 0,0:00:12.73,0:00:13.68,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k68} {\k27}FOUR
+Dialogue: 0,0:00:13.68,0:00:14.89,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k14}TO{\k0} {\k20}SIX{\k0} {\k34}YEARS
+Dialogue: 0,0:00:13.68,0:00:14.89,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k68} {\k54}OLD.
+Dialogue: 0,0:00:14.89,0:00:16.32,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k13}NO{\k0} {\k47}MISSING
+Dialogue: 0,0:00:14.89,0:00:16.32,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k61} {\k41}PERSON{\k0} {\k40}REPORT
+Dialogue: 0,0:00:16.32,0:00:17.60,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k27}EVER{\k0} {\k47}MATCHED
+Dialogue: 0,0:00:16.32,0:00:17.60,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k75} {\k54}HIM.
+Dialogue: 0,0:00:17.60,0:00:19.50,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k20}FOR{\k0} {\k61}DECADES,
+Dialogue: 0,0:00:17.60,0:00:19.50,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k81} {\k41}POLICE{\k0} {\k68}CIRCULATED
+Dialogue: 0,0:00:19.50,0:00:20.99,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k20}HIS
+Dialogue: 0,0:00:19.50,0:00:20.99,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k20} {\k68}PHOTOGRAPH{\k0} {\k20}AND{\k0} {\k41}CHASED
+Dialogue: 0,0:00:20.99,0:00:22.68,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k27}TIPS{\k0} {\k41}ACROSS
+Dialogue: 0,0:00:20.99,0:00:22.68,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k68} {\k20}THE{\k0} {\k81}COUNTRY.
+Dialogue: 0,0:00:22.68,0:00:23.83,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k13}HE{\k0} {\k41}BECAME
+Dialogue: 0,0:00:22.68,0:00:23.83,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k54} {\k34}KNOWN{\k0} {\k27}ONLY
+Dialogue: 0,0:00:23.83,0:00:25.46,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k13}AS{\k0} {\k54}AMERICA'S
+Dialogue: 0,0:00:23.83,0:00:25.46,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k68} {\k47}UNKNOWN{\k0} {\k47}CHILD,
+Dialogue: 0,0:00:25.46,0:00:26.47,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k20}ONE{\k0} {\k14}OF{\k0} {\k20}THE
+Dialogue: 0,0:00:25.46,0:00:26.47,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k54} {\k47}NATION'S
+Dialogue: 0,0:00:26.47,0:00:28.10,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k27}MOST{\k0} {\k41}FAMOUS
+Dialogue: 0,0:00:26.47,0:00:28.10,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k68} {\k27}COLD{\k0} {\k68}CASES.
+Dialogue: 0,0:00:28.10,0:00:30.26,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k14}IN{\k0} {\k41}TWENTY
+Dialogue: 0,0:00:28.10,0:00:30.26,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k54} {\k75}TWENTY-TWO,{\k0} {\k88}INVESTIGATORS
+Dialogue: 0,0:00:30.26,0:00:31.55,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k61}EXTRACTED
+Dialogue: 0,0:00:30.26,0:00:31.55,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k61} {\k20}DNA{\k0} {\k27}FROM{\k0} {\k20}HIS
+Dialogue: 0,0:00:31.55,0:00:33.11,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k47}REMAINS{\k0} {\k20}AND
+Dialogue: 0,0:00:31.55,0:00:33.11,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k68} {\k27}USED{\k0} {\k61}GENEALOGY
+Dialogue: 0,0:00:33.11,0:00:34.80,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k54}MATCHING{\k0} {\k14}TO
+Dialogue: 0,0:00:33.11,0:00:34.80,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k68} {\k27}FIND{\k0} {\k74}FAMILY.
+Dialogue: 0,0:00:34.80,0:00:35.95,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k14}HE{\k0} {\k20}WAS
+Dialogue: 0,0:00:34.80,0:00:35.95,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k34} {\k68}IDENTIFIED{\k0} {\k14}AS
+Dialogue: 0,0:00:35.95,0:00:37.71,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k41}JOSEPH
+Dialogue: 0,0:00:35.95,0:00:37.71,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k41} {\k54}AUGUSTUS{\k0} {\k81}ZARELLI.
+Dialogue: 0,0:00:37.71,0:00:38.59,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k14}HE{\k0} {\k20}WAS{\k0} {\k27}ONLY
+Dialogue: 0,0:00:37.71,0:00:38.59,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k61} {\k27}FOUR
+Dialogue: 0,0:00:38.59,0:00:39.47,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k0} {\k34}YEARS{\k0} {\k54}OLD.
+Dialogue: 0,0:00:39.47,0:00:41.10,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k14}A{\k0} {\k34}BIRTH
+Dialogue: 0,0:00:39.47,0:00:41.10,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k47} {\k74}CERTIFICATE{\k0} {\k41}LISTED
+Dialogue: 0,0:00:41.10,0:00:42.59,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k20}HIS{\k0} {\k54}POSSIBLE
+Dialogue: 0,0:00:41.10,0:00:42.59,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k74} {\k54}FATHER,{\k0} {\k20}AND
+Dialogue: 0,0:00:42.59,0:00:44.28,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k61}RELATIVES
+Dialogue: 0,0:00:42.59,0:00:44.28,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k61} {\k41}HELPED{\k0} {\k47}CONFIRM{\k0} {\k20}THE
+Dialogue: 0,0:00:44.28,0:00:44.89,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k0} {\k61}NAME.
+Dialogue: 0,0:00:44.89,0:00:45.84,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k20}HIS{\k0} {\k27}NAME{\k0} {\k14}IS
+Dialogue: 0,0:00:44.89,0:00:45.84,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k61} {\k34}KNOWN
+Dialogue: 0,0:00:45.84,0:00:46.38,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k0} {\k54}NOW.
+Dialogue: 0,0:00:46.38,0:00:47.53,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k20}WHO{\k0} {\k41}KILLED
+Dialogue: 0,0:00:46.38,0:00:47.53,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k61} {\k34}HIM,{\k0} {\k20}AND
+Dialogue: 0,0:00:47.53,0:00:49.36,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k34}WHY,{\k0} {\k47}REMAINS
+Dialogue: 0,0:00:47.53,0:00:49.36,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k81} {\k102}UNANSWERED.

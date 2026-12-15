@@ -107,9 +107,9 @@
   ],
   "voiceover_generated": true,
   "slides_generated": true,
-  "video_generated": false,
+  "video_generated": true,
   "uploaded": false,
-  "captions_generated": false,
+  "captions_generated": true,
   "youtube_id": null,
   "video_url": null,
   "uploaded_at": null

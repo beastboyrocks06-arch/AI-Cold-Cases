@@ -1,0 +1,948 @@
+{
+  "video_id": "mystery_boy_in_the_box",
+  "width": 1080,
+  "height": 1920,
+  "style_name": "streamer_dynamic",
+  "font": {
+    "filename": "Bangers-Regular.ttf",
+    "path": "/home/runner/work/AI-Cold-Cases/AI-Cold-Cases/fonts/Bangers-Regular.ttf"
+  },
+  "style": {
+    "mode": "shorts",
+    "base_font_size": 200,
+    "uppercase": true,
+    "base_color": "#FFFFFF",
+    "highlight_color": "#18A0FB",
+    "outline_color": "#000000",
+    "outline_width": 9,
+    "shadow": 4,
+    "bold": false,
+    "italic": false,
+    "pop_effect": true,
+    "position": "lower_center",
+    "font_size": 180
+  },
+  "fingerprint": "9b1567c580f55156",
+  "caption_count": 37,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 0.81,
+      "text": "A BOY WAS FOUND",
+      "words": [
+        {
+          "text": "A",
+          "start": 0.0,
+          "end": 0.125
+        },
+        {
+          "text": "BOY",
+          "start": 0.125,
+          "end": 0.311
+        },
+        {
+          "text": "WAS",
+          "start": 0.311,
+          "end": 0.498
+        },
+        {
+          "text": "FOUND",
+          "start": 0.498,
+          "end": 0.81
+        }
+      ]
+    },
+    {
+      "start": 0.81,
+      "end": 1.806,
+      "text": "IN A CARDBOARD BOX",
+      "words": [
+        {
+          "text": "IN",
+          "start": 0.81,
+          "end": 0.934
+        },
+        {
+          "text": "A",
+          "start": 0.934,
+          "end": 1.059
+        },
+        {
+          "text": "CARDBOARD",
+          "start": 1.059,
+          "end": 1.619
+        },
+        {
+          "text": "BOX",
+          "start": 1.619,
+          "end": 1.806
+        }
+      ]
+    },
+    {
+      "start": 1.806,
+      "end": 3.364,
+      "text": "IN NINETEEN FIFTY-SEVEN, AND",
+      "words": [
+        {
+          "text": "IN",
+          "start": 1.806,
+          "end": 1.931
+        },
+        {
+          "text": "NINETEEN",
+          "start": 1.931,
+          "end": 2.429
+        },
+        {
+          "text": "FIFTY-SEVEN,",
+          "start": 2.429,
+          "end": 3.177
+        },
+        {
+          "text": "AND",
+          "start": 3.177,
+          "end": 3.364
+        }
+      ]
+    },
+    {
+      "start": 3.364,
+      "end": 4.983,
+      "text": "STAYED NAMELESS FOR SIXTY-FIVE",
+      "words": [
+        {
+          "text": "STAYED",
+          "start": 3.364,
+          "end": 3.737
+        },
+        {
+          "text": "NAMELESS",
+          "start": 3.737,
+          "end": 4.236
+        },
+        {
+          "text": "FOR",
+          "start": 4.236,
+          "end": 4.422
+        },
+        {
+          "text": "SIXTY-FIVE",
+          "start": 4.422,
+          "end": 4.983
+        }
+      ]
+    },
+    {
+      "start": 4.983,
+      "end": 5.606,
+      "text": "YEARS.",
+      "words": [
+        {
+          "text": "YEARS.",
+          "start": 4.983,
+          "end": 5.606
+        }
+      ]
+    },
+    {
+      "start": 5.606,
+      "end": 6.727,
+      "text": "ON THE TWENTY-FIFTH OF",
+      "words": [
+        {
+          "text": "ON",
+          "start": 5.606,
+          "end": 5.731
+        },
+        {
+          "text": "THE",
+          "start": 5.731,
+          "end": 5.917
+        },
+        {
+          "text": "TWENTY-FIFTH",
+          "start": 5.917,
+          "end": 6.603
+        },
+        {
+          "text": "OF",
+          "start": 6.603,
+          "end": 6.727
+        }
+      ]
+    },
+    {
+      "start": 6.727,
+      "end": 7.973,
+      "text": "FEBRUARY, HE WAS FOUND",
+      "words": [
+        {
+          "text": "FEBRUARY,",
+          "start": 6.727,
+          "end": 7.35
+        },
+        {
+          "text": "HE",
+          "start": 7.35,
+          "end": 7.475
+        },
+        {
+          "text": "WAS",
+          "start": 7.475,
+          "end": 7.661
+        },
+        {
+          "text": "FOUND",
+          "start": 7.661,
+          "end": 7.973
+        }
+      ]
+    },
+    {
+      "start": 7.973,
+      "end": 9.966,
+      "text": "IN NORTHEAST PHILADELPHIA, WRAPPED",
+      "words": [
+        {
+          "text": "IN",
+          "start": 7.973,
+          "end": 8.097
+        },
+        {
+          "text": "NORTHEAST",
+          "start": 8.097,
+          "end": 8.658
+        },
+        {
+          "text": "PHILADELPHIA,",
+          "start": 8.658,
+          "end": 9.53
+        },
+        {
+          "text": "WRAPPED",
+          "start": 9.53,
+          "end": 9.966
+        }
+      ]
+    },
+    {
+      "start": 9.966,
+      "end": 11.025,
+      "text": "IN A BLANKET INSIDE",
+      "words": [
+        {
+          "text": "IN",
+          "start": 9.966,
+          "end": 10.091
+        },
+        {
+          "text": "A",
+          "start": 10.091,
+          "end": 10.215
+        },
+        {
+          "text": "BLANKET",
+          "start": 10.215,
+          "end": 10.651
+        },
+        {
+          "text": "INSIDE",
+          "start": 10.651,
+          "end": 11.025
+        }
+      ]
+    },
+    {
+      "start": 11.025,
+      "end": 11.71,
+      "text": "THE BOX.",
+      "words": [
+        {
+          "text": "THE",
+          "start": 11.025,
+          "end": 11.212
+        },
+        {
+          "text": "BOX.",
+          "start": 11.212,
+          "end": 11.71
+        }
+      ]
+    },
+    {
+      "start": 11.71,
+      "end": 12.582,
+      "text": "HE WAS ABOUT FOUR",
+      "words": [
+        {
+          "text": "HE",
+          "start": 11.71,
+          "end": 11.835
+        },
+        {
+          "text": "WAS",
+          "start": 11.835,
+          "end": 12.022
+        },
+        {
+          "text": "ABOUT",
+          "start": 12.022,
+          "end": 12.333
+        },
+        {
+          "text": "FOUR",
+          "start": 12.333,
+          "end": 12.582
+        }
+      ]
+    },
+    {
+      "start": 12.582,
+      "end": 13.703,
+      "text": "TO SIX YEARS OLD.",
+      "words": [
+        {
+          "text": "TO",
+          "start": 12.582,
+          "end": 12.707
+        },
+        {
+          "text": "SIX",
+          "start": 12.707,
+          "end": 12.894
+        },
+        {
+          "text": "YEARS",
+          "start": 12.894,
+          "end": 13.205
+        },
+        {
+          "text": "OLD.",
+          "start": 13.205,
+          "end": 13.703
+        }
+      ]
+    },
+    {
+      "start": 13.703,
+      "end": 15.011,
+      "text": "NO MISSING PERSON REPORT",
+      "words": [
+        {
+          "text": "NO",
+          "start": 13.703,
+          "end": 13.828
+        },
+        {
+          "text": "MISSING",
+          "start": 13.828,
+          "end": 14.264
+        },
+        {
+          "text": "PERSON",
+          "start": 14.264,
+          "end": 14.638
+        },
+        {
+          "text": "REPORT",
+          "start": 14.638,
+          "end": 15.011
+        }
+      ]
+    },
+    {
+      "start": 15.011,
+      "end": 16.195,
+      "text": "EVER MATCHED HIM.",
+      "words": [
+        {
+          "text": "EVER",
+          "start": 15.011,
+          "end": 15.261
+        },
+        {
+          "text": "MATCHED",
+          "start": 15.261,
+          "end": 15.697
+        },
+        {
+          "text": "HIM.",
+          "start": 15.697,
+          "end": 16.195
+        }
+      ]
+    },
+    {
+      "start": 16.195,
+      "end": 17.939,
+      "text": "FOR DECADES, POLICE CIRCULATED",
+      "words": [
+        {
+          "text": "FOR",
+          "start": 16.195,
+          "end": 16.382
+        },
+        {
+          "text": "DECADES,",
+          "start": 16.382,
+          "end": 16.942
+        },
+        {
+          "text": "POLICE",
+          "start": 16.942,
+          "end": 17.316
+        },
+        {
+          "text": "CIRCULATED",
+          "start": 17.316,
+          "end": 17.939
+        }
+      ]
+    },
+    {
+      "start": 17.939,
+      "end": 19.309,
+      "text": "HIS PHOTOGRAPH AND CHASED",
+      "words": [
+        {
+          "text": "HIS",
+          "start": 17.939,
+          "end": 18.126
+        },
+        {
+          "text": "PHOTOGRAPH",
+          "start": 18.126,
+          "end": 18.749
+        },
+        {
+          "text": "AND",
+          "start": 18.749,
+          "end": 18.936
+        },
+        {
+          "text": "CHASED",
+          "start": 18.936,
+          "end": 19.309
+        }
+      ]
+    },
+    {
+      "start": 19.309,
+      "end": 20.867,
+      "text": "TIPS ACROSS THE COUNTRY.",
+      "words": [
+        {
+          "text": "TIPS",
+          "start": 19.309,
+          "end": 19.558
+        },
+        {
+          "text": "ACROSS",
+          "start": 19.558,
+          "end": 19.932
+        },
+        {
+          "text": "THE",
+          "start": 19.932,
+          "end": 20.119
+        },
+        {
+          "text": "COUNTRY.",
+          "start": 20.119,
+          "end": 20.867
+        }
+      ]
+    },
+    {
+      "start": 20.867,
+      "end": 21.925,
+      "text": "HE BECAME KNOWN ONLY",
+      "words": [
+        {
+          "text": "HE",
+          "start": 20.867,
+          "end": 20.991
+        },
+        {
+          "text": "BECAME",
+          "start": 20.991,
+          "end": 21.365
+        },
+        {
+          "text": "KNOWN",
+          "start": 21.365,
+          "end": 21.676
+        },
+        {
+          "text": "ONLY",
+          "start": 21.676,
+          "end": 21.925
+        }
+      ]
+    },
+    {
+      "start": 21.925,
+      "end": 23.42,
+      "text": "AS AMERICA'S UNKNOWN CHILD,",
+      "words": [
+        {
+          "text": "AS",
+          "start": 21.925,
+          "end": 22.05
+        },
+        {
+          "text": "AMERICA'S",
+          "start": 22.05,
+          "end": 22.548
+        },
+        {
+          "text": "UNKNOWN",
+          "start": 22.548,
+          "end": 22.984
+        },
+        {
+          "text": "CHILD,",
+          "start": 22.984,
+          "end": 23.42
+        }
+      ]
+    },
+    {
+      "start": 23.42,
+      "end": 24.355,
+      "text": "ONE OF THE NATION'S",
+      "words": [
+        {
+          "text": "ONE",
+          "start": 23.42,
+          "end": 23.607
+        },
+        {
+          "text": "OF",
+          "start": 23.607,
+          "end": 23.732
+        },
+        {
+          "text": "THE",
+          "start": 23.732,
+          "end": 23.919
+        },
+        {
+          "text": "NATION'S",
+          "start": 23.919,
+          "end": 24.355
+        }
+      ]
+    },
+    {
+      "start": 24.355,
+      "end": 25.85,
+      "text": "MOST FAMOUS COLD CASES.",
+      "words": [
+        {
+          "text": "MOST",
+          "start": 24.355,
+          "end": 24.604
+        },
+        {
+          "text": "FAMOUS",
+          "start": 24.604,
+          "end": 24.978
+        },
+        {
+          "text": "COLD",
+          "start": 24.978,
+          "end": 25.227
+        },
+        {
+          "text": "CASES.",
+          "start": 25.227,
+          "end": 25.85
+        }
+      ]
+    },
+    {
+      "start": 25.85,
+      "end": 27.843,
+      "text": "IN TWENTY TWENTY-TWO, INVESTIGATORS",
+      "words": [
+        {
+          "text": "IN",
+          "start": 25.85,
+          "end": 25.974
+        },
+        {
+          "text": "TWENTY",
+          "start": 25.974,
+          "end": 26.348
+        },
+        {
+          "text": "TWENTY-TWO,",
+          "start": 26.348,
+          "end": 27.033
+        },
+        {
+          "text": "INVESTIGATORS",
+          "start": 27.033,
+          "end": 27.843
+        }
+      ]
+    },
+    {
+      "start": 27.843,
+      "end": 29.026,
+      "text": "EXTRACTED DNA FROM HIS",
+      "words": [
+        {
+          "text": "EXTRACTED",
+          "start": 27.843,
+          "end": 28.403
+        },
+        {
+          "text": "DNA",
+          "start": 28.403,
+          "end": 28.59
+        },
+        {
+          "text": "FROM",
+          "start": 28.59,
+          "end": 28.839
+        },
+        {
+          "text": "HIS",
+          "start": 28.839,
+          "end": 29.026
+        }
+      ]
+    },
+    {
+      "start": 29.026,
+      "end": 30.459,
+      "text": "REMAINS AND USED GENEALOGY",
+      "words": [
+        {
+          "text": "REMAINS",
+          "start": 29.026,
+          "end": 29.462
+        },
+        {
+          "text": "AND",
+          "start": 29.462,
+          "end": 29.649
+        },
+        {
+          "text": "USED",
+          "start": 29.649,
+          "end": 29.898
+        },
+        {
+          "text": "GENEALOGY",
+          "start": 29.898,
+          "end": 30.459
+        }
+      ]
+    },
+    {
+      "start": 30.459,
+      "end": 32.016,
+      "text": "MATCHING TO FIND FAMILY.",
+      "words": [
+        {
+          "text": "MATCHING",
+          "start": 30.459,
+          "end": 30.957
+        },
+        {
+          "text": "TO",
+          "start": 30.957,
+          "end": 31.082
+        },
+        {
+          "text": "FIND",
+          "start": 31.082,
+          "end": 31.331
+        },
+        {
+          "text": "FAMILY.",
+          "start": 31.331,
+          "end": 32.016
+        }
+      ]
+    },
+    {
+      "start": 32.016,
+      "end": 33.075,
+      "text": "HE WAS IDENTIFIED AS",
+      "words": [
+        {
+          "text": "HE",
+          "start": 32.016,
+          "end": 32.141
+        },
+        {
+          "text": "WAS",
+          "start": 32.141,
+          "end": 32.328
+        },
+        {
+          "text": "IDENTIFIED",
+          "start": 32.328,
+          "end": 32.95
+        },
+        {
+          "text": "AS",
+          "start": 32.95,
+          "end": 33.075
+        }
+      ]
+    },
+    {
+      "start": 33.075,
+      "end": 34.694,
+      "text": "JOSEPH AUGUSTUS ZARELLI.",
+      "words": [
+        {
+          "text": "JOSEPH",
+          "start": 33.075,
+          "end": 33.449
+        },
+        {
+          "text": "AUGUSTUS",
+          "start": 33.449,
+          "end": 33.947
+        },
+        {
+          "text": "ZARELLI.",
+          "start": 33.947,
+          "end": 34.694
+        }
+      ]
+    },
+    {
+      "start": 34.694,
+      "end": 35.504,
+      "text": "HE WAS ONLY FOUR",
+      "words": [
+        {
+          "text": "HE",
+          "start": 34.694,
+          "end": 34.819
+        },
+        {
+          "text": "WAS",
+          "start": 34.819,
+          "end": 35.006
+        },
+        {
+          "text": "ONLY",
+          "start": 35.006,
+          "end": 35.255
+        },
+        {
+          "text": "FOUR",
+          "start": 35.255,
+          "end": 35.504
+        }
+      ]
+    },
+    {
+      "start": 35.504,
+      "end": 36.314,
+      "text": "YEARS OLD.",
+      "words": [
+        {
+          "text": "YEARS",
+          "start": 35.504,
+          "end": 35.816
+        },
+        {
+          "text": "OLD.",
+          "start": 35.816,
+          "end": 36.314
+        }
+      ]
+    },
+    {
+      "start": 36.314,
+      "end": 37.809,
+      "text": "A BIRTH CERTIFICATE LISTED",
+      "words": [
+        {
+          "text": "A",
+          "start": 36.314,
+          "end": 36.439
+        },
+        {
+          "text": "BIRTH",
+          "start": 36.439,
+          "end": 36.75
+        },
+        {
+          "text": "CERTIFICATE",
+          "start": 36.75,
+          "end": 37.435
+        },
+        {
+          "text": "LISTED",
+          "start": 37.435,
+          "end": 37.809
+        }
+      ]
+    },
+    {
+      "start": 37.809,
+      "end": 39.179,
+      "text": "HIS POSSIBLE FATHER, AND",
+      "words": [
+        {
+          "text": "HIS",
+          "start": 37.809,
+          "end": 37.996
+        },
+        {
+          "text": "POSSIBLE",
+          "start": 37.996,
+          "end": 38.494
+        },
+        {
+          "text": "FATHER,",
+          "start": 38.494,
+          "end": 38.992
+        },
+        {
+          "text": "AND",
+          "start": 38.992,
+          "end": 39.179
+        }
+      ]
+    },
+    {
+      "start": 39.179,
+      "end": 40.736,
+      "text": "RELATIVES HELPED CONFIRM THE",
+      "words": [
+        {
+          "text": "RELATIVES",
+          "start": 39.179,
+          "end": 39.74
+        },
+        {
+          "text": "HELPED",
+          "start": 39.74,
+          "end": 40.114
+        },
+        {
+          "text": "CONFIRM",
+          "start": 40.114,
+          "end": 40.55
+        },
+        {
+          "text": "THE",
+          "start": 40.55,
+          "end": 40.736
+        }
+      ]
+    },
+    {
+      "start": 40.736,
+      "end": 41.297,
+      "text": "NAME.",
+      "words": [
+        {
+          "text": "NAME.",
+          "start": 40.736,
+          "end": 41.297
+        }
+      ]
+    },
+    {
+      "start": 41.297,
+      "end": 42.169,
+      "text": "HIS NAME IS KNOWN",
+      "words": [
+        {
+          "text": "HIS",
+          "start": 41.297,
+          "end": 41.484
+        },
+        {
+          "text": "NAME",
+          "start": 41.484,
+          "end": 41.733
+        },
+        {
+          "text": "IS",
+          "start": 41.733,
+          "end": 41.858
+        },
+        {
+          "text": "KNOWN",
+          "start": 41.858,
+          "end": 42.169
+        }
+      ]
+    },
+    {
+      "start": 42.169,
+      "end": 42.667,
+      "text": "NOW.",
+      "words": [
+        {
+          "text": "NOW.",
+          "start": 42.169,
+          "end": 42.667
+        }
+      ]
+    },
+    {
+      "start": 42.667,
+      "end": 43.726,
+      "text": "WHO KILLED HIM, AND",
+      "words": [
+        {
+          "text": "WHO",
+          "start": 42.667,
+          "end": 42.854
+        },
+        {
+          "text": "KILLED",
+          "start": 42.854,
+          "end": 43.228
+        },
+        {
+          "text": "HIM,",
+          "start": 43.228,
+          "end": 43.539
+        },
+        {
+          "text": "AND",
+          "start": 43.539,
+          "end": 43.726
+        }
+      ]
+    },
+    {
+      "start": 43.726,
+      "end": 45.408,
+      "text": "WHY, REMAINS UNANSWERED.",
+      "words": [
+        {
+          "text": "WHY,",
+          "start": 43.726,
+          "end": 44.038
+        },
+        {
+          "text": "REMAINS",
+          "start": 44.038,
+          "end": 44.474
+        },
+        {
+          "text": "UNANSWERED.",
+          "start": 44.474,
+          "end": 45.408
+        }
+      ]
+    }
+  ]
+}
