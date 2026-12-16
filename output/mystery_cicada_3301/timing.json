@@ -1,0 +1,617 @@
+[
+  {
+    "word": "In",
+    "start": 0,
+    "end": 0.121
+  },
+  {
+    "word": "twenty",
+    "start": 0.121,
+    "end": 0.485
+  },
+  {
+    "word": "twelve,",
+    "start": 0.485,
+    "end": 0.97
+  },
+  {
+    "word": "an",
+    "start": 0.97,
+    "end": 1.091
+  },
+  {
+    "word": "anonymous",
+    "start": 1.091,
+    "end": 1.637
+  },
+  {
+    "word": "image",
+    "start": 1.637,
+    "end": 1.94
+  },
+  {
+    "word": "appeared",
+    "start": 1.94,
+    "end": 2.425
+  },
+  {
+    "word": "online,",
+    "start": 2.425,
+    "end": 2.911
+  },
+  {
+    "word": "and",
+    "start": 2.911,
+    "end": 3.092
+  },
+  {
+    "word": "thousands",
+    "start": 3.092,
+    "end": 3.638
+  },
+  {
+    "word": "tried",
+    "start": 3.638,
+    "end": 3.941
+  },
+  {
+    "word": "to",
+    "start": 3.941,
+    "end": 4.063
+  },
+  {
+    "word": "solve",
+    "start": 4.063,
+    "end": 4.366
+  },
+  {
+    "word": "it.",
+    "start": 4.366,
+    "end": 4.79
+  },
+  {
+    "word": "January",
+    "start": 4.79,
+    "end": 5.215
+  },
+  {
+    "word": "fourth,",
+    "start": 5.215,
+    "end": 5.7
+  },
+  {
+    "word": "twenty",
+    "start": 5.7,
+    "end": 6.064
+  },
+  {
+    "word": "twelve.",
+    "start": 6.064,
+    "end": 6.731
+  },
+  {
+    "word": "A",
+    "start": 6.731,
+    "end": 6.852
+  },
+  {
+    "word": "message",
+    "start": 6.852,
+    "end": 7.276
+  },
+  {
+    "word": "board",
+    "start": 7.276,
+    "end": 7.58
+  },
+  {
+    "word": "post",
+    "start": 7.58,
+    "end": 7.822
+  },
+  {
+    "word": "said",
+    "start": 7.822,
+    "end": 8.065
+  },
+  {
+    "word": "its",
+    "start": 8.065,
+    "end": 8.247
+  },
+  {
+    "word": "authors",
+    "start": 8.247,
+    "end": 8.671
+  },
+  {
+    "word": "wanted",
+    "start": 8.671,
+    "end": 9.035
+  },
+  {
+    "word": "highly",
+    "start": 9.035,
+    "end": 9.399
+  },
+  {
+    "word": "intelligent",
+    "start": 9.399,
+    "end": 10.066
+  },
+  {
+    "word": "people.",
+    "start": 10.066,
+    "end": 10.733
+  },
+  {
+    "word": "Hidden",
+    "start": 10.733,
+    "end": 11.097
+  },
+  {
+    "word": "inside",
+    "start": 11.097,
+    "end": 11.46
+  },
+  {
+    "word": "the",
+    "start": 11.46,
+    "end": 11.642
+  },
+  {
+    "word": "image",
+    "start": 11.642,
+    "end": 11.945
+  },
+  {
+    "word": "was",
+    "start": 11.945,
+    "end": 12.127
+  },
+  {
+    "word": "a",
+    "start": 12.127,
+    "end": 12.249
+  },
+  {
+    "word": "text",
+    "start": 12.249,
+    "end": 12.491
+  },
+  {
+    "word": "message",
+    "start": 12.491,
+    "end": 12.916
+  },
+  {
+    "word": "that",
+    "start": 12.916,
+    "end": 13.158
+  },
+  {
+    "word": "solvers",
+    "start": 13.158,
+    "end": 13.583
+  },
+  {
+    "word": "had",
+    "start": 13.583,
+    "end": 13.765
+  },
+  {
+    "word": "to",
+    "start": 13.765,
+    "end": 13.886
+  },
+  {
+    "word": "decode.",
+    "start": 13.886,
+    "end": 14.553
+  },
+  {
+    "word": "Each",
+    "start": 14.553,
+    "end": 14.795
+  },
+  {
+    "word": "answer",
+    "start": 14.795,
+    "end": 15.159
+  },
+  {
+    "word": "led",
+    "start": 15.159,
+    "end": 15.341
+  },
+  {
+    "word": "to",
+    "start": 15.341,
+    "end": 15.462
+  },
+  {
+    "word": "another",
+    "start": 15.462,
+    "end": 15.887
+  },
+  {
+    "word": "puzzle,",
+    "start": 15.887,
+    "end": 16.372
+  },
+  {
+    "word": "using",
+    "start": 16.372,
+    "end": 16.675
+  },
+  {
+    "word": "ciphers,",
+    "start": 16.675,
+    "end": 17.221
+  },
+  {
+    "word": "books",
+    "start": 17.221,
+    "end": 17.524
+  },
+  {
+    "word": "and",
+    "start": 17.524,
+    "end": 17.706
+  },
+  {
+    "word": "even",
+    "start": 17.706,
+    "end": 17.949
+  },
+  {
+    "word": "Mayan",
+    "start": 17.949,
+    "end": 18.252
+  },
+  {
+    "word": "numerals.",
+    "start": 18.252,
+    "end": 19.04
+  },
+  {
+    "word": "Then",
+    "start": 19.04,
+    "end": 19.283
+  },
+  {
+    "word": "clues",
+    "start": 19.283,
+    "end": 19.586
+  },
+  {
+    "word": "moved",
+    "start": 19.586,
+    "end": 19.889
+  },
+  {
+    "word": "off",
+    "start": 19.889,
+    "end": 20.071
+  },
+  {
+    "word": "the",
+    "start": 20.071,
+    "end": 20.253
+  },
+  {
+    "word": "internet",
+    "start": 20.253,
+    "end": 20.738
+  },
+  {
+    "word": "and",
+    "start": 20.738,
+    "end": 20.92
+  },
+  {
+    "word": "onto",
+    "start": 20.92,
+    "end": 21.162
+  },
+  {
+    "word": "posters",
+    "start": 21.162,
+    "end": 21.587
+  },
+  {
+    "word": "stuck",
+    "start": 21.587,
+    "end": 21.89
+  },
+  {
+    "word": "up",
+    "start": 21.89,
+    "end": 22.011
+  },
+  {
+    "word": "in",
+    "start": 22.011,
+    "end": 22.133
+  },
+  {
+    "word": "cities",
+    "start": 22.133,
+    "end": 22.496
+  },
+  {
+    "word": "around",
+    "start": 22.496,
+    "end": 22.86
+  },
+  {
+    "word": "the",
+    "start": 22.86,
+    "end": 23.042
+  },
+  {
+    "word": "world.",
+    "start": 23.042,
+    "end": 23.648
+  },
+  {
+    "word": "Solvers",
+    "start": 23.648,
+    "end": 24.073
+  },
+  {
+    "word": "followed",
+    "start": 24.073,
+    "end": 24.558
+  },
+  {
+    "word": "coordinates",
+    "start": 24.558,
+    "end": 25.225
+  },
+  {
+    "word": "to",
+    "start": 25.225,
+    "end": 25.346
+  },
+  {
+    "word": "phone",
+    "start": 25.346,
+    "end": 25.649
+  },
+  {
+    "word": "numbers",
+    "start": 25.649,
+    "end": 26.074
+  },
+  {
+    "word": "and",
+    "start": 26.074,
+    "end": 26.256
+  },
+  {
+    "word": "web",
+    "start": 26.256,
+    "end": 26.438
+  },
+  {
+    "word": "pages.",
+    "start": 26.438,
+    "end": 27.044
+  },
+  {
+    "word": "Many",
+    "start": 27.044,
+    "end": 27.287
+  },
+  {
+    "word": "dropped",
+    "start": 27.287,
+    "end": 27.711
+  },
+  {
+    "word": "out",
+    "start": 27.711,
+    "end": 27.893
+  },
+  {
+    "word": "as",
+    "start": 27.893,
+    "end": 28.014
+  },
+  {
+    "word": "it",
+    "start": 28.014,
+    "end": 28.136
+  },
+  {
+    "word": "grew",
+    "start": 28.136,
+    "end": 28.378
+  },
+  {
+    "word": "harder.",
+    "start": 28.378,
+    "end": 29.045
+  },
+  {
+    "word": "The",
+    "start": 29.045,
+    "end": 29.227
+  },
+  {
+    "word": "puzzle",
+    "start": 29.227,
+    "end": 29.591
+  },
+  {
+    "word": "returned",
+    "start": 29.591,
+    "end": 30.076
+  },
+  {
+    "word": "in",
+    "start": 30.076,
+    "end": 30.197
+  },
+  {
+    "word": "twenty",
+    "start": 30.197,
+    "end": 30.561
+  },
+  {
+    "word": "thirteen",
+    "start": 30.561,
+    "end": 31.046
+  },
+  {
+    "word": "and",
+    "start": 31.046,
+    "end": 31.228
+  },
+  {
+    "word": "twenty",
+    "start": 31.228,
+    "end": 31.592
+  },
+  {
+    "word": "fourteen,",
+    "start": 31.592,
+    "end": 32.198
+  },
+  {
+    "word": "then",
+    "start": 32.198,
+    "end": 32.441
+  },
+  {
+    "word": "went",
+    "start": 32.441,
+    "end": 32.683
+  },
+  {
+    "word": "quiet.",
+    "start": 32.683,
+    "end": 33.29
+  },
+  {
+    "word": "The",
+    "start": 33.29,
+    "end": 33.472
+  },
+  {
+    "word": "group",
+    "start": 33.472,
+    "end": 33.775
+  },
+  {
+    "word": "never",
+    "start": 33.775,
+    "end": 34.078
+  },
+  {
+    "word": "revealed",
+    "start": 34.078,
+    "end": 34.563
+  },
+  {
+    "word": "who",
+    "start": 34.563,
+    "end": 34.745
+  },
+  {
+    "word": "they",
+    "start": 34.745,
+    "end": 34.988
+  },
+  {
+    "word": "were,",
+    "start": 34.988,
+    "end": 35.351
+  },
+  {
+    "word": "or",
+    "start": 35.351,
+    "end": 35.473
+  },
+  {
+    "word": "exactly",
+    "start": 35.473,
+    "end": 35.897
+  },
+  {
+    "word": "what",
+    "start": 35.897,
+    "end": 36.14
+  },
+  {
+    "word": "they",
+    "start": 36.14,
+    "end": 36.382
+  },
+  {
+    "word": "wanted.",
+    "start": 36.382,
+    "end": 37.049
+  },
+  {
+    "word": "Some",
+    "start": 37.049,
+    "end": 37.292
+  },
+  {
+    "word": "guess",
+    "start": 37.292,
+    "end": 37.595
+  },
+  {
+    "word": "intelligence",
+    "start": 37.595,
+    "end": 38.323
+  },
+  {
+    "word": "agencies,",
+    "start": 38.323,
+    "end": 38.929
+  },
+  {
+    "word": "others",
+    "start": 38.929,
+    "end": 39.293
+  },
+  {
+    "word": "a",
+    "start": 39.293,
+    "end": 39.414
+  },
+  {
+    "word": "secret",
+    "start": 39.414,
+    "end": 39.778
+  },
+  {
+    "word": "society.",
+    "start": 39.778,
+    "end": 40.506
+  },
+  {
+    "word": "Nobody",
+    "start": 40.506,
+    "end": 40.869
+  },
+  {
+    "word": "has",
+    "start": 40.869,
+    "end": 41.051
+  },
+  {
+    "word": "confirmed",
+    "start": 41.051,
+    "end": 41.597
+  },
+  {
+    "word": "either.",
+    "start": 41.597,
+    "end": 42.264
+  }
+]
