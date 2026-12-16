@@ -18,7 +18,7 @@
       "image_prompt": "Wide shot of two tall wooden sailing ships frozen in pack ice under a low pale sun, side view",
       "visual_spec": null,
       "duration": 5,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 2,
@@ -53,7 +53,7 @@
         ]
       },
       "duration": 5,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 3,
@@ -62,7 +62,7 @@
       "image_prompt": "Close-up of wooden barrels and iron-banded crates stacked in a dim ship hold, lantern light",
       "visual_spec": null,
       "duration": 4,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 4,
@@ -71,7 +71,7 @@
       "image_prompt": "Low-angle shot of tall icebergs in dark Arctic water at twilight, distant ship masts barely visible",
       "visual_spec": null,
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 5,
@@ -80,7 +80,7 @@
       "image_prompt": "Close-up of a small rusted metal canister half hidden between grey stones, frost on the rocks",
       "visual_spec": null,
       "duration": 5,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 6,
@@ -89,7 +89,7 @@
       "image_prompt": "Distant silhouettes of men in heavy coats dragging a wooden boat across a vast snowfield, grey sky",
       "visual_spec": null,
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 7,
@@ -98,7 +98,7 @@
       "image_prompt": "Wide shot of a lone snow-covered ridge with a small cairn of stones, blowing snow, pale light",
       "visual_spec": null,
       "duration": 4,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 8,
@@ -116,7 +116,7 @@
       "image_prompt": "Aerial view of a frozen bay with a thin dark crack in the ice, bleak overcast",
       "visual_spec": null,
       "duration": 5,
-      "image_generated": false
+      "image_generated": true
     }
   ],
   "voiceover_generated": false,

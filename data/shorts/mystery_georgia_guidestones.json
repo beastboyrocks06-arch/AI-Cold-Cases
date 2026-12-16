@@ -18,7 +18,7 @@
       "image_prompt": "Low-angle shot of a tall grey granite monument of upright slabs in a green field, blue sky",
       "visual_spec": null,
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 2,
@@ -27,7 +27,7 @@
       "image_prompt": "Wide shot of a quiet rural Georgia hilltop with a grassy field, soft morning light",
       "visual_spec": null,
       "duration": 5,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 3,
@@ -36,7 +36,7 @@
       "image_prompt": "Silhouette of a man in a suit and hat standing in a granite quarry, seen from behind, hazy light",
       "visual_spec": null,
       "duration": 5,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 4,
@@ -45,7 +45,7 @@
       "image_prompt": "Extreme close-up of smooth polished granite with fine chiseled lines, raking light",
       "visual_spec": null,
       "duration": 5,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 5,
@@ -54,7 +54,7 @@
       "image_prompt": "Close-up of ancient-style wedge-shaped carvings in grey stone, warm side light",
       "visual_spec": null,
       "duration": 4,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 6,
@@ -63,7 +63,7 @@
       "image_prompt": "Wide shot of the granite monument at sunrise with long shadows over a field",
       "visual_spec": null,
       "duration": 4,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 7,
@@ -72,7 +72,7 @@
       "image_prompt": "Distant silhouette of a few people standing in front of a large stone monument at dusk",
       "visual_spec": null,
       "duration": 4,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 8,
@@ -81,7 +81,7 @@
       "image_prompt": "Aerial view of an empty grassy field with a bare rectangular stone base, overcast",
       "visual_spec": null,
       "duration": 5,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 9,
@@ -90,11 +90,11 @@
       "image_prompt": "Close-up of a lone cracked granite slab fragment lying in grass, cool light",
       "visual_spec": null,
       "duration": 3,
-      "image_generated": false
+      "image_generated": true
     }
   ],
   "voiceover_generated": false,
-  "slides_generated": false,
+  "slides_generated": true,
   "video_generated": false,
   "uploaded": false,
   "captions_generated": false,
