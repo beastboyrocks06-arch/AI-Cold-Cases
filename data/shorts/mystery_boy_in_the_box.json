@@ -108,9 +108,9 @@
   "voiceover_generated": true,
   "slides_generated": true,
   "video_generated": true,
-  "uploaded": false,
+  "uploaded": true,
   "captions_generated": true,
-  "youtube_id": null,
-  "video_url": null,
-  "uploaded_at": null
+  "youtube_id": "AlnSWT5QXPw",
+  "video_url": "https://www.youtube.com/watch?v=AlnSWT5QXPw",
+  "uploaded_at": "2026-12-16T15:49:28.192012+00:00"
 }
