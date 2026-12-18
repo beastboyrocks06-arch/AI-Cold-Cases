@@ -18,7 +18,7 @@
       "image_prompt": "Wide low-angle shot of a quiet 1970s California suburban street at night, one porch light glowing, long shadows on the lawns",
       "visual_spec": null,
       "duration": 8,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 2,
@@ -39,7 +39,7 @@
         "route": null
       },
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 3,
@@ -48,7 +48,7 @@
       "image_prompt": "Close-up of a dark window latch on a house at night, faint moonlight, shallow depth of field",
       "visual_spec": null,
       "duration": 5,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 4,
@@ -57,7 +57,7 @@
       "image_prompt": "Close-up of a typewriter with a blank sheet of paper in it, warm desk lamp, shallow focus",
       "visual_spec": null,
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 5,
@@ -66,7 +66,7 @@
       "image_prompt": "Silhouette of a lone person in a dark hallway lit by a thin line of light under a door, medium shot",
       "visual_spec": null,
       "duration": 5,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 6,
@@ -75,7 +75,7 @@
       "image_prompt": "Simple clean graphic of a double helix strand glowing against a dark background, cool blue tones, extreme close-up",
       "visual_spec": null,
       "duration": 4,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 7,
@@ -84,7 +84,7 @@
       "image_prompt": "Close-up of a laptop screen glowing in a dark room with a branching tree-shaped pattern, no readable words, over-the-shoulder view",
       "visual_spec": null,
       "duration": 5,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 8,
@@ -93,7 +93,7 @@
       "image_prompt": "A man in a dark jacket seen from behind walking up a suburban driveway at dusk, wide shot",
       "visual_spec": null,
       "duration": 5,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 9,
@@ -102,7 +102,7 @@
       "image_prompt": "Wide shot of a grey concrete prison wall with a floodlight at dusk, low angle, heavy clouds",
       "visual_spec": null,
       "duration": 5,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 10,
@@ -111,11 +111,11 @@
       "image_prompt": "Macro shot of a single strand of hair on a clean laboratory slide, cold clinical light",
       "visual_spec": null,
       "duration": 5,
-      "image_generated": false
+      "image_generated": true
     }
   ],
   "voiceover_generated": false,
-  "slides_generated": false,
+  "slides_generated": true,
   "video_generated": false,
   "uploaded": false,
   "captions_generated": false,

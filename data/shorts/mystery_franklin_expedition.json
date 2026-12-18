@@ -107,7 +107,7 @@
       "image_prompt": "Underwater shot of a ship's rusted anchor resting on a murky seabed, shafts of green light",
       "visual_spec": null,
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 9,
@@ -120,7 +120,7 @@
     }
   ],
   "voiceover_generated": false,
-  "slides_generated": false,
+  "slides_generated": true,
   "video_generated": false,
   "uploaded": false,
   "captions_generated": false,
