@@ -1,0 +1,80 @@
+﻿[Script Info]
+Title: Cold Case Captions
+; ColdCaseCaptionFormat: steady-karaoke-v5
+; DataFingerprint: 2036c4f3bb340341
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Bangers,180,&H00FFFFFF,&H00FBA018,&H000A0705,&H80000000,0,0,0,0,100,85,0,0,1,9,4,2,65,65,500,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.19,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k13}IN{\k0} {\k40}TWENTY
+Dialogue: 0,0:00:00.00,0:00:01.19,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k53} {\k53}TWELVE,{\k0} {\k13}AN
+Dialogue: 0,0:00:01.19,0:00:03.16,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k59}ANONYMOUS
+Dialogue: 0,0:00:01.19,0:00:03.16,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k59} {\k33}IMAGE{\k0} {\k53}APPEARED{\k0} {\k53}ONLINE,
+Dialogue: 0,0:00:03.16,0:00:04.42,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k20}AND
+Dialogue: 0,0:00:03.16,0:00:04.42,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k20} {\k59}THOUSANDS{\k0} {\k33}TRIED{\k0} {\k13}TO
+Dialogue: 0,0:00:04.42,0:00:05.21,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k0} {\k33}SOLVE{\k0} {\k46}IT.
+Dialogue: 0,0:00:05.21,0:00:07.32,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k46}JANUARY
+Dialogue: 0,0:00:05.21,0:00:07.32,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k46} {\k53}FOURTH,{\k0} {\k40}TWENTY{\k0} {\k72}TWELVE.
+Dialogue: 0,0:00:07.32,0:00:08.50,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k13}A{\k0} {\k46}MESSAGE
+Dialogue: 0,0:00:07.32,0:00:08.50,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k59} {\k33}BOARD{\k0} {\k26}POST
+Dialogue: 0,0:00:08.50,0:00:09.82,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k26}SAID{\k0} {\k20}ITS
+Dialogue: 0,0:00:08.50,0:00:09.82,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k46} {\k46}AUTHORS{\k0} {\k40}WANTED
+Dialogue: 0,0:00:09.82,0:00:11.67,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k39}HIGHLY
+Dialogue: 0,0:00:09.82,0:00:11.67,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k39} {\k73}INTELLIGENT{\k0} {\k72}PEOPLE.
+Dialogue: 0,0:00:11.67,0:00:12.98,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k40}HIDDEN
+Dialogue: 0,0:00:11.67,0:00:12.98,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k40} {\k40}INSIDE{\k0} {\k20}THE{\k0} {\k33}IMAGE
+Dialogue: 0,0:00:12.98,0:00:14.04,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k20}WAS{\k0} {\k13}A{\k0} {\k26}TEXT
+Dialogue: 0,0:00:12.98,0:00:14.04,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k59} {\k46}MESSAGE
+Dialogue: 0,0:00:14.04,0:00:15.09,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k26}THAT{\k0} {\k46}SOLVERS
+Dialogue: 0,0:00:14.04,0:00:15.09,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k72} {\k20}HAD{\k0} {\k13}TO
+Dialogue: 0,0:00:15.09,0:00:15.82,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k0} {\k72}DECODE.
+Dialogue: 0,0:00:15.82,0:00:16.81,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k26}EACH{\k0} {\k39}ANSWER
+Dialogue: 0,0:00:15.82,0:00:16.81,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k66} {\k20}LED{\k0} {\k13}TO
+Dialogue: 0,0:00:16.81,0:00:18.72,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k46}ANOTHER
+Dialogue: 0,0:00:16.81,0:00:18.72,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k46} {\k53}PUZZLE,{\k0} {\k33}USING{\k0} {\k59}CIPHERS,
+Dialogue: 0,0:00:18.72,0:00:19.84,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k33}BOOKS{\k0} {\k20}AND
+Dialogue: 0,0:00:18.72,0:00:19.84,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k53} {\k26}EVEN{\k0} {\k33}MAYAN
+Dialogue: 0,0:00:19.84,0:00:20.70,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k0} {\k86}NUMERALS.
+Dialogue: 0,0:00:20.70,0:00:21.82,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k26}THEN{\k0} {\k33}CLUES
+Dialogue: 0,0:00:20.70,0:00:21.82,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k59} {\k33}MOVED{\k0} {\k20}OFF
+Dialogue: 0,0:00:21.82,0:00:23.00,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k20}THE{\k0} {\k53}INTERNET
+Dialogue: 0,0:00:21.82,0:00:23.00,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k73} {\k20}AND{\k0} {\k26}ONTO
+Dialogue: 0,0:00:23.00,0:00:24.06,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k46}POSTERS
+Dialogue: 0,0:00:23.00,0:00:24.06,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k46} {\k33}STUCK{\k0} {\k13}UP{\k0} {\k13}IN
+Dialogue: 0,0:00:24.06,0:00:25.70,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k39}CITIES
+Dialogue: 0,0:00:24.06,0:00:25.70,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k39} {\k40}AROUND{\k0} {\k20}THE{\k0} {\k66}WORLD.
+Dialogue: 0,0:00:25.70,0:00:27.55,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k46}SOLVERS
+Dialogue: 0,0:00:25.70,0:00:27.55,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k46} {\k53}FOLLOWED{\k0} {\k72}COORDINATES{\k0} {\k13}TO
+Dialogue: 0,0:00:27.55,0:00:28.74,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k33}PHONE
+Dialogue: 0,0:00:27.55,0:00:28.74,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k33} {\k46}NUMBERS{\k0} {\k20}AND{\k0} {\k20}WEB
+Dialogue: 0,0:00:28.74,0:00:29.40,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k0} {\k66}PAGES.
+Dialogue: 0,0:00:29.40,0:00:30.45,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k26}MANY{\k0} {\k46}DROPPED
+Dialogue: 0,0:00:29.40,0:00:30.45,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k72} {\k20}OUT{\k0} {\k13}AS
+Dialogue: 0,0:00:30.45,0:00:31.57,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k13}IT{\k0} {\k26}GREW
+Dialogue: 0,0:00:30.45,0:00:31.57,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k40} {\k73}HARDER.
+Dialogue: 0,0:00:31.57,0:00:32.82,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k20}THE{\k0} {\k40}PUZZLE
+Dialogue: 0,0:00:31.57,0:00:32.82,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k59} {\k53}RETURNED{\k0} {\k13}IN
+Dialogue: 0,0:00:32.82,0:00:34.34,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k40}TWENTY
+Dialogue: 0,0:00:32.82,0:00:34.34,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k40} {\k53}THIRTEEN{\k0} {\k20}AND{\k0} {\k40}TWENTY
+Dialogue: 0,0:00:34.34,0:00:36.19,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k66}FOURTEEN,
+Dialogue: 0,0:00:34.34,0:00:36.19,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k66} {\k26}THEN{\k0} {\k26}WENT{\k0} {\k66}QUIET.
+Dialogue: 0,0:00:36.19,0:00:37.57,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k20}THE{\k0} {\k33}GROUP
+Dialogue: 0,0:00:36.19,0:00:37.57,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k53} {\k33}NEVER{\k0} {\k53}REVEALED
+Dialogue: 0,0:00:37.57,0:00:38.56,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k20}WHO{\k0} {\k26}THEY
+Dialogue: 0,0:00:37.57,0:00:38.56,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k46} {\k39}WERE,{\k0} {\k13}OR
+Dialogue: 0,0:00:38.56,0:00:40.27,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k46}EXACTLY{\k0} {\k27}WHAT
+Dialogue: 0,0:00:38.56,0:00:40.27,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k73} {\k26}THEY{\k0} {\k73}WANTED.
+Dialogue: 0,0:00:40.27,0:00:42.31,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k26}SOME{\k0} {\k33}GUESS
+Dialogue: 0,0:00:40.27,0:00:42.31,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k59} {\k79}INTELLIGENCE{\k0} {\k66}AGENCIES,
+Dialogue: 0,0:00:42.31,0:00:44.03,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k40}OTHERS{\k0} {\k13}A
+Dialogue: 0,0:00:42.31,0:00:44.03,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k53} {\k40}SECRET{\k0} {\k79}SOCIETY.
+Dialogue: 0,0:00:44.03,0:00:45.94,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k40}NOBODY{\k0} {\k20}HAS
+Dialogue: 0,0:00:44.03,0:00:45.94,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k59} {\k59}CONFIRMED{\k0} {\k73}EITHER.
