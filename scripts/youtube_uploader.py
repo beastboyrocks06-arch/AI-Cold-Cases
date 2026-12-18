@@ -21,11 +21,16 @@ CONFIG_DIR = BASE_DIR / "config"
 CLIENT_SECRET_FILE = CONFIG_DIR / "client_secret.json"
 TOKEN_FILE = CONFIG_DIR / "coldcase_token.json"
 
-SCOPES = ["https://www.googleapis.com/auth/youtube.upload"]
+SCOPES = [
+    "https://www.googleapis.com/auth/youtube.upload",
+    "https://www.googleapis.com/auth/youtube.readonly"
+]
 
 PRIVACY_STATUS = os.getenv("YOUTUBE_PRIVACY_STATUS", "public")
 CHUNK_SIZE = 8 * 1024 * 1024
 MAX_UPLOADS_PER_RUN = 1
+PROCESSING_POLL_INTERVAL = 10
+MAX_PROCESSING_WAIT_SECONDS = 600
 
 CATEGORY_IDS = {
     "film": "1",
@@ -62,59 +67,70 @@ def save_json(path, data):
 
 
 def get_credentials():
-    token_json = os.getenv("YOUTUBE_TOKEN_JSON")
+    try:
+        token_json = os.getenv("YOUTUBE_TOKEN_JSON")
 
-    if token_json:
-        try:
+        if token_json:
             credentials = Credentials.from_authorized_user_info(
                 json.loads(token_json),
                 SCOPES
             )
-        except Exception as e:
-            raise RuntimeError(f"Invalid YOUTUBE_TOKEN_JSON: {e}")
 
-    elif TOKEN_FILE.exists():
-        credentials = Credentials.from_authorized_user_file(
-            str(TOKEN_FILE),
-            SCOPES
-        )
-
-    else:
-        raise FileNotFoundError(
-            "YouTube token not found. Provide YOUTUBE_TOKEN_JSON "
-            "or config/coldcase_token.json."
-        )
-
-    if credentials.expired:
-        if not credentials.refresh_token:
-            raise RuntimeError(
-                "YouTube token expired and has no refresh token. "
-                "Generate a valid token manually."
+        elif TOKEN_FILE.exists():
+            credentials = Credentials.from_authorized_user_file(
+                str(TOKEN_FILE),
+                SCOPES
             )
 
-        credentials.refresh(Request())
+        else:
+            print(
+                "[AUTH ERROR] YouTube token not found. Provide "
+                "YOUTUBE_TOKEN_JSON or config/coldcase_token.json."
+            )
+            return None
 
-        if not token_json:
-            with open(TOKEN_FILE, "w", encoding="utf-8") as f:
-                f.write(credentials.to_json())
+        if credentials.expired:
+            if not credentials.refresh_token:
+                print(
+                    "[AUTH ERROR] YouTube token expired and has no refresh "
+                    "token. Generate a valid token manually."
+                )
+                return None
 
-        print("[AUTH] YouTube token refreshed.")
+            credentials.refresh(Request())
 
-    if not credentials.valid:
-        raise RuntimeError("YouTube credentials are invalid.")
+            if not token_json:
+                with open(TOKEN_FILE, "w", encoding="utf-8") as f:
+                    f.write(credentials.to_json())
 
-    return credentials
+            print("[AUTH] YouTube token refreshed.")
+
+        if not credentials.valid:
+            print("[AUTH ERROR] YouTube credentials are invalid.")
+            return None
+
+        return credentials
+    except Exception as e:
+        print(f"[AUTH ERROR] Could not load YouTube credentials: {e}")
+        return None
 
 
 def get_youtube_service():
     credentials = get_credentials()
 
-    return build(
-        "youtube",
-        "v3",
-        credentials=credentials,
-        cache_discovery=False
-    )
+    if credentials is None:
+        return None
+
+    try:
+        return build(
+            "youtube",
+            "v3",
+            credentials=credentials,
+            cache_discovery=False
+        )
+    except Exception as e:
+        print(f"[AUTH ERROR] Could not initialize YouTube API: {e}")
+        return None
 
 
 def get_category_id(data):
@@ -154,47 +170,201 @@ def prepare_tags(tags):
     return result
 
 
+def find_thumbnail(story_output):
+    for filename in ("thumbnail.png", "thumbnail.jpg"):
+        thumbnail_path = story_output / filename
+        if thumbnail_path.is_file():
+            return thumbnail_path
+
+    return None
+
+
+def upload_thumbnail(youtube, video_id, thumbnail_path):
+    mime_types = {
+        ".png": "image/png",
+        ".jpg": "image/jpeg"
+    }
+
+    try:
+        mime_type = mime_types.get(thumbnail_path.suffix.lower())
+
+        if mime_type is None:
+            print(
+                f"[THUMBNAIL ERROR] Unsupported thumbnail format: "
+                f"{thumbnail_path.name}"
+            )
+            return False
+
+        media = MediaFileUpload(
+            str(thumbnail_path),
+            mimetype=mime_type,
+            resumable=False
+        )
+
+        youtube.thumbnails().set(
+            videoId=video_id,
+            media_body=media
+        ).execute()
+        return True
+    except Exception as e:
+        print(f"[THUMBNAIL ERROR] Could not upload thumbnail: {e}")
+        return False
+
+
+def wait_for_video_processing(youtube, video_id):
+    deadline = time.monotonic() + MAX_PROCESSING_WAIT_SECONDS
+
+    while True:
+        try:
+            response = youtube.videos().list(
+                part="processingDetails",
+                id=video_id
+            ).execute()
+            videos = response.get("items", [])
+        except Exception as e:
+            print(
+                f"[THUMBNAIL ERROR] Could not check processing status "
+                f"for {video_id}: {e}"
+            )
+            return False
+
+        if not videos:
+            print(
+                f"[THUMBNAIL ERROR] YouTube video {video_id} was not found "
+                "while waiting for processing."
+            )
+            return False
+
+        status = videos[0].get(
+            "processingDetails", {}
+        ).get("processingStatus")
+
+        if status == "succeeded":
+            return True
+
+        if status in ("failed", "terminated"):
+            print(
+                f"[THUMBNAIL ERROR] YouTube video processing ended with "
+                f"status: {status}."
+            )
+            return False
+
+        if status != "processing":
+            print(
+                f"[THUMBNAIL ERROR] Unexpected YouTube video processing "
+                f"status: {status!r}."
+            )
+            return False
+
+        remaining = deadline - time.monotonic()
+
+        if remaining <= 0:
+            print(
+                f"[THUMBNAIL ERROR] YouTube video {video_id} was still "
+                f"processing after {MAX_PROCESSING_WAIT_SECONDS} seconds."
+            )
+            return False
+
+        try:
+            time.sleep(min(PROCESSING_POLL_INTERVAL, remaining))
+        except Exception as e:
+            print(
+                f"[THUMBNAIL ERROR] Waiting for video processing failed: "
+                f"{e}"
+            )
+            return False
+
+
+def process_thumbnail(json_path, youtube, data, video_id, story_output):
+    if not isinstance(data, dict):
+        print(f"[THUMBNAIL ERROR] Invalid story data for {video_id}.")
+        return False
+
+    if data.get("thumbnail_uploaded"):
+        return True
+
+    try:
+        thumbnail_path = find_thumbnail(story_output)
+    except Exception as e:
+        print(f"[THUMBNAIL ERROR] Could not find thumbnail for {video_id}: {e}")
+        return False
+
+    if thumbnail_path is None:
+        return False
+
+    youtube_id = data.get("youtube_id")
+
+    if not youtube_id:
+        print(f"[THUMBNAIL ERROR] YouTube ID is missing for {video_id}.")
+        return False
+
+    if not wait_for_video_processing(youtube, youtube_id):
+        return False
+
+    if not upload_thumbnail(youtube, youtube_id, thumbnail_path):
+        return False
+
+    try:
+        data["thumbnail_uploaded"] = True
+        data["thumbnail_uploaded_at"] = datetime.now(timezone.utc).isoformat()
+        save_json(json_path, data)
+    except Exception as e:
+        print(f"[THUMBNAIL ERROR] Could not save upload state for {video_id}: {e}")
+        return False
+
+    print(f"[THUMBNAIL] Uploaded: {thumbnail_path.name} for {video_id}")
+    return True
+
+
 def upload_video(youtube, video_path, data):
-    title = str(data.get("title", "Untitled Video")).strip()
-    description = str(data.get("description", "")).strip()
+    try:
+        if not isinstance(data, dict):
+            print("[UPLOAD ERROR] Invalid story data.")
+            return None
 
-    if not title:
-        raise ValueError("Video title is empty.")
+        title = str(data.get("title", "Untitled Video")).strip()
+        description = str(data.get("description", "")).strip()
 
-    title = title[:100]
-    description = description[:5000]
+        if not title:
+            print("[UPLOAD ERROR] Video title is empty.")
+            return None
 
-    tags = prepare_tags(data.get("tags", []))
+        title = title[:100]
+        description = description[:5000]
+        tags = prepare_tags(data.get("tags", []))
 
-    snippet = {
-        "title": title,
-        "description": description,
-        "categoryId": get_category_id(data)
-    }
-
-    if tags:
-        snippet["tags"] = tags
-
-    body = {
-        "snippet": snippet,
-        "status": {
-            "privacyStatus": PRIVACY_STATUS,
-            "selfDeclaredMadeForKids": False
+        snippet = {
+            "title": title,
+            "description": description,
+            "categoryId": get_category_id(data)
         }
-    }
 
-    media = MediaFileUpload(
-        str(video_path),
-        mimetype="video/mp4",
-        chunksize=CHUNK_SIZE,
-        resumable=True
-    )
+        if tags:
+            snippet["tags"] = tags
 
-    request = youtube.videos().insert(
-        part="snippet,status",
-        body=body,
-        media_body=media
-    )
+        body = {
+            "snippet": snippet,
+            "status": {
+                "privacyStatus": PRIVACY_STATUS,
+                "selfDeclaredMadeForKids": False
+            }
+        }
+
+        media = MediaFileUpload(
+            str(video_path),
+            mimetype="video/mp4",
+            chunksize=CHUNK_SIZE,
+            resumable=True
+        )
+
+        request = youtube.videos().insert(
+            part="snippet,status",
+            body=body,
+            media_body=media
+        )
+    except Exception as e:
+        print(f"[UPLOAD ERROR] Could not prepare video upload: {e}")
+        return None
 
     response = None
     retry_count = 0
@@ -211,16 +381,16 @@ def upload_video(youtube, video_path, data):
 
             retry_count = 0
 
-        except HttpError:
-            raise
+        except HttpError as e:
+            print(f"[YOUTUBE ERROR] Video upload failed: {e}")
+            return None
 
         except Exception as e:
             retry_count += 1
 
             if retry_count > 5:
-                raise RuntimeError(
-                    f"Upload failed after retries: {e}"
-                )
+                print(f"[UPLOAD ERROR] Upload failed after retries: {e}")
+                return None
 
             wait_time = min(2 ** retry_count, 60)
 
@@ -229,18 +399,32 @@ def upload_video(youtube, video_path, data):
                 f"Retrying in {wait_time} seconds..."
             )
 
-            time.sleep(wait_time)
+            try:
+                time.sleep(wait_time)
+            except Exception as sleep_error:
+                print(f"[UPLOAD ERROR] Retry wait failed: {sleep_error}")
+                return None
 
     uploaded_id = response.get("id")
 
     if not uploaded_id:
-        raise RuntimeError("YouTube did not return a video ID.")
+        print("[UPLOAD ERROR] YouTube did not return a video ID.")
+        return None
 
     return uploaded_id
 
 
 def process_video(json_path, youtube):
-    data = load_json(json_path)
+    try:
+        data = load_json(json_path)
+    except Exception as e:
+        print(f"[ERROR] Could not read {json_path.name}: {e}")
+        return
+
+    if not isinstance(data, dict):
+        print(f"[ERROR] Invalid story data in {json_path.name}.")
+        return
+
     video_id = data.get("video_id", json_path.stem)
 
     if data.get("uploaded"):
@@ -252,6 +436,12 @@ def process_video(json_path, youtube):
         return
 
     final_path = OUTPUT_DIR / video_id / "final_video.mp4"
+    story_output = OUTPUT_DIR / video_id
+    try:
+        story_output.mkdir(parents=True, exist_ok=True)
+    except Exception as e:
+        print(f"[ERROR] Could not create output folder for {video_id}: {e}")
+        return
 
     if not final_path.exists() or final_path.stat().st_size == 0:
         print(f"[ERROR] {video_id}: final_video.mp4 is missing.")
@@ -275,6 +465,10 @@ def process_video(json_path, youtube):
             data
         )
 
+        if not uploaded_id:
+            print(f"[ERROR] Video upload did not complete for {video_id}.")
+            return
+
         data["youtube_id"] = uploaded_id
         data["video_url"] = (
             f"https://www.youtube.com/watch?v={uploaded_id}"
@@ -286,6 +480,14 @@ def process_video(json_path, youtube):
 
         print(f"[SUCCESS] Uploaded: {video_id}")
         print(f"[YOUTUBE] {data['video_url']}")
+
+        process_thumbnail(
+            json_path,
+            youtube,
+            data,
+            video_id,
+            story_output
+        )
 
     except HttpError as e:
         print(f"[YOUTUBE ERROR] {video_id}: {e}")
@@ -302,6 +504,7 @@ def main(filename=None, video_type=None):
         return
 
     pending_files = []
+    pending_thumbnail_files = []
 
     for json_path in json_files:
         if not json_path.exists():
@@ -310,14 +513,22 @@ def main(filename=None, video_type=None):
 
         try:
             data = load_json(json_path)
+            video_id = data.get("video_id", json_path.stem)
+            story_output = OUTPUT_DIR / video_id
+            story_output.mkdir(parents=True, exist_ok=True)
 
             if data.get("uploaded"):
+                if (
+                    data.get("youtube_id")
+                    and not data.get("thumbnail_uploaded")
+                    and find_thumbnail(story_output)
+                ):
+                    pending_thumbnail_files.append(json_path)
                 continue
 
             if not data.get("video_generated"):
                 continue
 
-            video_id = data.get("video_id", json_path.stem)
             final_path = OUTPUT_DIR / video_id / "final_video.mp4"
 
             if not final_path.exists() or final_path.stat().st_size == 0:
@@ -338,20 +549,37 @@ def main(filename=None, video_type=None):
 
     selected_files = pending_files[:MAX_UPLOADS_PER_RUN]
 
-    if not selected_files:
+    if not selected_files and not pending_thumbnail_files:
         print("[INFO] No pending videos ready for upload.")
         return
 
-    print(
-        f"[INFO] Uploading {len(selected_files)} videos "
-        f"(maximum {MAX_UPLOADS_PER_RUN} per run)."
-    )
+    if selected_files:
+        print(
+            f"[INFO] Uploading {len(selected_files)} videos "
+            f"(maximum {MAX_UPLOADS_PER_RUN} per run)."
+        )
 
     try:
         youtube = get_youtube_service()
     except Exception as e:
         print(f"[AUTH ERROR] Could not initialize YouTube API: {e}")
         return
+
+    for json_path in pending_thumbnail_files:
+        try:
+            data = load_json(json_path)
+            video_id = data.get("video_id", json_path.stem)
+            process_thumbnail(
+                json_path,
+                youtube,
+                data,
+                video_id,
+                OUTPUT_DIR / video_id
+            )
+        except HttpError as e:
+            print(f"[THUMBNAIL ERROR] {json_path.name}: {e}")
+        except Exception as e:
+            print(f"[THUMBNAIL ERROR] {json_path.name}: {e}")
 
     for json_path in selected_files:
         try:
