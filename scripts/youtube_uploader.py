@@ -235,9 +235,16 @@ def wait_for_video_processing(youtube, video_id):
             )
             return False
 
-        status = videos[0].get(
-            "processingDetails", {}
-        ).get("processingStatus")
+        try:
+            status = videos[0].get(
+                "processingDetails", {}
+            ).get("processingStatus")
+        except Exception as e:
+            print(
+                f"[THUMBNAIL ERROR] Could not read processing status "
+                f"for {video_id}: {e}"
+            )
+            return False
 
         if status == "succeeded":
             return True
@@ -405,7 +412,11 @@ def upload_video(youtube, video_path, data):
                 print(f"[UPLOAD ERROR] Retry wait failed: {sleep_error}")
                 return None
 
-    uploaded_id = response.get("id")
+    try:
+        uploaded_id = response.get("id")
+    except Exception as e:
+        print(f"[UPLOAD ERROR] Could not read YouTube response: {e}")
+        return None
 
     if not uploaded_id:
         print("[UPLOAD ERROR] YouTube did not return a video ID.")
@@ -425,7 +436,7 @@ def process_video(json_path, youtube):
         print(f"[ERROR] Invalid story data in {json_path.name}.")
         return
 
-    video_id = data.get("video_id", json_path.stem)
+    video_id = str(data.get("video_id", json_path.stem))
 
     if data.get("uploaded"):
         print(f"[SKIP] {video_id}: Already uploaded.")
@@ -443,8 +454,12 @@ def process_video(json_path, youtube):
         print(f"[ERROR] Could not create output folder for {video_id}: {e}")
         return
 
-    if not final_path.exists() or final_path.stat().st_size == 0:
-        print(f"[ERROR] {video_id}: final_video.mp4 is missing.")
+    try:
+        if not final_path.exists() or final_path.stat().st_size == 0:
+            print(f"[ERROR] {video_id}: final_video.mp4 is missing.")
+            return
+    except Exception as e:
+        print(f"[ERROR] Could not check video file for {video_id}: {e}")
         return
 
     if data.get("youtube_id"):
@@ -466,7 +481,6 @@ def process_video(json_path, youtube):
         )
 
         if not uploaded_id:
-            print(f"[ERROR] Video upload did not complete for {video_id}.")
             return
 
         data["youtube_id"] = uploaded_id
@@ -497,7 +511,11 @@ def process_video(json_path, youtube):
 
 
 def main(filename=None, video_type=None):
-    json_files = get_story_files(filename, video_type)
+    try:
+        json_files = get_story_files(filename, video_type)
+    except Exception as e:
+        print(f"[ERROR] Could not find story JSON files: {e}")
+        return
 
     if not json_files:
         print("[INFO] No JSON files found.")
@@ -513,7 +531,11 @@ def main(filename=None, video_type=None):
 
         try:
             data = load_json(json_path)
-            video_id = data.get("video_id", json_path.stem)
+            if not isinstance(data, dict):
+                print(f"[ERROR] Invalid story data in {json_path.name}.")
+                continue
+
+            video_id = str(data.get("video_id", json_path.stem))
             story_output = OUTPUT_DIR / video_id
             story_output.mkdir(parents=True, exist_ok=True)
 
@@ -531,8 +553,12 @@ def main(filename=None, video_type=None):
 
             final_path = OUTPUT_DIR / video_id / "final_video.mp4"
 
-            if not final_path.exists() or final_path.stat().st_size == 0:
-                print(f"[SKIP] {video_id}: Final video is missing.")
+            try:
+                if not final_path.exists() or final_path.stat().st_size == 0:
+                    print(f"[SKIP] {video_id}: Final video is missing.")
+                    continue
+            except Exception as e:
+                print(f"[ERROR] Could not check video file for {video_id}: {e}")
                 continue
 
             if data.get("youtube_id"):
@@ -565,10 +591,17 @@ def main(filename=None, video_type=None):
         print(f"[AUTH ERROR] Could not initialize YouTube API: {e}")
         return
 
+    if youtube is None:
+        return
+
     for json_path in pending_thumbnail_files:
         try:
             data = load_json(json_path)
-            video_id = data.get("video_id", json_path.stem)
+            if not isinstance(data, dict):
+                print(f"[THUMBNAIL ERROR] Invalid story data in {json_path.name}.")
+                continue
+
+            video_id = str(data.get("video_id", json_path.stem))
             process_thumbnail(
                 json_path,
                 youtube,
