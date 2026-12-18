@@ -525,11 +525,11 @@ def main(filename=None, video_type=None):
     pending_thumbnail_files = []
 
     for json_path in json_files:
-        if not json_path.exists():
-            print(f"[ERROR] JSON file not found: {json_path}")
-            continue
-
         try:
+            if not json_path.exists():
+                print(f"[ERROR] JSON file not found: {json_path}")
+                continue
+
             data = load_json(json_path)
             if not isinstance(data, dict):
                 print(f"[ERROR] Invalid story data in {json_path.name}.")
