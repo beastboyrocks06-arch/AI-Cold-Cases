@@ -1,0 +1,866 @@
+{
+  "video_id": "mystery_dancing_plague",
+  "width": 1080,
+  "height": 1920,
+  "style_name": "streamer_dynamic",
+  "font": {
+    "filename": "Bangers-Regular.ttf",
+    "path": "/home/runner/work/AI-Cold-Cases/AI-Cold-Cases/fonts/Bangers-Regular.ttf"
+  },
+  "style": {
+    "mode": "shorts",
+    "base_font_size": 200,
+    "uppercase": true,
+    "base_color": "#FFFFFF",
+    "highlight_color": "#18A0FB",
+    "outline_color": "#000000",
+    "outline_width": 9,
+    "shadow": 4,
+    "bold": false,
+    "italic": false,
+    "pop_effect": true,
+    "position": "lower_center",
+    "font_size": 180
+  },
+  "fingerprint": "ae648b0f226f76c0",
+  "caption_count": 36,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 1.149,
+      "text": "A WOMAN BEGAN DANCING",
+      "words": [
+        {
+          "text": "A",
+          "start": 0.0,
+          "end": 0.121
+        },
+        {
+          "text": "WOMAN",
+          "start": 0.121,
+          "end": 0.423
+        },
+        {
+          "text": "BEGAN",
+          "start": 0.423,
+          "end": 0.726
+        },
+        {
+          "text": "DANCING",
+          "start": 0.726,
+          "end": 1.149
+        }
+      ]
+    },
+    {
+      "start": 1.149,
+      "end": 2.48,
+      "text": "IN A STRASBOURG STREET,",
+      "words": [
+        {
+          "text": "IN",
+          "start": 1.149,
+          "end": 1.27
+        },
+        {
+          "text": "A",
+          "start": 1.27,
+          "end": 1.391
+        },
+        {
+          "text": "STRASBOURG",
+          "start": 1.391,
+          "end": 1.996
+        },
+        {
+          "text": "STREET,",
+          "start": 1.996,
+          "end": 2.48
+        }
+      ]
+    },
+    {
+      "start": 2.48,
+      "end": 3.327,
+      "text": "AND SHE COULD NOT",
+      "words": [
+        {
+          "text": "AND",
+          "start": 2.48,
+          "end": 2.662
+        },
+        {
+          "text": "SHE",
+          "start": 2.662,
+          "end": 2.843
+        },
+        {
+          "text": "COULD",
+          "start": 2.843,
+          "end": 3.145
+        },
+        {
+          "text": "NOT",
+          "start": 3.145,
+          "end": 3.327
+        }
+      ]
+    },
+    {
+      "start": 3.327,
+      "end": 4.295,
+      "text": "STOP FOR DAYS.",
+      "words": [
+        {
+          "text": "STOP",
+          "start": 3.327,
+          "end": 3.569
+        },
+        {
+          "text": "FOR",
+          "start": 3.569,
+          "end": 3.75
+        },
+        {
+          "text": "DAYS.",
+          "start": 3.75,
+          "end": 4.295
+        }
+      ]
+    },
+    {
+      "start": 4.295,
+      "end": 5.263,
+      "text": "IT WAS JULY FIFTEEN",
+      "words": [
+        {
+          "text": "IT",
+          "start": 4.295,
+          "end": 4.416
+        },
+        {
+          "text": "WAS",
+          "start": 4.416,
+          "end": 4.597
+        },
+        {
+          "text": "JULY",
+          "start": 4.597,
+          "end": 4.839
+        },
+        {
+          "text": "FIFTEEN",
+          "start": 4.839,
+          "end": 5.263
+        }
+      ]
+    },
+    {
+      "start": 5.263,
+      "end": 6.049,
+      "text": "EIGHTEEN.",
+      "words": [
+        {
+          "text": "EIGHTEEN.",
+          "start": 5.263,
+          "end": 6.049
+        }
+      ]
+    },
+    {
+      "start": 6.049,
+      "end": 6.896,
+      "text": "HER NAME WAS FRAU",
+      "words": [
+        {
+          "text": "HER",
+          "start": 6.049,
+          "end": 6.23
+        },
+        {
+          "text": "NAME",
+          "start": 6.23,
+          "end": 6.472
+        },
+        {
+          "text": "WAS",
+          "start": 6.472,
+          "end": 6.654
+        },
+        {
+          "text": "FRAU",
+          "start": 6.654,
+          "end": 6.896
+        }
+      ]
+    },
+    {
+      "start": 6.896,
+      "end": 8.106,
+      "text": "TROFFEA, AND WITHIN A",
+      "words": [
+        {
+          "text": "TROFFEA,",
+          "start": 6.896,
+          "end": 7.44
+        },
+        {
+          "text": "AND",
+          "start": 7.44,
+          "end": 7.622
+        },
+        {
+          "text": "WITHIN",
+          "start": 7.622,
+          "end": 7.985
+        },
+        {
+          "text": "A",
+          "start": 7.985,
+          "end": 8.106
+        }
+      ]
+    },
+    {
+      "start": 8.106,
+      "end": 9.376,
+      "text": "WEEK, DOZENS HAD JOINED",
+      "words": [
+        {
+          "text": "WEEK,",
+          "start": 8.106,
+          "end": 8.468
+        },
+        {
+          "text": "DOZENS",
+          "start": 8.468,
+          "end": 8.831
+        },
+        {
+          "text": "HAD",
+          "start": 8.831,
+          "end": 9.013
+        },
+        {
+          "text": "JOINED",
+          "start": 9.013,
+          "end": 9.376
+        }
+      ]
+    },
+    {
+      "start": 9.376,
+      "end": 9.86,
+      "text": "HER.",
+      "words": [
+        {
+          "text": "HER.",
+          "start": 9.376,
+          "end": 9.86
+        }
+      ]
+    },
+    {
+      "start": 9.86,
+      "end": 11.251,
+      "text": "WITHIN A MONTH, HUNDREDS",
+      "words": [
+        {
+          "text": "WITHIN",
+          "start": 9.86,
+          "end": 10.223
+        },
+        {
+          "text": "A",
+          "start": 10.223,
+          "end": 10.344
+        },
+        {
+          "text": "MONTH,",
+          "start": 10.344,
+          "end": 10.767
+        },
+        {
+          "text": "HUNDREDS",
+          "start": 10.767,
+          "end": 11.251
+        }
+      ]
+    },
+    {
+      "start": 11.251,
+      "end": 12.642,
+      "text": "WERE REPORTEDLY DANCING IN",
+      "words": [
+        {
+          "text": "WERE",
+          "start": 11.251,
+          "end": 11.493
+        },
+        {
+          "text": "REPORTEDLY",
+          "start": 11.493,
+          "end": 12.098
+        },
+        {
+          "text": "DANCING",
+          "start": 12.098,
+          "end": 12.521
+        },
+        {
+          "text": "IN",
+          "start": 12.521,
+          "end": 12.642
+        }
+      ]
+    },
+    {
+      "start": 12.642,
+      "end": 13.731,
+      "text": "THE STREETS, DAY AND",
+      "words": [
+        {
+          "text": "THE",
+          "start": 12.642,
+          "end": 12.824
+        },
+        {
+          "text": "STREETS,",
+          "start": 12.824,
+          "end": 13.368
+        },
+        {
+          "text": "DAY",
+          "start": 13.368,
+          "end": 13.55
+        },
+        {
+          "text": "AND",
+          "start": 13.55,
+          "end": 13.731
+        }
+      ]
+    },
+    {
+      "start": 13.731,
+      "end": 14.336,
+      "text": "NIGHT.",
+      "words": [
+        {
+          "text": "NIGHT.",
+          "start": 13.731,
+          "end": 14.336
+        }
+      ]
+    },
+    {
+      "start": 14.336,
+      "end": 16.03,
+      "text": "CHRONICLES SAY PEOPLE COLLAPSED",
+      "words": [
+        {
+          "text": "CHRONICLES",
+          "start": 14.336,
+          "end": 14.941
+        },
+        {
+          "text": "SAY",
+          "start": 14.941,
+          "end": 15.122
+        },
+        {
+          "text": "PEOPLE",
+          "start": 15.122,
+          "end": 15.485
+        },
+        {
+          "text": "COLLAPSED",
+          "start": 15.485,
+          "end": 16.03
+        }
+      ]
+    },
+    {
+      "start": 16.03,
+      "end": 17.421,
+      "text": "FROM EXHAUSTION, AND SOME",
+      "words": [
+        {
+          "text": "FROM",
+          "start": 16.03,
+          "end": 16.272
+        },
+        {
+          "text": "EXHAUSTION,",
+          "start": 16.272,
+          "end": 16.997
+        },
+        {
+          "text": "AND",
+          "start": 16.997,
+          "end": 17.179
+        },
+        {
+          "text": "SOME",
+          "start": 17.179,
+          "end": 17.421
+        }
+      ]
+    },
+    {
+      "start": 17.421,
+      "end": 18.57,
+      "text": "REPORTEDLY DIED.",
+      "words": [
+        {
+          "text": "REPORTEDLY",
+          "start": 17.421,
+          "end": 18.026
+        },
+        {
+          "text": "DIED.",
+          "start": 18.026,
+          "end": 18.57
+        }
+      ]
+    },
+    {
+      "start": 18.57,
+      "end": 19.961,
+      "text": "CITY OFFICIALS DECIDED THE",
+      "words": [
+        {
+          "text": "CITY",
+          "start": 18.57,
+          "end": 18.812
+        },
+        {
+          "text": "OFFICIALS",
+          "start": 18.812,
+          "end": 19.356
+        },
+        {
+          "text": "DECIDED",
+          "start": 19.356,
+          "end": 19.78
+        },
+        {
+          "text": "THE",
+          "start": 19.78,
+          "end": 19.961
+        }
+      ]
+    },
+    {
+      "start": 19.961,
+      "end": 21.171,
+      "text": "CURE WAS MORE DANCING,",
+      "words": [
+        {
+          "text": "CURE",
+          "start": 19.961,
+          "end": 20.203
+        },
+        {
+          "text": "WAS",
+          "start": 20.203,
+          "end": 20.385
+        },
+        {
+          "text": "MORE",
+          "start": 20.385,
+          "end": 20.627
+        },
+        {
+          "text": "DANCING,",
+          "start": 20.627,
+          "end": 21.171
+        }
+      ]
+    },
+    {
+      "start": 21.171,
+      "end": 22.502,
+      "text": "AND HIRED MUSICIANS.",
+      "words": [
+        {
+          "text": "AND",
+          "start": 21.171,
+          "end": 21.353
+        },
+        {
+          "text": "HIRED",
+          "start": 21.353,
+          "end": 21.655
+        },
+        {
+          "text": "MUSICIANS.",
+          "start": 21.655,
+          "end": 22.502
+        }
+      ]
+    },
+    {
+      "start": 22.502,
+      "end": 23.712,
+      "text": "THEY EVEN CLEARED GUILD",
+      "words": [
+        {
+          "text": "THEY",
+          "start": 22.502,
+          "end": 22.744
+        },
+        {
+          "text": "EVEN",
+          "start": 22.744,
+          "end": 22.986
+        },
+        {
+          "text": "CLEARED",
+          "start": 22.986,
+          "end": 23.409
+        },
+        {
+          "text": "GUILD",
+          "start": 23.409,
+          "end": 23.712
+        }
+      ]
+    },
+    {
+      "start": 23.712,
+      "end": 24.619,
+      "text": "HALLS AND BUILT A",
+      "words": [
+        {
+          "text": "HALLS",
+          "start": 23.712,
+          "end": 24.014
+        },
+        {
+          "text": "AND",
+          "start": 24.014,
+          "end": 24.196
+        },
+        {
+          "text": "BUILT",
+          "start": 24.196,
+          "end": 24.498
+        },
+        {
+          "text": "A",
+          "start": 24.498,
+          "end": 24.619
+        }
+      ]
+    },
+    {
+      "start": 24.619,
+      "end": 25.587,
+      "text": "WOODEN STAGE.",
+      "words": [
+        {
+          "text": "WOODEN",
+          "start": 24.619,
+          "end": 24.982
+        },
+        {
+          "text": "STAGE.",
+          "start": 24.982,
+          "end": 25.587
+        }
+      ]
+    },
+    {
+      "start": 25.587,
+      "end": 26.555,
+      "text": "IT BACKFIRED.",
+      "words": [
+        {
+          "text": "IT",
+          "start": 25.587,
+          "end": 25.708
+        },
+        {
+          "text": "BACKFIRED.",
+          "start": 25.708,
+          "end": 26.555
+        }
+      ]
+    },
+    {
+      "start": 26.555,
+      "end": 27.704,
+      "text": "SOON THEY BANNED MUSIC",
+      "words": [
+        {
+          "text": "SOON",
+          "start": 26.555,
+          "end": 26.797
+        },
+        {
+          "text": "THEY",
+          "start": 26.797,
+          "end": 27.039
+        },
+        {
+          "text": "BANNED",
+          "start": 27.039,
+          "end": 27.402
+        },
+        {
+          "text": "MUSIC",
+          "start": 27.402,
+          "end": 27.704
+        }
+      ]
+    },
+    {
+      "start": 27.704,
+      "end": 28.672,
+      "text": "AND SENT DANCERS TO",
+      "words": [
+        {
+          "text": "AND",
+          "start": 27.704,
+          "end": 27.885
+        },
+        {
+          "text": "SENT",
+          "start": 27.885,
+          "end": 28.127
+        },
+        {
+          "text": "DANCERS",
+          "start": 28.127,
+          "end": 28.551
+        },
+        {
+          "text": "TO",
+          "start": 28.551,
+          "end": 28.672
+        }
+      ]
+    },
+    {
+      "start": 28.672,
+      "end": 29.458,
+      "text": "A SHRINE IN THE",
+      "words": [
+        {
+          "text": "A",
+          "start": 28.672,
+          "end": 28.793
+        },
+        {
+          "text": "SHRINE",
+          "start": 28.793,
+          "end": 29.156
+        },
+        {
+          "text": "IN",
+          "start": 29.156,
+          "end": 29.277
+        },
+        {
+          "text": "THE",
+          "start": 29.277,
+          "end": 29.458
+        }
+      ]
+    },
+    {
+      "start": 29.458,
+      "end": 30.063,
+      "text": "HILLS.",
+      "words": [
+        {
+          "text": "HILLS.",
+          "start": 29.458,
+          "end": 30.063
+        }
+      ]
+    },
+    {
+      "start": 30.063,
+      "end": 31.575,
+      "text": "THEORIES INCLUDE MASS STRESS",
+      "words": [
+        {
+          "text": "THEORIES",
+          "start": 30.063,
+          "end": 30.547
+        },
+        {
+          "text": "INCLUDE",
+          "start": 30.547,
+          "end": 30.97
+        },
+        {
+          "text": "MASS",
+          "start": 30.97,
+          "end": 31.212
+        },
+        {
+          "text": "STRESS",
+          "start": 31.212,
+          "end": 31.575
+        }
+      ]
+    },
+    {
+      "start": 31.575,
+      "end": 33.027,
+      "text": "DURING FAMINE, OR POISONED",
+      "words": [
+        {
+          "text": "DURING",
+          "start": 31.575,
+          "end": 31.938
+        },
+        {
+          "text": "FAMINE,",
+          "start": 31.938,
+          "end": 32.422
+        },
+        {
+          "text": "OR",
+          "start": 32.422,
+          "end": 32.543
+        },
+        {
+          "text": "POISONED",
+          "start": 32.543,
+          "end": 33.027
+        }
+      ]
+    },
+    {
+      "start": 33.027,
+      "end": 33.632,
+      "text": "GRAIN.",
+      "words": [
+        {
+          "text": "GRAIN.",
+          "start": 33.027,
+          "end": 33.632
+        }
+      ]
+    },
+    {
+      "start": 33.632,
+      "end": 34.721,
+      "text": "NONE IS CERTAIN.",
+      "words": [
+        {
+          "text": "NONE",
+          "start": 33.632,
+          "end": 33.874
+        },
+        {
+          "text": "IS",
+          "start": 33.874,
+          "end": 33.995
+        },
+        {
+          "text": "CERTAIN.",
+          "start": 33.995,
+          "end": 34.721
+        }
+      ]
+    },
+    {
+      "start": 34.721,
+      "end": 36.293,
+      "text": "RECORDS SHOW IT HAPPENED.",
+      "words": [
+        {
+          "text": "RECORDS",
+          "start": 34.721,
+          "end": 35.144
+        },
+        {
+          "text": "SHOW",
+          "start": 35.144,
+          "end": 35.386
+        },
+        {
+          "text": "IT",
+          "start": 35.386,
+          "end": 35.507
+        },
+        {
+          "text": "HAPPENED.",
+          "start": 35.507,
+          "end": 36.293
+        }
+      ]
+    },
+    {
+      "start": 36.293,
+      "end": 37.14,
+      "text": "NO ONE HAS PROVEN",
+      "words": [
+        {
+          "text": "NO",
+          "start": 36.293,
+          "end": 36.414
+        },
+        {
+          "text": "ONE",
+          "start": 36.414,
+          "end": 36.596
+        },
+        {
+          "text": "HAS",
+          "start": 36.596,
+          "end": 36.777
+        },
+        {
+          "text": "PROVEN",
+          "start": 36.777,
+          "end": 37.14
+        }
+      ]
+    },
+    {
+      "start": 37.14,
+      "end": 38.048,
+      "text": "WHY THEY COULD NOT",
+      "words": [
+        {
+          "text": "WHY",
+          "start": 37.14,
+          "end": 37.322
+        },
+        {
+          "text": "THEY",
+          "start": 37.322,
+          "end": 37.564
+        },
+        {
+          "text": "COULD",
+          "start": 37.564,
+          "end": 37.866
+        },
+        {
+          "text": "NOT",
+          "start": 37.866,
+          "end": 38.048
+        }
+      ]
+    },
+    {
+      "start": 38.048,
+      "end": 38.592,
+      "text": "STOP.",
+      "words": [
+        {
+          "text": "STOP.",
+          "start": 38.048,
+          "end": 38.592
+        }
+      ]
+    }
+  ]
+}
