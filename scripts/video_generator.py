@@ -11,7 +11,7 @@ from io import BytesIO
 from pathlib import Path
 
 import requests
-from PIL import Image, ImageDraw, ImageFilter, ImageFont
+from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
 
 from caption_generator import compute_fingerprint, generate_caption_data
 from story_data import get_story_files
@@ -42,7 +42,7 @@ VIDEO_PRESET = "medium"
 
 MAX_VIDEOS_PER_RUN = 1
 
-CAPTION_FORMAT_MARKER = "; ColdCaseCaptionFormat: steady-karaoke-v6"
+CAPTION_FORMAT_MARKER = "; ColdCaseCaptionFormat: steady-karaoke-v7"
 
 MUSIC_EXTENSIONS = {".mp3", ".wav", ".m4a", ".aac", ".ogg", ".flac"}
 IMAGE_EXTENSIONS = {".jpg", ".jpeg", ".png", ".webp", ".bmp"}
@@ -51,6 +51,37 @@ VIDEO_EXTENSIONS = {".mp4", ".mov", ".webm", ".mkv", ".avi"}
 CARTO_TILE_SIZE = 256
 CARTO_SUBDOMAINS = ("a", "b", "c", "d")
 CARTO_MAX_TILES = 64
+
+# ---------------------------------------------------------------------------
+# Long-form (16:9) layout.  Every value was measured from the approved
+# reference frame and is expressed for a 1920x1080 canvas.
+# ---------------------------------------------------------------------------
+# Main visual: opaque media_path photos fill the whole frame ("cover" fit).
+# If a photo's shape is further than this from 16:9 it is letter-boxed on a
+# blurred copy of itself instead of being cropped hard.
+LANDSCAPE_FULL_BLEED_TOLERANCE = 0.35
+
+# Map card (top-right, vertically centred).
+LANDSCAPE_MAP_CENTER = (0.7896, 0.500)          # card centre, fraction of frame
+LANDSCAPE_MAP_SIZE = 0.563                     # card height, fraction of frame height
+LANDSCAPE_MAP_BORDER = 7                       # cream frame width in px @1080p
+LANDSCAPE_MAP_BORDER_COLOR = (244, 242, 230)
+LANDSCAPE_MAP_CARD_REF_PX = 608                # card side in px @1080p (pin sizing)
+LANDSCAPE_MAP_WINDOW_PX = 3 * CARTO_TILE_SIZE - 32   # map area shown in the card, in tile px
+MAP_PIN_COLOR = (50, 62, 69)
+
+# Captions (bottom-left, two lines, plain white).
+LANDSCAPE_CAPTION_LEFT = 194                   # left edge of the text
+LANDSCAPE_CAPTION_WIDTH = 840                  # wrap width of the text block
+LANDSCAPE_CAPTION_BOTTOM = 102                 # gap under the last line
+LANDSCAPE_CAPTION_FONT_SIZE = 60               # ASS size (Lato em ~ 50px)
+LANDSCAPE_CAPTION_LINE_STEP = 61               # line pitch in px
+LANDSCAPE_CAPTION_MAX_LINES = 2
+LANDSCAPE_CAPTION_OUTLINE = 1.2
+LANDSCAPE_CAPTION_SHADOW = 2
+# The reference shows plain white text.  Set to True to bring back the
+# coloured karaoke highlight (style["highlight_color"]) on long videos.
+LANDSCAPE_KARAOKE_HIGHLIGHT = False
 
 
 def get_video_dimensions(data):
@@ -217,6 +248,39 @@ def fit_image_with_blur_bg(img_path, target_w, target_h):
     return bg
 
 
+def fit_image_cover(img_path, target_w, target_h, tolerance=LANDSCAPE_FULL_BLEED_TOLERANCE):
+    """
+    Fill the whole frame with the image (centre crop, no blur, no bars).
+    Images whose shape is far from the frame fall back to the blurred
+    letter-box so nothing important is cropped away.
+    """
+    im = Image.open(img_path).convert("RGB")
+    shape_ratio = (im.width / im.height) / (target_w / target_h)
+    if abs(shape_ratio - 1.0) > tolerance:
+        return fit_image_with_blur_bg(img_path, target_w, target_h)
+
+    scale = max(target_w / im.width, target_h / im.height)
+    new_w = max(target_w, int(math.ceil(im.width * scale)))
+    new_h = max(target_h, int(math.ceil(im.height * scale)))
+    im = im.resize((new_w, new_h), Image.Resampling.LANCZOS)
+    left = (new_w - target_w) // 2
+    top = (new_h - target_h) // 2
+    return im.crop((left, top, left + target_w, top + target_h))
+
+
+def _image_has_transparency(im, min_fraction=0.01):
+    """True when a meaningful part of the image is see-through (a real cutout)."""
+    if im.mode in ("RGBA", "LA"):
+        alpha = im.getchannel("A")
+    elif im.mode == "P" and "transparency" in im.info:
+        alpha = im.convert("RGBA").getchannel("A")
+    else:
+        return False
+    hist = alpha.histogram()
+    see_through = sum(hist[:250])
+    return see_through / float(max(1, im.width * im.height)) >= min_fraction
+
+
 def compose_scene_background_with_cutouts(
     background_path,
     cutout_paths,
@@ -230,22 +294,54 @@ def compose_scene_background_with_cutouts(
       2. Transparent media_path image(s) as foreground cutouts.
 
     PNG/WebP alpha is preserved. By default, cutouts are centred horizontally and vertically.
+
+    Long-form (16:9) videos: an opaque media_path photo is the main visual and
+    fills the whole frame (see LANDSCAPE_FULL_BLEED_TOLERANCE).  Media with real
+    transparency is still composited as a floating cutout.  Setting
+    scene["media_overlay"] keeps the manual placement described below.
+
     Optional scene["media_overlay"] settings:
       {"x": 0.50, "y": 0.50, "max_width_ratio": 0.42,
        "max_height_ratio": 0.84}
     x/y specify the cutout centre as normalized canvas coordinates (0.0 to 1.0).
     """
-    background = fit_image_with_blur_bg(
-        background_path, target_w, target_h
-    ).convert("RGBA")
-
-    if not cutout_paths:
-        return background.convert("RGB")
-
     scene = scene or {}
     overlay_cfg = scene.get("media_overlay") or {}
     if not isinstance(overlay_cfg, dict):
         overlay_cfg = {}
+
+    background = None
+
+    # Long-form: opaque photos become the full-frame visual.
+    if target_w > target_h and not overlay_cfg and cutout_paths:
+        photo_paths, alpha_paths = [], []
+        for path in cutout_paths:
+            try:
+                with Image.open(path) as probe:
+                    has_alpha = _image_has_transparency(probe)
+            except Exception as exc:
+                print(f"[MEDIA WARNING] Could not open media {path}: {exc}")
+                continue
+            (alpha_paths if has_alpha else photo_paths).append(path)
+
+        if photo_paths:
+            if len(photo_paths) == 1:
+                background = fit_image_cover(
+                    photo_paths[0], target_w, target_h
+                ).convert("RGBA")
+            else:
+                background = compose_multi_image_grid(
+                    photo_paths, target_w, target_h
+                ).convert("RGBA")
+            cutout_paths = alpha_paths
+
+    if background is None:
+        background = fit_image_with_blur_bg(
+            background_path, target_w, target_h
+        ).convert("RGBA")
+
+    if not cutout_paths:
+        return background.convert("RGB")
 
     x_anchor = float(overlay_cfg.get("x", 0.50))
     y_anchor = float(overlay_cfg.get("y", 0.50))
@@ -532,10 +628,165 @@ def _split_points_into_map_groups(points, zoom):
 
     return groups
 
-def _fetch_carto_map_panel(points, route, style, zoom, api_key):
-    """Download and draw one geographically bounded CARTO map."""
+def _draw_pin_marker(canvas, px, py, label="", k=1.0):
+    """
+    Long-form map marker: a dark teardrop pin with a dark rounded label pill
+    beside it.  (px, py) is the tip of the pin.  Drawn 4x supersampled so the
+    edges stay clean after the map card is scaled.  `k` scales the marker so
+    it keeps the same on-screen size whatever the tile canvas size is.
+    """
+    SS = 4
+    S = k * SS
 
-    min_tx, max_tx, min_ty, max_ty = _tile_bounds_for_points(points, zoom)
+    pin_w, pin_h = 26 * S, 37 * S
+    pill_h, pad_x, gap, radius = 42 * S, 18 * S, 8 * S, 9 * S
+    halo = 2.2 * S
+    margin = 14 * S
+
+    font = load_pil_font(max(12, int(round(28 * S))))
+    probe = ImageDraw.Draw(Image.new("L", (4, 4)))
+    text_box = probe.textbbox((0, 0), label, font=font) if label else (0, 0, 0, 0)
+    text_w = text_box[2] - text_box[0]
+    pill_w = text_w + 2 * pad_x if label else 0
+
+    r = pin_w / 2.0
+    circle_cy = r
+    tip_y = pin_h
+    pill_cy = circle_cy + 2 * S
+    pill_top, pill_bot = pill_cy - pill_h / 2, pill_cy + pill_h / 2
+
+    # Put the pill on the left when it would run off the right edge.
+    flip = bool(label) and (px + (r + gap + pill_w) / SS + 24 > canvas.width)
+    if label and not flip:
+        pill_x0 = r + gap
+        pill_x1 = pill_x0 + pill_w
+    elif label:
+        pill_x1 = -r - gap
+        pill_x0 = pill_x1 - pill_w
+
+    min_x = min(-r, pill_x0) if label else -r
+    max_x = max(r, pill_x1) if label else r
+    min_y = min(0.0, pill_top) if label else 0.0
+    max_y = max(tip_y, pill_bot) if label else tip_y
+
+    W = int(math.ceil((max_x - min_x + 2 * margin) / SS)) * SS
+    H = int(math.ceil((max_y - min_y + 2 * margin) / SS)) * SS
+    ox = margin - min_x          # sprite x of the pin axis
+    oy = margin - min_y          # sprite y of the top of the pin
+
+    pin_mask = Image.new("L", (W, H), 0)
+    d = ImageDraw.Draw(pin_mask)
+    d.ellipse((ox - r, oy + circle_cy - r, ox + r, oy + circle_cy + r), fill=255)
+    dist = tip_y - circle_cy
+    alpha = math.acos(min(0.999, r / dist))
+    tx, ty = r * math.sin(alpha), circle_cy + r * math.cos(alpha)
+    d.polygon([(ox - tx, oy + ty), (ox + tx, oy + ty), (ox, oy + tip_y)], fill=255)
+
+    pill_mask = Image.new("L", (W, H), 0)
+    pill_halo = Image.new("L", (W, H), 0)
+    if label:
+        ImageDraw.Draw(pill_mask).rounded_rectangle(
+            (ox + pill_x0, oy + pill_top, ox + pill_x1, oy + pill_bot),
+            radius=radius, fill=255,
+        )
+        ImageDraw.Draw(pill_halo).rounded_rectangle(
+            (ox + pill_x0 - halo, oy + pill_top - halo,
+             ox + pill_x1 + halo, oy + pill_bot + halo),
+            radius=radius + halo, fill=255,
+        )
+
+    pin_halo = pin_mask.filter(ImageFilter.GaussianBlur(radius=halo * 0.8)).point(
+        lambda v: 255 if v > 24 else 0
+    )
+
+    def solid(mask, color, strength=1.0):
+        layer = Image.new("RGBA", (W, H), color + (255,))
+        layer.putalpha(mask.point(lambda v: int(v * strength)))
+        return layer
+
+    sprite = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+
+    union = ImageChops.lighter(pin_mask, pill_mask)
+    shadow_mask = ImageChops.offset(union, 0, int(3 * S)).filter(
+        ImageFilter.GaussianBlur(radius=3.2 * S)
+    )
+    sprite.alpha_composite(solid(shadow_mask, (0, 0, 0), 0.38))
+    sprite.alpha_composite(solid(ImageChops.lighter(pin_halo, pill_halo), (255, 255, 255), 0.94))
+    sprite.alpha_composite(solid(pin_mask, MAP_PIN_COLOR))
+    sprite.alpha_composite(solid(pill_mask, MAP_PIN_COLOR))
+
+    dot_r = r * 0.38
+    ImageDraw.Draw(sprite).ellipse(
+        (ox - dot_r, oy + circle_cy - dot_r, ox + dot_r, oy + circle_cy + dot_r),
+        fill=(238, 238, 230, 255),
+    )
+
+    if label:
+        cx = ox + (pill_x0 + pill_x1) / 2
+        cy = oy + pill_cy
+        ImageDraw.Draw(sprite).text(
+            (cx - (text_box[0] + text_box[2]) / 2, cy - (text_box[1] + text_box[3]) / 2),
+            label, font=font, fill=(255, 255, 255, 255),
+        )
+
+    small = sprite.resize((W // SS, H // SS), Image.Resampling.LANCZOS)
+    left = int(round(px - ox / SS))
+    top = int(round(py - (oy + tip_y) / SS))
+    canvas.paste(small, (left, top), small)
+
+
+def _frame_pin_panel(canvas, points, min_tx, min_ty, zoom, k, side):
+    """
+    Crop a map panel to a square window centred on its pins *and* their label
+    pills, so a marker is never left hugging (or cut by) the edge of the card.
+    Returns (canvas, dx, dy) where dx/dy is the crop offset.  When the markers
+    are too spread out for one square, the panel is returned untouched.
+    """
+    boxes = []
+    for point in points:
+        if point.get("kind") == "route":
+            continue
+        wx, wy = latlon_to_world_px(point["lat"], point["lon"], zoom)
+        x = wx - min_tx * CARTO_TILE_SIZE
+        y = wy - min_ty * CARTO_TILE_SIZE
+        label = str(point.get("label") or "").strip()
+        reach = (21 + 16 * len(label) + 36) * k if label else 20 * k
+        boxes.append((x - 40 * k, y - 60 * k, x + reach, y + 30 * k))
+
+    if not boxes:
+        return canvas, 0, 0
+
+    left = min(b[0] for b in boxes)
+    top = min(b[1] for b in boxes)
+    right = max(b[2] for b in boxes)
+    bottom = max(b[3] for b in boxes)
+    if right - left > side or bottom - top > side:
+        return canvas, 0, 0
+
+    x0 = int(round((left + right) / 2 - side / 2))
+    y0 = int(round((top + bottom) / 2 - side / 2))
+    x0 = max(0, min(canvas.width - side, x0))
+    y0 = max(0, min(canvas.height - side, y0))
+    return canvas.crop((x0, y0, x0 + side, y0 + side)), x0, y0
+
+
+def _fetch_carto_map_panel(points, route, style, zoom, api_key, marker_style="plus"):
+    """
+    Download and draw one geographically bounded CARTO map.
+
+    marker_style "plus" is the original red plus marker (Shorts);
+    "pin" is the dark teardrop pin with a label pill (long-form).
+    """
+
+    padding = 1
+    if marker_style == "pin":
+        # One extra ring of tiles lets the pin be centred in its frame wherever
+        # it falls inside its own tile.
+        wide = _tile_bounds_for_points(points, zoom, padding=2)
+        if (wide[1] - wide[0] + 1) * (wide[3] - wide[2] + 1) <= CARTO_MAX_TILES:
+            padding = 2
+
+    min_tx, max_tx, min_ty, max_ty = _tile_bounds_for_points(points, zoom, padding=padding)
 
     tiles_x = max_tx - min_tx + 1
     tiles_y = max_ty - min_ty + 1
@@ -546,7 +797,7 @@ def _fetch_carto_map_panel(points, route, style, zoom, api_key):
             f"Map requires {tile_count} tiles; limit is {CARTO_MAX_TILES}."
         )
 
-    bg = (242, 239, 233) if style != "dark_all" else (16, 18, 22)
+    bg = (242, 239, 233) if "dark" not in style else (16, 18, 22)
     canvas = Image.new(
         "RGB",
         (tiles_x * CARTO_TILE_SIZE, tiles_y * CARTO_TILE_SIZE),
@@ -578,11 +829,27 @@ def _fetch_carto_map_panel(points, route, style, zoom, api_key):
                 ((tx - min_tx) * CARTO_TILE_SIZE, (ty - min_ty) * CARTO_TILE_SIZE),
             )
 
+    view_dx = view_dy = 0
+    marker_k = 1.0
+    if marker_style == "pin":
+        # Long-form: trim the attribution strip, then frame a square window
+        # around the pins.  marker_k keeps the pin the same on-screen size once
+        # the panel is scaled to fill the card.
+        trim = min(32, max(0, canvas.height // 12))
+        if canvas.height - trim > 120:
+            canvas = canvas.crop((0, 0, canvas.width, canvas.height - trim))
+        inner_px = float(LANDSCAPE_MAP_CARD_REF_PX - 2 * LANDSCAPE_MAP_BORDER)
+        frame_side = min(canvas.width, canvas.height, LANDSCAPE_MAP_WINDOW_PX)
+        canvas, view_dx, view_dy = _frame_pin_panel(
+            canvas, points, min_tx, min_ty, zoom, frame_side / inner_px, frame_side
+        )
+        marker_k = min(canvas.width, canvas.height) / inner_px
+
     def local_xy(point):
         wx, wy = latlon_to_world_px(point["lat"], point["lon"], zoom)
         return (
-            wx - min_tx * CARTO_TILE_SIZE,
-            wy - min_ty * CARTO_TILE_SIZE,
+            wx - min_tx * CARTO_TILE_SIZE - view_dx,
+            wy - min_ty * CARTO_TILE_SIZE - view_dy,
         )
 
     draw = ImageDraw.Draw(canvas)
@@ -617,9 +884,14 @@ def _fetch_carto_map_panel(points, route, style, zoom, api_key):
         if not (-30 <= px <= canvas.width + 30 and -30 <= py <= canvas.height + 30):
             continue
 
+        label = str(point.get("label") or "").strip()
+
+        if marker_style == "pin":
+            _draw_pin_marker(canvas, px, py, label, marker_k)
+            continue
+
         draw_plus_marker(px, py, size=14, color=(220, 55, 55))
 
-        label = str(point.get("label") or "").strip()
         if label:
             bbox = draw.textbbox((0, 0), label, font=font)
             lw = bbox[2] - bbox[0]
@@ -634,19 +906,21 @@ def _fetch_carto_map_panel(points, route, style, zoom, api_key):
             draw.text((tx, ty), label, fill=(255, 255, 255), font=font)
 
     # Crop outer borders and trim the bottom attribution strip cleanly.
-    gray = canvas.convert("L")
-    bbox = gray.getbbox()
-    if bbox:
-        pad = 4
-        x0 = max(0, bbox[0] - pad)
-        y0 = max(0, bbox[1] - pad)
-        x1 = min(canvas.width, bbox[2] + pad)
-        y1 = min(canvas.height, bbox[3] + pad)
-        canvas = canvas.crop((x0, y0, x1, y1))
+    # (Pin panels were already trimmed and framed before drawing.)
+    if marker_style != "pin":
+        gray = canvas.convert("L")
+        bbox = gray.getbbox()
+        if bbox:
+            pad = 4
+            x0 = max(0, bbox[0] - pad)
+            y0 = max(0, bbox[1] - pad)
+            x1 = min(canvas.width, bbox[2] + pad)
+            y1 = min(canvas.height, bbox[3] + pad)
+            canvas = canvas.crop((x0, y0, x1, y1))
 
-    bottom_trim = min(32, max(0, canvas.height // 12))
-    if canvas.height - bottom_trim > 120:
-        canvas = canvas.crop((0, 0, canvas.width, canvas.height - bottom_trim))
+        bottom_trim = min(32, max(0, canvas.height // 12))
+        if canvas.height - bottom_trim > 120:
+            canvas = canvas.crop((0, 0, canvas.width, canvas.height - bottom_trim))
 
     max_panel_w = 1280
     max_panel_h = 960
@@ -659,7 +933,7 @@ def _fetch_carto_map_panel(points, route, style, zoom, api_key):
 
     return canvas
 
-def build_carto_scene_map(video_id, scene, style="voyager"):
+def build_carto_scene_map(video_id, scene, style="voyager", marker_style="plus"):
     """
     Build one map image per scene.
     Distant locations become multiple map panels.
@@ -723,6 +997,10 @@ def build_carto_scene_map(video_id, scene, style="voyager"):
         "tile_limit": CARTO_MAX_TILES
     }
 
+    # Only added for non-default markers so existing Shorts map caches stay valid.
+    if marker_style != "plus":
+        fingerprint_payload["marker_style"] = f"{marker_style}_v3"
+
     fingerprint = hashlib.sha256(
         json.dumps(
             fingerprint_payload,
@@ -750,7 +1028,8 @@ def build_carto_scene_map(video_id, scene, style="voyager"):
                 route,
                 style,
                 zoom,
-                api_key
+                api_key,
+                marker_style=marker_style,
             )
         )
 
@@ -817,6 +1096,78 @@ def build_carto_scene_map(video_id, scene, style="voyager"):
     )
 
     return output_path
+
+
+def build_landscape_map_card(map_path, width, height, scene=None):
+    """
+    Turn a scene map into the long-form map card: a near-square map inside a
+    cream frame with a soft drop shadow, returned as a transparent PNG.
+
+    Returns (card_png_path, x, y) where x/y is the overlay's top-left corner.
+    Optional scene["map_overlay"] = {"x": 0.789, "y": 0.5, "size": 0.563}
+    moves/resizes the card (x/y = card centre, size = card height ratio).
+    """
+    cfg = (scene or {}).get("map_overlay") or {}
+    if not isinstance(cfg, dict):
+        cfg = {}
+
+    def clamp(value, low, high, default):
+        try:
+            return max(low, min(high, float(value)))
+        except (TypeError, ValueError):
+            return default
+
+    cx = clamp(cfg.get("x", LANDSCAPE_MAP_CENTER[0]), 0.0, 1.0, LANDSCAPE_MAP_CENTER[0])
+    cy = clamp(cfg.get("y", LANDSCAPE_MAP_CENTER[1]), 0.0, 1.0, LANDSCAPE_MAP_CENTER[1])
+    size_ratio = clamp(cfg.get("size", LANDSCAPE_MAP_SIZE), 0.2, 0.9, LANDSCAPE_MAP_SIZE)
+
+    k = height / 1080.0
+    border = max(2, int(round(LANDSCAPE_MAP_BORDER * k)))
+    side = int(round(height * size_ratio))
+    side -= side % 2
+    inner = side - 2 * border
+
+    src = Image.open(map_path).convert("RGB")
+
+    # Panels are already trimmed and framed around their pins, so nothing is
+    # cropped here unless the map is (almost) square already.
+    aspect = src.width / src.height
+    if 0.98 <= aspect <= 1.02:
+        edge = min(src.width, src.height)
+        left, top = (src.width - edge) // 2, (src.height - edge) // 2
+        src = src.crop((left, top, left + edge, top + edge))
+        inner_w = inner_h = inner
+    else:
+        # Wide / multi-panel maps keep their shape so no marker is cropped away.
+        max_w = int(width * 0.40) - 2 * border
+        scale = min(max_w / src.width, inner / src.height)
+        inner_w = max(2, int(src.width * scale))
+        inner_h = max(2, int(src.height * scale))
+    src = src.resize((inner_w, inner_h), Image.Resampling.LANCZOS)
+
+    outer_w, outer_h = inner_w + 2 * border, inner_h + 2 * border
+    pad = int(round(48 * k))
+    card = Image.new("RGBA", (outer_w + 2 * pad, outer_h + 2 * pad), (0, 0, 0, 0))
+
+    shadow = Image.new("RGBA", card.size, (0, 0, 0, 0))
+    dy = int(round(6 * k))
+    ImageDraw.Draw(shadow).rectangle(
+        (pad, pad + dy, pad + outer_w, pad + outer_h + dy), fill=(0, 0, 0, 120)
+    )
+    card.alpha_composite(shadow.filter(ImageFilter.GaussianBlur(radius=max(2, int(round(14 * k))))))
+
+    ImageDraw.Draw(card).rectangle(
+        (pad, pad, pad + outer_w - 1, pad + outer_h - 1),
+        fill=LANDSCAPE_MAP_BORDER_COLOR + (255,),
+    )
+    card.paste(src, (pad + border, pad + border))
+
+    out_path = Path(map_path).with_name(f"{Path(map_path).stem}_card_{width}x{height}.png")
+    card.save(out_path)
+
+    x = int(round(width * cx - card.width / 2))
+    y = int(round(height * cy - card.height / 2))
+    return out_path, x, y
 
 
 def build_timeline_sprite(video_id, timeline_events, output_width, height=340):
@@ -1075,23 +1426,34 @@ def render_scene_segment(
             kind = item[0]
             if kind == "map":
                 _, start_t, end_t, scene_map_path = item
-                inputs.extend(["-loop", "1", "-i", str(scene_map_path)])
 
-                inset_w = (width - 48) if not is_landscape else int(width * 0.68)
-                inset_h = int(height * 0.30) if not is_landscape else int(height * 0.56)
-                inset_w -= inset_w % 2
-                inset_h -= inset_h % 2
-                y_pos = 690 if not is_landscape else 52
+                if is_landscape:
+                    # Long-form: framed map card on the right (see reference layout).
+                    card_path, card_x, card_y = build_landscape_map_card(
+                        scene_map_path, width, height, scene
+                    )
+                    inputs.extend(["-loop", "1", "-i", str(card_path)])
+                    fc.append(f"[{in_idx}:v]format=rgba[mp{in_idx}]")
+                    pos_x, pos_y = str(card_x), str(card_y)
+                else:
+                    inputs.extend(["-loop", "1", "-i", str(scene_map_path)])
 
-                fc.append(
-                    f"[{in_idx}:v]"
-                    f"crop=iw:ih*0.92:0:0,"
-                    f"scale={inset_w}:{inset_h}:force_original_aspect_ratio=decrease:flags=lanczos,"
-                    f"format=rgba[mp{in_idx}]"
-                )
+                    inset_w = width - 48
+                    inset_h = int(height * 0.30)
+                    inset_w -= inset_w % 2
+                    inset_h -= inset_h % 2
+
+                    fc.append(
+                        f"[{in_idx}:v]"
+                        f"crop=iw:ih*0.92:0:0,"
+                        f"scale={inset_w}:{inset_h}:force_original_aspect_ratio=decrease:flags=lanczos,"
+                        f"format=rgba[mp{in_idx}]"
+                    )
+                    pos_x, pos_y = "(W-w)/2", "690"
+
                 nxt = f"[vov{in_idx}]"
                 fc.append(
-                    f"{cur}[mp{in_idx}]overlay=(W-w)/2:{y_pos}:"
+                    f"{cur}[mp{in_idx}]overlay={pos_x}:{pos_y}:"
                     f"enable='between(t,{start_t:.3f},{end_t:.3f})'[vov_tmp{in_idx}],"
                     f"[vov_tmp{in_idx}]format=yuv420p{nxt}"
                 )
@@ -1107,12 +1469,19 @@ def render_scene_segment(
 
                 inputs.extend(["-loop", "1", "-i", str(timeline_sprite_path)])
 
-                card_w = (width - 96) if not is_landscape else int(width * 0.76)
+                card_w = (width - 96) if not is_landscape else int(width * 0.46)
+                card_w -= card_w % 2
                 card_h = 280 if not is_landscape else 220
                 radius = 28
-                center_x = width // 2
-                # Keep the timeline clear of the bottom edge and caption safe area.
-                center_y = 570 if not is_landscape else (height - 300)
+                if is_landscape:
+                    # Top-left, lined up with the caption's left edge, so it never
+                    # collides with the map card (right) or the captions (bottom-left).
+                    center_x = LANDSCAPE_CAPTION_LEFT + card_w // 2
+                    center_y = 64 + card_h // 2
+                else:
+                    center_x = width // 2
+                    # Keep the timeline clear of the bottom edge and caption safe area.
+                    center_y = 570
 
                 dur_span = max(0.3, end_t - start_t)
                 scroll_dur = max(0.3, min(dur_span * 0.65, float(scene_scroll_sec)))
@@ -1320,6 +1689,7 @@ def split_words_into_lines(
     margin_r=110,
     max_lines=3,
     font_filename="",
+    match_libass_em=False,
 ):
     safe_width = max(320, width - margin_l - margin_r)
     effective_font_size = max(32, int(font_size))
@@ -1329,7 +1699,14 @@ def split_words_into_lines(
         candidate = FONTS_DIR / font_filename
         if candidate.is_file():
             try:
-                measure_font = ImageFont.truetype(str(candidate), size=effective_font_size)
+                measure_size = effective_font_size
+                if match_libass_em:
+                    # An ASS font size is the line height (ascent + descent), so the
+                    # real em is smaller.  Measure at that em so wrapping is exact.
+                    probe = ImageFont.truetype(str(candidate), size=1000)
+                    ascent, descent = probe.getmetrics()
+                    measure_size = max(8, int(round(effective_font_size * 1000 / max(1, ascent + descent))))
+                measure_font = ImageFont.truetype(str(candidate), size=measure_size)
             except OSError:
                 measure_font = None
 
@@ -1397,15 +1774,25 @@ def generate_ass_file(caption_data, ass_path, width, height):
     is_landscape = width > height
 
     if is_landscape:
-        alignment, margin_l, margin_r, margin_v = 1, 120, 360, 115
-        outline_width, shadow = max(3, int(style.get("outline_width", 3))), max(2, int(style.get("shadow", 2)))
+        # Long-form: bottom-left, narrow two-line block, plain white (reference look).
+        alignment = 1
+        margin_l = LANDSCAPE_CAPTION_LEFT
+        margin_r = max(0, width - LANDSCAPE_CAPTION_LEFT - LANDSCAPE_CAPTION_WIDTH)
+        margin_v = LANDSCAPE_CAPTION_BOTTOM
+        outline_width = LANDSCAPE_CAPTION_OUTLINE
+        shadow = LANDSCAPE_CAPTION_SHADOW
+        font_size = LANDSCAPE_CAPTION_FONT_SIZE
+        scale_y = 100
     else:
         alignment, margin_l, margin_r, margin_v = 2, 110, 110, 360
         outline_width, shadow = max(8, int(style.get("outline_width", 10))), max(4, int(style.get("shadow", 5)))
+        scale_y = 85
 
     base_col = ass_color(style.get("base_color", "#FFFFFF"))
     highlight_col = ass_color(style.get("highlight_color", "#FFD21F"))
-    outline_col = ass_color("#05070A")
+    if is_landscape and not LANDSCAPE_KARAOKE_HIGHLIGHT:
+        highlight_col = base_col
+    outline_col = ass_color("#05070A", 0.55) if is_landscape else ass_color("#05070A")
     ass_fp = compute_ass_fingerprint(caption_data, width, height)
 
     script = [
@@ -1414,7 +1801,7 @@ def generate_ass_file(caption_data, ass_path, width, height):
         f"PlayResX: {width}", f"PlayResY: {height}", "WrapStyle: 2", "ScaledBorderAndShadow: yes", "",
         "[V4+ Styles]",
         "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
-        f"Style: Caption,{font_name},{font_size},{base_col},{highlight_col},{outline_col},&H80000000,{bold_flag},{italic_flag},0,0,100,85,0,0,1,{outline_width},{shadow},{alignment},{margin_l},{margin_r},{margin_v},1",
+        f"Style: Caption,{font_name},{font_size},{base_col},{highlight_col},{outline_col},&H80000000,{bold_flag},{italic_flag},0,0,100,{scale_y},0,0,1,{outline_width},{shadow},{alignment},{margin_l},{margin_r},{margin_v},1",
         "", "[Events]",
         "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text",
     ]
@@ -1447,8 +1834,9 @@ def generate_ass_file(caption_data, ass_path, width, height):
             width,
             margin_l,
             margin_r,
-            max_lines=3,
+            max_lines=LANDSCAPE_CAPTION_MAX_LINES if is_landscape else 3,
             font_filename=font_filename,
+            match_libass_em=is_landscape,
         )
         if not is_landscape:
             s_size = int(style.get("font_size", 52))
@@ -1489,20 +1877,28 @@ def generate_ass_file(caption_data, ass_path, width, height):
                 if p_end <= p_start:
                     continue
 
-                parts, cursor = [], p_start
+                # Each line is pinned to the left margin so the block stays
+                # left-aligned with a fixed line pitch, growing upwards.
+                line_count = len(line_groups)
+                bottom_y = height - margin_v
                 for line_idx, line_words in enumerate(line_groups):
-                    if line_idx > 0:
-                        parts.append(r"\N")
+                    parts, cursor = [], p_start
                     for w_idx, w in enumerate(line_words):
                         ws = max(cursor, w["start"])
                         we = max(ws + 0.02, w["end"])
+                        delay = max(0, round((ws - cursor) * 100))
                         if w_idx > 0:
-                            parts.append(f"{{\\k{max(0, round((ws - cursor) * 100))}}} ")
+                            parts.append(f"{{\\k{delay}}} ")
+                        elif delay:
+                            parts.append(f"{{\\k{delay}}}")
                         parts.append(f"{{\\k{max(1, round((we - ws) * 100))}}}{escape_ass_text(w['text'])}")
                         cursor = we
-                script.append(
-                    f"Dialogue: 0,{ass_time(p_start)},{ass_time(p_end)},Caption,,0,0,0,,{''.join(parts)}"
-                )
+
+                    line_y = bottom_y - ((line_count - 1 - line_idx) * LANDSCAPE_CAPTION_LINE_STEP)
+                    script.append(
+                        f"Dialogue: 0,{ass_time(p_start)},{ass_time(p_end)},Caption,,0,0,0,,"
+                        f"{{\\an1\\pos({margin_l},{line_y})\\blur1}}{''.join(parts)}"
+                    )
     ass_path.parent.mkdir(parents=True, exist_ok=True)
     with open(ass_path, "w", encoding="utf-8-sig") as f:
         f.write("\n".join(script) + "\n")
@@ -1688,6 +2084,14 @@ def process_story(json_path, force_rerender=False):
 
     scene_map_paths = {}
 
+    # Long-form maps use the label-free basemap + dark pin/pill markers.
+    if width > height:
+        carto_style = "dark_nolabels" if map_style == "dark_all" else "voyager_nolabels"
+        carto_markers = "pin"
+    else:
+        carto_style = map_style
+        carto_markers = "plus"
+
     if os.environ.get("CARTO_API_KEY", "cb1_5sx1_1_c5ad7dbe635a0f086f58015c").strip():
 
         for map_scene in scenes:
@@ -1704,7 +2108,8 @@ def process_story(json_path, force_rerender=False):
                     ] = build_carto_scene_map(
                         video_id,
                         map_scene,
-                        style=map_style
+                        style=carto_style,
+                        marker_style=carto_markers,
                     )
 
                 except Exception as map_error:
