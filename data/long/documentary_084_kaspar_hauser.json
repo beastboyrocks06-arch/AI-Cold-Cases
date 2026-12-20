@@ -478,11 +478,11 @@
   "voiceover_generated": true,
   "slides_generated": true,
   "video_generated": false,
-  "uploaded": true,
+  "uploaded": false,
   "youtube_id": "",
   "video_url": "",
   "uploaded_at": "",
-  "captions_generated": true,
+  "captions_generated": false,
   "thumbnail_uploaded": false,
   "thumbnail_uploaded_at": ""
 }
