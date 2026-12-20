@@ -1,0 +1,562 @@
+[
+  {
+    "word": "A",
+    "start": 0,
+    "end": 0.122
+  },
+  {
+    "word": "granite",
+    "start": 0.122,
+    "end": 0.55
+  },
+  {
+    "word": "monument",
+    "start": 0.55,
+    "end": 1.039
+  },
+  {
+    "word": "in",
+    "start": 1.039,
+    "end": 1.161
+  },
+  {
+    "word": "a",
+    "start": 1.161,
+    "end": 1.283
+  },
+  {
+    "word": "Georgia",
+    "start": 1.283,
+    "end": 1.711
+  },
+  {
+    "word": "field",
+    "start": 1.711,
+    "end": 2.016
+  },
+  {
+    "word": "carried",
+    "start": 2.016,
+    "end": 2.444
+  },
+  {
+    "word": "ten",
+    "start": 2.444,
+    "end": 2.627
+  },
+  {
+    "word": "rules",
+    "start": 2.627,
+    "end": 2.933
+  },
+  {
+    "word": "for",
+    "start": 2.933,
+    "end": 3.116
+  },
+  {
+    "word": "humanity,",
+    "start": 3.116,
+    "end": 3.727
+  },
+  {
+    "word": "written",
+    "start": 3.727,
+    "end": 4.154
+  },
+  {
+    "word": "by",
+    "start": 4.154,
+    "end": 4.277
+  },
+  {
+    "word": "someone",
+    "start": 4.277,
+    "end": 4.704
+  },
+  {
+    "word": "unknown.",
+    "start": 4.704,
+    "end": 5.437
+  },
+  {
+    "word": "Nineteen",
+    "start": 5.437,
+    "end": 5.926
+  },
+  {
+    "word": "eighty,",
+    "start": 5.926,
+    "end": 6.415
+  },
+  {
+    "word": "Elbert",
+    "start": 6.415,
+    "end": 6.781
+  },
+  {
+    "word": "County.",
+    "start": 6.781,
+    "end": 7.453
+  },
+  {
+    "word": "A",
+    "start": 7.453,
+    "end": 7.576
+  },
+  {
+    "word": "man",
+    "start": 7.576,
+    "end": 7.759
+  },
+  {
+    "word": "calling",
+    "start": 7.759,
+    "end": 8.187
+  },
+  {
+    "word": "himself",
+    "start": 8.187,
+    "end": 8.614
+  },
+  {
+    "word": "R.",
+    "start": 8.614,
+    "end": 9.042
+  },
+  {
+    "word": "C.",
+    "start": 9.042,
+    "end": 9.47
+  },
+  {
+    "word": "Christian",
+    "start": 9.47,
+    "end": 10.019
+  },
+  {
+    "word": "paid",
+    "start": 10.019,
+    "end": 10.264
+  },
+  {
+    "word": "for",
+    "start": 10.264,
+    "end": 10.447
+  },
+  {
+    "word": "it.",
+    "start": 10.447,
+    "end": 10.875
+  },
+  {
+    "word": "Both",
+    "start": 10.875,
+    "end": 11.119
+  },
+  {
+    "word": "the",
+    "start": 11.119,
+    "end": 11.302
+  },
+  {
+    "word": "name",
+    "start": 11.302,
+    "end": 11.547
+  },
+  {
+    "word": "and",
+    "start": 11.547,
+    "end": 11.73
+  },
+  {
+    "word": "the",
+    "start": 11.73,
+    "end": 11.913
+  },
+  {
+    "word": "group",
+    "start": 11.913,
+    "end": 12.219
+  },
+  {
+    "word": "he",
+    "start": 12.219,
+    "end": 12.341
+  },
+  {
+    "word": "claimed",
+    "start": 12.341,
+    "end": 12.769
+  },
+  {
+    "word": "to",
+    "start": 12.769,
+    "end": 12.891
+  },
+  {
+    "word": "represent",
+    "start": 12.891,
+    "end": 13.441
+  },
+  {
+    "word": "were",
+    "start": 13.441,
+    "end": 13.685
+  },
+  {
+    "word": "never",
+    "start": 13.685,
+    "end": 13.991
+  },
+  {
+    "word": "verified.",
+    "start": 13.991,
+    "end": 14.785
+  },
+  {
+    "word": "The",
+    "start": 14.785,
+    "end": 14.968
+  },
+  {
+    "word": "slabs",
+    "start": 14.968,
+    "end": 15.274
+  },
+  {
+    "word": "stood",
+    "start": 15.274,
+    "end": 15.579
+  },
+  {
+    "word": "about",
+    "start": 15.579,
+    "end": 15.884
+  },
+  {
+    "word": "nineteen",
+    "start": 15.884,
+    "end": 16.373
+  },
+  {
+    "word": "feet",
+    "start": 16.373,
+    "end": 16.618
+  },
+  {
+    "word": "tall,",
+    "start": 16.618,
+    "end": 16.984
+  },
+  {
+    "word": "with",
+    "start": 16.984,
+    "end": 17.229
+  },
+  {
+    "word": "the",
+    "start": 17.229,
+    "end": 17.412
+  },
+  {
+    "word": "guides",
+    "start": 17.412,
+    "end": 17.778
+  },
+  {
+    "word": "in",
+    "start": 17.778,
+    "end": 17.901
+  },
+  {
+    "word": "eight",
+    "start": 17.901,
+    "end": 18.206
+  },
+  {
+    "word": "modern",
+    "start": 18.206,
+    "end": 18.573
+  },
+  {
+    "word": "languages.",
+    "start": 18.573,
+    "end": 19.428
+  },
+  {
+    "word": "Four",
+    "start": 19.428,
+    "end": 19.672
+  },
+  {
+    "word": "ancient",
+    "start": 19.672,
+    "end": 20.1
+  },
+  {
+    "word": "scripts",
+    "start": 20.1,
+    "end": 20.528
+  },
+  {
+    "word": "also",
+    "start": 20.528,
+    "end": 20.772
+  },
+  {
+    "word": "appeared,",
+    "start": 20.772,
+    "end": 21.383
+  },
+  {
+    "word": "including",
+    "start": 21.383,
+    "end": 21.933
+  },
+  {
+    "word": "Babylonian",
+    "start": 21.933,
+    "end": 22.544
+  },
+  {
+    "word": "cuneiform",
+    "start": 22.544,
+    "end": 23.094
+  },
+  {
+    "word": "and",
+    "start": 23.094,
+    "end": 23.277
+  },
+  {
+    "word": "Egyptian",
+    "start": 23.277,
+    "end": 23.766
+  },
+  {
+    "word": "hieroglyphs.",
+    "start": 23.766,
+    "end": 24.743
+  },
+  {
+    "word": "The",
+    "start": 24.743,
+    "end": 24.926
+  },
+  {
+    "word": "first",
+    "start": 24.926,
+    "end": 25.232
+  },
+  {
+    "word": "guide",
+    "start": 25.232,
+    "end": 25.537
+  },
+  {
+    "word": "called",
+    "start": 25.537,
+    "end": 25.904
+  },
+  {
+    "word": "for",
+    "start": 25.904,
+    "end": 26.087
+  },
+  {
+    "word": "keeping",
+    "start": 26.087,
+    "end": 26.515
+  },
+  {
+    "word": "humanity",
+    "start": 26.515,
+    "end": 27.004
+  },
+  {
+    "word": "under",
+    "start": 27.004,
+    "end": 27.309
+  },
+  {
+    "word": "five",
+    "start": 27.309,
+    "end": 27.553
+  },
+  {
+    "word": "hundred",
+    "start": 27.553,
+    "end": 27.981
+  },
+  {
+    "word": "million.",
+    "start": 27.981,
+    "end": 28.714
+  },
+  {
+    "word": "Over",
+    "start": 28.714,
+    "end": 28.959
+  },
+  {
+    "word": "the",
+    "start": 28.959,
+    "end": 29.142
+  },
+  {
+    "word": "years",
+    "start": 29.142,
+    "end": 29.447
+  },
+  {
+    "word": "it",
+    "start": 29.447,
+    "end": 29.57
+  },
+  {
+    "word": "drew",
+    "start": 29.57,
+    "end": 29.814
+  },
+  {
+    "word": "conspiracy",
+    "start": 29.814,
+    "end": 30.425
+  },
+  {
+    "word": "theories,",
+    "start": 30.425,
+    "end": 31.036
+  },
+  {
+    "word": "protests",
+    "start": 31.036,
+    "end": 31.525
+  },
+  {
+    "word": "and",
+    "start": 31.525,
+    "end": 31.708
+  },
+  {
+    "word": "vandalism.",
+    "start": 31.708,
+    "end": 32.563
+  },
+  {
+    "word": "In",
+    "start": 32.563,
+    "end": 32.685
+  },
+  {
+    "word": "July",
+    "start": 32.685,
+    "end": 32.93
+  },
+  {
+    "word": "twenty",
+    "start": 32.93,
+    "end": 33.296
+  },
+  {
+    "word": "twenty-two,",
+    "start": 33.296,
+    "end": 33.968
+  },
+  {
+    "word": "an",
+    "start": 33.968,
+    "end": 34.091
+  },
+  {
+    "word": "explosion",
+    "start": 34.091,
+    "end": 34.64
+  },
+  {
+    "word": "destroyed",
+    "start": 34.64,
+    "end": 35.19
+  },
+  {
+    "word": "one",
+    "start": 35.19,
+    "end": 35.373
+  },
+  {
+    "word": "slab.",
+    "start": 35.373,
+    "end": 35.923
+  },
+  {
+    "word": "Authorities",
+    "start": 35.923,
+    "end": 36.595
+  },
+  {
+    "word": "later",
+    "start": 36.595,
+    "end": 36.901
+  },
+  {
+    "word": "demolished",
+    "start": 36.901,
+    "end": 37.512
+  },
+  {
+    "word": "the",
+    "start": 37.512,
+    "end": 37.695
+  },
+  {
+    "word": "rest.",
+    "start": 37.695,
+    "end": 38.245
+  },
+  {
+    "word": "Nobody",
+    "start": 38.245,
+    "end": 38.611
+  },
+  {
+    "word": "has",
+    "start": 38.611,
+    "end": 38.795
+  },
+  {
+    "word": "been",
+    "start": 38.795,
+    "end": 39.039
+  },
+  {
+    "word": "charged,",
+    "start": 39.039,
+    "end": 39.589
+  },
+  {
+    "word": "and",
+    "start": 39.589,
+    "end": 39.772
+  },
+  {
+    "word": "its",
+    "start": 39.772,
+    "end": 39.956
+  },
+  {
+    "word": "creator",
+    "start": 39.956,
+    "end": 40.383
+  },
+  {
+    "word": "remains",
+    "start": 40.383,
+    "end": 40.811
+  },
+  {
+    "word": "unknown.",
+    "start": 40.811,
+    "end": 41.544
+  }
+]
