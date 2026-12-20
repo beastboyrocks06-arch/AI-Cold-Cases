@@ -77,7 +77,7 @@
     {
       "scene_id": 3,
       "chapter": "THE HOOK",
-      "narration": "He claimed to have grown up in a dark cell, never seeing another human face. He died of a stab wound in nineteen thirty-three. Who was he, and who wanted him gone?",
+      "narration": "He claimed to have grown up in a dark cell, never seeing another human face. He died of a stab wound in eighteen thirty-three. Who was he, and who wanted him gone?",
       "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
       "image_prompt": "A narrow stone cell with a single small window high on the wall, empty, wide shot, dim light.",
       "visual_spec": null,
@@ -210,7 +210,7 @@
     {
       "scene_id": 14,
       "chapter": "WHAT HAPPENED",
-      "narration": "Stanhope hoped to prove Hauser's origins. Two trips to Hungary, where Hauser's few remembered words were thought to come from, led nowhere, and Stanhope began to doubt his protege. He saw Hauser for the last time in January eighteen thirty-two.",
+      "narration": "From eighteen thirty-one, Stanhope hoped to prove Hauser's origins. Two trips to Hungary, where Hauser's few remembered words were thought to come from, led nowhere, and Stanhope began to doubt his protege. He saw Hauser for the last time in January eighteen thirty-two.",
       "visual_type": "TIMELINE",
       "image_prompt": "A horse-drawn coach on a muddy road in open countryside, side view, wide shot, grey sky.",
       "visual_spec": null,
@@ -218,20 +218,20 @@
         {
           "year": "1831",
           "at_sec": 0,
-          "hold_sec": 11,
+          "hold_sec": 10,
           "zoom": 1.05,
           "scroll_sec": 1.0
         },
         {
           "year": "1832",
-          "at_sec": 13,
+          "at_sec": 14,
           "hold_sec": 3,
           "zoom": 1.05,
           "scroll_sec": 1.0
         }
       ],
       "archive_query": null,
-      "duration": 16,
+      "duration": 17,
       "image_generated": true
     },
     {
@@ -381,7 +381,7 @@
     {
       "scene_id": 28,
       "chapter": "THE THEORIES",
-      "narration": "The most widely held view among historians is that Hauser wounded himself in eighteen thirty-three, and went too deep. This explains the missing stabber, though many people have not accepted it.",
+      "narration": "A view held by many historians is that Hauser wounded himself in eighteen thirty-three, and went too deep. This explains the missing stabber, though many people have not accepted it.",
       "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
       "image_prompt": "A bare winter tree against a cold sky, wide shot, soft light.",
       "visual_spec": null,
@@ -446,7 +446,7 @@
       "image_generated": true
     }
   ],
-  "voiceover_generated": true,
+  "voiceover_generated": false,
   "slides_generated": false,
   "video_generated": false,
   "uploaded": false,
