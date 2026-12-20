@@ -4,6 +4,7 @@
   "description": "In 1925 British explorer Percy Fawcett entered Brazil's Mato Grosso with his son and a friend, searching for a lost city he called Z. None of them were seen again.",
   "category": "mystery",
   "aspect_ratio": "9:16",
+  "map_style": "voyager",
   "voice": {
     "provider": "edge_tts",
     "name": "en-US-AndrewNeural",
@@ -15,6 +16,10 @@
       "description": "three men in khaki shirts, wide-brimmed hats and high boots, rucksacks on their backs, one older and two younger, seen only from far behind"
     }
   ],
+  "timeline_events": [
+    { "year": "1925", "label": "Fawcett enters Mato Grosso" },
+    { "year": "1951", "label": "Disputed remains examined" }
+  ],
   "scenes": [
     {
       "scene_id": 1,
@@ -22,6 +27,9 @@
       "visual_type": "ENVIRONMENT",
       "image_prompt": "Wide aerial view of an endless dark green rainforest canopy cut by a brown winding river, low morning mist, warm golden light on the treetops",
       "visual_spec": null,
+      "media_path": null,
+      "date_cues": [],
+      "place_cues": [],
       "duration": 5,
       "image_generated": false
     },
@@ -43,6 +51,26 @@
         ],
         "route": null
       },
+      "media_path": null,
+      "date_cues": [
+        {
+          "year": "1925",
+          "at_sec": 1.6,
+          "hold_sec": 3.2,
+          "zoom": 1.18
+        }
+      ],
+      "place_cues": [
+        {
+          "place": "Mato Grosso",
+          "mode": "area",
+          "lat": -15.6,
+          "lon": -56.1,
+          "zoom": 5,
+          "at_sec": 0.4,
+          "hold_sec": 4.2
+        }
+      ],
       "duration": 5,
       "image_generated": false
     },
@@ -52,6 +80,9 @@
       "visual_type": "RECONSTRUCTION",
       "image_prompt": "Wide shot of three men in khaki shirts, wide-brimmed hats and high boots, rucksacks on their backs, one older and two younger, seen only from far behind, walking in single file along a muddy jungle trail, green mist, early morning light",
       "visual_spec": null,
+      "media_path": null,
+      "date_cues": [],
+      "place_cues": [],
       "duration": 4,
       "image_generated": false
     },
@@ -61,6 +92,9 @@
       "visual_type": "OBJECT",
       "image_prompt": "Close-up of a brass explorer's pocket telescope and a rolled canvas bundle on a rough wooden table, warm lamp light",
       "visual_spec": null,
+      "media_path": null,
+      "date_cues": [],
+      "place_cues": [],
       "duration": 7,
       "image_generated": false
     },
@@ -70,6 +104,9 @@
       "visual_type": "EVIDENCE_CLOSEUP",
       "image_prompt": "Macro shot of a blank sheet of aged folded paper beside a pencil stub and a dried leaf, amber lamp light",
       "visual_spec": null,
+      "media_path": null,
+      "date_cues": [],
+      "place_cues": [],
       "duration": 6,
       "image_generated": false
     },
@@ -79,6 +116,9 @@
       "visual_type": "ENVIRONMENT",
       "image_prompt": "Low shot of a narrow brown jungle river at dusk, overhanging vines, a lone empty canoe drifting, thick mist",
       "visual_spec": null,
+      "media_path": null,
+      "date_cues": [],
+      "place_cues": [],
       "duration": 4,
       "image_generated": false
     },
@@ -88,6 +128,16 @@
       "visual_type": "OBJECT",
       "image_prompt": "Close-up of a small weathered wooden chest with its lid ajar, empty and dusty, on a plain table, side light",
       "visual_spec": null,
+      "media_path": null,
+      "date_cues": [
+        {
+          "year": "1951",
+          "at_sec": 0.4,
+          "hold_sec": 3.5,
+          "zoom": 1.18
+        }
+      ],
+      "place_cues": [],
       "duration": 5,
       "image_generated": false
     },
@@ -97,6 +147,19 @@
       "visual_type": "ENVIRONMENT",
       "image_prompt": "Aerial view of a circular cleared area with faint earthen ridges inside dense Amazon forest, early light",
       "visual_spec": null,
+      "media_path": null,
+      "date_cues": [],
+      "place_cues": [
+        {
+          "place": "Xingu Region",
+          "mode": "area",
+          "lat": -12.2,
+          "lon": -53.4,
+          "zoom": 6,
+          "at_sec": 0.8,
+          "hold_sec": 3.8
+        }
+      ],
       "duration": 5,
       "image_generated": false
     },
@@ -106,6 +169,9 @@
       "visual_type": "RECONSTRUCTION",
       "image_prompt": "Distant wide shot of three men in khaki shirts, wide-brimmed hats and high boots, rucksacks on their backs, one older and two younger, seen only from far behind, small figures disappearing into thick jungle fog, cool green light",
       "visual_spec": null,
+      "media_path": null,
+      "date_cues": [],
+      "place_cues": [],
       "duration": 6,
       "image_generated": false
     }

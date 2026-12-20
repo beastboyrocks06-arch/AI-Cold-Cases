@@ -1,3 +1,4 @@
+
 {
   "video_id": "documentary_084_kaspar_hauser",
   "title": "Kaspar Hauser: The Boy Who Appeared From Nowhere in Nuremberg",
@@ -44,6 +45,24 @@
       "Live Science"
     ]
   },
+  "timeline_events": [
+    {
+      "year": "1828",
+      "label": "Kaspar Hauser appears in Nuremberg"
+    },
+    {
+      "year": "1829",
+      "label": "First reported attack"
+    },
+    {
+      "year": "1831",
+      "label": "Lord Stanhope becomes his guardian"
+    },
+    {
+      "year": "1833",
+      "label": "Stabbed in Ansbach and dies"
+    }
+  ],
   "scenes": [
     {
       "scene_id": 1,
@@ -54,7 +73,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 16,
-      "image_generated": true
+      "image_generated": true,
+      "media_path": "output/documentary_kaspar_hauser/Hauser_Kreul.jpg"
     },
     {
       "scene_id": 2,
@@ -76,7 +96,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": true
+      "image_generated": true,
+      "media_path": "output/documentary_kaspar_hauser/images (1).jpg"
     },
     {
       "scene_id": 4,
@@ -100,7 +121,10 @@
             "lon": 10.57
           }
         ],
-        "route": null
+        "route": [
+          [49.45, 11.08],
+          [49.3, 10.57]
+        ]
       },
       "archive_query": null,
       "duration": 17,
@@ -211,30 +235,37 @@
       "narration": "Stanhope hoped to prove Hauser's origins. Two trips to Hungary, where Hauser's few remembered words were thought to come from, led nowhere, and Stanhope began to doubt his protege. He saw Hauser for the last time in January eighteen thirty-two.",
       "visual_type": "TIMELINE",
       "image_prompt": "A horse-drawn coach on a muddy road in open countryside, side view, wide shot, grey sky.",
-      "visual_spec": {
-        "events": [
-          {
-            "date": "1828-05-26",
-            "label": "Hauser appears in Nuremberg"
-          },
-          {
-            "date": "1829-10",
-            "label": "Attack by a hooded man"
-          },
-          {
-            "date": "1831-12",
-            "label": "Moves to Ansbach"
-          },
-          {
-            "date": "1833-12-14",
-            "label": "Stabbed in the Court Garden"
-          },
-          {
-            "date": "1833-12-17",
-            "label": "Dies"
-          }
-        ]
-      },
+      "visual_spec": null,
+      "date_cues": [
+        {
+          "year": "1828",
+          "at_sec": 0,
+          "hold_sec": 3,
+          "zoom": 1.05,
+          "scroll_sec": 1.0
+        },
+        {
+          "year": "1829",
+          "at_sec": 4,
+          "hold_sec": 3,
+          "zoom": 1.05,
+          "scroll_sec": 1.0
+        },
+        {
+          "year": "1831",
+          "at_sec": 8,
+          "hold_sec": 3,
+          "zoom": 1.05,
+          "scroll_sec": 1.0
+        },
+        {
+          "year": "1833",
+          "at_sec": 12,
+          "hold_sec": 3,
+          "zoom": 1.05,
+          "scroll_sec": 1.0
+        }
+      ],
       "archive_query": null,
       "duration": 16,
       "image_generated": true
@@ -450,7 +481,7 @@
     }
   ],
   "voiceover_generated": true,
-  "slides_generated": true,
+  "slides_generated": false,
   "video_generated": false,
   "uploaded": false,
   "youtube_id": null,

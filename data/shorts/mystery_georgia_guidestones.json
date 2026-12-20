@@ -18,7 +18,8 @@
       "image_prompt": "Low-angle shot of a tall grey granite monument of upright slabs in a green field, blue sky",
       "visual_spec": null,
       "duration": 6,
-      "image_generated": true
+      "image_generated": true,
+      "media_path": "output/mystery_georgia_guidestones/images (1).jpg"
     },
     {
       "scene_id": 2,
@@ -36,7 +37,8 @@
       "image_prompt": "Silhouette of a man in a suit and hat standing in a granite quarry, seen from behind, hazy light",
       "visual_spec": null,
       "duration": 5,
-      "image_generated": true
+      "image_generated": true,
+      "media_path": "output/mystery_georgia_guidestones/AP98080801159.jpg"
     },
     {
       "scene_id": 4,
@@ -72,7 +74,8 @@
       "image_prompt": "Distant silhouette of a few people standing in front of a large stone monument at dusk",
       "visual_spec": null,
       "duration": 4,
-      "image_generated": true
+      "image_generated": true,
+      "media_path": "output/mystery_georgia_guidestones/georgia-guidestones-feature-1.jpeg"
     },
     {
       "scene_id": 8,

@@ -1,3 +1,4 @@
+
 {
   "video_id": "documentary_antikythera_mechanism",
   "title": "The Antikythera Mechanism: An Ancient Computer?",
@@ -43,6 +44,32 @@
       "NOTE: compiled without a supplied fact sheet; verify against primary sources before production"
     ]
   },
+  "timeline_events": [
+    {
+      "year": 1900,
+      "label": "Sponge divers discover the shipwreck"
+    },
+    {
+      "year": 1902,
+      "label": "Stais identifies a gear fragment"
+    },
+    {
+      "year": 1974,
+      "label": "Price publishes his major study"
+    },
+    {
+      "year": 2005,
+      "label": "Modern X-ray tomography project"
+    },
+    {
+      "year": 2006,
+      "label": "Research published in Nature"
+    },
+    {
+      "year": 2021,
+      "label": "UCL proposes planetary gearing reconstruction"
+    }
+  ],
   "scenes": [
     {
       "scene_id": 1,
@@ -64,7 +91,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": "output/documentary_antikythera_mechanism/images (2).jpg"
     },
     {
       "scene_id": 3,
@@ -110,7 +138,10 @@
             "lon": 23.73
           }
         ],
-        "route": null
+        "route": [
+          [35.87, 23.31],
+          [37.98, 23.73]
+        ]
       },
       "archive_query": null,
       "duration": 10,
@@ -125,6 +156,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 9,
+      "media_path": "output/documentary_antikythera_mechanism/Parts-mechanism-trading-ship-Antikythera-device-wreck-1901.webp",
       "image_generated": false
     },
     {
@@ -169,6 +201,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
+      "media_path": "output/documentary_antikythera_mechanism/images (1).jpg",
       "image_generated": false
     },
     {
@@ -199,30 +232,34 @@
       "narration": "From discovery to understanding took more than a century. Each new technology, from X-rays to computed tomography, uncovered another layer of the mechanism.",
       "visual_type": "TIMELINE",
       "image_prompt": "Empty desk in a dim study with a single lamp and a blank notebook, dust in the light",
-      "visual_spec": {
-        "events": [
-          {
-            "date": "1900",
-            "label": "Wreck found by sponge divers"
-          },
-          {
-            "date": "1902",
-            "label": "Stais notices a gear"
-          },
-          {
-            "date": "1974",
-            "label": "Price publishes his study"
-          },
-          {
-            "date": "2005",
-            "label": "X-ray tomography project"
-          },
-          {
-            "date": "2006",
-            "label": "Nature paper published"
-          }
-        ]
-      },
+      "visual_spec": null,
+      "date_cues": [
+        {
+          "year": 1900,
+          "at_sec": 0,
+          "hold_sec": 2
+        },
+        {
+          "year": 1902,
+          "at_sec": 2,
+          "hold_sec": 2
+        },
+        {
+          "year": 1974,
+          "at_sec": 4,
+          "hold_sec": 2
+        },
+        {
+          "year": 2005,
+          "at_sec": 6,
+          "hold_sec": 2
+        },
+        {
+          "year": 2006,
+          "at_sec": 8,
+          "hold_sec": 2
+        }
+      ],
       "archive_query": null,
       "duration": 8,
       "image_generated": false
