@@ -218,7 +218,7 @@
   ],
   "voiceover_generated": true,
   "slides_generated": true,
-  "video_generated": true,
+  "video_generated": false,
   "uploaded": false,
   "captions_generated": true,
   "youtube_id": null,
