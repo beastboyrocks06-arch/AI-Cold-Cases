@@ -1,0 +1,202 @@
+﻿[Script Info]
+Title: Cold Case Captions
+; ColdCaseCaptionFormat: steady-karaoke-v6
+; DataFingerprint: ff1953cadd40ac48
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Lato,48,&H00F4F4F4,&H008ED9F5,&H000A0705,&H80000000,0,0,0,0,100,85,0,0,1,3,2,1,120,360,115,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.25,Caption,,0,0,0,,{\k45}Between{\k0} {\k19}the{\k0} {\k71}thirty-first{\k0} {\k13}of{\k0} {\k39}August{\k0} {\k19}and{\k0} {\k19}the
+Dialogue: 0,0:00:02.25,0:00:05.28,Caption,,0,0,0,,{\k32}ninth{\k0} {\k13}of{\k0} {\k64}November,{\k0} {\k52}eighteen{\k0} {\k84}eighty-eight,{\k0} {\k26}five{\k0} {\k32}women
+Dialogue: 0,0:00:05.28,0:00:07.08,Caption,,0,0,0,,{\k26}were{\k0} {\k39}killed{\k0} {\k13}in{\k0} {\k19}the{\k0} {\k26}poor{\k0} {\k45}streets{\k0} {\k13}of
+Dialogue: 0,0:00:07.08,0:00:09.53,Caption,,0,0,0,,{\k84}Whitechapel,{\k0} {\k13}in{\k0} {\k19}the{\k0} {\k26}East{\k0} {\k19}End{\k0} {\k13}of{\k0} {\k71}London.
+Dialogue: 0,0:00:09.53,0:00:11.46,Caption,,0,0,0,,{\k19}All{\k0} {\k26}were{\k0} {\k52}attacked{\k0} {\k13}at{\k0} {\k45}night,{\k0} {\k19}and{\k0} {\k19}all
+Dialogue: 0,0:00:11.46,0:00:13.58,Caption,,0,0,0,,{\k39}within{\k0} {\k32}about{\k0} {\k13}a{\k0} {\k26}mile{\k0} {\k13}of{\k0} {\k26}each{\k0} {\k64}other.
+Dialogue: 0,0:00:13.58,0:00:15.96,Caption,,0,0,0,,{\k13}In{\k0} {\k19}the{\k0} {\k39}autumn{\k0} {\k13}of{\k0} {\k52}eighteen{\k0} {\k83}eighty-eight,{\k0} {\k19}the
+Dialogue: 0,0:00:15.96,0:00:17.63,Caption,,0,0,0,,{\k32}press{\k0} {\k26}gave{\k0} {\k19}the{\k0} {\k39}killer{\k0} {\k13}a{\k0} {\k39}name:
+Dialogue: 0,0:00:17.63,0:00:18.79,Caption,,0,0,0,,{\k26}Jack{\k0} {\k19}the{\k0} {\k71}Ripper.
+Dialogue: 0,0:00:18.79,0:00:20.72,Caption,,0,0,0,,{\k19}The{\k0} {\k39}police{\k0} {\k32}never{\k0} {\k39}caught{\k0} {\k32}him,{\k0} {\k19}and{\k0} {\k13}no
+Dialogue: 0,0:00:20.72,0:00:22.59,Caption,,0,0,0,,{\k19}one{\k0} {\k19}has{\k0} {\k26}ever{\k0} {\k39}proved{\k0} {\k19}who{\k0} {\k13}he{\k0} {\k52}was.
+Dialogue: 0,0:00:22.59,0:00:25.42,Caption,,0,0,0,,{\k19}The{\k0} {\k26}case{\k0} {\k52}produced{\k0} {\k52}hundreds{\k0} {\k13}of{\k0} {\k64}suspects,{\k0} {\k58}thousands
+Dialogue: 0,0:00:25.42,0:00:27.16,Caption,,0,0,0,,{\k13}of{\k0} {\k32}pages{\k0} {\k13}of{\k0} {\k45}reports{\k0} {\k19}and{\k0} {\k26}more{\k0} {\k26}than
+Dialogue: 0,0:00:27.16,0:00:28.70,Caption,,0,0,0,,{\k13}a{\k0} {\k45}century{\k0} {\k13}of{\k0} {\k84}argument.
+Dialogue: 0,0:00:28.70,0:00:30.76,Caption,,0,0,0,,{\k13}It{\k0} {\k26}also{\k0} {\k45}changed{\k0} {\k19}how{\k0} {\k19}the{\k0} {\k39}public{\k0} {\k45}thought
+Dialogue: 0,0:00:30.76,0:00:31.73,Caption,,0,0,0,,{\k32}about{\k0} {\k64}crime.
+Dialogue: 0,0:00:31.73,0:00:34.30,Caption,,0,0,0,,{\k71}Whitechapel{\k0} {\k13}in{\k0} {\k52}eighteen{\k0} {\k71}eighty-eight{\k0} {\k19}was{\k0} {\k19}one{\k0} {\k13}of
+Dialogue: 0,0:00:34.30,0:00:36.36,Caption,,0,0,0,,{\k19}the{\k0} {\k45}poorest{\k0} {\k58}districts{\k0} {\k13}of{\k0} {\k71}London.
+Dialogue: 0,0:00:36.36,0:00:38.81,Caption,,0,0,0,,{\k58}Thousands{\k0} {\k13}of{\k0} {\k39}people{\k0} {\k32}lived{\k0} {\k13}in{\k0} {\k45}crowded{\k0} {\k45}lodging
+Dialogue: 0,0:00:38.81,0:00:40.80,Caption,,0,0,0,,{\k52}houses,{\k0} {\k19}and{\k0} {\k26}many{\k0} {\k32}women{\k0} {\k19}who{\k0} {\k32}could{\k0} {\k19}not
+Dialogue: 0,0:00:40.80,0:00:42.60,Caption,,0,0,0,,{\k39}afford{\k0} {\k13}a{\k0} {\k19}bed{\k0} {\k32}slept{\k0} {\k13}on{\k0} {\k19}the{\k0} {\k45}streets
+Dialogue: 0,0:00:42.60,0:00:43.89,Caption,,0,0,0,,{\k13}or{\k0} {\k39}worked{\k0} {\k13}at{\k0} {\k64}night.
+Dialogue: 0,0:00:43.89,0:00:45.63,Caption,,0,0,0,,{\k19}The{\k0} {\k39}police{\k0} {\k26}were{\k0} {\k90}stretched.
+Dialogue: 0,0:00:45.63,0:00:48.40,Caption,,0,0,0,,{\k19}The{\k0} {\k77}Metropolitan{\k0} {\k51}Police,{\k0} {\k19}led{\k0} {\k13}by{\k0} {\k77}Commissioner{\k0} {\k19}Sir
+Dialogue: 0,0:00:48.40,0:00:51.04,Caption,,0,0,0,,{\k45}Charles{\k0} {\k52}Warren,{\k0} {\k58}patrolled{\k0} {\k19}the{\k0} {\k39}area,{\k0} {\k32}while{\k0} {\k19}the
+Dialogue: 0,0:00:51.04,0:00:53.80,Caption,,0,0,0,,{\k77}neighbouring{\k0} {\k26}City{\k0} {\k13}of{\k0} {\k38}London{\k0} {\k39}Police{\k0} {\k45}handled{\k0} {\k39}crimes
+Dialogue: 0,0:00:53.80,0:00:55.67,Caption,,0,0,0,,{\k39}inside{\k0} {\k19}the{\k0} {\k19}old{\k0} {\k26}city{\k0} {\k84}boundary.
+Dialogue: 0,0:00:55.67,0:00:58.50,Caption,,0,0,0,,{\k45}London's{\k0} {\k64}newspapers{\k0} {\k26}were{\k0} {\k39}hungry{\k0} {\k19}for{\k0} {\k90}sensation.
+Dialogue: 0,0:00:58.50,0:01:00.62,Caption,,0,0,0,,{\k32}Cheap{\k0} {\k39}papers{\k0} {\k26}sold{\k0} {\k13}on{\k0} {\k32}every{\k0} {\k52}corner,{\k0} {\k19}and
+Dialogue: 0,0:01:00.62,0:01:02.62,Caption,,0,0,0,,{\k19}the{\k0} {\k52}coverage{\k0} {\k13}of{\k0} {\k19}the{\k0} {\k45}murders{\k0} {\k39}turned{\k0} {\k13}a
+Dialogue: 0,0:01:02.62,0:01:04.94,Caption,,0,0,0,,{\k32}local{\k0} {\k45}tragedy{\k0} {\k26}into{\k0} {\k13}a{\k0} {\k51}national{\k0} {\k64}story.
+Dialogue: 0,0:01:04.94,0:01:07.96,Caption,,0,0,0,,{\k13}On{\k0} {\k19}the{\k0} {\k71}thirty-first{\k0} {\k13}of{\k0} {\k52}August,{\k0} {\k52}eighteen{\k0} {\k84}eighty-eight,
+Dialogue: 0,0:01:07.96,0:01:09.76,Caption,,0,0,0,,{\k26}Mary{\k0} {\k19}Ann{\k0} {\k45}Nichols{\k0} {\k19}was{\k0} {\k32}found{\k0} {\k26}dead{\k0} {\k13}in
+Dialogue: 0,0:01:09.76,0:01:10.60,Caption,,0,0,0,,{\k32}Buck's{\k0} {\k52}Row.
+Dialogue: 0,0:01:10.60,0:01:12.21,Caption,,0,0,0,,{\k19}She{\k0} {\k13}is{\k0} {\k52}regarded{\k0} {\k13}as{\k0} {\k19}the{\k0} {\k32}first{\k0} {\k13}of
+Dialogue: 0,0:01:12.21,0:01:15.23,Caption,,0,0,0,,{\k19}the{\k0} {\k58}canonical{\k0} {\k58}victims,{\k0} {\k39}though{\k0} {\k26}some{\k0} {\k71}researchers{\k0} {\k32}think
+Dialogue: 0,0:01:15.23,0:01:17.17,Caption,,0,0,0,,{\k45}earlier{\k0} {\k45}murders{\k0} {\k19}may{\k0} {\k13}be{\k0} {\k71}linked.
+Dialogue: 0,0:01:17.17,0:01:19.48,Caption,,0,0,0,,{\k13}On{\k0} {\k19}the{\k0} {\k39}eighth{\k0} {\k13}of{\k0} {\k71}September,{\k0} {\k32}Annie{\k0} {\k45}Chapman
+Dialogue: 0,0:01:19.48,0:01:20.83,Caption,,0,0,0,,{\k19}was{\k0} {\k32}found{\k0} {\k13}in{\k0} {\k19}the{\k0} {\k26}yard{\k0} {\k13}of{\k0} {\k13}a
+Dialogue: 0,0:01:20.83,0:01:22.44,Caption,,0,0,0,,{\k32}house{\k0} {\k13}on{\k0} {\k45}Hanbury{\k0} {\k71}Street.
+Dialogue: 0,0:01:22.44,0:01:24.63,Caption,,0,0,0,,{\k19}The{\k0} {\k45}killing{\k0} {\k19}was{\k0} {\k45}carried{\k0} {\k19}out{\k0} {\k39}within{\k0} {\k32}yards
+Dialogue: 0,0:01:24.63,0:01:27.27,Caption,,0,0,0,,{\k13}of{\k0} {\k52}sleeping{\k0} {\k71}residents,{\k0} {\k19}who{\k0} {\k32}heard{\k0} {\k77}nothing.
+Dialogue: 0,0:01:27.27,0:01:28.94,Caption,,0,0,0,,{\k13}On{\k0} {\k19}the{\k0} {\k32}night{\k0} {\k13}of{\k0} {\k19}the{\k0} {\k58}thirtieth{\k0} {\k13}of
+Dialogue: 0,0:01:28.94,0:01:31.65,Caption,,0,0,0,,{\k58}September{\k0} {\k26}came{\k0} {\k26}what{\k0} {\k64}newspapers{\k0} {\k39}called{\k0} {\k19}the{\k0} {\k39}double
+Dialogue: 0,0:01:31.65,0:01:32.29,Caption,,0,0,0,,{\k64}event.
+Dialogue: 0,0:01:32.29,0:01:34.86,Caption,,0,0,0,,{\k58}Elizabeth{\k0} {\k39}Stride{\k0} {\k19}was{\k0} {\k32}found{\k0} {\k13}in{\k0} {\k58}Dutfield's{\k0} {\k39}Yard,
+Dialogue: 0,0:01:34.86,0:01:36.15,Caption,,0,0,0,,{\k19}off{\k0} {\k38}Berner{\k0} {\k71}Street.
+Dialogue: 0,0:01:36.15,0:01:38.53,Caption,,0,0,0,,{\k26}Less{\k0} {\k26}than{\k0} {\k13}an{\k0} {\k26}hour{\k0} {\k45}later,{\k0} {\k58}Catherine{\k0} {\k45}Eddowes
+Dialogue: 0,0:01:38.53,0:01:40.59,Caption,,0,0,0,,{\k19}was{\k0} {\k32}found{\k0} {\k13}in{\k0} {\k32}Mitre{\k0} {\k52}Square,{\k0} {\k39}inside{\k0} {\k19}the
+Dialogue: 0,0:01:40.59,0:01:41.69,Caption,,0,0,0,,{\k26}City{\k0} {\k13}of{\k0} {\k71}London.
+Dialogue: 0,0:01:41.69,0:01:43.62,Caption,,0,0,0,,{\k13}A{\k0} {\k32}piece{\k0} {\k13}of{\k0} {\k52}Eddowes's{\k0} {\k32}apron{\k0} {\k19}was{\k0} {\k32}found
+Dialogue: 0,0:01:43.62,0:01:45.93,Caption,,0,0,0,,{\k13}in{\k0} {\k52}Goulston{\k0} {\k51}Street,{\k0} {\k26}near{\k0} {\k13}a{\k0} {\k32}chalk{\k0} {\k45}message
+Dialogue: 0,0:01:45.93,0:01:46.77,Caption,,0,0,0,,{\k13}on{\k0} {\k13}a{\k0} {\k58}wall.
+Dialogue: 0,0:01:46.77,0:01:48.70,Caption,,0,0,0,,{\k19}The{\k0} {\k45}message{\k0} {\k19}was{\k0} {\k39}copied{\k0} {\k13}by{\k0} {\k39}police{\k0} {\k19}and
+Dialogue: 0,0:01:48.70,0:01:50.25,Caption,,0,0,0,,{\k26}then{\k0} {\k39}washed{\k0} {\k19}off{\k0} {\k13}at{\k0} {\k26}dawn{\k0} {\k13}on{\k0} {\k19}the
+Dialogue: 0,0:01:50.25,0:01:52.50,Caption,,0,0,0,,{\k39}orders{\k0} {\k13}of{\k0} {\k39}senior{\k0} {\k64}officers,{\k0} {\k19}who{\k0} {\k39}feared{\k0} {\k13}it
+Dialogue: 0,0:01:52.50,0:01:54.43,Caption,,0,0,0,,{\k32}would{\k0} {\k32}cause{\k0} {\k64}anti-Jewish{\k0} {\k64}riots.
+Dialogue: 0,0:01:54.43,0:01:56.36,Caption,,0,0,0,,{\k13}On{\k0} {\k19}the{\k0} {\k32}ninth{\k0} {\k13}of{\k0} {\k64}November,{\k0} {\k26}Mary{\k0} {\k26}Jane
+Dialogue: 0,0:01:56.36,0:01:58.16,Caption,,0,0,0,,{\k32}Kelly{\k0} {\k19}was{\k0} {\k32}found{\k0} {\k13}in{\k0} {\k19}her{\k0} {\k39}rented{\k0} {\k26}room
+Dialogue: 0,0:01:58.16,0:02:00.48,Caption,,0,0,0,,{\k13}at{\k0} {\k45}Miller's{\k0} {\k45}Court,{\k0} {\k19}off{\k0} {\k39}Dorset{\k0} {\k71}Street.
+Dialogue: 0,0:02:00.48,0:02:02.67,Caption,,0,0,0,,{\k19}She{\k0} {\k19}was{\k0} {\k19}the{\k0} {\k26}only{\k0} {\k58}canonical{\k0} {\k39}victim{\k0} {\k39}killed
+Dialogue: 0,0:02:02.67,0:02:04.21,Caption,,0,0,0,,{\k58}indoors,{\k0} {\k19}and{\k0} {\k19}the{\k0} {\k58}last.
+Dialogue: 0,0:02:04.21,0:02:06.34,Caption,,0,0,0,,{\k32}After{\k0} {\k32}her,{\k0} {\k19}the{\k0} {\k52}killings{\k0} {\k77}stopped.
+Dialogue: 0,0:02:06.34,0:02:08.20,Caption,,0,0,0,,{\k45}Whether{\k0} {\k26}five{\k0} {\k13}is{\k0} {\k19}the{\k0} {\k32}right{\k0} {\k39}number{\k0} {\k13}is
+Dialogue: 0,0:02:08.20,0:02:09.04,Caption,,0,0,0,,{\k84}disputed.
+Dialogue: 0,0:02:09.04,0:02:11.03,Caption,,0,0,0,,{\k39}Police{\k0} {\k32}files{\k0} {\k13}at{\k0} {\k19}the{\k0} {\k26}time{\k0} {\k39}listed{\k0} {\k32}other
+Dialogue: 0,0:02:11.03,0:02:13.41,Caption,,0,0,0,,{\k45}murders{\k0} {\k13}in{\k0} {\k71}Whitechapel{\k0} {\k13}in{\k0} {\k19}the{\k0} {\k26}same{\k0} {\k51}period,
+Dialogue: 0,0:02:13.41,0:02:16.18,Caption,,0,0,0,,{\k19}and{\k0} {\k26}some{\k0} {\k64}historians{\k0} {\k26}link{\k0} {\k64}additional{\k0} {\k77}victims.
+Dialogue: 0,0:02:16.18,0:02:18.31,Caption,,0,0,0,,{\k19}The{\k0} {\k26}five{\k0} {\k58}canonical{\k0} {\k45}victims{\k0} {\k19}are{\k0} {\k19}the{\k0} {\k26}ones
+Dialogue: 0,0:02:18.31,0:02:19.85,Caption,,0,0,0,,{\k26}most{\k0} {\k52}scholars{\k0} {\k32}agree{\k0} {\k45}on.
+Dialogue: 0,0:02:19.85,0:02:22.68,Caption,,0,0,0,,{\k64}Detectives{\k0} {\k19}led{\k0} {\k13}by{\k0} {\k58}Inspector{\k0} {\k58}Frederick{\k0} {\k58}Abberline{\k0} {\k13}of
+Dialogue: 0,0:02:22.68,0:02:25.51,Caption,,0,0,0,,{\k51}Scotland{\k0} {\k26}Yard{\k0} {\k71}interviewed{\k0} {\k51}hundreds{\k0} {\k13}of{\k0} {\k51}people,{\k0} {\k19}and
+Dialogue: 0,0:02:25.51,0:02:28.93,Caption,,0,0,0,,{\k39}police{\k0} {\k26}made{\k0} {\k77}house-to-house{\k0} {\k58}inquiries{\k0} {\k39}across{\k0} {\k103}Whitechapel.
+Dialogue: 0,0:02:28.93,0:02:31.95,Caption,,0,0,0,,{\k26}They{\k0} {\k45}checked{\k0} {\k64}butchers,{\k0} {\k45}doctors{\k0} {\k19}and{\k0} {\k45}foreign{\k0} {\k58}sailors,
+Dialogue: 0,0:02:31.95,0:02:33.30,Caption,,0,0,0,,{\k13}as{\k0} {\k26}well{\k0} {\k13}as{\k0} {\k32}local{\k0} {\k51}men.
+Dialogue: 0,0:02:33.30,0:02:36.65,Caption,,0,0,0,,{\k58}Residents{\k0} {\k39}formed{\k0} {\k19}the{\k0} {\k71}Whitechapel{\k0} {\k58}Vigilance{\k0} {\k71}Committee,{\k0} {\k19}led
+Dialogue: 0,0:02:36.65,0:02:38.19,Caption,,0,0,0,,{\k13}by{\k0} {\k45}builder{\k0} {\k39}George{\k0} {\k58}Lusk.
+Dialogue: 0,0:02:38.19,0:02:40.70,Caption,,0,0,0,,{\k26}They{\k0} {\k58}organised{\k0} {\k32}their{\k0} {\k19}own{\k0} {\k39}street{\k0} {\k58}patrols,{\k0} {\k19}and
+Dialogue: 0,0:02:40.70,0:02:42.83,Caption,,0,0,0,,{\k32}urged{\k0} {\k19}the{\k0} {\k64}government{\k0} {\k13}to{\k0} {\k32}offer{\k0} {\k13}a{\k0} {\k39}reward
+Dialogue: 0,0:02:42.83,0:02:43.92,Caption,,0,0,0,,{\k19}for{\k0} {\k19}the{\k0} {\k71}killer.
+Dialogue: 0,0:02:43.92,0:02:46.69,Caption,,0,0,0,,{\k19}The{\k0} {\k26}Home{\k0} {\k39}Office{\k0} {\k64}declined,{\k0} {\k39}though{\k0} {\k45}private{\k0} {\k45}rewards
+Dialogue: 0,0:02:46.69,0:02:47.72,Caption,,0,0,0,,{\k26}were{\k0} {\k77}offered.
+Dialogue: 0,0:02:47.72,0:02:50.87,Caption,,0,0,0,,{\k45}Letters{\k0} {\k39}poured{\k0} {\k26}into{\k0} {\k64}newspapers{\k0} {\k19}and{\k0} {\k39}police{\k0} {\k84}stations.
+Dialogue: 0,0:02:50.87,0:02:53.38,Caption,,0,0,0,,{\k13}On{\k0} {\k19}the{\k0} {\k84}twenty-seventh{\k0} {\k13}of{\k0} {\k71}September,{\k0} {\k13}a{\k0} {\k39}letter
+Dialogue: 0,0:02:53.38,0:02:56.09,Caption,,0,0,0,,{\k32}dated{\k0} {\k19}the{\k0} {\k84}twenty-fifth,{\k0} {\k38}signed{\k0} {\k26}Jack{\k0} {\k19}the{\k0} {\k52}Ripper,
+Dialogue: 0,0:02:56.09,0:02:58.01,Caption,,0,0,0,,{\k45}reached{\k0} {\k13}a{\k0} {\k39}London{\k0} {\k26}news{\k0} {\k71}agency.
+Dialogue: 0,0:02:58.01,0:02:59.37,Caption,,0,0,0,,{\k13}It{\k0} {\k19}was{\k0} {\k19}the{\k0} {\k32}first{\k0} {\k19}use{\k0} {\k13}of{\k0} {\k19}the
+Dialogue: 0,0:02:59.37,0:03:01.36,Caption,,0,0,0,,{\k26}name{\k0} {\k26}that{\k0} {\k32}would{\k0} {\k39}define{\k0} {\k19}the{\k0} {\k58}case.
+Dialogue: 0,0:03:01.36,0:03:03.74,Caption,,0,0,0,,{\k13}On{\k0} {\k19}the{\k0} {\k58}sixteenth{\k0} {\k13}of{\k0} {\k58}October,{\k0} {\k26}Lusk{\k0} {\k51}received
+Dialogue: 0,0:03:03.74,0:03:05.87,Caption,,0,0,0,,{\k13}a{\k0} {\k39}parcel{\k0} {\k64}containing{\k0} {\k26}half{\k0} {\k13}a{\k0} {\k39}kidney{\k0} {\k19}and
+Dialogue: 0,0:03:05.87,0:03:07.86,Caption,,0,0,0,,{\k13}a{\k0} {\k26}note{\k0} {\k58}beginning{\k0} {\k26}with{\k0} {\k19}the{\k0} {\k32}words{\k0} {\k26}From
+Dialogue: 0,0:03:07.86,0:03:08.44,Caption,,0,0,0,,{\k58}Hell.
+Dialogue: 0,0:03:08.44,0:03:10.69,Caption,,0,0,0,,{\k45}Doctors{\k0} {\k58}disagreed{\k0} {\k13}on{\k0} {\k45}whether{\k0} {\k13}it{\k0} {\k26}came{\k0} {\k26}from
+Dialogue: 0,0:03:10.69,0:03:12.56,Caption,,0,0,0,,{\k19}one{\k0} {\k13}of{\k0} {\k19}the{\k0} {\k58}victims,{\k0} {\k19}and{\k0} {\k19}the{\k0} {\k39}letter
+Dialogue: 0,0:03:12.56,0:03:14.49,Caption,,0,0,0,,{\k19}has{\k0} {\k32}never{\k0} {\k26}been{\k0} {\k38}proved{\k0} {\k77}genuine.
+Dialogue: 0,0:03:14.49,0:03:16.68,Caption,,0,0,0,,{\k26}Many{\k0} {\k45}experts{\k0} {\k45}believe{\k0} {\k26}most{\k0} {\k13}of{\k0} {\k19}the{\k0} {\k45}letters
+Dialogue: 0,0:03:16.68,0:03:19.32,Caption,,0,0,0,,{\k26}were{\k0} {\k51}hoaxes,{\k0} {\k45}written{\k0} {\k13}by{\k0} {\k71}journalists{\k0} {\k13}or{\k0} {\k45}members
+Dialogue: 0,0:03:19.32,0:03:20.35,Caption,,0,0,0,,{\k13}of{\k0} {\k19}the{\k0} {\k71}public.
+Dialogue: 0,0:03:20.35,0:03:22.54,Caption,,0,0,0,,{\k45}Whether{\k0} {\k19}any{\k0} {\k26}came{\k0} {\k26}from{\k0} {\k19}the{\k0} {\k39}killer{\k0} {\k45}remains
+Dialogue: 0,0:03:22.54,0:03:23.44,Caption,,0,0,0,,{\k90}uncertain.
+Dialogue: 0,0:03:23.44,0:03:25.56,Caption,,0,0,0,,{\k39}Public{\k0} {\k51}pressure{\k0} {\k39}forced{\k0} {\k13}a{\k0} {\k71}change.
+Dialogue: 0,0:03:25.56,0:03:27.43,Caption,,0,0,0,,{\k13}On{\k0} {\k19}the{\k0} {\k38}eighth{\k0} {\k13}of{\k0} {\k64}November,{\k0} {\k19}the{\k0} {\k19}day
+Dialogue: 0,0:03:27.43,0:03:30.65,Caption,,0,0,0,,{\k39}before{\k0} {\k39}Kelly's{\k0} {\k51}murder,{\k0} {\k77}Commissioner{\k0} {\k39}Warren{\k0} {\k64}resigned,{\k0} {\k13}in
+Dialogue: 0,0:03:30.65,0:03:32.90,Caption,,0,0,0,,{\k26}part{\k0} {\k45}because{\k0} {\k13}of{\k0} {\k58}criticism{\k0} {\k13}of{\k0} {\k19}the{\k0} {\k51}handling
+Dialogue: 0,0:03:32.90,0:03:33.80,Caption,,0,0,0,,{\k13}of{\k0} {\k19}the{\k0} {\k58}case.
+Dialogue: 0,0:03:33.80,0:03:35.73,Caption,,0,0,0,,{\k19}The{\k0} {\k52}evidence{\k0} {\k13}at{\k0} {\k26}each{\k0} {\k39}murder{\k0} {\k26}site{\k0} {\k19}was
+Dialogue: 0,0:03:35.73,0:03:36.50,Caption,,0,0,0,,{\k77}limited.
+Dialogue: 0,0:03:36.50,0:03:38.82,Caption,,0,0,0,,{\k32}There{\k0} {\k26}were{\k0} {\k13}no{\k0} {\k77}fingerprints{\k0} {\k26}used{\k0} {\k13}in{\k0} {\k45}British
+Dialogue: 0,0:03:38.82,0:03:40.94,Caption,,0,0,0,,{\k39}police{\k0} {\k26}work{\k0} {\k32}yet,{\k0} {\k13}no{\k0} {\k32}blood{\k0} {\k51}typing,{\k0} {\k19}and
+Dialogue: 0,0:03:40.94,0:03:42.81,Caption,,0,0,0,,{\k19}few{\k0} {\k71}photographs{\k0} {\k13}of{\k0} {\k19}the{\k0} {\k64}sites.
+Dialogue: 0,0:03:42.81,0:03:45.12,Caption,,0,0,0,,{\k19}The{\k0} {\k45}doctors'{\k0} {\k45}reports{\k0} {\k19}are{\k0} {\k19}the{\k0} {\k26}main{\k0} {\k58}surviving
+Dialogue: 0,0:03:45.12,0:03:45.90,Caption,,0,0,0,,{\k77}records.
+Dialogue: 0,0:03:45.90,0:03:48.47,Caption,,0,0,0,,{\k19}The{\k0} {\k45}medical{\k0} {\k58}examiners{\k0} {\k58}disagreed{\k0} {\k32}about{\k0} {\k26}what{\k0} {\k19}the
+Dialogue: 0,0:03:48.47,0:03:49.44,Caption,,0,0,0,,{\k39}killer{\k0} {\k58}knew.
+Dialogue: 0,0:03:49.44,0:03:51.88,Caption,,0,0,0,,{\k26}Some{\k0} {\k26}said{\k0} {\k19}the{\k0} {\k26}cuts{\k0} {\k39}showed{\k0} {\k64}anatomical{\k0} {\k45}skill,
+Dialogue: 0,0:03:51.88,0:03:53.75,Caption,,0,0,0,,{\k19}and{\k0} {\k39}others{\k0} {\k26}said{\k0} {\k19}the{\k0} {\k39}killer{\k0} {\k19}had{\k0} {\k26}only
+Dialogue: 0,0:03:53.75,0:03:56.39,Caption,,0,0,0,,{\k19}the{\k0} {\k58}knowledge{\k0} {\k13}of{\k0} {\k13}a{\k0} {\k45}butcher{\k0} {\k13}or{\k0} {\k103}slaughterer.
+Dialogue: 0,0:03:56.39,0:03:58.96,Caption,,0,0,0,,{\k26}This{\k0} {\k77}disagreement{\k0} {\k19}has{\k0} {\k32}never{\k0} {\k26}been{\k0} {\k77}settled.
+Dialogue: 0,0:03:58.96,0:04:01.34,Caption,,0,0,0,,{\k45}Witness{\k0} {\k64}statements{\k0} {\k19}are{\k0} {\k109}inconsistent.
+Dialogue: 0,0:04:01.34,0:04:03.98,Caption,,0,0,0,,{\k45}Several{\k0} {\k39}people{\k0} {\k52}reported{\k0} {\k39}seeing{\k0} {\k45}victims{\k0} {\k26}with{\k0} {\k19}men
+Dialogue: 0,0:04:03.98,0:04:06.62,Caption,,0,0,0,,{\k45}shortly{\k0} {\k39}before{\k0} {\k26}they{\k0} {\k39}died,{\k0} {\k19}but{\k0} {\k19}the{\k0} {\k77}descriptions
+Dialogue: 0,0:04:06.62,0:04:09.13,Caption,,0,0,0,,{\k51}varied,{\k0} {\k19}and{\k0} {\k26}some{\k0} {\k58}witnesses{\k0} {\k26}were{\k0} {\k19}not{\k0} {\k51}believed
+Dialogue: 0,0:04:09.13,0:04:10.42,Caption,,0,0,0,,{\k13}or{\k0} {\k26}were{\k0} {\k19}not{\k0} {\k71}called.
+Dialogue: 0,0:04:10.42,0:04:12.80,Caption,,0,0,0,,{\k19}The{\k0} {\k52}Goulston{\k0} {\k39}Street{\k0} {\k45}message{\k0} {\k32}could{\k0} {\k26}have{\k0} {\k26}been
+Dialogue: 0,0:04:12.80,0:04:14.79,Caption,,0,0,0,,{\k13}a{\k0} {\k26}clue{\k0} {\k13}to{\k0} {\k19}the{\k0} {\k45}killer's{\k0} {\k84}identity.
+Dialogue: 0,0:04:14.79,0:04:16.85,Caption,,0,0,0,,{\k13}It{\k0} {\k19}was{\k0} {\k32}never{\k0} {\k90}photographed,{\k0} {\k19}and{\k0} {\k13}no{\k0} {\k19}one
+Dialogue: 0,0:04:16.85,0:04:19.04,Caption,,0,0,0,,{\k19}can{\k0} {\k13}be{\k0} {\k45}certain{\k0} {\k45}exactly{\k0} {\k26}what{\k0} {\k13}it{\k0} {\k58}said.
+Dialogue: 0,0:04:19.04,0:04:20.91,Caption,,0,0,0,,{\k19}Its{\k0} {\k45}erasure{\k0} {\k45}remains{\k0} {\k19}one{\k0} {\k13}of{\k0} {\k19}the{\k0} {\k26}most
+Dialogue: 0,0:04:20.91,0:04:23.61,Caption,,0,0,0,,{\k64}criticised{\k0} {\k58}decisions{\k0} {\k13}of{\k0} {\k19}the{\k0} {\k116}investigation.
+Dialogue: 0,0:04:23.61,0:04:25.80,Caption,,0,0,0,,{\k19}The{\k0} {\k58}best-known{\k0} {\k45}suspect{\k0} {\k26}list{\k0} {\k32}comes{\k0} {\k26}from{\k0} {\k13}a
+Dialogue: 0,0:04:25.80,0:04:28.50,Caption,,0,0,0,,{\k64}memorandum{\k0} {\k45}written{\k0} {\k13}in{\k0} {\k51}eighteen{\k0} {\k65}ninety-four{\k0} {\k13}by{\k0} {\k19}Sir
+Dialogue: 0,0:04:28.50,0:04:30.95,Caption,,0,0,0,,{\k51}Melville{\k0} {\k77}Macnaghten,{\k0} {\k19}who{\k0} {\k32}named{\k0} {\k32}three{\k0} {\k32}men:
+Dialogue: 0,0:04:30.95,0:04:34.23,Caption,,0,0,0,,{\k51}Montague{\k0} {\k51}Druitt,{\k0} {\k32}Aaron{\k0} {\k58}Kosminski{\k0} {\k19}and{\k0} {\k45}Michael{\k0} {\k71}Ostrog.
+Dialogue: 0,0:04:34.23,0:04:36.16,Caption,,0,0,0,,{\k13}He{\k0} {\k32}wrote{\k0} {\k13}it{\k0} {\k32}years{\k0} {\k32}after{\k0} {\k19}the{\k0} {\k51}events,
+Dialogue: 0,0:04:36.16,0:04:37.96,Caption,,0,0,0,,{\k19}and{\k0} {\k19}his{\k0} {\k45}sources{\k0} {\k19}are{\k0} {\k77}unclear.
+Dialogue: 0,0:04:37.96,0:04:40.41,Caption,,0,0,0,,{\k51}Montague{\k0} {\k39}Druitt{\k0} {\k19}was{\k0} {\k13}a{\k0} {\k58}barrister{\k0} {\k19}and{\k0} {\k45}teacher
+Dialogue: 0,0:04:40.41,0:04:42.21,Caption,,0,0,0,,{\k32}whose{\k0} {\k26}body{\k0} {\k19}was{\k0} {\k32}found{\k0} {\k13}in{\k0} {\k19}the{\k0} {\k39}Thames
+Dialogue: 0,0:04:42.21,0:04:44.40,Caption,,0,0,0,,{\k13}in{\k0} {\k51}December{\k0} {\k52}eighteen{\k0} {\k103}eighty-eight.
+Dialogue: 0,0:04:44.40,0:04:47.04,Caption,,0,0,0,,{\k64}Macnaghten{\k0} {\k52}believed{\k0} {\k19}his{\k0} {\k32}death{\k0} {\k32}meant{\k0} {\k19}the{\k0} {\k45}murders
+Dialogue: 0,0:04:47.04,0:04:47.88,Caption,,0,0,0,,{\k19}had{\k0} {\k64}ended.
+Dialogue: 0,0:04:47.88,0:04:49.68,Caption,,0,0,0,,{\k19}But{\k0} {\k32}there{\k0} {\k13}is{\k0} {\k13}no{\k0} {\k39}direct{\k0} {\k51}evidence{\k0} {\k13}he
+Dialogue: 0,0:04:49.68,0:04:51.54,Caption,,0,0,0,,{\k19}was{\k0} {\k13}in{\k0} {\k71}Whitechapel{\k0} {\k13}on{\k0} {\k19}the{\k0} {\k39}nights{\k0} {\k13}in
+Dialogue: 0,0:04:51.54,0:04:52.38,Caption,,0,0,0,,{\k84}question.
+Dialogue: 0,0:04:52.38,0:04:55.08,Caption,,0,0,0,,{\k32}Aaron{\k0} {\k58}Kosminski{\k0} {\k19}was{\k0} {\k13}a{\k0} {\k39}Polish{\k0} {\k39}Jewish{\k0} {\k71}hairdresser
+Dialogue: 0,0:04:55.08,0:04:57.40,Caption,,0,0,0,,{\k19}who{\k0} {\k32}lived{\k0} {\k13}in{\k0} {\k71}Whitechapel{\k0} {\k19}and{\k0} {\k19}was{\k0} {\k58}committed
+Dialogue: 0,0:04:57.40,0:04:59.59,Caption,,0,0,0,,{\k13}to{\k0} {\k13}an{\k0} {\k38}asylum{\k0} {\k13}in{\k0} {\k51}eighteen{\k0} {\k90}ninety-one.
+Dialogue: 0,0:04:59.59,0:05:01.90,Caption,,0,0,0,,{\k13}In{\k0} {\k39}twenty{\k0} {\k65}fourteen,{\k0} {\k13}a{\k0} {\k39}writer{\k0} {\k45}claimed{\k0} {\k19}DNA
+Dialogue: 0,0:05:01.90,0:05:03.90,Caption,,0,0,0,,{\k13}on{\k0} {\k13}a{\k0} {\k32}shawl{\k0} {\k39}linked{\k0} {\k13}to{\k0} {\k90}Kosminski.
+Dialogue: 0,0:05:03.90,0:05:06.28,Caption,,0,0,0,,{\k64}Scientists{\k0} {\k26}have{\k0} {\k51}disputed{\k0} {\k19}the{\k0} {\k39}method{\k0} {\k19}and{\k0} {\k19}the
+Dialogue: 0,0:05:06.28,0:05:07.50,Caption,,0,0,0,,{\k32}chain{\k0} {\k13}of{\k0} {\k77}custody.
+Dialogue: 0,0:05:07.50,0:05:10.01,Caption,,0,0,0,,{\k32}Other{\k0} {\k32}names{\k0} {\k26}have{\k0} {\k26}been{\k0} {\k19}put{\k0} {\k58}forward,{\k0} {\k58}including
+Dialogue: 0,0:05:10.01,0:05:12.59,Caption,,0,0,0,,{\k13}a{\k0} {\k64}travelling{\k0} {\k51}American{\k0} {\k51}doctor,{\k0} {\k13}a{\k0} {\k45}painter{\k0} {\k19}and
+Dialogue: 0,0:05:12.59,0:05:14.58,Caption,,0,0,0,,{\k45}members{\k0} {\k13}of{\k0} {\k19}the{\k0} {\k32}royal{\k0} {\k90}household.
+Dialogue: 0,0:05:14.58,0:05:16.90,Caption,,0,0,0,,{\k26}Most{\k0} {\k13}of{\k0} {\k32}these{\k0} {\k52}theories{\k0} {\k26}rely{\k0} {\k13}on{\k0} {\k71}coincidence
+Dialogue: 0,0:05:16.90,0:05:20.31,Caption,,0,0,0,,{\k19}and{\k0} {\k90}interpretation{\k0} {\k13}of{\k0} {\k58}letters,{\k0} {\k19}and{\k0} {\k77}professional{\k0} {\k64}historians
+Dialogue: 0,0:05:20.31,0:05:21.60,Caption,,0,0,0,,{\k13}do{\k0} {\k19}not{\k0} {\k39}accept{\k0} {\k58}them.
+Dialogue: 0,0:05:21.60,0:05:23.46,Caption,,0,0,0,,{\k45}Another{\k0} {\k26}view{\k0} {\k13}is{\k0} {\k26}that{\k0} {\k19}the{\k0} {\k39}Ripper{\k0} {\k19}was
+Dialogue: 0,0:05:23.46,0:05:25.85,Caption,,0,0,0,,{\k32}never{\k0} {\k64}identified{\k0} {\k45}because{\k0} {\k13}he{\k0} {\k19}was{\k0} {\k13}an{\k0} {\k51}ordinary
+Dialogue: 0,0:05:25.85,0:05:28.55,Caption,,0,0,0,,{\k32}local{\k0} {\k32}man,{\k0} {\k77}unremarkable{\k0} {\k39}enough{\k0} {\k13}to{\k0} {\k32}blend{\k0} {\k45}in.
+Dialogue: 0,0:05:28.55,0:05:30.35,Caption,,0,0,0,,{\k26}This{\k0} {\k26}fits{\k0} {\k19}the{\k0} {\k32}facts{\k0} {\k13}as{\k0} {\k45}known,{\k0} {\k19}but
+Dialogue: 0,0:05:30.35,0:05:32.35,Caption,,0,0,0,,{\k13}it{\k0} {\k26}also{\k0} {\k26}fits{\k0} {\k38}almost{\k0} {\k19}any{\k0} {\k77}suspect.
+Dialogue: 0,0:05:32.35,0:05:34.08,Caption,,0,0,0,,{\k26}What{\k0} {\k13}is{\k0} {\k45}settled{\k0} {\k13}is{\k0} {\k77}limited.
+Dialogue: 0,0:05:34.08,0:05:36.72,Caption,,0,0,0,,{\k26}Five{\k0} {\k32}women{\k0} {\k26}were{\k0} {\k51}murdered{\k0} {\k13}in{\k0} {\k71}Whitechapel{\k0} {\k45}between
+Dialogue: 0,0:05:36.72,0:05:39.88,Caption,,0,0,0,,{\k39}August{\k0} {\k19}and{\k0} {\k51}November{\k0} {\k52}eighteen{\k0} {\k84}eighty-eight,{\k0} {\k19}the{\k0} {\k51}killings
+Dialogue: 0,0:05:39.88,0:05:41.94,Caption,,0,0,0,,{\k45}stopped{\k0} {\k32}after{\k0} {\k26}Mary{\k0} {\k26}Jane{\k0} {\k45}Kelly,{\k0} {\k19}and{\k0} {\k13}no
+Dialogue: 0,0:05:41.94,0:05:43.22,Caption,,0,0,0,,{\k19}one{\k0} {\k19}was{\k0} {\k90}convicted.
+Dialogue: 0,0:05:43.22,0:05:45.73,Caption,,0,0,0,,{\k39}Police{\k0} {\k32}files{\k0} {\k45}survive{\k0} {\k13}in{\k0} {\k19}the{\k0} {\k51}National{\k0} {\k52}Archives
+Dialogue: 0,0:05:45.73,0:05:48.76,Caption,,0,0,0,,{\k19}and{\k0} {\k19}the{\k0} {\k39}London{\k0} {\k77}Metropolitan{\k0} {\k64}Archives,{\k0} {\k19}and{\k0} {\k64}historians
+Dialogue: 0,0:05:48.76,0:05:50.30,Caption,,0,0,0,,{\k52}continue{\k0} {\k13}to{\k0} {\k32}study{\k0} {\k58}them.
+Dialogue: 0,0:05:50.30,0:05:52.62,Caption,,0,0,0,,{\k19}New{\k0} {\k39}claims{\k0} {\k38}appear{\k0} {\k71}regularly,{\k0} {\k19}but{\k0} {\k26}none{\k0} {\k19}has
+Dialogue: 0,0:05:52.62,0:05:55.06,Caption,,0,0,0,,{\k51}produced{\k0} {\k13}a{\k0} {\k39}result{\k0} {\k26}that{\k0} {\k45}experts{\k0} {\k71}accept.
+Dialogue: 0,0:05:55.06,0:05:57.06,Caption,,0,0,0,,{\k19}The{\k0} {\k52}identity{\k0} {\k13}of{\k0} {\k19}the{\k0} {\k38}Ripper{\k0} {\k19}has{\k0} {\k39}become
+Dialogue: 0,0:05:57.06,0:05:58.86,Caption,,0,0,0,,{\k19}one{\k0} {\k13}of{\k0} {\k19}the{\k0} {\k26}most{\k0} {\k45}studied{\k0} {\k45}puzzles{\k0} {\k13}in
+Dialogue: 0,0:05:58.86,0:06:01.44,Caption,,0,0,0,,{\k51}criminal{\k0} {\k58}history,{\k0} {\k19}and{\k0} {\k19}the{\k0} {\k39}public{\k0} {\k51}interest{\k0} {\k19}has
+Dialogue: 0,0:06:01.44,0:06:03.82,Caption,,0,0,0,,{\k39}shaped{\k0} {\k19}how{\k0} {\k19}the{\k0} {\k45}victims{\k0} {\k19}are{\k0} {\k97}remembered.
+Dialogue: 0,0:06:03.82,0:06:06.00,Caption,,0,0,0,,{\k52}Hundreds{\k0} {\k13}of{\k0} {\k45}books,{\k0} {\k32}plays{\k0} {\k19}and{\k0} {\k32}films{\k0} {\k26}have
+Dialogue: 0,0:06:06.00,0:06:07.61,Caption,,0,0,0,,{\k26}been{\k0} {\k26}made{\k0} {\k32}about{\k0} {\k19}the{\k0} {\k58}case.
+Dialogue: 0,0:06:07.61,0:06:09.74,Caption,,0,0,0,,{\k19}The{\k0} {\k26}five{\k0} {\k32}women{\k0} {\k19}had{\k0} {\k32}names{\k0} {\k19}and{\k0} {\k64}lives.
+Dialogue: 0,0:06:09.74,0:06:12.76,Caption,,0,0,0,,{\k26}Mary{\k0} {\k19}Ann{\k0} {\k58}Nichols,{\k0} {\k32}Annie{\k0} {\k58}Chapman,{\k0} {\k58}Elizabeth{\k0} {\k51}Stride,
+Dialogue: 0,0:06:12.76,0:06:15.27,Caption,,0,0,0,,{\k58}Catherine{\k0} {\k45}Eddowes{\k0} {\k19}and{\k0} {\k26}Mary{\k0} {\k26}Jane{\k0} {\k32}Kelly{\k0} {\k45}deserve
+Dialogue: 0,0:06:15.27,0:06:17.20,Caption,,0,0,0,,{\k13}to{\k0} {\k13}be{\k0} {\k64}remembered{\k0} {\k19}for{\k0} {\k19}who{\k0} {\k26}they{\k0} {\k39}were,
+Dialogue: 0,0:06:17.20,0:06:18.88,Caption,,0,0,0,,{\k19}not{\k0} {\k26}only{\k0} {\k19}for{\k0} {\k19}how{\k0} {\k26}they{\k0} {\k58}died.
+Dialogue: 0,0:06:18.88,0:06:20.87,Caption,,0,0,0,,{\k19}The{\k0} {\k39}Ripper{\k0} {\k19}has{\k0} {\k39}become{\k0} {\k13}a{\k0} {\k71}legend.
+Dialogue: 0,0:06:20.87,0:06:22.42,Caption,,0,0,0,,{\k19}The{\k0} {\k45}truth,{\k0} {\k13}if{\k0} {\k13}it{\k0} {\k19}can{\k0} {\k32}still{\k0} {\k13}be
+Dialogue: 0,0:06:22.42,0:06:24.22,Caption,,0,0,0,,{\k45}found,{\k0} {\k13}is{\k0} {\k13}in{\k0} {\k19}the{\k0} {\k58}records,{\k0} {\k19}not{\k0} {\k13}in
+Dialogue: 0,0:06:24.22,0:06:24.99,Caption,,0,0,0,,{\k19}the{\k0} {\k58}myth.

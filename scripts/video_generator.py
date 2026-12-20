@@ -34,7 +34,7 @@ VIDEO_PRESET = "medium"
 
 MAX_VIDEOS_PER_RUN = 1
 
-CAPTION_FORMAT_MARKER = "; ColdCaseCaptionFormat: steady-karaoke-v5"
+CAPTION_FORMAT_MARKER = "; ColdCaseCaptionFormat: steady-karaoke-v6"
 
 MUSIC_EXTENSIONS = {
     ".mp3", ".wav", ".m4a", ".aac", ".ogg", ".flac"
@@ -374,7 +374,7 @@ def generate_ass_file(caption_data, ass_path, width, height):
     }
 
     font_name = FONT_FAMILY_MAP.get(font_filename, font_path.stem)
-    font_size = int(style.get("font_size", 50))
+    font_size = int(round(int(style.get("font_size", 50)) * 1.05))
     bold_flag = -1 if style.get("bold", True) else 0
     italic_flag = -1 if style.get("italic", False) else 0
     uppercase = bool(style.get("uppercase", width < height))
@@ -389,14 +389,14 @@ def generate_ass_file(caption_data, ass_path, width, height):
         alignment = 1
         margin_l = 120
         margin_r = 360
-        margin_v = 85
+        margin_v = 115
         outline_width = max(3, int(style.get("outline_width", 3)))
         shadow = max(2, int(style.get("shadow", 2)))
     else:
         alignment = 2
         margin_l = 65
         margin_r = 65
-        margin_v = 500  # Raises Shorts captions slightly
+        margin_v = 560  # Raises Shorts captions slightly
         outline_width = max(8, int(style.get("outline_width", 10)))
         shadow = max(4, int(style.get("shadow", 5)))
 

@@ -5,13 +5,16 @@ import time
 import argparse
 from datetime import datetime, timezone
 from pathlib import Path
+from io import BytesIO
+
+from PIL import Image, ImageOps
 from story_data import get_story_files
 
 from google.auth.transport.requests import Request
 from google.oauth2.credentials import Credentials
 from google_auth_oauthlib.flow import InstalledAppFlow
 from googleapiclient.discovery import build
-from googleapiclient.http import MediaFileUpload
+from googleapiclient.http import MediaFileUpload, MediaIoBaseUpload
 from googleapiclient.errors import HttpError
 
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -31,6 +34,8 @@ CHUNK_SIZE = 8 * 1024 * 1024
 MAX_UPLOADS_PER_RUN = 1
 PROCESSING_POLL_INTERVAL = 10
 MAX_PROCESSING_WAIT_SECONDS = 600
+MAX_THUMBNAIL_BYTES = 1_900_000  # Keep safely below YouTube's 2 MB limit.
+THUMBNAIL_MAX_SIZE = (1280, 720)
 
 CATEGORY_IDS = {
     "film": "1",
@@ -171,7 +176,7 @@ def prepare_tags(tags):
 
 
 def find_thumbnail(story_output):
-    for filename in ("thumbnail.png", "thumbnail.jpg"):
+    for filename in ("thumbnail.png", "thumbnail.jpg", "thumbnail.jpeg"):
         thumbnail_path = story_output / filename
         if thumbnail_path.is_file():
             return thumbnail_path
@@ -179,25 +184,76 @@ def find_thumbnail(story_output):
     return None
 
 
-def upload_thumbnail(youtube, video_id, thumbnail_path):
-    mime_types = {
-        ".png": "image/png",
-        ".jpg": "image/jpeg"
-    }
-
+def prepare_thumbnail(thumbnail_path):
+    """Convert a thumbnail to JPEG and compress it below YouTube's 2 MB limit."""
     try:
-        mime_type = mime_types.get(thumbnail_path.suffix.lower())
+        with Image.open(thumbnail_path) as source:
+            image = ImageOps.exif_transpose(source).convert("RGB")
 
-        if mime_type is None:
-            print(
-                f"[THUMBNAIL ERROR] Unsupported thumbnail format: "
-                f"{thumbnail_path.name}"
+        # Keep the original aspect ratio and fit within YouTube's recommended size.
+        image.thumbnail(THUMBNAIL_MAX_SIZE, Image.Resampling.LANCZOS)
+
+        # Try progressively lower JPEG quality first.
+        for quality in (90, 85, 80, 75, 70, 65, 60, 55, 50, 45):
+            buffer = BytesIO()
+            image.save(
+                buffer,
+                format="JPEG",
+                quality=quality,
+                optimize=True,
+                progressive=True
             )
+            size = buffer.tell()
+            if size <= MAX_THUMBNAIL_BYTES:
+                buffer.seek(0)
+                print(
+                    f"[THUMBNAIL] Compressed {thumbnail_path.name}: "
+                    f"{size / 1024:.1f} KB (JPEG quality {quality})."
+                )
+                return buffer
+
+        # If quality reduction is not enough, reduce dimensions and retry.
+        while max(image.size) > 640:
+            new_size = (
+                max(1, int(image.width * 0.85)),
+                max(1, int(image.height * 0.85))
+            )
+            image = image.resize(new_size, Image.Resampling.LANCZOS)
+
+            for quality in (75, 65, 55, 45):
+                buffer = BytesIO()
+                image.save(
+                    buffer,
+                    format="JPEG",
+                    quality=quality,
+                    optimize=True,
+                    progressive=True
+                )
+                size = buffer.tell()
+                if size <= MAX_THUMBNAIL_BYTES:
+                    buffer.seek(0)
+                    print(
+                        f"[THUMBNAIL] Resized and compressed thumbnail: "
+                        f"{image.width}x{image.height}, {size / 1024:.1f} KB."
+                    )
+                    return buffer
+
+        raise ValueError("Could not compress thumbnail below the 1.9 MB safety limit.")
+
+    except Exception as e:
+        raise RuntimeError(f"Thumbnail preparation failed: {e}") from e
+
+
+def upload_thumbnail(youtube, video_id, thumbnail_path):
+    try:
+        if not thumbnail_path.is_file():
+            print(f"[THUMBNAIL ERROR] File not found: {thumbnail_path}")
             return False
 
-        media = MediaFileUpload(
-            str(thumbnail_path),
-            mimetype=mime_type,
+        thumbnail_buffer = prepare_thumbnail(thumbnail_path)
+        media = MediaIoBaseUpload(
+            thumbnail_buffer,
+            mimetype="image/jpeg",
             resumable=False
         )
 
@@ -205,9 +261,15 @@ def upload_thumbnail(youtube, video_id, thumbnail_path):
             videoId=video_id,
             media_body=media
         ).execute()
+
+        print(f"[THUMBNAIL] YouTube accepted thumbnail for {video_id}.")
         return True
+
+    except HttpError as e:
+        print(f"[THUMBNAIL ERROR] YouTube rejected thumbnail for {video_id}: {e}")
+        return False
     except Exception as e:
-        print(f"[THUMBNAIL ERROR] Could not upload thumbnail: {e}")
+        print(f"[THUMBNAIL ERROR] Could not upload thumbnail for {video_id}: {e}")
         return False
 
 

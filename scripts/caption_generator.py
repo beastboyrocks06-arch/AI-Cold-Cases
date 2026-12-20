@@ -141,8 +141,8 @@ def compute_caption_font_size(style_cfg, story_data, width, height):
     if is_long_form(story_data, width=width, height=height):
         return 46
 
-    # Larger, more readable Shorts captions (145–165 px)
-    return max(145, min(180, round(base_size)))
+    # Larger, more readable Shorts captions
+    return max(145, min(200, round(base_size)))
 
 def select_font(style_cfg=None, story_data=None, width=1080, height=1920):
     candidates = list(
