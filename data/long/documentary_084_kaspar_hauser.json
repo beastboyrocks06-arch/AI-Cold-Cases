@@ -477,12 +477,12 @@
   ],
   "voiceover_generated": true,
   "slides_generated": true,
-  "video_generated": true,
+  "video_generated": false,
   "uploaded": true,
-  "youtube_id": "vBOQnjtnsmc",
-  "video_url": "https://www.youtube.com/watch?v=vBOQnjtnsmc",
-  "uploaded_at": "2026-12-20T12:02:39.245561+00:00",
+  "youtube_id": "",
+  "video_url": "",
+  "uploaded_at": "",
   "captions_generated": true,
-  "thumbnail_uploaded": true,
-  "thumbnail_uploaded_at": "2026-12-20T12:03:22.672856+00:00"
+  "thumbnail_uploaded": false,
+  "thumbnail_uploaded_at": ""
 }
