@@ -18,7 +18,7 @@
       "image_prompt": "Wide shot of a snowy Norwegian valley at night with a glowing orb above dark pines, still air",
       "visual_spec": null,
       "duration": 5,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 2,
@@ -39,7 +39,7 @@
         "route": null
       },
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 3,
@@ -48,7 +48,7 @@
       "image_prompt": "Silhouette of a person standing in a snowy field watching a glowing ball of light, back view",
       "visual_spec": null,
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 4,
@@ -57,7 +57,7 @@
       "image_prompt": "Close-up of a single bright warm glow reflected in a frozen puddle, dark background",
       "visual_spec": null,
       "duration": 4,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 5,
@@ -66,7 +66,7 @@
       "image_prompt": "Wide shot of a small wooden hut with antennas on a snowy hillside at dusk",
       "visual_spec": null,
       "duration": 5,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 6,
@@ -75,7 +75,7 @@
       "image_prompt": "Extreme close-up of a camera lens reflecting a soft glowing orb, dark night",
       "visual_spec": null,
       "duration": 5,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 7,
@@ -84,7 +84,7 @@
       "image_prompt": "Close-up of a rough dark mineral rock with faint glittering specks, cold light",
       "visual_spec": null,
       "duration": 4,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 8,
@@ -93,7 +93,7 @@
       "image_prompt": "Low-angle shot of a distant winding road with a single pair of headlights in a dark valley",
       "visual_spec": null,
       "duration": 3,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 9,
@@ -102,11 +102,11 @@
       "image_prompt": "Distant lone silhouette beside a dark lake under a faint glowing sky, wide shot",
       "visual_spec": null,
       "duration": 4,
-      "image_generated": false
+      "image_generated": true
     }
   ],
   "voiceover_generated": false,
-  "slides_generated": false,
+  "slides_generated": true,
   "video_generated": false,
   "uploaded": false,
   "captions_generated": false,
