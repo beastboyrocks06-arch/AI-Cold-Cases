@@ -3,13 +3,32 @@
   "title": "129 Men Vanished in the Arctic",
   "description": "Sir John Franklin's 1845 Arctic expedition disappeared; both ships were found decades later.",
   "category": "mystery",
-  "aspect_ratio": "9:16",
+  "aspect_ratio": "16:9",
+  "map_style": "voyager",
   "voice": {
     "provider": "edge_tts",
     "name": "en-US-AndrewNeural",
     "rate": "+5%"
   },
   "characters": [],
+  "timeline_events": [
+    {
+      "year": "1845",
+      "label": "Sails from England"
+    },
+    {
+      "year": "1847",
+      "label": "Franklin dies; ships trapped"
+    },
+    {
+      "year": "2014",
+      "label": "HMS Erebus found"
+    },
+    {
+      "year": "2016",
+      "label": "HMS Terror found"
+    }
+  ],
   "scenes": [
     {
       "scene_id": 1,
@@ -17,6 +36,9 @@
       "visual_type": "ENVIRONMENT",
       "image_prompt": "Wide shot of two tall wooden sailing ships frozen in pack ice under a low pale sun, side view",
       "visual_spec": null,
+      "media_path": "output/mystery_franklin_expedition/Durand-brager-453.png",
+      "date_cues": [],
+      "place_cues": [],
       "duration": 5,
       "image_generated": true
     },
@@ -52,6 +74,27 @@
           ]
         ]
       },
+      "media_path": null,
+      "date_cues": [
+        {
+          "year": "1845",
+          "at_sec": 1.6,
+          "hold_sec": 3.2,
+          "scroll_sec": 1.1,
+          "zoom": 1.12
+        }
+      ],
+      "place_cues": [
+        {
+          "place": "King William Island",
+          "mode": "area",
+          "lat": 69.0,
+          "lon": -98.0,
+          "zoom": 4,
+          "at_sec": 0.4,
+          "hold_sec": 4.2
+        }
+      ],
       "duration": 5,
       "image_generated": true
     },
@@ -61,6 +104,9 @@
       "visual_type": "OBJECT",
       "image_prompt": "Close-up of wooden barrels and iron-banded crates stacked in a dim ship hold, lantern light",
       "visual_spec": null,
+      "media_path": "output/mystery_franklin_expedition/John_Franklin_1845.JPG",
+      "date_cues": [],
+      "place_cues": [],
       "duration": 4,
       "image_generated": true
     },
@@ -70,6 +116,19 @@
       "visual_type": "ENVIRONMENT",
       "image_prompt": "Low-angle shot of tall icebergs in dark Arctic water at twilight, distant ship masts barely visible",
       "visual_spec": null,
+      "media_path": null,
+      "date_cues": [],
+      "place_cues": [
+        {
+          "place": "Baffin Bay",
+          "mode": "area",
+          "lat": 73.5,
+          "lon": -67.5,
+          "zoom": 4,
+          "at_sec": 0.5,
+          "hold_sec": 3.5
+        }
+      ],
       "duration": 6,
       "image_generated": true
     },
@@ -79,6 +138,9 @@
       "visual_type": "EVIDENCE_CLOSEUP",
       "image_prompt": "Close-up of a small rusted metal canister half hidden between grey stones, frost on the rocks",
       "visual_spec": null,
+      "media_path": null,
+      "date_cues": [],
+      "place_cues": [],
       "duration": 5,
       "image_generated": true
     },
@@ -88,6 +150,17 @@
       "visual_type": "RECONSTRUCTION",
       "image_prompt": "Distant silhouettes of men in heavy coats dragging a wooden boat across a vast snowfield, grey sky",
       "visual_spec": null,
+      "media_path": "output/mystery_franklin_expedition/franklin-expedition.jpg",
+      "date_cues": [
+        {
+          "year": "1847",
+          "at_sec": 1.4,
+          "hold_sec": 3.8,
+          "scroll_sec": 1.1,
+          "zoom": 1.12
+        }
+      ],
+      "place_cues": [],
       "duration": 6,
       "image_generated": true
     },
@@ -97,6 +170,9 @@
       "visual_type": "ENVIRONMENT",
       "image_prompt": "Wide shot of a lone snow-covered ridge with a small cairn of stones, blowing snow, pale light",
       "visual_spec": null,
+      "media_path": null,
+      "date_cues": [],
+      "place_cues": [],
       "duration": 4,
       "image_generated": true
     },
@@ -106,6 +182,24 @@
       "visual_type": "OBJECT",
       "image_prompt": "Underwater shot of a ship's rusted anchor resting on a murky seabed, shafts of green light",
       "visual_spec": null,
+      "media_path": null,
+      "date_cues": [
+        {
+          "year": "2014",
+          "at_sec": 0.6,
+          "hold_sec": 2.4,
+          "scroll_sec": 0.9,
+          "zoom": 1.12
+        },
+        {
+          "year": "2016",
+          "at_sec": 3.1,
+          "hold_sec": 2.5,
+          "scroll_sec": 0.9,
+          "zoom": 1.12
+        }
+      ],
+      "place_cues": [],
       "duration": 6,
       "image_generated": true
     },
@@ -115,15 +209,18 @@
       "visual_type": "ENVIRONMENT",
       "image_prompt": "Aerial view of a frozen bay with a thin dark crack in the ice, bleak overcast",
       "visual_spec": null,
+      "media_path": null,
+      "date_cues": [],
+      "place_cues": [],
       "duration": 5,
       "image_generated": true
     }
   ],
   "voiceover_generated": true,
   "slides_generated": true,
-  "video_generated": false,
+  "video_generated": true,
   "uploaded": false,
-  "captions_generated": false,
+  "captions_generated": true,
   "youtube_id": null,
   "video_url": null,
   "uploaded_at": null

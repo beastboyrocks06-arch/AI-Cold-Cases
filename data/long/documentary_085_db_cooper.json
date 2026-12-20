@@ -45,6 +45,12 @@
       "Biography.com"
     ]
   },
+  "timeline_events": [
+    {
+      "year": "1971",
+      "label": "D.B. Cooper hijacks Flight 305 and disappears"
+    }
+  ],
   "scenes": [
     {
       "scene_id": 1,
@@ -76,6 +82,7 @@
       "image_prompt": "A dark forested mountain landscape in the Pacific Northwest at night, rain mist, wide aerial view.",
       "visual_spec": null,
       "archive_query": null,
+      "media_path": "output/documentary_085_db_cooper/CompositeB-FBI-1973.jpg",
       "duration": 10,
       "image_generated": true
     },
@@ -100,14 +107,12 @@
             "label": "Seattle",
             "lat": 47.45,
             "lon": -122.3
-          },
-          {
-            "label": "Reno",
-            "lat": 39.5,
-            "lon": -119.77
           }
         ],
-        "route": null
+        "route": [
+          [45.59, -122.6],
+          [47.45, -122.3]
+        ]
       },
       "archive_query": null,
       "duration": 15,
@@ -132,6 +137,7 @@
       "image_prompt": "A 1970s airport check-in hall with a long counter and few people, wide shot, warm light.",
       "visual_spec": null,
       "archive_query": null,
+      "media_path": "output/documentary_085_db_cooper/images (1).jpg",
       "duration": 13,
       "image_generated": true
     },
@@ -185,26 +191,16 @@
       "narration": "The plane took off again toward Mexico City, with a stop planned in Reno. Cooper told the crew to keep the plane low and slow, with the flaps down, and to leave the cabin door unlocked.",
       "visual_type": "TIMELINE",
       "image_prompt": "A vintage jet climbing into a dark sky at dusk, side view, runway lights below.",
-      "visual_spec": {
-        "events": [
-          {
-            "date": "1971-11-24",
-            "label": "14:50 leaves Portland"
-          },
-          {
-            "date": "1971-11-24",
-            "label": "Lands in Seattle, passengers released"
-          },
-          {
-            "date": "1971-11-24",
-            "label": "Leaves Seattle for Reno and Mexico"
-          },
-          {
-            "date": "1971-11-24",
-            "label": "Cooper jumps over southwest Washington"
-          }
-        ]
-      },
+      "visual_spec": null,
+      "date_cues": [
+        {
+          "year": "1971",
+          "at_sec": 0,
+          "hold_sec": 14,
+          "zoom": 1.05,
+          "scroll_sec": 1.0
+        }
+      ],
       "archive_query": null,
       "duration": 14,
       "image_generated": true
@@ -284,6 +280,7 @@
       "image_prompt": "A stack of old river sand layers in a cross-section, simple shapes, muted brown tones.",
       "visual_spec": null,
       "archive_query": null,
+      "media_path": "output/documentary_085_db_cooper/06132019_dbcooper_111235.webp",
       "duration": 20,
       "image_generated": true
     },
@@ -295,6 +292,7 @@
       "image_prompt": "A federal building exterior in grey light, plain stone facade, wide shot.",
       "visual_spec": null,
       "archive_query": null,
+      "media_path": "output/documentary_085_db_cooper/the-mystery-of-db-cooper-1.jpg",
       "duration": 13,
       "image_generated": true
     },
@@ -350,6 +348,7 @@
       "image_prompt": "A dark wet forest canopy under heavy rain, wide aerial view, grey light.",
       "visual_spec": null,
       "archive_query": null,
+      "media_path": "output/documentary_085_db_cooper/06132019_dbcooper_111235.webp",
       "duration": 16,
       "image_generated": true
     },
@@ -465,7 +464,7 @@
     }
   ],
   "voiceover_generated": true,
-  "slides_generated": true,
+  "slides_generated": false,
   "video_generated": false,
   "uploaded": false,
   "youtube_id": null,

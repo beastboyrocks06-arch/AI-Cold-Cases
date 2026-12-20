@@ -1,0 +1,773 @@
+{
+  "video_id": "mystery_franklin_expedition",
+  "width": 1920,
+  "height": 1080,
+  "style_name": "cinematic_documentary",
+  "font": {
+    "filename": "Lato-Bold.ttf",
+    "path": "D:\\Project\\AI-Cold-Cases\\fonts\\Lato-Bold.ttf"
+  },
+  "style": {
+    "mode": "long",
+    "base_font_size": 52,
+    "uppercase": false,
+    "base_color": "#F4F4F4",
+    "highlight_color": "#F5D98E",
+    "outline_color": "#0A0C10",
+    "outline_width": 3,
+    "shadow": 2,
+    "bold": false,
+    "italic": false,
+    "pop_effect": false,
+    "position": "lower_third",
+    "font_size": 46
+  },
+  "fingerprint": "4054d3a255fcaee2",
+  "caption_count": 22,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 2.285,
+      "text": "One hundred twenty-nine men sailed into the",
+      "words": [
+        {
+          "text": "One",
+          "start": 0.0,
+          "end": 0.19
+        },
+        {
+          "text": "hundred",
+          "start": 0.19,
+          "end": 0.635
+        },
+        {
+          "text": "twenty-nine",
+          "start": 0.635,
+          "end": 1.269
+        },
+        {
+          "text": "men",
+          "start": 1.269,
+          "end": 1.46
+        },
+        {
+          "text": "sailed",
+          "start": 1.46,
+          "end": 1.84
+        },
+        {
+          "text": "into",
+          "start": 1.84,
+          "end": 2.094
+        },
+        {
+          "text": "the",
+          "start": 2.094,
+          "end": 2.285
+        }
+      ]
+    },
+    {
+      "start": 2.285,
+      "end": 2.983,
+      "text": "Arctic.",
+      "words": [
+        {
+          "text": "Arctic.",
+          "start": 2.285,
+          "end": 2.983
+        }
+      ]
+    },
+    {
+      "start": 2.983,
+      "end": 4.188,
+      "text": "Not one came home.",
+      "words": [
+        {
+          "text": "Not",
+          "start": 2.983,
+          "end": 3.173
+        },
+        {
+          "text": "one",
+          "start": 3.173,
+          "end": 3.363
+        },
+        {
+          "text": "came",
+          "start": 3.363,
+          "end": 3.617
+        },
+        {
+          "text": "home.",
+          "start": 3.617,
+          "end": 4.188
+        }
+      ]
+    },
+    {
+      "start": 4.188,
+      "end": 6.473,
+      "text": "Sir John Franklin left England in eighteen",
+      "words": [
+        {
+          "text": "Sir",
+          "start": 4.188,
+          "end": 4.379
+        },
+        {
+          "text": "John",
+          "start": 4.379,
+          "end": 4.633
+        },
+        {
+          "text": "Franklin",
+          "start": 4.633,
+          "end": 5.14
+        },
+        {
+          "text": "left",
+          "start": 5.14,
+          "end": 5.394
+        },
+        {
+          "text": "England",
+          "start": 5.394,
+          "end": 5.838
+        },
+        {
+          "text": "in",
+          "start": 5.838,
+          "end": 5.965
+        },
+        {
+          "text": "eighteen",
+          "start": 5.965,
+          "end": 6.473
+        }
+      ]
+    },
+    {
+      "start": 6.473,
+      "end": 9.456,
+      "text": "forty-five, searching for the Northwest Passage.",
+      "words": [
+        {
+          "text": "forty-five,",
+          "start": 6.473,
+          "end": 7.171
+        },
+        {
+          "text": "searching",
+          "start": 7.171,
+          "end": 7.742
+        },
+        {
+          "text": "for",
+          "start": 7.742,
+          "end": 7.933
+        },
+        {
+          "text": "the",
+          "start": 7.933,
+          "end": 8.123
+        },
+        {
+          "text": "Northwest",
+          "start": 8.123,
+          "end": 8.694
+        },
+        {
+          "text": "Passage.",
+          "start": 8.694,
+          "end": 9.456
+        }
+      ]
+    },
+    {
+      "start": 9.456,
+      "end": 11.867,
+      "text": "His ships, Erebus and Terror, carried food",
+      "words": [
+        {
+          "text": "His",
+          "start": 9.456,
+          "end": 9.646
+        },
+        {
+          "text": "ships,",
+          "start": 9.646,
+          "end": 10.09
+        },
+        {
+          "text": "Erebus",
+          "start": 10.09,
+          "end": 10.471
+        },
+        {
+          "text": "and",
+          "start": 10.471,
+          "end": 10.661
+        },
+        {
+          "text": "Terror,",
+          "start": 10.661,
+          "end": 11.169
+        },
+        {
+          "text": "carried",
+          "start": 11.169,
+          "end": 11.613
+        },
+        {
+          "text": "food",
+          "start": 11.613,
+          "end": 11.867
+        }
+      ]
+    },
+    {
+      "start": 11.867,
+      "end": 13.009,
+      "text": "for three years.",
+      "words": [
+        {
+          "text": "for",
+          "start": 11.867,
+          "end": 12.058
+        },
+        {
+          "text": "three",
+          "start": 12.058,
+          "end": 12.375
+        },
+        {
+          "text": "years.",
+          "start": 12.375,
+          "end": 13.009
+        }
+      ]
+    },
+    {
+      "start": 13.009,
+      "end": 14.786,
+      "text": "Two whalers saw them in Baffin Bay",
+      "words": [
+        {
+          "text": "Two",
+          "start": 13.009,
+          "end": 13.2
+        },
+        {
+          "text": "whalers",
+          "start": 13.2,
+          "end": 13.644
+        },
+        {
+          "text": "saw",
+          "start": 13.644,
+          "end": 13.834
+        },
+        {
+          "text": "them",
+          "start": 13.834,
+          "end": 14.088
+        },
+        {
+          "text": "in",
+          "start": 14.088,
+          "end": 14.215
+        },
+        {
+          "text": "Baffin",
+          "start": 14.215,
+          "end": 14.596
+        },
+        {
+          "text": "Bay",
+          "start": 14.596,
+          "end": 14.786
+        }
+      ]
+    },
+    {
+      "start": 14.786,
+      "end": 15.484,
+      "text": "in July.",
+      "words": [
+        {
+          "text": "in",
+          "start": 14.786,
+          "end": 14.913
+        },
+        {
+          "text": "July.",
+          "start": 14.913,
+          "end": 15.484
+        }
+      ]
+    },
+    {
+      "start": 15.484,
+      "end": 17.452,
+      "text": "No European ever saw them again.",
+      "words": [
+        {
+          "text": "No",
+          "start": 15.484,
+          "end": 15.611
+        },
+        {
+          "text": "European",
+          "start": 15.611,
+          "end": 16.119
+        },
+        {
+          "text": "ever",
+          "start": 16.119,
+          "end": 16.373
+        },
+        {
+          "text": "saw",
+          "start": 16.373,
+          "end": 16.563
+        },
+        {
+          "text": "them",
+          "start": 16.563,
+          "end": 16.817
+        },
+        {
+          "text": "again.",
+          "start": 16.817,
+          "end": 17.452
+        }
+      ]
+    },
+    {
+      "start": 17.452,
+      "end": 19.609,
+      "text": "Years later, searchers found a note in",
+      "words": [
+        {
+          "text": "Years",
+          "start": 17.452,
+          "end": 17.769
+        },
+        {
+          "text": "later,",
+          "start": 17.769,
+          "end": 18.213
+        },
+        {
+          "text": "searchers",
+          "start": 18.213,
+          "end": 18.784
+        },
+        {
+          "text": "found",
+          "start": 18.784,
+          "end": 19.102
+        },
+        {
+          "text": "a",
+          "start": 19.102,
+          "end": 19.229
+        },
+        {
+          "text": "note",
+          "start": 19.229,
+          "end": 19.482
+        },
+        {
+          "text": "in",
+          "start": 19.482,
+          "end": 19.609
+        }
+      ]
+    },
+    {
+      "start": 19.609,
+      "end": 21.894,
+      "text": "a stone cairn on King William Island.",
+      "words": [
+        {
+          "text": "a",
+          "start": 19.609,
+          "end": 19.736
+        },
+        {
+          "text": "stone",
+          "start": 19.736,
+          "end": 20.054
+        },
+        {
+          "text": "cairn",
+          "start": 20.054,
+          "end": 20.371
+        },
+        {
+          "text": "on",
+          "start": 20.371,
+          "end": 20.498
+        },
+        {
+          "text": "King",
+          "start": 20.498,
+          "end": 20.752
+        },
+        {
+          "text": "William",
+          "start": 20.752,
+          "end": 21.196
+        },
+        {
+          "text": "Island.",
+          "start": 21.196,
+          "end": 21.894
+        }
+      ]
+    },
+    {
+      "start": 21.894,
+      "end": 23.861,
+      "text": "It said Franklin had died in eighteen",
+      "words": [
+        {
+          "text": "It",
+          "start": 21.894,
+          "end": 22.021
+        },
+        {
+          "text": "said",
+          "start": 22.021,
+          "end": 22.275
+        },
+        {
+          "text": "Franklin",
+          "start": 22.275,
+          "end": 22.782
+        },
+        {
+          "text": "had",
+          "start": 22.782,
+          "end": 22.973
+        },
+        {
+          "text": "died",
+          "start": 22.973,
+          "end": 23.227
+        },
+        {
+          "text": "in",
+          "start": 23.227,
+          "end": 23.354
+        },
+        {
+          "text": "eighteen",
+          "start": 23.354,
+          "end": 23.861
+        }
+      ]
+    },
+    {
+      "start": 23.861,
+      "end": 26.336,
+      "text": "forty-seven, and the crews had abandoned both",
+      "words": [
+        {
+          "text": "forty-seven,",
+          "start": 23.861,
+          "end": 24.623
+        },
+        {
+          "text": "and",
+          "start": 24.623,
+          "end": 24.813
+        },
+        {
+          "text": "the",
+          "start": 24.813,
+          "end": 25.004
+        },
+        {
+          "text": "crews",
+          "start": 25.004,
+          "end": 25.321
+        },
+        {
+          "text": "had",
+          "start": 25.321,
+          "end": 25.511
+        },
+        {
+          "text": "abandoned",
+          "start": 25.511,
+          "end": 26.082
+        },
+        {
+          "text": "both",
+          "start": 26.082,
+          "end": 26.336
+        }
+      ]
+    },
+    {
+      "start": 26.336,
+      "end": 26.971,
+      "text": "ships.",
+      "words": [
+        {
+          "text": "ships.",
+          "start": 26.336,
+          "end": 26.971
+        }
+      ]
+    },
+    {
+      "start": 26.971,
+      "end": 29.827,
+      "text": "Inuit accounts described starving men walking south",
+      "words": [
+        {
+          "text": "Inuit",
+          "start": 26.971,
+          "end": 27.288
+        },
+        {
+          "text": "accounts",
+          "start": 27.288,
+          "end": 27.796
+        },
+        {
+          "text": "described",
+          "start": 27.796,
+          "end": 28.367
+        },
+        {
+          "text": "starving",
+          "start": 28.367,
+          "end": 28.875
+        },
+        {
+          "text": "men",
+          "start": 28.875,
+          "end": 29.065
+        },
+        {
+          "text": "walking",
+          "start": 29.065,
+          "end": 29.509
+        },
+        {
+          "text": "south",
+          "start": 29.509,
+          "end": 29.827
+        }
+      ]
+    },
+    {
+      "start": 29.827,
+      "end": 30.905,
+      "text": "across the ice.",
+      "words": [
+        {
+          "text": "across",
+          "start": 29.827,
+          "end": 30.207
+        },
+        {
+          "text": "the",
+          "start": 30.207,
+          "end": 30.398
+        },
+        {
+          "text": "ice.",
+          "start": 30.398,
+          "end": 30.905
+        }
+      ]
+    },
+    {
+      "start": 30.905,
+      "end": 33.19,
+      "text": "Divers found Erebus in twenty fourteen and",
+      "words": [
+        {
+          "text": "Divers",
+          "start": 30.905,
+          "end": 31.286
+        },
+        {
+          "text": "found",
+          "start": 31.286,
+          "end": 31.603
+        },
+        {
+          "text": "Erebus",
+          "start": 31.603,
+          "end": 31.984
+        },
+        {
+          "text": "in",
+          "start": 31.984,
+          "end": 32.111
+        },
+        {
+          "text": "twenty",
+          "start": 32.111,
+          "end": 32.492
+        },
+        {
+          "text": "fourteen",
+          "start": 32.492,
+          "end": 33.0
+        },
+        {
+          "text": "and",
+          "start": 33.0,
+          "end": 33.19
+        }
+      ]
+    },
+    {
+      "start": 33.19,
+      "end": 35.602,
+      "text": "Terror in twenty sixteen, both preserved on",
+      "words": [
+        {
+          "text": "Terror",
+          "start": 33.19,
+          "end": 33.571
+        },
+        {
+          "text": "in",
+          "start": 33.571,
+          "end": 33.698
+        },
+        {
+          "text": "twenty",
+          "start": 33.698,
+          "end": 34.078
+        },
+        {
+          "text": "sixteen,",
+          "start": 34.078,
+          "end": 34.65
+        },
+        {
+          "text": "both",
+          "start": 34.65,
+          "end": 34.903
+        },
+        {
+          "text": "preserved",
+          "start": 34.903,
+          "end": 35.475
+        },
+        {
+          "text": "on",
+          "start": 35.475,
+          "end": 35.602
+        }
+      ]
+    },
+    {
+      "start": 35.602,
+      "end": 36.49,
+      "text": "the seabed.",
+      "words": [
+        {
+          "text": "the",
+          "start": 35.602,
+          "end": 35.792
+        },
+        {
+          "text": "seabed.",
+          "start": 35.792,
+          "end": 36.49
+        }
+      ]
+    },
+    {
+      "start": 36.49,
+      "end": 38.457,
+      "text": "Why the ships were deserted, and how",
+      "words": [
+        {
+          "text": "Why",
+          "start": 36.49,
+          "end": 36.68
+        },
+        {
+          "text": "the",
+          "start": 36.68,
+          "end": 36.871
+        },
+        {
+          "text": "ships",
+          "start": 36.871,
+          "end": 37.188
+        },
+        {
+          "text": "were",
+          "start": 37.188,
+          "end": 37.442
+        },
+        {
+          "text": "deserted,",
+          "start": 37.442,
+          "end": 38.076
+        },
+        {
+          "text": "and",
+          "start": 38.076,
+          "end": 38.267
+        },
+        {
+          "text": "how",
+          "start": 38.267,
+          "end": 38.457
+        }
+      ]
+    },
+    {
+      "start": 38.457,
+      "end": 40.488,
+      "text": "each man died, is still debated.",
+      "words": [
+        {
+          "text": "each",
+          "start": 38.457,
+          "end": 38.711
+        },
+        {
+          "text": "man",
+          "start": 38.711,
+          "end": 38.901
+        },
+        {
+          "text": "died,",
+          "start": 38.901,
+          "end": 39.282
+        },
+        {
+          "text": "is",
+          "start": 39.282,
+          "end": 39.409
+        },
+        {
+          "text": "still",
+          "start": 39.409,
+          "end": 39.726
+        },
+        {
+          "text": "debated.",
+          "start": 39.726,
+          "end": 40.488
+        }
+      ]
+    }
+  ]
+}

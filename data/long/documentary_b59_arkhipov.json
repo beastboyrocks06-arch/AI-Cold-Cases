@@ -1,3 +1,4 @@
+
 {
   "video_id": "documentary_b59_arkhipov",
   "title": "The Submarine That Almost Started World War III",
@@ -5,11 +6,24 @@
   "category": "documentary",
   "aspect_ratio": "16:9",
   "target_duration_minutes": 10,
-  "voice": {"provider": "edge_tts", "name": "en-US-AndrewNeural", "rate": "+5%"},
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
   "characters": [
-    {"name": "Vasili Arkhipov", "description": "a Soviet naval officer in a dark wool uniform and peaked cap, seen only from behind or as a silhouette in dim red light"},
-    {"name": "Soviet submarine B-59", "description": "a vintage Soviet diesel submarine, long black hull, low sail, riding low in dark water"},
-    {"name": "American destroyer", "description": "a vintage American navy destroyer, gray hull, tall mast, side view at sea"}
+    {
+      "name": "Vasili Arkhipov",
+      "description": "a Soviet naval officer in a dark wool uniform and peaked cap, seen only from behind or as a silhouette in dim red light"
+    },
+    {
+      "name": "Soviet submarine B-59",
+      "description": "a vintage Soviet diesel submarine, long black hull, low sail, riding low in dark water"
+    },
+    {
+      "name": "American destroyer",
+      "description": "a vintage American navy destroyer, gray hull, tall mast, side view at sea"
+    }
   ],
   "research_summary": {
     "mystery_type": "HISTORICAL_MYSTERY",
@@ -39,49 +53,477 @@
       "Future of Life Institute, Future of Life Award 2017"
     ]
   },
+  "timeline_events": [
+    {
+      "year": 1962,
+      "label": "Cuban Missile Crisis: U-2 discovery, naval quarantine and B-59 incident"
+    },
+    {
+      "year": 1998,
+      "label": "Vasili Arkhipov dies"
+    },
+    {
+      "year": 2002,
+      "label": "B-59 story becomes widely known at Havana conference"
+    },
+    {
+      "year": 2017,
+      "label": "Arkhipov receives the Future of Life Award posthumously"
+    }
+  ],
   "scenes": [
-    {"scene_id": 1, "chapter": "THE HOOK", "narration": "October twenty-seventh, nineteen sixty-two. Deep in the Atlantic, a Soviet submarine lies trapped beneath American warships. A nuclear torpedo is loaded in its tube, and by one officer's later account, the captain is ready to use it.", "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT", "image_prompt": "Dark open Atlantic ocean at dusk, heavy swell, a few distant gray ship silhouettes on the horizon, low clouds, tense quiet mood, wide shot.", "visual_spec": null, "archive_query": null, "duration": 15, "image_generated": false},
-    {"scene_id": 2, "chapter": "THE HOOK", "narration": "That torpedo carried a warhead reported at around ten kilotons, not far from the Hiroshima bomb. Fired at the American fleet, it could have set off the first nuclear exchange of the Cold War, from a submarine out of contact with Moscow.", "visual_type": "OBJECT", "image_prompt": "A single vintage torpedo resting in a cramped submarine torpedo room, steel racks around it, dim red emergency light, close-up from the side.", "visual_spec": null, "archive_query": null, "duration": 15, "image_generated": false},
-    {"scene_id": 3, "chapter": "THE HOOK", "narration": "One officer stood in the way. His name was Vasili Arkhipov. This film follows a single question: what really happened aboard submarine B fifty-nine, and how much depended on one man saying no?", "visual_type": "HISTORICAL_RECONSTRUCTION", "image_prompt": "A Soviet naval officer in a dark wool uniform and peaked cap, seen from behind as a silhouette, standing in a dim red-lit submarine corridor.", "visual_spec": null, "archive_query": null, "duration": 13, "image_generated": false},
-
-    {"scene_id": 4, "chapter": "THE BACKGROUND", "narration": "The Cold War had divided the world for seventeen years. On October fourteenth, an American U-2 spy plane photographed Soviet missile sites under construction in Cuba. Eight days later, President John F. Kennedy told the nation and announced a naval quarantine of the island.", "visual_type": "TIMELINE", "image_prompt": "A quiet wooden desk at night with a single lamp and an empty chair, warm light, wide shot.", "visual_spec": {"events": [{"date": "1962-10-14", "label": "U-2 photographs missile sites in Cuba"}, {"date": "1962-10-22", "label": "Kennedy announces quarantine"}, {"date": "1962-10-24", "label": "Quarantine begins"}]}, "archive_query": null, "duration": 17, "image_generated": false},
-    {"scene_id": 5, "chapter": "THE BACKGROUND", "narration": "Cuba lies about ninety miles from Florida. Soviet missiles there could reach American cities, and American warships now patrolled the approaches to the island, ready to stop and inspect any vessel heading for its ports.", "visual_type": "MAP", "image_prompt": "Aerial view of a tropical island coastline with turquoise water and white surf, late afternoon light, wide shot.", "visual_spec": {"highlight": ["Cuba", "United States: Florida"], "markers": [{"label": "Havana", "lat": 23.1, "lon": -82.4}, {"label": "Florida Keys", "lat": 24.6, "lon": -81.5}], "route": null}, "archive_query": null, "duration": 14, "image_generated": false},
-    {"scene_id": 6, "chapter": "THE BACKGROUND", "narration": "What Washington did not know was that Moscow had also sent four Foxtrot class submarines toward Cuba. They were named B four, B thirty-six, B fifty-nine and B one thirty. Each carried a single torpedo tipped with a nuclear warhead.", "visual_type": "SCIENTIFIC_DIAGRAM", "image_prompt": "Calm empty ocean surface at dusk, soft orange horizon, no ships, slow swell, wide shot.", "visual_spec": null, "archive_query": null, "duration": 15, "image_generated": false},
-    {"scene_id": 7, "chapter": "THE BACKGROUND", "narration": "Aboard B fifty-nine sat three men whose agreement mattered: Captain Valentin Savitsky, political officer Ivan Maslennikov, and Vasili Arkhipov, chief of staff of the submarine brigade. According to later accounts, firing the nuclear torpedo required all three to consent.", "visual_type": "HISTORICAL_RECONSTRUCTION", "image_prompt": "Three silhouetted Soviet naval officers in peaked caps standing close together in a narrow steel submarine compartment, dim red light, shot from behind.", "visual_spec": null, "archive_query": null, "duration": 15, "image_generated": false},
-    {"scene_id": 8, "chapter": "THE BACKGROUND", "narration": "Arkhipov had already faced the nuclear age once. In nineteen sixty-one he served aboard the submarine K nineteen when its reactor cooling system failed, and he was among the crew exposed to radiation. He survived.", "visual_type": "HISTORICAL_PHOTOGRAPH", "image_prompt": "A vintage Soviet submarine moored at a gray harbor pier under overcast sky, side view, non-authentic period-style reconstruction.", "visual_spec": null, "archive_query": "Soviet submarine K-19 1961 Hotel class photograph", "duration": 14, "image_generated": false},
-
-    {"scene_id": 9, "chapter": "WHAT HAPPENED", "narration": "That same Saturday, an American U-2 was shot down over Cuba, and its pilot, Major Rudolf Anderson, was killed. Washington and Moscow were closer to open conflict than at any point in the crisis.", "visual_type": "CINEMATIC_RECONSTRUCTION", "image_prompt": "A lone vintage high-altitude spy plane flying above bright white clouds, side view, thin contrail, harsh sunlight.", "visual_spec": null, "archive_query": null, "duration": 13, "image_generated": false},
-    {"scene_id": 10, "chapter": "WHAT HAPPENED", "narration": "Far out in the Atlantic, B fifty-nine ran submerged near the quarantine line. Deep underwater it could not receive radio signals, and the crew had heard no news from home for some time.", "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT", "image_prompt": "Dark green deep ocean water seen from below, faint shafts of light from the surface, drifting particles, silent and empty.", "visual_spec": null, "archive_query": null, "duration": 12, "image_generated": false},
-    {"scene_id": 11, "chapter": "WHAT HAPPENED", "narration": "American ships detected it. The carrier USS Randolph and its escorting destroyers tracked the submarine for hours, dropping small practice depth charges, a signal meant to force it to surface. Researchers say Moscow was told of this method, but the word never reached the submarines.", "visual_type": "HISTORICAL_RECONSTRUCTION", "image_prompt": "A vintage American navy destroyer, gray hull, tall mast, cutting through rough gray sea, side view, overcast sky.", "visual_spec": null, "archive_query": null, "duration": 16, "image_generated": false},
-    {"scene_id": 12, "chapter": "WHAT HAPPENED", "narration": "Conditions inside were punishing. The batteries were running low and the air conditioning had failed. Temperatures were reported above forty-five degrees Celsius, carbon dioxide was building, and crew members were collapsing from the heat and the foul air.", "visual_type": "EVIDENCE_CLOSEUP", "image_prompt": "Extreme close-up of a bare steel submarine wall dripping with condensation, rivets and pipes, sweaty humid air, dim red light.", "visual_spec": null, "archive_query": null, "duration": 15, "image_generated": false},
-    {"scene_id": 13, "chapter": "WHAT HAPPENED", "narration": "Captain Savitsky reportedly concluded that war had already begun. According to signals officer Vadim Orlov, he ordered the nuclear torpedo prepared for launch, and said the submarine would fight rather than be disgraced.", "visual_type": "OBJECT", "image_prompt": "A closed round torpedo tube hatch with heavy steel bolts in a submarine torpedo room, close-up, dim red light.", "visual_spec": null, "archive_query": null, "duration": 14, "image_generated": false},
-    {"scene_id": 14, "chapter": "WHAT HAPPENED", "narration": "Savitsky and Maslennikov, by this account, were ready to fire. Arkhipov was not. He argued against it, and the three men debated in the heat and the noise of the explosions outside the hull.", "visual_type": "HISTORICAL_RECONSTRUCTION", "image_prompt": "Two silhouetted Soviet naval officers facing a third officer shown from behind, in a narrow submarine control room, dim red light, medium shot.", "visual_spec": null, "archive_query": null, "duration": 14, "image_generated": false},
-    {"scene_id": 15, "chapter": "WHAT HAPPENED", "narration": "Arkhipov persuaded Savitsky to bring the submarine to the surface and wait for orders from Moscow. B fifty-nine rose into the open air, surrounded by American ships. The torpedo was never fired.", "visual_type": "CINEMATIC_RECONSTRUCTION", "image_prompt": "A vintage Soviet diesel submarine breaking the surface of dark water at night, spray and foam, side view, searchlight glow in the distance.", "visual_spec": null, "archive_query": null, "duration": 14, "image_generated": false},
-
-    {"scene_id": 16, "chapter": "THE INVESTIGATION", "narration": "The submarine lay on the surface while American sailors watched from their decks. Then B fifty-nine turned and headed home. The Americans had no idea how close it had come to using the nuclear torpedo.", "visual_type": "HISTORICAL_PHOTOGRAPH", "image_prompt": "A vintage Soviet diesel submarine riding low on a calm gray sea, three-quarter view, overcast, non-authentic period-style reconstruction.", "visual_spec": null, "archive_query": "Soviet Foxtrot class submarine surfaced Caribbean October 1962 US Navy photograph", "duration": 14, "image_generated": false},
-    {"scene_id": 17, "chapter": "THE INVESTIGATION", "narration": "The next day, October twenty-eighth, Soviet leader Nikita Khrushchev announced that the missiles in Cuba would be removed. The United States privately promised not to invade Cuba, and later withdrew its Jupiter missiles from Turkey.", "visual_type": "ARCHIVAL_DOCUMENT", "image_prompt": "A blank sheet of aged paper on a dark wooden desk beside a brass lamp, soft warm light, close-up from above at an angle.", "visual_spec": null, "archive_query": "Khrushchev message Kennedy October 28 1962 withdrawal of missiles Cuba", "duration": 15, "image_generated": false},
-    {"scene_id": 18, "chapter": "THE INVESTIGATION", "narration": "For decades, the submarine incident stayed buried. The crew of B fifty-nine went home, and according to Orlov, they were met with criticism rather than praise. What happened inside the boat was not made public.", "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT", "image_prompt": "An empty harbor pier at dawn with drifting mist, a distant dock crane, still gray water, wide shot.", "visual_spec": null, "archive_query": null, "duration": 14, "image_generated": false},
-    {"scene_id": 19, "chapter": "THE INVESTIGATION", "narration": "It surfaced in October two thousand two, at a conference in Havana marking forty years since the crisis. Historians from the National Security Archive joined former officials from the United States, the Soviet Union and Cuba.", "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT", "image_prompt": "Aerial view of the Havana coastline and seafront road at morning, old buildings, calm sea, soft golden light.", "visual_spec": null, "archive_query": null, "duration": 14, "image_generated": false},
-    {"scene_id": 20, "chapter": "THE INVESTIGATION", "narration": "There, Orlov described what happened aboard B fifty-nine. Thomas Blanton, director of the National Security Archive, later said that a man named Vasili Arkhipov had saved the world. That was a judgment, not a document.", "visual_type": "OBJECT", "image_prompt": "A single microphone on a long conference table with empty chairs, soft daylight from a window, close-up.", "visual_spec": null, "archive_query": null, "duration": 14, "image_generated": false},
-    {"scene_id": 21, "chapter": "THE INVESTIGATION", "narration": "Historian Svetlana Savranskaya later pieced the submarine's story together from Soviet records and interviews with crew members. The essentials held up. The exact words spoken in that argument remain uncertain.", "visual_type": "ARCHIVAL_DOCUMENT", "image_prompt": "A stack of unmarked cardboard archive folders on a metal shelf in a quiet records room, cool overhead light, close-up.", "visual_spec": null, "archive_query": "Soviet submarine B-59 1962 Savranskaya archive documents", "duration": 13, "image_generated": false},
-
-    {"scene_id": 22, "chapter": "THE EVIDENCE", "narration": "The central evidence is human testimony. Vadim Orlov was the signals intelligence officer on B fifty-nine, and his account is the main source for the argument over the torpedo. It shows the argument took place. No recording of it is known to exist.", "visual_type": "EVIDENCE_CLOSEUP", "image_prompt": "An elderly man's weathered hands folded on a wooden table, soft window light, shallow focus, close-up.", "visual_spec": null, "archive_query": null, "duration": 15, "image_generated": false},
-    {"scene_id": 23, "chapter": "THE EVIDENCE", "narration": "Orlov described the depth charges as the sound of sitting inside a metal barrel while someone beats it with a sledgehammer. That explains why the crew believed they were under attack. It does not prove what the captain truly intended.", "visual_type": "CINEMATIC_RECONSTRUCTION", "image_prompt": "Dark underwater view of a rippling shockwave and rising bubbles spreading through green water, from below, silent and tense.", "visual_spec": null, "archive_query": null, "duration": 15, "image_generated": false},
-    {"scene_id": 24, "chapter": "THE EVIDENCE", "narration": "Soviet records show each of the four submarines carried one nuclear-tipped torpedo. That is documented, not rumor. It proves the danger was real. It does not prove that any commander would have used it.", "visual_type": "COMPARISON_GRAPHIC", "image_prompt": "A quiet row of gray fog over a dark harbor at night, no ships, still water, wide shot.", "visual_spec": {"items": [{"label": "Submarines sent toward Cuba", "value": "four"}, {"label": "Nuclear torpedoes per submarine", "value": "one"}, {"label": "Reported torpedo yield", "value": "about 10 kilotons"}, {"label": "Hiroshima bomb", "value": "about 15 kilotons"}]}, "archive_query": null, "duration": 14, "image_generated": false},
-    {"scene_id": 25, "chapter": "THE EVIDENCE", "narration": "American naval accounts confirm the practice depth charges, and that the submarine was forced up. They show the pressure on the crew. But the ships did not know what the submarine carried, so their records say nothing about the argument inside.", "visual_type": "HISTORICAL_PHOTOGRAPH", "image_prompt": "A vintage aircraft carrier at sea seen from the side, flat gray deck, escort ship in the distance, overcast, non-authentic period-style reconstruction.", "visual_spec": null, "archive_query": "USS Randolph CVS-15 October 1962 Atlantic Soviet submarine", "duration": 15, "image_generated": false},
-    {"scene_id": 26, "chapter": "THE EVIDENCE", "narration": "Arkhipov's position is also documented. As chief of staff of the brigade, he held a senior staff role aboard the boat, which is why accounts say his consent carried weight. The record shows his role, not the words he used.", "visual_type": "HISTORICAL_RECONSTRUCTION", "image_prompt": "A Soviet naval officer in a dark wool uniform and peaked cap, seen from behind at a periscope, dim red light, medium shot.", "visual_spec": null, "archive_query": null, "duration": 14, "image_generated": false},
-
-    {"scene_id": 27, "chapter": "THE THEORIES", "narration": "The most widely told version holds that Arkhipov alone prevented nuclear war. Its support is Orlov's account and Blanton's judgment. Its weakness is that it leans heavily on one witness, and treats a single moment as the only barrier against catastrophe.", "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT", "image_prompt": "A single lit window glowing in a dark steel bulkhead at night, empty ocean beyond, wide shot, quiet tense mood.", "visual_spec": null, "archive_query": null, "duration": 15, "image_generated": false},
-    {"scene_id": 28, "chapter": "THE THEORIES", "narration": "A second view says the danger was real but overstated. Savitsky, exhausted and under attack, may have spoken in anger rather than in intent. Supporters note that no launch order was ever given. The weakness is that, by Orlov's account, the torpedo was being readied.", "visual_type": "OBJECT", "image_prompt": "A single bare light bulb glowing red in a steel submarine ceiling, close-up, shadows on riveted metal.", "visual_spec": null, "archive_query": null, "duration": 16, "image_generated": false},
-    {"scene_id": 29, "chapter": "THE THEORIES", "narration": "A third view looks beyond the submarine. A nuclear torpedo fired at a warship would not automatically have meant full nuclear war. But researchers caution that no one can know how Washington and Moscow would have responded in that moment.", "visual_type": "HISTORICAL_RECONSTRUCTION", "image_prompt": "A lone figure in a dark suit seen from behind, standing at a tall office window at night, city lights beyond, medium shot.", "visual_spec": null, "archive_query": null, "duration": 14, "image_generated": false},
-    {"scene_id": 30, "chapter": "THE THEORIES", "narration": "All three versions agree on the core facts. The torpedo existed, the submarine was under heavy pressure, and the order to fire was never given. They differ on how close the world came, and on who deserves credit.", "visual_type": "SCIENTIFIC_DIAGRAM", "image_prompt": "A calm ocean at first light, soft pink horizon, smooth water, no vessels, wide shot.", "visual_spec": null, "archive_query": null, "duration": 14, "image_generated": false},
-
-    {"scene_id": 31, "chapter": "WHAT WE KNOW TODAY", "narration": "What is settled: four Soviet submarines carried nuclear torpedoes, B fifty-nine was forced to surface under American pressure on October twenty-seventh, and the crisis ended the next day.", "visual_type": "TIMELINE", "image_prompt": "A quiet shoreline at dawn with gentle waves and soft mist, empty beach, wide shot.", "visual_spec": {"events": [{"date": "1962-10-27", "label": "B-59 forced to surface"}, {"date": "1962-10-28", "label": "Khrushchev announces missile removal"}, {"date": "1998-08-19", "label": "Arkhipov dies"}, {"date": "2002-10", "label": "Havana conference"}, {"date": "2017", "label": "Future of Life Award"}]}, "archive_query": null, "duration": 14, "image_generated": false},
-    {"scene_id": 32, "chapter": "WHAT WE KNOW TODAY", "narration": "What is not settled is how close the launch came, and what was said in that room. Arkhipov died on August nineteenth, nineteen ninety-eight, four years before his story became widely known.", "visual_type": "HISTORICAL_PHOTOGRAPH", "image_prompt": "A weathered naval officer's peaked cap resting on a wooden table beside a window, soft daylight, close-up, non-authentic period-style reconstruction.", "visual_spec": null, "archive_query": "Vasili Arkhipov Soviet naval officer portrait", "duration": 14, "image_generated": false},
-    {"scene_id": 33, "chapter": "WHAT WE KNOW TODAY", "narration": "In two thousand seventeen, the Future of Life Institute honored Arkhipov after his death with its Future of Life Award, and his family accepted it on his behalf.", "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT", "image_prompt": "A small empty stage with a single spotlight on a plain wooden podium, dark room, wide shot.", "visual_spec": null, "archive_query": null, "duration": 11, "image_generated": false},
-
-    {"scene_id": 34, "chapter": "THE CONCLUSION", "narration": "The Cuban Missile Crisis is usually told through presidents and premiers. B fifty-nine is a reminder that it was also lived by ordinary officers, in cramped steel rooms, deciding without orders and without certainty.", "visual_type": "CINEMATIC_RECONSTRUCTION", "image_prompt": "A narrow steel submarine corridor lit by a row of dim red lights, empty, receding into the distance, low angle.", "visual_spec": null, "archive_query": null, "duration": 14, "image_generated": false},
-    {"scene_id": 35, "chapter": "THE CONCLUSION", "narration": "On October twenty-seventh, nineteen sixty-two, the world did not end. The record cannot tell us exactly why. It can only tell us that at least one man, in that room, chose to wait.", "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT", "image_prompt": "A calm Atlantic sunrise, golden light on gentle waves, empty horizon, wide shot, peaceful and quiet.", "visual_spec": null, "archive_query": null, "duration": 13, "image_generated": false}
+    {
+      "scene_id": 1,
+      "chapter": "THE HOOK",
+      "narration": "October twenty-seventh, nineteen sixty-two. Deep in the Atlantic, a Soviet submarine lies trapped beneath American warships. A nuclear torpedo is loaded in its tube, and by one officer's later account, the captain is ready to use it.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Dark open Atlantic ocean at dusk, heavy swell, a few distant gray ship silhouettes on the horizon, low clouds, tense quiet mood, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false,
+      "media_path": "output/documentary_b59_arkhipov/Vasili_Arkhipov_(cropped).jpg"
+    },
+    {
+      "scene_id": 2,
+      "chapter": "THE HOOK",
+      "narration": "That torpedo carried a warhead reported at around ten kilotons, not far from the Hiroshima bomb. Fired at the American fleet, it could have set off the first nuclear exchange of the Cold War, from a submarine out of contact with Moscow.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A single vintage torpedo resting in a cramped submarine torpedo room, steel racks around it, dim red emergency light, close-up from the side.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 3,
+      "chapter": "THE HOOK",
+      "narration": "One officer stood in the way. His name was Vasili Arkhipov. This film follows a single question: what really happened aboard submarine B fifty-nine, and how much depended on one man saying no?",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A Soviet naval officer in a dark wool uniform and peaked cap, seen from behind as a silhouette, standing in a dim red-lit submarine corridor.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 4,
+      "chapter": "THE BACKGROUND",
+      "narration": "The Cold War had divided the world for seventeen years. On October fourteenth, an American U-2 spy plane photographed Soviet missile sites under construction in Cuba. Eight days later, President John F. Kennedy told the nation and announced a naval quarantine of the island.",
+      "visual_type": "TIMELINE",
+      "image_prompt": "A quiet wooden desk at night with a single lamp and an empty chair, warm light, wide shot.",
+      "visual_spec": null,
+      "date_cues": [
+        {
+          "year": 1962,
+          "at_sec": 0,
+          "hold_sec": 12
+        }
+      ],
+      "archive_query": null,
+      "duration": 17,
+      "image_generated": false
+    },
+    {
+      "scene_id": 5,
+      "chapter": "THE BACKGROUND",
+      "narration": "Cuba lies about ninety miles from Florida. Soviet missiles there could reach American cities, and American warships now patrolled the approaches to the island, ready to stop and inspect any vessel heading for its ports.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of a tropical island coastline with turquoise water and white surf, late afternoon light, wide shot.",
+      "visual_spec": {
+        "highlight": [
+          "Cuba",
+          "United States: Florida"
+        ],
+        "markers": [
+          {
+            "label": "Havana, Cuba",
+            "lat": 23.1,
+            "lon": -82.4
+          },
+          {
+            "label": "Florida Keys",
+            "lat": 24.6,
+            "lon": -81.5
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 6,
+      "chapter": "THE BACKGROUND",
+      "narration": "What Washington did not know was that Moscow had also sent four Foxtrot class submarines toward Cuba. They were named B four, B thirty-six, B fifty-nine and B one thirty. Each carried a single torpedo tipped with a nuclear warhead.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "Calm empty ocean surface at dusk, soft orange horizon, no ships, slow swell, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 7,
+      "chapter": "THE BACKGROUND",
+      "narration": "Aboard B fifty-nine sat three men whose agreement mattered: Captain Valentin Savitsky, political officer Ivan Maslennikov, and Vasili Arkhipov, chief of staff of the submarine brigade. According to later accounts, firing the nuclear torpedo required all three to consent.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Three silhouetted Soviet naval officers in peaked caps standing close together in a narrow steel submarine compartment, dim red light, shot from behind.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 8,
+      "chapter": "THE BACKGROUND",
+      "narration": "Arkhipov had already faced the nuclear age once. In nineteen sixty-one he served aboard the submarine K nineteen when its reactor cooling system failed, and he was among the crew exposed to radiation. He survived.",
+      "visual_type": "HISTORICAL_PHOTOGRAPH",
+      "image_prompt": "A vintage Soviet submarine moored at a gray harbor pier under overcast sky, side view, non-authentic period-style reconstruction.",
+      "visual_spec": null,
+      "archive_query": "Soviet submarine K-19 1961 Hotel class photograph",
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 9,
+      "chapter": "WHAT HAPPENED",
+      "narration": "That same Saturday, an American U-2 was shot down over Cuba, and its pilot, Major Rudolf Anderson, was killed. Washington and Moscow were closer to open conflict than at any point in the crisis.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "A lone vintage high-altitude spy plane flying above bright white clouds, side view, thin contrail, harsh sunlight.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 10,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Far out in the Atlantic, B fifty-nine ran submerged near the quarantine line. Deep underwater it could not receive radio signals, and the crew had heard no news from home for some time.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Dark green deep ocean water seen from below, faint shafts of light from the surface, drifting particles, silent and empty.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false
+    },
+    {
+      "scene_id": 11,
+      "chapter": "WHAT HAPPENED",
+      "narration": "American ships detected it. The carrier USS Randolph and its escorting destroyers tracked the submarine for hours, dropping small practice depth charges, a signal meant to force it to surface. Researchers say Moscow was told of this method, but the word never reached the submarines.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A vintage American navy destroyer, gray hull, tall mast, cutting through rough gray sea, side view, overcast sky.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 12,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Conditions inside were punishing. The batteries were running low and the air conditioning had failed. Temperatures were reported above forty-five degrees Celsius, carbon dioxide was building, and crew members were collapsing from the heat and the foul air.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Extreme close-up of a bare steel submarine wall dripping with condensation, rivets and pipes, sweaty humid air, dim red light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 13,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Captain Savitsky reportedly concluded that war had already begun. According to signals officer Vadim Orlov, he ordered the nuclear torpedo prepared for launch, and said the submarine would fight rather than be disgraced.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A closed round torpedo tube hatch with heavy steel bolts in a submarine torpedo room, close-up, dim red light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 14,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Savitsky and Maslennikov, by this account, were ready to fire. Arkhipov was not. He argued against it, and the three men debated in the heat and the noise of the explosions outside the hull.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Two silhouetted Soviet naval officers facing a third officer shown from behind, in a narrow submarine control room, dim red light, medium shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 15,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Arkhipov persuaded Savitsky to bring the submarine to the surface and wait for orders from Moscow. B fifty-nine rose into the open air, surrounded by American ships. The torpedo was never fired.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "A vintage Soviet diesel submarine breaking the surface of dark water at night, spray and foam, side view, searchlight glow in the distance.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 16,
+      "chapter": "THE INVESTIGATION",
+      "narration": "The submarine lay on the surface while American sailors watched from their decks. Then B fifty-nine turned and headed home. The Americans had no idea how close it had come to using the nuclear torpedo.",
+      "visual_type": "HISTORICAL_PHOTOGRAPH",
+      "image_prompt": "A vintage Soviet diesel submarine riding low on a calm gray sea, three-quarter view, overcast, non-authentic period-style reconstruction.",
+      "visual_spec": null,
+      "archive_query": "Soviet Foxtrot class submarine surfaced Caribbean October 1962 US Navy photograph",
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 17,
+      "chapter": "THE INVESTIGATION",
+      "narration": "The next day, October twenty-eighth, Soviet leader Nikita Khrushchev announced that the missiles in Cuba would be removed. The United States privately promised not to invade Cuba, and later withdrew its Jupiter missiles from Turkey.",
+      "visual_type": "ARCHIVAL_DOCUMENT",
+      "image_prompt": "A blank sheet of aged paper on a dark wooden desk beside a brass lamp, soft warm light, close-up from above at an angle.",
+      "visual_spec": null,
+      "archive_query": "Khrushchev message Kennedy October 28 1962 withdrawal of missiles Cuba",
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 18,
+      "chapter": "THE INVESTIGATION",
+      "narration": "For decades, the submarine incident stayed buried. The crew of B fifty-nine went home, and according to Orlov, they were met with criticism rather than praise. What happened inside the boat was not made public.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "An empty harbor pier at dawn with drifting mist, a distant dock crane, still gray water, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 19,
+      "chapter": "THE INVESTIGATION",
+      "narration": "It surfaced in October two thousand two, at a conference in Havana marking forty years since the crisis. Historians from the National Security Archive joined former officials from the United States, the Soviet Union and Cuba.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "Aerial view of the Havana coastline and seafront road at morning, old buildings, calm sea, soft golden light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 20,
+      "chapter": "THE INVESTIGATION",
+      "narration": "There, Orlov described what happened aboard B fifty-nine. Thomas Blanton, director of the National Security Archive, later said that a man named Vasili Arkhipov had saved the world. That was a judgment, not a document.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A single microphone on a long conference table with empty chairs, soft daylight from a window, close-up.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 21,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Historian Svetlana Savranskaya later pieced the submarine's story together from Soviet records and interviews with crew members. The essentials held up. The exact words spoken in that argument remain uncertain.",
+      "visual_type": "ARCHIVAL_DOCUMENT",
+      "image_prompt": "A stack of unmarked cardboard archive folders on a metal shelf in a quiet records room, cool overhead light, close-up.",
+      "visual_spec": null,
+      "archive_query": "Soviet submarine B-59 1962 Savranskaya archive documents",
+      "duration": 13,
+      "image_generated": false
+    },
+    {
+      "scene_id": 22,
+      "chapter": "THE EVIDENCE",
+      "narration": "The central evidence is human testimony. Vadim Orlov was the signals intelligence officer on B fifty-nine, and his account is the main source for the argument over the torpedo. It shows the argument took place. No recording of it is known to exist.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "An elderly man's weathered hands folded on a wooden table, soft window light, shallow focus, close-up.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 23,
+      "chapter": "THE EVIDENCE",
+      "narration": "Orlov described the depth charges as the sound of sitting inside a metal barrel while someone beats it with a sledgehammer. That explains why the crew believed they were under attack. It does not prove what the captain truly intended.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "Dark underwater view of a rippling shockwave and rising bubbles spreading through green water, from below, silent and tense.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 24,
+      "chapter": "THE EVIDENCE",
+      "narration": "Soviet records show each of the four submarines carried one nuclear-tipped torpedo. That is documented, not rumor. It proves the danger was real. It does not prove that any commander would have used it.",
+      "visual_type": "COMPARISON_GRAPHIC",
+      "image_prompt": "A quiet row of gray fog over a dark harbor at night, no ships, still water, wide shot.",
+      "visual_spec": {
+        "items": [
+          {
+            "label": "Submarines sent toward Cuba",
+            "value": "four"
+          },
+          {
+            "label": "Nuclear torpedoes per submarine",
+            "value": "one"
+          },
+          {
+            "label": "Reported torpedo yield",
+            "value": "about 10 kilotons"
+          },
+          {
+            "label": "Hiroshima bomb",
+            "value": "about 15 kilotons"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 25,
+      "chapter": "THE EVIDENCE",
+      "narration": "American naval accounts confirm the practice depth charges, and that the submarine was forced up. They show the pressure on the crew. But the ships did not know what the submarine carried, so their records say nothing about the argument inside.",
+      "visual_type": "HISTORICAL_PHOTOGRAPH",
+      "image_prompt": "A vintage aircraft carrier at sea seen from the side, flat gray deck, escort ship in the distance, overcast, non-authentic period-style reconstruction.",
+      "visual_spec": null,
+      "archive_query": "USS Randolph CVS-15 October 1962 Atlantic Soviet submarine",
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 26,
+      "chapter": "THE EVIDENCE",
+      "narration": "Arkhipov's position is also documented. As chief of staff of the brigade, he held a senior staff role aboard the boat, which is why accounts say his consent carried weight. The record shows his role, not the words he used.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A Soviet naval officer in a dark wool uniform and peaked cap, seen from behind at a periscope, dim red light, medium shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 27,
+      "chapter": "THE THEORIES",
+      "narration": "The most widely told version holds that Arkhipov alone prevented nuclear war. Its support is Orlov's account and Blanton's judgment. Its weakness is that it leans heavily on one witness, and treats a single moment as the only barrier against catastrophe.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A single lit window glowing in a dark steel bulkhead at night, empty ocean beyond, wide shot, quiet tense mood.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false
+    },
+    {
+      "scene_id": 28,
+      "chapter": "THE THEORIES",
+      "narration": "A second view says the danger was real but overstated. Savitsky, exhausted and under attack, may have spoken in anger rather than in intent. Supporters note that no launch order was ever given. The weakness is that, by Orlov's account, the torpedo was being readied.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A single bare light bulb glowing red in a steel submarine ceiling, close-up, shadows on riveted metal.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false
+    },
+    {
+      "scene_id": 29,
+      "chapter": "THE THEORIES",
+      "narration": "A third view looks beyond the submarine. A nuclear torpedo fired at a warship would not automatically have meant full nuclear war. But researchers caution that no one can know how Washington and Moscow would have responded in that moment.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A lone figure in a dark suit seen from behind, standing at a tall office window at night, city lights beyond, medium shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 30,
+      "chapter": "THE THEORIES",
+      "narration": "All three versions agree on the core facts. The torpedo existed, the submarine was under heavy pressure, and the order to fire was never given. They differ on how close the world came, and on who deserves credit.",
+      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "image_prompt": "A calm ocean at first light, soft pink horizon, smooth water, no vessels, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 31,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is settled: four Soviet submarines carried nuclear torpedoes, B fifty-nine was forced to surface under American pressure on October twenty-seventh, and the crisis ended the next day.",
+      "visual_type": "TIMELINE",
+      "image_prompt": "A quiet shoreline at dawn with gentle waves and soft mist, empty beach, wide shot.",
+      "visual_spec": null,
+      "date_cues": [
+        {
+          "year": 1962,
+          "at_sec": 0,
+          "hold_sec": 3
+        },
+        {
+          "year": 1998,
+          "at_sec": 4,
+          "hold_sec": 3
+        },
+        {
+          "year": 2002,
+          "at_sec": 8,
+          "hold_sec": 3
+        },
+        {
+          "year": 2017,
+          "at_sec": 11,
+          "hold_sec": 3
+        }
+      ],
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 32,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is not settled is how close the launch came, and what was said in that room. Arkhipov died on August nineteenth, nineteen ninety-eight, four years before his story became widely known.",
+      "visual_type": "HISTORICAL_PHOTOGRAPH",
+      "image_prompt": "A weathered naval officer's peaked cap resting on a wooden table beside a window, soft daylight, close-up, non-authentic period-style reconstruction.",
+      "visual_spec": null,
+      "archive_query": "Vasili Arkhipov Soviet naval officer portrait",
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 33,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "In two thousand seventeen, the Future of Life Institute honored Arkhipov after his death with its Future of Life Award, and his family accepted it on his behalf.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A small empty stage with a single spotlight on a plain wooden podium, dark room, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false
+    },
+    {
+      "scene_id": 34,
+      "chapter": "THE CONCLUSION",
+      "narration": "The Cuban Missile Crisis is usually told through presidents and premiers. B fifty-nine is a reminder that it was also lived by ordinary officers, in cramped steel rooms, deciding without orders and without certainty.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "A narrow steel submarine corridor lit by a row of dim red lights, empty, receding into the distance, low angle.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false
+    },
+    {
+      "scene_id": 35,
+      "chapter": "THE CONCLUSION",
+      "narration": "On October twenty-seventh, nineteen sixty-two, the world did not end. The record cannot tell us exactly why. It can only tell us that at least one man, in that room, chose to wait.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A calm Atlantic sunrise, golden light on gentle waves, empty horizon, wide shot, peaceful and quiet.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false
+    }
   ],
   "voiceover_generated": false,
   "slides_generated": false,
