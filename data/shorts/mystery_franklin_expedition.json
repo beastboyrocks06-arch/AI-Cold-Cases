@@ -3,7 +3,7 @@
   "title": "129 Men Vanished in the Arctic",
   "description": "Sir John Franklin's 1845 Arctic expedition disappeared; both ships were found decades later.",
   "category": "mystery",
-  "aspect_ratio": "16:9",
+  "aspect_ratio": "9:16",
   "map_style": "voyager",
   "voice": {
     "provider": "edge_tts",
@@ -218,10 +218,10 @@
   ],
   "voiceover_generated": true,
   "slides_generated": true,
-  "video_generated": true,
-  "uploaded": true,
-  "captions_generated": true,
-  "youtube_id": "m4jqL437AA4",
-  "video_url": "https://www.youtube.com/watch?v=m4jqL437AA4",
-  "uploaded_at": "2026-12-20T16:05:45.070149+00:00"
+  "video_generated": false,
+  "uploaded": false,
+  "captions_generated": false,
+  "youtube_id": "",
+  "video_url": "",
+  "uploaded_at": ""
 }
