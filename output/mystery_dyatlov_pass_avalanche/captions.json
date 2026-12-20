@@ -1,0 +1,948 @@
+{
+  "video_id": "mystery_dyatlov_pass_avalanche",
+  "width": 1080,
+  "height": 1920,
+  "style_name": "streamer_dynamic",
+  "font": {
+    "filename": "Bangers-Regular.ttf",
+    "path": "/home/runner/work/AI-Cold-Cases/AI-Cold-Cases/fonts/Bangers-Regular.ttf"
+  },
+  "style": {
+    "mode": "shorts",
+    "base_font_size": 200,
+    "uppercase": true,
+    "base_color": "#FFFFFF",
+    "highlight_color": "#18A0FB",
+    "outline_color": "#000000",
+    "outline_width": 9,
+    "shadow": 4,
+    "bold": false,
+    "italic": false,
+    "pop_effect": true,
+    "position": "lower_center",
+    "font_size": 180
+  },
+  "fingerprint": "af829e56936af587",
+  "caption_count": 37,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 1.13,
+      "text": "NINE HIKERS CUT THEIR",
+      "words": [
+        {
+          "text": "NINE",
+          "start": 0.0,
+          "end": 0.251
+        },
+        {
+          "text": "HIKERS",
+          "start": 0.251,
+          "end": 0.628
+        },
+        {
+          "text": "CUT",
+          "start": 0.628,
+          "end": 0.816
+        },
+        {
+          "text": "THEIR",
+          "start": 0.816,
+          "end": 1.13
+        }
+      ]
+    },
+    {
+      "start": 1.13,
+      "end": 1.947,
+      "text": "WAY OUT OF THEIR",
+      "words": [
+        {
+          "text": "WAY",
+          "start": 1.13,
+          "end": 1.319
+        },
+        {
+          "text": "OUT",
+          "start": 1.319,
+          "end": 1.507
+        },
+        {
+          "text": "OF",
+          "start": 1.507,
+          "end": 1.633
+        },
+        {
+          "text": "THEIR",
+          "start": 1.633,
+          "end": 1.947
+        }
+      ]
+    },
+    {
+      "start": 1.947,
+      "end": 2.952,
+      "text": "OWN TENT AT NIGHT,",
+      "words": [
+        {
+          "text": "OWN",
+          "start": 1.947,
+          "end": 2.135
+        },
+        {
+          "text": "TENT",
+          "start": 2.135,
+          "end": 2.386
+        },
+        {
+          "text": "AT",
+          "start": 2.386,
+          "end": 2.512
+        },
+        {
+          "text": "NIGHT,",
+          "start": 2.512,
+          "end": 2.952
+        }
+      ]
+    },
+    {
+      "start": 2.952,
+      "end": 3.705,
+      "text": "AND DIED IN THE",
+      "words": [
+        {
+          "text": "AND",
+          "start": 2.952,
+          "end": 3.14
+        },
+        {
+          "text": "DIED",
+          "start": 3.14,
+          "end": 3.391
+        },
+        {
+          "text": "IN",
+          "start": 3.391,
+          "end": 3.517
+        },
+        {
+          "text": "THE",
+          "start": 3.517,
+          "end": 3.705
+        }
+      ]
+    },
+    {
+      "start": 3.705,
+      "end": 4.27,
+      "text": "SNOW.",
+      "words": [
+        {
+          "text": "SNOW.",
+          "start": 3.705,
+          "end": 4.27
+        }
+      ]
+    },
+    {
+      "start": 4.27,
+      "end": 6.029,
+      "text": "URAL MOUNTAINS, SOVIET UNION,",
+      "words": [
+        {
+          "text": "URAL",
+          "start": 4.27,
+          "end": 4.522
+        },
+        {
+          "text": "MOUNTAINS,",
+          "start": 4.522,
+          "end": 5.212
+        },
+        {
+          "text": "SOVIET",
+          "start": 5.212,
+          "end": 5.589
+        },
+        {
+          "text": "UNION,",
+          "start": 5.589,
+          "end": 6.029
+        }
+      ]
+    },
+    {
+      "start": 6.029,
+      "end": 7.913,
+      "text": "FEBRUARY NINETEEN FIFTY-NINE.",
+      "words": [
+        {
+          "text": "FEBRUARY",
+          "start": 6.029,
+          "end": 6.531
+        },
+        {
+          "text": "NINETEEN",
+          "start": 6.531,
+          "end": 7.034
+        },
+        {
+          "text": "FIFTY-NINE.",
+          "start": 7.034,
+          "end": 7.913
+        }
+      ]
+    },
+    {
+      "start": 7.913,
+      "end": 9.169,
+      "text": "A GROUP OF EXPERIENCED",
+      "words": [
+        {
+          "text": "A",
+          "start": 7.913,
+          "end": 8.038
+        },
+        {
+          "text": "GROUP",
+          "start": 8.038,
+          "end": 8.352
+        },
+        {
+          "text": "OF",
+          "start": 8.352,
+          "end": 8.478
+        },
+        {
+          "text": "EXPERIENCED",
+          "start": 8.478,
+          "end": 9.169
+        }
+      ]
+    },
+    {
+      "start": 9.169,
+      "end": 10.111,
+      "text": "HIKERS LED BY IGOR",
+      "words": [
+        {
+          "text": "HIKERS",
+          "start": 9.169,
+          "end": 9.546
+        },
+        {
+          "text": "LED",
+          "start": 9.546,
+          "end": 9.734
+        },
+        {
+          "text": "BY",
+          "start": 9.734,
+          "end": 9.86
+        },
+        {
+          "text": "IGOR",
+          "start": 9.86,
+          "end": 10.111
+        }
+      ]
+    },
+    {
+      "start": 10.111,
+      "end": 10.864,
+      "text": "DYATLOV.",
+      "words": [
+        {
+          "text": "DYATLOV.",
+          "start": 10.111,
+          "end": 10.864
+        }
+      ]
+    },
+    {
+      "start": 10.864,
+      "end": 12.183,
+      "text": "SEARCH TEAMS FOUND THEIR",
+      "words": [
+        {
+          "text": "SEARCH",
+          "start": 10.864,
+          "end": 11.241
+        },
+        {
+          "text": "TEAMS",
+          "start": 11.241,
+          "end": 11.555
+        },
+        {
+          "text": "FOUND",
+          "start": 11.555,
+          "end": 11.869
+        },
+        {
+          "text": "THEIR",
+          "start": 11.869,
+          "end": 12.183
+        }
+      ]
+    },
+    {
+      "start": 12.183,
+      "end": 13.314,
+      "text": "TENT, TORN OPEN FROM",
+      "words": [
+        {
+          "text": "TENT,",
+          "start": 12.183,
+          "end": 12.56
+        },
+        {
+          "text": "TORN",
+          "start": 12.56,
+          "end": 12.811
+        },
+        {
+          "text": "OPEN",
+          "start": 12.811,
+          "end": 13.063
+        },
+        {
+          "text": "FROM",
+          "start": 13.063,
+          "end": 13.314
+        }
+      ]
+    },
+    {
+      "start": 13.314,
+      "end": 14.507,
+      "text": "THE INSIDE, WITH MOST",
+      "words": [
+        {
+          "text": "THE",
+          "start": 13.314,
+          "end": 13.502
+        },
+        {
+          "text": "INSIDE,",
+          "start": 13.502,
+          "end": 14.005
+        },
+        {
+          "text": "WITH",
+          "start": 14.005,
+          "end": 14.256
+        },
+        {
+          "text": "MOST",
+          "start": 14.256,
+          "end": 14.507
+        }
+      ]
+    },
+    {
+      "start": 14.507,
+      "end": 16.014,
+      "text": "BELONGINGS STILL IN IT.",
+      "words": [
+        {
+          "text": "BELONGINGS",
+          "start": 14.507,
+          "end": 15.135
+        },
+        {
+          "text": "STILL",
+          "start": 15.135,
+          "end": 15.449
+        },
+        {
+          "text": "IN",
+          "start": 15.449,
+          "end": 15.575
+        },
+        {
+          "text": "IT.",
+          "start": 15.575,
+          "end": 16.014
+        }
+      ]
+    },
+    {
+      "start": 16.014,
+      "end": 17.459,
+      "text": "FOOTPRINTS LED AWAY TOWARD",
+      "words": [
+        {
+          "text": "FOOTPRINTS",
+          "start": 16.014,
+          "end": 16.642
+        },
+        {
+          "text": "LED",
+          "start": 16.642,
+          "end": 16.831
+        },
+        {
+          "text": "AWAY",
+          "start": 16.831,
+          "end": 17.082
+        },
+        {
+          "text": "TOWARD",
+          "start": 17.082,
+          "end": 17.459
+        }
+      ]
+    },
+    {
+      "start": 17.459,
+      "end": 18.338,
+      "text": "THE FOREST.",
+      "words": [
+        {
+          "text": "THE",
+          "start": 17.459,
+          "end": 17.647
+        },
+        {
+          "text": "FOREST.",
+          "start": 17.647,
+          "end": 18.338
+        }
+      ]
+    },
+    {
+      "start": 18.338,
+      "end": 19.531,
+      "text": "SOME HIKERS WERE FOUND",
+      "words": [
+        {
+          "text": "SOME",
+          "start": 18.338,
+          "end": 18.589
+        },
+        {
+          "text": "HIKERS",
+          "start": 18.589,
+          "end": 18.966
+        },
+        {
+          "text": "WERE",
+          "start": 18.966,
+          "end": 19.217
+        },
+        {
+          "text": "FOUND",
+          "start": 19.217,
+          "end": 19.531
+        }
+      ]
+    },
+    {
+      "start": 19.531,
+      "end": 20.913,
+      "text": "BAREFOOT OR IN SOCKS.",
+      "words": [
+        {
+          "text": "BAREFOOT",
+          "start": 19.531,
+          "end": 20.033
+        },
+        {
+          "text": "OR",
+          "start": 20.033,
+          "end": 20.159
+        },
+        {
+          "text": "IN",
+          "start": 20.159,
+          "end": 20.285
+        },
+        {
+          "text": "SOCKS.",
+          "start": 20.285,
+          "end": 20.913
+        }
+      ]
+    },
+    {
+      "start": 20.913,
+      "end": 22.294,
+      "text": "THE SOVIET INQUIRY BLAMED",
+      "words": [
+        {
+          "text": "THE",
+          "start": 20.913,
+          "end": 21.101
+        },
+        {
+          "text": "SOVIET",
+          "start": 21.101,
+          "end": 21.478
+        },
+        {
+          "text": "INQUIRY",
+          "start": 21.478,
+          "end": 21.917
+        },
+        {
+          "text": "BLAMED",
+          "start": 21.917,
+          "end": 22.294
+        }
+      ]
+    },
+    {
+      "start": 22.294,
+      "end": 23.927,
+      "text": "A COMPELLING NATURAL FORCE,",
+      "words": [
+        {
+          "text": "A",
+          "start": 22.294,
+          "end": 22.42
+        },
+        {
+          "text": "COMPELLING",
+          "start": 22.42,
+          "end": 23.048
+        },
+        {
+          "text": "NATURAL",
+          "start": 23.048,
+          "end": 23.487
+        },
+        {
+          "text": "FORCE,",
+          "start": 23.487,
+          "end": 23.927
+        }
+      ]
+    },
+    {
+      "start": 23.927,
+      "end": 25.246,
+      "text": "AND CLOSED THE CASE.",
+      "words": [
+        {
+          "text": "AND",
+          "start": 23.927,
+          "end": 24.115
+        },
+        {
+          "text": "CLOSED",
+          "start": 24.115,
+          "end": 24.492
+        },
+        {
+          "text": "THE",
+          "start": 24.492,
+          "end": 24.681
+        },
+        {
+          "text": "CASE.",
+          "start": 24.681,
+          "end": 25.246
+        }
+      ]
+    },
+    {
+      "start": 25.246,
+      "end": 26.879,
+      "text": "FOR DECADES, THEORIES RANGED",
+      "words": [
+        {
+          "text": "FOR",
+          "start": 25.246,
+          "end": 25.434
+        },
+        {
+          "text": "DECADES,",
+          "start": 25.434,
+          "end": 25.999
+        },
+        {
+          "text": "THEORIES",
+          "start": 25.999,
+          "end": 26.502
+        },
+        {
+          "text": "RANGED",
+          "start": 26.502,
+          "end": 26.879
+        }
+      ]
+    },
+    {
+      "start": 26.879,
+      "end": 28.197,
+      "text": "FROM AVALANCHE TO SECRET",
+      "words": [
+        {
+          "text": "FROM",
+          "start": 26.879,
+          "end": 27.13
+        },
+        {
+          "text": "AVALANCHE",
+          "start": 27.13,
+          "end": 27.695
+        },
+        {
+          "text": "TO",
+          "start": 27.695,
+          "end": 27.821
+        },
+        {
+          "text": "SECRET",
+          "start": 27.821,
+          "end": 28.197
+        }
+      ]
+    },
+    {
+      "start": 28.197,
+      "end": 29.202,
+      "text": "WEAPONS TESTS TO A",
+      "words": [
+        {
+          "text": "WEAPONS",
+          "start": 28.197,
+          "end": 28.637
+        },
+        {
+          "text": "TESTS",
+          "start": 28.637,
+          "end": 28.951
+        },
+        {
+          "text": "TO",
+          "start": 28.951,
+          "end": 29.077
+        },
+        {
+          "text": "A",
+          "start": 29.077,
+          "end": 29.202
+        }
+      ]
+    },
+    {
+      "start": 29.202,
+      "end": 30.521,
+      "text": "MILITARY ACCIDENT.",
+      "words": [
+        {
+          "text": "MILITARY",
+          "start": 29.202,
+          "end": 29.705
+        },
+        {
+          "text": "ACCIDENT.",
+          "start": 29.705,
+          "end": 30.521
+        }
+      ]
+    },
+    {
+      "start": 30.521,
+      "end": 31.651,
+      "text": "IN TWENTY TWENTY, A",
+      "words": [
+        {
+          "text": "IN",
+          "start": 30.521,
+          "end": 30.647
+        },
+        {
+          "text": "TWENTY",
+          "start": 30.647,
+          "end": 31.023
+        },
+        {
+          "text": "TWENTY,",
+          "start": 31.023,
+          "end": 31.526
+        },
+        {
+          "text": "A",
+          "start": 31.526,
+          "end": 31.651
+        }
+      ]
+    },
+    {
+      "start": 31.651,
+      "end": 33.284,
+      "text": "STUDY ATTRIBUTED THE INCIDENT",
+      "words": [
+        {
+          "text": "STUDY",
+          "start": 31.651,
+          "end": 31.965
+        },
+        {
+          "text": "ATTRIBUTED",
+          "start": 31.965,
+          "end": 32.593
+        },
+        {
+          "text": "THE",
+          "start": 32.593,
+          "end": 32.782
+        },
+        {
+          "text": "INCIDENT",
+          "start": 32.782,
+          "end": 33.284
+        }
+      ]
+    },
+    {
+      "start": 33.284,
+      "end": 34.666,
+      "text": "TO A SLAB AVALANCHE.",
+      "words": [
+        {
+          "text": "TO",
+          "start": 33.284,
+          "end": 33.41
+        },
+        {
+          "text": "A",
+          "start": 33.41,
+          "end": 33.536
+        },
+        {
+          "text": "SLAB",
+          "start": 33.536,
+          "end": 33.787
+        },
+        {
+          "text": "AVALANCHE.",
+          "start": 33.787,
+          "end": 34.666
+        }
+      ]
+    },
+    {
+      "start": 34.666,
+      "end": 35.859,
+      "text": "CRITICS POINT OUT THAT",
+      "words": [
+        {
+          "text": "CRITICS",
+          "start": 34.666,
+          "end": 35.106
+        },
+        {
+          "text": "POINT",
+          "start": 35.106,
+          "end": 35.42
+        },
+        {
+          "text": "OUT",
+          "start": 35.42,
+          "end": 35.608
+        },
+        {
+          "text": "THAT",
+          "start": 35.608,
+          "end": 35.859
+        }
+      ]
+    },
+    {
+      "start": 35.859,
+      "end": 37.052,
+      "text": "THE SLOPE WAS GENTLE,",
+      "words": [
+        {
+          "text": "THE",
+          "start": 35.859,
+          "end": 36.048
+        },
+        {
+          "text": "SLOPE",
+          "start": 36.048,
+          "end": 36.362
+        },
+        {
+          "text": "WAS",
+          "start": 36.362,
+          "end": 36.55
+        },
+        {
+          "text": "GENTLE,",
+          "start": 36.55,
+          "end": 37.052
+        }
+      ]
+    },
+    {
+      "start": 37.052,
+      "end": 38.12,
+      "text": "AND THE INJURIES ARE",
+      "words": [
+        {
+          "text": "AND",
+          "start": 37.052,
+          "end": 37.241
+        },
+        {
+          "text": "THE",
+          "start": 37.241,
+          "end": 37.429
+        },
+        {
+          "text": "INJURIES",
+          "start": 37.429,
+          "end": 37.932
+        },
+        {
+          "text": "ARE",
+          "start": 37.932,
+          "end": 38.12
+        }
+      ]
+    },
+    {
+      "start": 38.12,
+      "end": 39.25,
+      "text": "HARD TO EXPLAIN.",
+      "words": [
+        {
+          "text": "HARD",
+          "start": 38.12,
+          "end": 38.371
+        },
+        {
+          "text": "TO",
+          "start": 38.371,
+          "end": 38.497
+        },
+        {
+          "text": "EXPLAIN.",
+          "start": 38.497,
+          "end": 39.25
+        }
+      ]
+    },
+    {
+      "start": 39.25,
+      "end": 40.318,
+      "text": "SO IS IT SOLVED?",
+      "words": [
+        {
+          "text": "SO",
+          "start": 39.25,
+          "end": 39.376
+        },
+        {
+          "text": "IS",
+          "start": 39.376,
+          "end": 39.502
+        },
+        {
+          "text": "IT",
+          "start": 39.502,
+          "end": 39.627
+        },
+        {
+          "text": "SOLVED?",
+          "start": 39.627,
+          "end": 40.318
+        }
+      ]
+    },
+    {
+      "start": 40.318,
+      "end": 41.511,
+      "text": "THE OFFICIAL ANSWER IS",
+      "words": [
+        {
+          "text": "THE",
+          "start": 40.318,
+          "end": 40.506
+        },
+        {
+          "text": "OFFICIAL",
+          "start": 40.506,
+          "end": 41.009
+        },
+        {
+          "text": "ANSWER",
+          "start": 41.009,
+          "end": 41.386
+        },
+        {
+          "text": "IS",
+          "start": 41.386,
+          "end": 41.511
+        }
+      ]
+    },
+    {
+      "start": 41.511,
+      "end": 42.516,
+      "text": "AN AVALANCHE.",
+      "words": [
+        {
+          "text": "AN",
+          "start": 41.511,
+          "end": 41.637
+        },
+        {
+          "text": "AVALANCHE.",
+          "start": 41.637,
+          "end": 42.516
+        }
+      ]
+    },
+    {
+      "start": 42.516,
+      "end": 43.584,
+      "text": "THE QUESTION HAS NOT",
+      "words": [
+        {
+          "text": "THE",
+          "start": 42.516,
+          "end": 42.704
+        },
+        {
+          "text": "QUESTION",
+          "start": 42.704,
+          "end": 43.207
+        },
+        {
+          "text": "HAS",
+          "start": 43.207,
+          "end": 43.395
+        },
+        {
+          "text": "NOT",
+          "start": 43.395,
+          "end": 43.584
+        }
+      ]
+    },
+    {
+      "start": 43.584,
+      "end": 44.4,
+      "text": "GONE AWAY.",
+      "words": [
+        {
+          "text": "GONE",
+          "start": 43.584,
+          "end": 43.835
+        },
+        {
+          "text": "AWAY.",
+          "start": 43.835,
+          "end": 44.4
+        }
+      ]
+    }
+  ]
+}
