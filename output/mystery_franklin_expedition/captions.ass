@@ -1,47 +1,46 @@
 ﻿[Script Info]
 Title: Cold Case Captions
 ; ColdCaseCaptionFormat: steady-karaoke-v7
-; DataFingerprint: 94f64f877ab2781f
+; DataFingerprint: c03978142c630d7f
 ScriptType: v4.00+
-PlayResX: 1920
-PlayResY: 1080
+PlayResX: 1080
+PlayResY: 1920
 WrapStyle: 2
 ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Caption,Lato,60,&H00F4F4F4,&H00F4F4F4,&H730A0705,&H80000000,0,0,0,0,100,100,0,0,1,1.2,2,1,194,886,102,1
+Style: Caption,Lato,48,&H00F4F4F4,&H008ED9F5,&H000A0705,&H80000000,0,0,0,0,100,85,0,0,1,8,4,2,110,110,360,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.00,0:00:02.48,Caption,,0,0,0,,{\an1\pos(194,917)\blur1}{\k21}One{\k0} {\k48}hundred{\k0} {\k69}twenty-nine{\k0} {\k21}men{\k0} {\k41}sailed
-Dialogue: 0,0:00:00.00,0:00:02.48,Caption,,0,0,0,,{\an1\pos(194,978)\blur1}{\k200}{\k28}into{\k0} {\k21}the
-Dialogue: 0,0:00:02.48,0:00:03.24,Caption,,0,0,0,,{\an1\pos(194,978)\blur1}{\k76}Arctic.
-Dialogue: 0,0:00:03.24,0:00:04.55,Caption,,0,0,0,,{\an1\pos(194,978)\blur1}{\k21}Not{\k0} {\k21}one{\k0} {\k28}came{\k0} {\k62}home.
-Dialogue: 0,0:00:04.55,0:00:07.04,Caption,,0,0,0,,{\an1\pos(194,917)\blur1}{\k21}Sir{\k0} {\k28}John{\k0} {\k55}Franklin{\k0} {\k28}left{\k0} {\k48}England{\k0} {\k14}in
-Dialogue: 0,0:00:04.55,0:00:07.04,Caption,,0,0,0,,{\an1\pos(194,978)\blur1}{\k193}{\k55}eighteen
-Dialogue: 0,0:00:07.04,0:00:10.28,Caption,,0,0,0,,{\an1\pos(194,917)\blur1}{\k76}forty-five,{\k0} {\k62}searching{\k0} {\k21}for{\k0} {\k21}the
-Dialogue: 0,0:00:07.04,0:00:10.28,Caption,,0,0,0,,{\an1\pos(194,978)\blur1}{\k179}{\k62}Northwest{\k0} {\k83}Passage.
-Dialogue: 0,0:00:10.28,0:00:12.90,Caption,,0,0,0,,{\an1\pos(194,917)\blur1}{\k21}His{\k0} {\k48}ships,{\k0} {\k41}Erebus{\k0} {\k21}and{\k0} {\k55}Terror,{\k0} {\k48}carried
-Dialogue: 0,0:00:10.28,0:00:12.90,Caption,,0,0,0,,{\an1\pos(194,978)\blur1}{\k234}{\k28}food
-Dialogue: 0,0:00:12.90,0:00:14.14,Caption,,0,0,0,,{\an1\pos(194,978)\blur1}{\k21}for{\k0} {\k34}three{\k0} {\k69}years.
-Dialogue: 0,0:00:14.14,0:00:16.07,Caption,,0,0,0,,{\an1\pos(194,978)\blur1}{\k21}Two{\k0} {\k48}whalers{\k0} {\k21}saw{\k0} {\k28}them{\k0} {\k14}in{\k0} {\k41}Baffin{\k0} {\k21}Bay
-Dialogue: 0,0:00:16.07,0:00:16.83,Caption,,0,0,0,,{\an1\pos(194,978)\blur1}{\k14}in{\k0} {\k62}July.
-Dialogue: 0,0:00:16.83,0:00:18.97,Caption,,0,0,0,,{\an1\pos(194,978)\blur1}{\k14}No{\k0} {\k55}European{\k0} {\k28}ever{\k0} {\k21}saw{\k0} {\k28}them{\k0} {\k69}again.
-Dialogue: 0,0:00:18.97,0:00:21.31,Caption,,0,0,0,,{\an1\pos(194,978)\blur1}{\k34}Years{\k0} {\k48}later,{\k0} {\k62}searchers{\k0} {\k35}found{\k0} {\k14}a{\k0} {\k27}note{\k0} {\k14}in
-Dialogue: 0,0:00:21.31,0:00:23.80,Caption,,0,0,0,,{\an1\pos(194,978)\blur1}{\k14}a{\k0} {\k35}stone{\k0} {\k34}cairn{\k0} {\k14}on{\k0} {\k28}King{\k0} {\k48}William{\k0} {\k76}Island.
-Dialogue: 0,0:00:23.80,0:00:25.94,Caption,,0,0,0,,{\an1\pos(194,978)\blur1}{\k14}It{\k0} {\k28}said{\k0} {\k55}Franklin{\k0} {\k21}had{\k0} {\k28}died{\k0} {\k14}in{\k0} {\k55}eighteen
-Dialogue: 0,0:00:25.94,0:00:28.63,Caption,,0,0,0,,{\an1\pos(194,917)\blur1}{\k83}forty-seven,{\k0} {\k21}and{\k0} {\k21}the{\k0} {\k34}crews{\k0} {\k21}had
-Dialogue: 0,0:00:25.94,0:00:28.63,Caption,,0,0,0,,{\an1\pos(194,978)\blur1}{\k179}{\k62}abandoned{\k0} {\k28}both
-Dialogue: 0,0:00:28.63,0:00:29.32,Caption,,0,0,0,,{\an1\pos(194,978)\blur1}{\k69}ships.
-Dialogue: 0,0:00:29.32,0:00:32.42,Caption,,0,0,0,,{\an1\pos(194,917)\blur1}{\k35}Inuit{\k0} {\k55}accounts{\k0} {\k62}described{\k0} {\k55}starving
-Dialogue: 0,0:00:29.32,0:00:32.42,Caption,,0,0,0,,{\an1\pos(194,978)\blur1}{\k207}{\k21}men{\k0} {\k48}walking{\k0} {\k35}south
-Dialogue: 0,0:00:32.42,0:00:33.59,Caption,,0,0,0,,{\an1\pos(194,978)\blur1}{\k41}across{\k0} {\k21}the{\k0} {\k55}ice.
-Dialogue: 0,0:00:33.59,0:00:36.08,Caption,,0,0,0,,{\an1\pos(194,917)\blur1}{\k41}Divers{\k0} {\k34}found{\k0} {\k41}Erebus{\k0} {\k14}in{\k0} {\k41}twenty
-Dialogue: 0,0:00:33.59,0:00:36.08,Caption,,0,0,0,,{\an1\pos(194,978)\blur1}{\k173}{\k55}fourteen{\k0} {\k21}and
-Dialogue: 0,0:00:36.08,0:00:38.70,Caption,,0,0,0,,{\an1\pos(194,917)\blur1}{\k41}Terror{\k0} {\k14}in{\k0} {\k41}twenty{\k0} {\k62}sixteen,{\k0} {\k28}both
-Dialogue: 0,0:00:36.08,0:00:38.70,Caption,,0,0,0,,{\an1\pos(194,978)\blur1}{\k186}{\k62}preserved{\k0} {\k14}on
-Dialogue: 0,0:00:38.70,0:00:39.66,Caption,,0,0,0,,{\an1\pos(194,978)\blur1}{\k21}the{\k0} {\k76}seabed.
-Dialogue: 0,0:00:39.66,0:00:41.80,Caption,,0,0,0,,{\an1\pos(194,917)\blur1}{\k21}Why{\k0} {\k21}the{\k0} {\k34}ships{\k0} {\k28}were{\k0} {\k69}deserted,{\k0} {\k21}and
-Dialogue: 0,0:00:39.66,0:00:41.80,Caption,,0,0,0,,{\an1\pos(194,978)\blur1}{\k193}{\k21}how
-Dialogue: 0,0:00:41.80,0:00:44.01,Caption,,0,0,0,,{\an1\pos(194,978)\blur1}{\k28}each{\k0} {\k21}man{\k0} {\k41}died,{\k0} {\k14}is{\k0} {\k34}still{\k0} {\k83}debated.
+Dialogue: 0,0:00:00.00,0:00:02.48,Caption,,110,110,0,,{\an5\pos(540,1516)}{\k0} {\k21}One{\k0} {\k48}hundred{\k0} {\k69}twenty-nine{\k0} {\k21}men{\k0} {\k41}sailed
+Dialogue: 0,0:00:00.00,0:00:02.48,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k200} {\k28}into{\k0} {\k21}the
+Dialogue: 0,0:00:02.48,0:00:03.24,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k0} {\k76}Arctic.
+Dialogue: 0,0:00:03.24,0:00:04.55,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k0} {\k21}Not{\k0} {\k21}one{\k0} {\k28}came{\k0} {\k62}home.
+Dialogue: 0,0:00:04.55,0:00:07.04,Caption,,110,110,0,,{\an5\pos(540,1516)}{\k0} {\k21}Sir{\k0} {\k28}John{\k0} {\k55}Franklin{\k0} {\k28}left{\k0} {\k48}England{\k0} {\k14}in
+Dialogue: 0,0:00:04.55,0:00:07.04,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k193} {\k55}eighteen
+Dialogue: 0,0:00:07.04,0:00:10.28,Caption,,110,110,0,,{\an5\pos(540,1516)}{\k0} {\k76}forty-five,{\k0} {\k62}searching{\k0} {\k21}for{\k0} {\k21}the{\k0} {\k62}Northwest
+Dialogue: 0,0:00:07.04,0:00:10.28,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k241} {\k83}Passage.
+Dialogue: 0,0:00:10.28,0:00:12.90,Caption,,110,110,0,,{\an5\pos(540,1516)}{\k0} {\k21}His{\k0} {\k48}ships,{\k0} {\k41}Erebus{\k0} {\k21}and{\k0} {\k55}Terror,{\k0} {\k48}carried
+Dialogue: 0,0:00:10.28,0:00:12.90,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k234} {\k28}food
+Dialogue: 0,0:00:12.90,0:00:14.14,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k0} {\k21}for{\k0} {\k34}three{\k0} {\k69}years.
+Dialogue: 0,0:00:14.14,0:00:16.07,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k0} {\k21}Two{\k0} {\k48}whalers{\k0} {\k21}saw{\k0} {\k28}them{\k0} {\k14}in{\k0} {\k41}Baffin{\k0} {\k21}Bay
+Dialogue: 0,0:00:16.07,0:00:16.83,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k0} {\k14}in{\k0} {\k62}July.
+Dialogue: 0,0:00:16.83,0:00:18.97,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k0} {\k14}No{\k0} {\k55}European{\k0} {\k28}ever{\k0} {\k21}saw{\k0} {\k28}them{\k0} {\k69}again.
+Dialogue: 0,0:00:18.97,0:00:21.31,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k0} {\k34}Years{\k0} {\k48}later,{\k0} {\k62}searchers{\k0} {\k35}found{\k0} {\k14}a{\k0} {\k27}note{\k0} {\k14}in
+Dialogue: 0,0:00:21.31,0:00:23.80,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k0} {\k14}a{\k0} {\k35}stone{\k0} {\k34}cairn{\k0} {\k14}on{\k0} {\k28}King{\k0} {\k48}William{\k0} {\k76}Island.
+Dialogue: 0,0:00:23.80,0:00:25.94,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k0} {\k14}It{\k0} {\k28}said{\k0} {\k55}Franklin{\k0} {\k21}had{\k0} {\k28}died{\k0} {\k14}in{\k0} {\k55}eighteen
+Dialogue: 0,0:00:25.94,0:00:28.63,Caption,,110,110,0,,{\an5\pos(540,1516)}{\k0} {\k83}forty-seven,{\k0} {\k21}and{\k0} {\k21}the{\k0} {\k34}crews{\k0} {\k21}had
+Dialogue: 0,0:00:25.94,0:00:28.63,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k179} {\k62}abandoned{\k0} {\k28}both
+Dialogue: 0,0:00:28.63,0:00:29.32,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k0} {\k69}ships.
+Dialogue: 0,0:00:29.32,0:00:32.42,Caption,,110,110,0,,{\an5\pos(540,1516)}{\k0} {\k35}Inuit{\k0} {\k55}accounts{\k0} {\k62}described{\k0} {\k55}starving{\k0} {\k21}men
+Dialogue: 0,0:00:29.32,0:00:32.42,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k228} {\k48}walking{\k0} {\k35}south
+Dialogue: 0,0:00:32.42,0:00:33.59,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k0} {\k41}across{\k0} {\k21}the{\k0} {\k55}ice.
+Dialogue: 0,0:00:33.59,0:00:36.08,Caption,,110,110,0,,{\an5\pos(540,1516)}{\k0} {\k41}Divers{\k0} {\k34}found{\k0} {\k41}Erebus{\k0} {\k14}in{\k0} {\k41}twenty{\k0} {\k55}fourteen
+Dialogue: 0,0:00:33.59,0:00:36.08,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k228} {\k21}and
+Dialogue: 0,0:00:36.08,0:00:38.70,Caption,,110,110,0,,{\an5\pos(540,1516)}{\k0} {\k41}Terror{\k0} {\k14}in{\k0} {\k41}twenty{\k0} {\k62}sixteen,{\k0} {\k28}both
+Dialogue: 0,0:00:36.08,0:00:38.70,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k186} {\k62}preserved{\k0} {\k14}on
+Dialogue: 0,0:00:38.70,0:00:39.66,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k0} {\k21}the{\k0} {\k76}seabed.
+Dialogue: 0,0:00:39.66,0:00:41.80,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k0} {\k21}Why{\k0} {\k21}the{\k0} {\k34}ships{\k0} {\k28}were{\k0} {\k69}deserted,{\k0} {\k21}and{\k0} {\k21}how
+Dialogue: 0,0:00:41.80,0:00:44.01,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k0} {\k28}each{\k0} {\k21}man{\k0} {\k41}died,{\k0} {\k14}is{\k0} {\k34}still{\k0} {\k83}debated.
