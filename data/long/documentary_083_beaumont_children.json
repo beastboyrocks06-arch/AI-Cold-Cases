@@ -513,5 +513,7 @@
   "youtube_id": "bqmM7MaWZcE",
   "video_url": "https://www.youtube.com/watch?v=bqmM7MaWZcE",
   "uploaded_at": "2026-12-20T04:35:24.586766+00:00",
-  "captions_generated": true
+  "captions_generated": true,
+  "thumbnail_uploaded": true,
+  "thumbnail_uploaded_at": "2026-12-20T12:02:35.396827+00:00"
 }

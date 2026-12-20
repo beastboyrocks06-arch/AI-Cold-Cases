@@ -45,11 +45,26 @@
     ]
   },
   "timeline_events": [
-    { "year": "1828", "label": "Kaspar Hauser appears in Nuremberg" },
-    { "year": "1829", "label": "First reported attack" },
-    { "year": "1831", "label": "Lord Stanhope becomes his guardian" },
-    { "year": "1832", "label": "Stanhope sees Hauser for the last time" },
-    { "year": "1833", "label": "Stabbed in Ansbach and dies" }
+    {
+      "year": "1828",
+      "label": "Kaspar Hauser appears in Nuremberg"
+    },
+    {
+      "year": "1829",
+      "label": "First reported attack"
+    },
+    {
+      "year": "1831",
+      "label": "Lord Stanhope becomes his guardian"
+    },
+    {
+      "year": "1832",
+      "label": "Stanhope sees Hauser for the last time"
+    },
+    {
+      "year": "1833",
+      "label": "Stabbed in Ansbach and dies"
+    }
   ],
   "scenes": [
     {
@@ -96,12 +111,26 @@
           "Germany: Bavaria"
         ],
         "markers": [
-          { "label": "Nuremberg", "lat": 49.45, "lon": 11.08 },
-          { "label": "Ansbach", "lat": 49.3, "lon": 10.57 }
+          {
+            "label": "Nuremberg",
+            "lat": 49.45,
+            "lon": 11.08
+          },
+          {
+            "label": "Ansbach",
+            "lat": 49.3,
+            "lon": 10.57
+          }
         ],
         "route": [
-          [49.45, 11.08],
-          [49.3, 10.57]
+          [
+            49.45,
+            11.08
+          ],
+          [
+            49.3,
+            10.57
+          ]
         ]
       },
       "archive_query": null,
@@ -448,10 +477,12 @@
   ],
   "voiceover_generated": true,
   "slides_generated": true,
-  "video_generated": false,
-  "uploaded": false,
-  "youtube_id": null,
-  "video_url": null,
-  "uploaded_at": null,
-  "captions_generated": false
+  "video_generated": true,
+  "uploaded": true,
+  "youtube_id": "vBOQnjtnsmc",
+  "video_url": "https://www.youtube.com/watch?v=vBOQnjtnsmc",
+  "uploaded_at": "2026-12-20T12:02:39.245561+00:00",
+  "captions_generated": true,
+  "thumbnail_uploaded": true,
+  "thumbnail_uploaded_at": "2026-12-20T12:03:22.672856+00:00"
 }
