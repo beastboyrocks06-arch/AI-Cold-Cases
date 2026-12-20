@@ -1,4 +1,3 @@
-
 {
   "video_id": "documentary_b59_arkhipov",
   "title": "The Submarine That Almost Started World War III",
@@ -87,12 +86,12 @@
     {
       "scene_id": 2,
       "chapter": "THE HOOK",
-      "narration": "That torpedo carried a warhead reported at around ten kilotons, not far from the Hiroshima bomb. Fired at the American fleet, it could have set off the first nuclear exchange of the Cold War, from a submarine out of contact with Moscow.",
+      "narration": "That torpedo carried a warhead reported at around ten kilotons, not far from the Hiroshima bomb. Fired at the American fleet, it could have been the first use of a nuclear weapon since nineteen forty-five, from a submarine out of contact with Moscow.",
       "visual_type": "OBJECT",
       "image_prompt": "A single vintage torpedo resting in a cramped submarine torpedo room, steel racks around it, dim red emergency light, close-up from the side.",
       "visual_spec": null,
       "archive_query": null,
-      "duration": 15,
+      "duration": 16,
       "image_generated": false
     },
     {
@@ -189,7 +188,7 @@
     {
       "scene_id": 9,
       "chapter": "WHAT HAPPENED",
-      "narration": "That same Saturday, an American U-2 was shot down over Cuba, and its pilot, Major Rudolf Anderson, was killed. Washington and Moscow were closer to open conflict than at any point in the crisis.",
+      "narration": "On Saturday, October twenty-seventh, an American U-2 was shot down over Cuba, and its pilot, Major Rudolf Anderson, was killed. Washington and Moscow were closer to open conflict than at any point in the crisis.",
       "visual_type": "CINEMATIC_RECONSTRUCTION",
       "image_prompt": "A lone vintage high-altitude spy plane flying above bright white clouds, side view, thin contrail, harsh sunlight.",
       "visual_spec": null,
@@ -332,7 +331,7 @@
     {
       "scene_id": 22,
       "chapter": "THE EVIDENCE",
-      "narration": "The central evidence is human testimony. Vadim Orlov was the signals intelligence officer on B fifty-nine, and his account is the main source for the argument over the torpedo. It shows the argument took place. No recording of it is known to exist.",
+      "narration": "The central evidence is human testimony. Vadim Orlov was the signals intelligence officer on B fifty-nine, and his account is the main source for the argument over the torpedo. It describes that argument, but no recording of it is known to exist.",
       "visual_type": "EVIDENCE_CLOSEUP",
       "image_prompt": "An elderly man's weathered hands folded on a wooden table, soft window light, shallow focus, close-up.",
       "visual_spec": null,
@@ -450,40 +449,35 @@
     {
       "scene_id": 31,
       "chapter": "WHAT WE KNOW TODAY",
-      "narration": "What is settled: four Soviet submarines carried nuclear torpedoes, B fifty-nine was forced to surface under American pressure on October twenty-seventh, and the crisis ended the next day.",
+      "narration": "What is settled: in nineteen sixty-two, four Soviet submarines carried nuclear torpedoes, B fifty-nine was forced to surface, and the crisis ended the next day. Arkhipov died in nineteen ninety-eight. His story became widely known in two thousand two.",
       "visual_type": "TIMELINE",
       "image_prompt": "A quiet shoreline at dawn with gentle waves and soft mist, empty beach, wide shot.",
       "visual_spec": null,
       "date_cues": [
         {
           "year": 1962,
-          "at_sec": 0,
-          "hold_sec": 3
+          "at_sec": 1.5,
+          "hold_sec": 8.9
         },
         {
           "year": 1998,
-          "at_sec": 4,
-          "hold_sec": 3
+          "at_sec": 10.7,
+          "hold_sec": 2.9
         },
         {
           "year": 2002,
-          "at_sec": 8,
-          "hold_sec": 3
-        },
-        {
-          "year": 2017,
-          "at_sec": 11,
-          "hold_sec": 3
+          "at_sec": 13.9,
+          "hold_sec": 3.1
         }
       ],
       "archive_query": null,
-      "duration": 14,
+      "duration": 17,
       "image_generated": false
     },
     {
       "scene_id": 32,
       "chapter": "WHAT WE KNOW TODAY",
-      "narration": "What is not settled is how close the launch came, and what was said in that room. Arkhipov died on August nineteenth, nineteen ninety-eight, four years before his story became widely known.",
+      "narration": "What is not settled is how close the launch came, and what was said in that room. The key accounts come from other witnesses, because Arkhipov died before the story became widely known.",
       "visual_type": "HISTORICAL_PHOTOGRAPH",
       "image_prompt": "A weathered naval officer's peaked cap resting on a wooden table beside a window, soft daylight, close-up, non-authentic period-style reconstruction.",
       "visual_spec": null,
@@ -495,9 +489,16 @@
       "scene_id": 33,
       "chapter": "WHAT WE KNOW TODAY",
       "narration": "In two thousand seventeen, the Future of Life Institute honored Arkhipov after his death with its Future of Life Award, and his family accepted it on his behalf.",
-      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "visual_type": "TIMELINE",
       "image_prompt": "A small empty stage with a single spotlight on a plain wooden podium, dark room, wide shot.",
       "visual_spec": null,
+      "date_cues": [
+        {
+          "year": 2017,
+          "at_sec": 0,
+          "hold_sec": 11
+        }
+      ],
       "archive_query": null,
       "duration": 11,
       "image_generated": false

@@ -1,4 +1,3 @@
-
 {
   "video_id": "documentary_084_kaspar_hauser",
   "title": "Kaspar Hauser: The Boy Who Appeared From Nowhere in Nuremberg",
@@ -46,22 +45,11 @@
     ]
   },
   "timeline_events": [
-    {
-      "year": "1828",
-      "label": "Kaspar Hauser appears in Nuremberg"
-    },
-    {
-      "year": "1829",
-      "label": "First reported attack"
-    },
-    {
-      "year": "1831",
-      "label": "Lord Stanhope becomes his guardian"
-    },
-    {
-      "year": "1833",
-      "label": "Stabbed in Ansbach and dies"
-    }
+    { "year": "1828", "label": "Kaspar Hauser appears in Nuremberg" },
+    { "year": "1829", "label": "First reported attack" },
+    { "year": "1831", "label": "Lord Stanhope becomes his guardian" },
+    { "year": "1832", "label": "Stanhope sees Hauser for the last time" },
+    { "year": "1833", "label": "Stabbed in Ansbach and dies" }
   ],
   "scenes": [
     {
@@ -73,8 +61,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 16,
-      "image_generated": true,
-      "media_path": "output/documentary_kaspar_hauser/Hauser_Kreul.jpg"
+      "image_generated": true
     },
     {
       "scene_id": 2,
@@ -96,8 +83,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": true,
-      "media_path": "output/documentary_kaspar_hauser/images (1).jpg"
+      "image_generated": true
     },
     {
       "scene_id": 4,
@@ -110,16 +96,8 @@
           "Germany: Bavaria"
         ],
         "markers": [
-          {
-            "label": "Nuremberg",
-            "lat": 49.45,
-            "lon": 11.08
-          },
-          {
-            "label": "Ansbach",
-            "lat": 49.3,
-            "lon": 10.57
-          }
+          { "label": "Nuremberg", "lat": 49.45, "lon": 11.08 },
+          { "label": "Ansbach", "lat": 49.3, "lon": 10.57 }
         ],
         "route": [
           [49.45, 11.08],
@@ -238,29 +216,15 @@
       "visual_spec": null,
       "date_cues": [
         {
-          "year": "1828",
-          "at_sec": 0,
-          "hold_sec": 3,
-          "zoom": 1.05,
-          "scroll_sec": 1.0
-        },
-        {
-          "year": "1829",
-          "at_sec": 4,
-          "hold_sec": 3,
-          "zoom": 1.05,
-          "scroll_sec": 1.0
-        },
-        {
           "year": "1831",
-          "at_sec": 8,
-          "hold_sec": 3,
+          "at_sec": 0,
+          "hold_sec": 11,
           "zoom": 1.05,
           "scroll_sec": 1.0
         },
         {
-          "year": "1833",
-          "at_sec": 12,
+          "year": "1832",
+          "at_sec": 13,
           "hold_sec": 3,
           "zoom": 1.05,
           "scroll_sec": 1.0
@@ -299,6 +263,7 @@
       "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
       "image_prompt": "A snow-dusted formal garden with bare trees and a stone path at dusk, wide shot, blue light.",
       "visual_spec": null,
+      "media_path": "output/documentary_kaspar_hauser/images (1).jpg",
       "archive_query": null,
       "duration": 16,
       "image_generated": true
@@ -455,6 +420,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 9,
+      "media_path": "output/documentary_kaspar_hauser/Hauser_Kreul.jpg",
       "image_generated": true
     },
     {

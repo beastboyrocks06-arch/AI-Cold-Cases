@@ -55,7 +55,7 @@
     {
       "scene_id": 1,
       "chapter": "THE HOOK",
-      "narration": "On the evening before Thanksgiving, nineteen seventy-one, a man in a dark suit and sunglasses sat in seat eighteen C of a Northwest Orient jet flying from Portland to Seattle. He ordered a bourbon and soda, and then he handed a note to a flight attendant.",
+      "narration": "On the afternoon before Thanksgiving, nineteen seventy-one, a man in a dark suit and sunglasses sat in seat eighteen C of a Northwest Orient jet flying from Portland to Seattle. He ordered a bourbon and soda, and then he handed a note to a flight attendant.",
       "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
       "image_prompt": "The interior of a vintage passenger jet cabin with empty rows of seats, warm cabin lighting, wide shot, 1970s.",
       "visual_spec": null,
@@ -89,7 +89,7 @@
     {
       "scene_id": 4,
       "chapter": "THE BACKGROUND",
-      "narration": "Flight three hundred and five, a Boeing seven twenty-seven, left Portland, Oregon, at ten to three in the afternoon on the twenty-fourth of November, nineteen seventy-one. There were thirty-six passengers, including the hijacker, and a crew of six.",
+      "narration": "Flight three hundred and five, a Boeing seven twenty-seven, left Portland, Oregon, at ten to three in the afternoon on the twenty-fourth of November, nineteen seventy-one. The jet carried thirty-six passengers and a crew of six.",
       "visual_type": "MAP",
       "image_prompt": "A vintage passenger jet on the runway of a regional airport, side view, afternoon light.",
       "visual_spec": {
@@ -110,8 +110,14 @@
           }
         ],
         "route": [
-          [45.59, -122.6],
-          [47.45, -122.3]
+          [
+            45.59,
+            -122.6
+          ],
+          [
+            47.45,
+            -122.3
+          ]
         ]
       },
       "archive_query": null,
@@ -177,7 +183,7 @@
     {
       "scene_id": 10,
       "chapter": "WHAT HAPPENED",
-      "narration": "In Seattle, Cooper released the thirty-five other passengers, and two flight attendants, in exchange for the money and the parachutes. He kept the pilots and one flight attendant on board, and asked for the plane to be refuelled.",
+      "narration": "In Seattle, Cooper released the passengers, and two flight attendants, in exchange for the money and the parachutes. He kept the pilots and one flight attendant on board, and asked for the plane to be refuelled.",
       "visual_type": "HISTORICAL_RECONSTRUCTION",
       "image_prompt": "A group of silhouetted passengers walking down airstairs onto a dark airport apron at dusk, far away.",
       "visual_spec": null,
@@ -188,7 +194,7 @@
     {
       "scene_id": 11,
       "chapter": "WHAT HAPPENED",
-      "narration": "The plane took off again toward Mexico City, with a stop planned in Reno. Cooper told the crew to keep the plane low and slow, with the flaps down, and to leave the cabin door unlocked.",
+      "narration": "The plane took off again toward Mexico City, with a stop planned in Reno. Cooper told the crew to fly low and slow, with the cabin unpressurised, and to stay in the cockpit with the door closed.",
       "visual_type": "TIMELINE",
       "image_prompt": "A vintage jet climbing into a dark sky at dusk, side view, runway lights below.",
       "visual_spec": null,
@@ -208,7 +214,7 @@
     {
       "scene_id": 12,
       "chapter": "WHAT HAPPENED",
-      "narration": "At around eight in the evening, a warning light showed that the rear stairs had been lowered. Cooper had gone. When the plane landed in Reno, the crew found the cabin empty. The money, the parachutes and the man were gone.",
+      "narration": "At around eight in the evening, a warning light showed that the rear stairs had been lowered. Cooper had jumped. When the plane landed in Reno, agents boarded and found the cabin empty. The man and the money were gone.",
       "visual_type": "EVIDENCE_CLOSEUP",
       "image_prompt": "A narrow metal staircase lowered from the back of an aircraft into a dark sky, close-up, wind and rain.",
       "visual_spec": null,
@@ -230,12 +236,12 @@
     {
       "scene_id": 14,
       "chapter": "THE INVESTIGATION",
-      "narration": "Cooper left behind his tie, a clip-on with a mother-of-pearl pin, and a few cigarette butts. Investigators examined the tie, but its materials gave no clear way to his identity.",
+      "narration": "Cooper left behind his tie, a clip-on with a mother-of-pearl pin, and a few cigarette butts. Later analysis found unusual particles on the tie, including titanium, but nothing that led to a name.",
       "visual_type": "EVIDENCE_CLOSEUP",
       "image_prompt": "A dark necktie with a small pearl tie pin resting on a plain surface, close-up, side light.",
       "visual_spec": null,
       "archive_query": null,
-      "duration": 12,
+      "duration": 13,
       "image_generated": true
     },
     {
@@ -275,13 +281,13 @@
     {
       "scene_id": 17,
       "chapter": "THE INVESTIGATION",
-      "narration": "The find was nowhere near the supposed drop zone, and it was miles from the supposed drop zone. In twenty twenty, an analysis of the money suggested it had only become wet in spring or summer, months after the hijacking. The FBI had earlier searched the area and found nothing else.",
+      "narration": "The find lay miles from the supposed drop zone. In twenty twenty, an analysis of the money suggested it had only become wet in spring or summer, months after the hijacking. The FBI had earlier searched the area and found nothing else.",
       "visual_type": "SCIENTIFIC_DIAGRAM",
       "image_prompt": "A stack of old river sand layers in a cross-section, simple shapes, muted brown tones.",
       "visual_spec": null,
       "archive_query": null,
       "media_path": "output/documentary_085_db_cooper/06132019_dbcooper_111235.webp",
-      "duration": 20,
+      "duration": 17,
       "image_generated": true
     },
     {
@@ -321,7 +327,7 @@
     {
       "scene_id": 21,
       "chapter": "THE EVIDENCE",
-      "narration": "The jump itself was very difficult. It was dark, raining and cold, at more than ten thousand feet, with a wind chill far below freezing. Many experts doubt that a man in a business suit and loafers could survive it.",
+      "narration": "The jump itself was very difficult. It was dark, raining and cold, at about ten thousand feet, with a wind chill far below freezing. Many experts doubt that a man in a business suit and loafers could survive it.",
       "visual_type": "SCIENTIFIC_DIAGRAM",
       "image_prompt": "A person's silhouette leaping from a lowered rear staircase of a jet into dark clouds, small figure, minimal graphic.",
       "visual_spec": null,
@@ -421,7 +427,7 @@
     {
       "scene_id": 29,
       "chapter": "WHAT WE KNOW TODAY",
-      "narration": "The FBI closed the investigation in twenty sixteen. Since then, amateur researchers have submitted new items for examination, including a piece of foam believed to be part of a parachute, but no breakthrough has been confirmed.",
+      "narration": "The FBI closed the investigation in twenty sixteen. Since then, amateur researchers have submitted new items for examination, including a piece of foam they believe is part of a parachute, but no breakthrough has been confirmed.",
       "visual_type": "SCIENTIFIC_DIAGRAM",
       "image_prompt": "A piece of grey foam padding on a laboratory table under a bright lamp, close-up.",
       "visual_spec": null,
@@ -432,18 +438,18 @@
     {
       "scene_id": 30,
       "chapter": "WHAT WE KNOW TODAY",
-      "narration": "It remains the only unsolved hijacking in United States history. Each year, new theories appear, and each one meets the same obstacle: there is no proof.",
+      "narration": "It remains the only unsolved case of air piracy in commercial aviation history. Each year, new theories appear, and each one meets the same obstacle: there is no proof.",
       "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
       "image_prompt": "A runway at night with blue lights and a distant aircraft taking off, wide shot.",
       "visual_spec": null,
       "archive_query": null,
-      "duration": 10,
+      "duration": 11,
       "image_generated": true
     },
     {
       "scene_id": 31,
       "chapter": "THE CONCLUSION",
-      "narration": "Dan Cooper chose a night when the sky was dark and the airline was careful. He asked for a bomb threat to be taken seriously, and it was. What he did next is what no one has ever explained.",
+      "narration": "Dan Cooper picked a flight, a night and a method that left almost nothing behind. The airline met every demand, and no one was hurt. What he did after he stepped into the dark is what no one has ever explained.",
       "visual_type": "HISTORICAL_RECONSTRUCTION",
       "image_prompt": "A silhouette of a man in a dark suit walking away across an empty airport apron, far away, night.",
       "visual_spec": null,
@@ -454,7 +460,7 @@
     {
       "scene_id": 32,
       "chapter": "THE CONCLUSION",
-      "narration": "More than half a century later, the only certain thing about D. B. Cooper is that he vanished into the night, and took his name with him.",
+      "narration": "More than half a century later, the only certain thing about D. B. Cooper is that he vanished into the night, and left only a borrowed name behind.",
       "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
       "image_prompt": "A lone parachute silhouette far away against a dark rain-clouded sky, wide shot.",
       "visual_spec": null,
@@ -463,7 +469,7 @@
       "image_generated": true
     }
   ],
-  "voiceover_generated": true,
+  "voiceover_generated": false,
   "slides_generated": false,
   "video_generated": false,
   "uploaded": false,

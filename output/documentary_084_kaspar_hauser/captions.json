@@ -1,0 +1,7394 @@
+{
+  "video_id": "documentary_084_kaspar_hauser",
+  "width": 1920,
+  "height": 1080,
+  "style_name": "cinematic_documentary",
+  "font": {
+    "filename": "Lato-Bold.ttf",
+    "path": "D:\\Project\\AI-Cold-Cases\\fonts\\Lato-Bold.ttf"
+  },
+  "style": {
+    "mode": "long",
+    "base_font_size": 52,
+    "uppercase": false,
+    "base_color": "#F4F4F4",
+    "highlight_color": "#F5D98E",
+    "outline_color": "#0A0C10",
+    "outline_width": 3,
+    "shadow": 2,
+    "bold": false,
+    "italic": false,
+    "pop_effect": false,
+    "position": "lower_third",
+    "font_size": 46
+  },
+  "fingerprint": "944d1684a9ea9440",
+  "caption_count": 205,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 2.654,
+      "text": "On the twenty-sixth of May, eighteen twenty-eight,",
+      "words": [
+        {
+          "text": "On",
+          "start": 0.0,
+          "end": 0.121
+        },
+        {
+          "text": "the",
+          "start": 0.121,
+          "end": 0.302
+        },
+        {
+          "text": "twenty-sixth",
+          "start": 0.302,
+          "end": 0.965
+        },
+        {
+          "text": "of",
+          "start": 0.965,
+          "end": 1.086
+        },
+        {
+          "text": "May,",
+          "start": 1.086,
+          "end": 1.387
+        },
+        {
+          "text": "eighteen",
+          "start": 1.387,
+          "end": 1.87
+        },
+        {
+          "text": "twenty-eight,",
+          "start": 1.87,
+          "end": 2.654
+        }
+      ]
+    },
+    {
+      "start": 2.654,
+      "end": 4.704,
+      "text": "a cobbler named George Weichmann saw a",
+      "words": [
+        {
+          "text": "a",
+          "start": 2.654,
+          "end": 2.774
+        },
+        {
+          "text": "cobbler",
+          "start": 2.774,
+          "end": 3.197
+        },
+        {
+          "text": "named",
+          "start": 3.197,
+          "end": 3.498
+        },
+        {
+          "text": "George",
+          "start": 3.498,
+          "end": 3.86
+        },
+        {
+          "text": "Weichmann",
+          "start": 3.86,
+          "end": 4.403
+        },
+        {
+          "text": "saw",
+          "start": 4.403,
+          "end": 4.584
+        },
+        {
+          "text": "a",
+          "start": 4.584,
+          "end": 4.704
+        }
+      ]
+    },
+    {
+      "start": 4.704,
+      "end": 6.996,
+      "text": "teenage boy standing unsteadily in a square",
+      "words": [
+        {
+          "text": "teenage",
+          "start": 4.704,
+          "end": 5.126
+        },
+        {
+          "text": "boy",
+          "start": 5.126,
+          "end": 5.307
+        },
+        {
+          "text": "standing",
+          "start": 5.307,
+          "end": 5.79
+        },
+        {
+          "text": "unsteadily",
+          "start": 5.79,
+          "end": 6.393
+        },
+        {
+          "text": "in",
+          "start": 6.393,
+          "end": 6.514
+        },
+        {
+          "text": "a",
+          "start": 6.514,
+          "end": 6.634
+        },
+        {
+          "text": "square",
+          "start": 6.634,
+          "end": 6.996
+        }
+      ]
+    },
+    {
+      "start": 6.996,
+      "end": 8.504,
+      "text": "in Nuremberg, Germany.",
+      "words": [
+        {
+          "text": "in",
+          "start": 6.996,
+          "end": 7.117
+        },
+        {
+          "text": "Nuremberg,",
+          "start": 7.117,
+          "end": 7.78
+        },
+        {
+          "text": "Germany.",
+          "start": 7.78,
+          "end": 8.504
+        }
+      ]
+    },
+    {
+      "start": 8.504,
+      "end": 10.675,
+      "text": "The boy could barely walk, hardly speak,",
+      "words": [
+        {
+          "text": "The",
+          "start": 8.504,
+          "end": 8.685
+        },
+        {
+          "text": "boy",
+          "start": 8.685,
+          "end": 8.866
+        },
+        {
+          "text": "could",
+          "start": 8.866,
+          "end": 9.167
+        },
+        {
+          "text": "barely",
+          "start": 9.167,
+          "end": 9.529
+        },
+        {
+          "text": "walk,",
+          "start": 9.529,
+          "end": 9.891
+        },
+        {
+          "text": "hardly",
+          "start": 9.891,
+          "end": 10.253
+        },
+        {
+          "text": "speak,",
+          "start": 10.253,
+          "end": 10.675
+        }
+      ]
+    },
+    {
+      "start": 10.675,
+      "end": 12.304,
+      "text": "and held two folded papers in his",
+      "words": [
+        {
+          "text": "and",
+          "start": 10.675,
+          "end": 10.856
+        },
+        {
+          "text": "held",
+          "start": 10.856,
+          "end": 11.097
+        },
+        {
+          "text": "two",
+          "start": 11.097,
+          "end": 11.278
+        },
+        {
+          "text": "folded",
+          "start": 11.278,
+          "end": 11.64
+        },
+        {
+          "text": "papers",
+          "start": 11.64,
+          "end": 12.002
+        },
+        {
+          "text": "in",
+          "start": 12.002,
+          "end": 12.123
+        },
+        {
+          "text": "his",
+          "start": 12.123,
+          "end": 12.304
+        }
+      ]
+    },
+    {
+      "start": 12.304,
+      "end": 12.846,
+      "text": "hand.",
+      "words": [
+        {
+          "text": "hand.",
+          "start": 12.304,
+          "end": 12.846
+        }
+      ]
+    },
+    {
+      "start": 12.846,
+      "end": 14.173,
+      "text": "He was about sixteen.",
+      "words": [
+        {
+          "text": "He",
+          "start": 12.846,
+          "end": 12.967
+        },
+        {
+          "text": "was",
+          "start": 12.967,
+          "end": 13.148
+        },
+        {
+          "text": "about",
+          "start": 13.148,
+          "end": 13.449
+        },
+        {
+          "text": "sixteen.",
+          "start": 13.449,
+          "end": 14.173
+        }
+      ]
+    },
+    {
+      "start": 14.173,
+      "end": 16.103,
+      "text": "He said little beyond a few phrases,",
+      "words": [
+        {
+          "text": "He",
+          "start": 14.173,
+          "end": 14.294
+        },
+        {
+          "text": "said",
+          "start": 14.294,
+          "end": 14.535
+        },
+        {
+          "text": "little",
+          "start": 14.535,
+          "end": 14.897
+        },
+        {
+          "text": "beyond",
+          "start": 14.897,
+          "end": 15.259
+        },
+        {
+          "text": "a",
+          "start": 15.259,
+          "end": 15.379
+        },
+        {
+          "text": "few",
+          "start": 15.379,
+          "end": 15.56
+        },
+        {
+          "text": "phrases,",
+          "start": 15.56,
+          "end": 16.103
+        }
+      ]
+    },
+    {
+      "start": 16.103,
+      "end": 17.671,
+      "text": "one of which he seemed to repeat",
+      "words": [
+        {
+          "text": "one",
+          "start": 16.103,
+          "end": 16.284
+        },
+        {
+          "text": "of",
+          "start": 16.284,
+          "end": 16.405
+        },
+        {
+          "text": "which",
+          "start": 16.405,
+          "end": 16.706
+        },
+        {
+          "text": "he",
+          "start": 16.706,
+          "end": 16.827
+        },
+        {
+          "text": "seemed",
+          "start": 16.827,
+          "end": 17.189
+        },
+        {
+          "text": "to",
+          "start": 17.189,
+          "end": 17.309
+        },
+        {
+          "text": "repeat",
+          "start": 17.309,
+          "end": 17.671
+        }
+      ]
+    },
+    {
+      "start": 17.671,
+      "end": 19.179,
+      "text": "without understanding.",
+      "words": [
+        {
+          "text": "without",
+          "start": 17.671,
+          "end": 18.093
+        },
+        {
+          "text": "understanding.",
+          "start": 18.093,
+          "end": 19.179
+        }
+      ]
+    },
+    {
+      "start": 19.179,
+      "end": 20.868,
+      "text": "Over the next five years, the boy",
+      "words": [
+        {
+          "text": "Over",
+          "start": 19.179,
+          "end": 19.42
+        },
+        {
+          "text": "the",
+          "start": 19.42,
+          "end": 19.601
+        },
+        {
+          "text": "next",
+          "start": 19.601,
+          "end": 19.843
+        },
+        {
+          "text": "five",
+          "start": 19.843,
+          "end": 20.084
+        },
+        {
+          "text": "years,",
+          "start": 20.084,
+          "end": 20.506
+        },
+        {
+          "text": "the",
+          "start": 20.506,
+          "end": 20.687
+        },
+        {
+          "text": "boy",
+          "start": 20.687,
+          "end": 20.868
+        }
+      ]
+    },
+    {
+      "start": 20.868,
+      "end": 23.099,
+      "text": "would become famous across Europe as Kaspar",
+      "words": [
+        {
+          "text": "would",
+          "start": 20.868,
+          "end": 21.169
+        },
+        {
+          "text": "become",
+          "start": 21.169,
+          "end": 21.531
+        },
+        {
+          "text": "famous",
+          "start": 21.531,
+          "end": 21.893
+        },
+        {
+          "text": "across",
+          "start": 21.893,
+          "end": 22.255
+        },
+        {
+          "text": "Europe",
+          "start": 22.255,
+          "end": 22.617
+        },
+        {
+          "text": "as",
+          "start": 22.617,
+          "end": 22.737
+        },
+        {
+          "text": "Kaspar",
+          "start": 22.737,
+          "end": 23.099
+        }
+      ]
+    },
+    {
+      "start": 23.099,
+      "end": 23.763,
+      "text": "Hauser.",
+      "words": [
+        {
+          "text": "Hauser.",
+          "start": 23.099,
+          "end": 23.763
+        }
+      ]
+    },
+    {
+      "start": 23.763,
+      "end": 25.21,
+      "text": "He claimed to have grown up in",
+      "words": [
+        {
+          "text": "He",
+          "start": 23.763,
+          "end": 23.883
+        },
+        {
+          "text": "claimed",
+          "start": 23.883,
+          "end": 24.306
+        },
+        {
+          "text": "to",
+          "start": 24.306,
+          "end": 24.426
+        },
+        {
+          "text": "have",
+          "start": 24.426,
+          "end": 24.667
+        },
+        {
+          "text": "grown",
+          "start": 24.667,
+          "end": 24.969
+        },
+        {
+          "text": "up",
+          "start": 24.969,
+          "end": 25.09
+        },
+        {
+          "text": "in",
+          "start": 25.09,
+          "end": 25.21
+        }
+      ]
+    },
+    {
+      "start": 25.21,
+      "end": 27.321,
+      "text": "a dark cell, never seeing another human",
+      "words": [
+        {
+          "text": "a",
+          "start": 25.21,
+          "end": 25.331
+        },
+        {
+          "text": "dark",
+          "start": 25.331,
+          "end": 25.572
+        },
+        {
+          "text": "cell,",
+          "start": 25.572,
+          "end": 25.934
+        },
+        {
+          "text": "never",
+          "start": 25.934,
+          "end": 26.236
+        },
+        {
+          "text": "seeing",
+          "start": 26.236,
+          "end": 26.597
+        },
+        {
+          "text": "another",
+          "start": 26.597,
+          "end": 27.02
+        },
+        {
+          "text": "human",
+          "start": 27.02,
+          "end": 27.321
+        }
+      ]
+    },
+    {
+      "start": 27.321,
+      "end": 27.864,
+      "text": "face.",
+      "words": [
+        {
+          "text": "face.",
+          "start": 27.321,
+          "end": 27.864
+        }
+      ]
+    },
+    {
+      "start": 27.864,
+      "end": 29.131,
+      "text": "He died of a stab wound in",
+      "words": [
+        {
+          "text": "He",
+          "start": 27.864,
+          "end": 27.985
+        },
+        {
+          "text": "died",
+          "start": 27.985,
+          "end": 28.226
+        },
+        {
+          "text": "of",
+          "start": 28.226,
+          "end": 28.346
+        },
+        {
+          "text": "a",
+          "start": 28.346,
+          "end": 28.467
+        },
+        {
+          "text": "stab",
+          "start": 28.467,
+          "end": 28.708
+        },
+        {
+          "text": "wound",
+          "start": 28.708,
+          "end": 29.01
+        },
+        {
+          "text": "in",
+          "start": 29.01,
+          "end": 29.131
+        }
+      ]
+    },
+    {
+      "start": 29.131,
+      "end": 30.578,
+      "text": "nineteen thirty-three.",
+      "words": [
+        {
+          "text": "nineteen",
+          "start": 29.131,
+          "end": 29.613
+        },
+        {
+          "text": "thirty-three.",
+          "start": 29.613,
+          "end": 30.578
+        }
+      ]
+    },
+    {
+      "start": 30.578,
+      "end": 32.086,
+      "text": "Who was he, and who wanted him",
+      "words": [
+        {
+          "text": "Who",
+          "start": 30.578,
+          "end": 30.759
+        },
+        {
+          "text": "was",
+          "start": 30.759,
+          "end": 30.94
+        },
+        {
+          "text": "he,",
+          "start": 30.94,
+          "end": 31.181
+        },
+        {
+          "text": "and",
+          "start": 31.181,
+          "end": 31.362
+        },
+        {
+          "text": "who",
+          "start": 31.362,
+          "end": 31.543
+        },
+        {
+          "text": "wanted",
+          "start": 31.543,
+          "end": 31.905
+        },
+        {
+          "text": "him",
+          "start": 31.905,
+          "end": 32.086
+        }
+      ]
+    },
+    {
+      "start": 32.086,
+      "end": 32.629,
+      "text": "gone?",
+      "words": [
+        {
+          "text": "gone?",
+          "start": 32.086,
+          "end": 32.629
+        }
+      ]
+    },
+    {
+      "start": 32.629,
+      "end": 35.222,
+      "text": "Nuremberg in eighteen twenty-eight was a Bavarian",
+      "words": [
+        {
+          "text": "Nuremberg",
+          "start": 32.629,
+          "end": 33.171
+        },
+        {
+          "text": "in",
+          "start": 33.171,
+          "end": 33.292
+        },
+        {
+          "text": "eighteen",
+          "start": 33.292,
+          "end": 33.775
+        },
+        {
+          "text": "twenty-eight",
+          "start": 33.775,
+          "end": 34.438
+        },
+        {
+          "text": "was",
+          "start": 34.438,
+          "end": 34.619
+        },
+        {
+          "text": "a",
+          "start": 34.619,
+          "end": 34.74
+        },
+        {
+          "text": "Bavarian",
+          "start": 34.74,
+          "end": 35.222
+        }
+      ]
+    },
+    {
+      "start": 35.222,
+      "end": 37.273,
+      "text": "city of medieval walls and towers, part",
+      "words": [
+        {
+          "text": "city",
+          "start": 35.222,
+          "end": 35.463
+        },
+        {
+          "text": "of",
+          "start": 35.463,
+          "end": 35.584
+        },
+        {
+          "text": "medieval",
+          "start": 35.584,
+          "end": 36.066
+        },
+        {
+          "text": "walls",
+          "start": 36.066,
+          "end": 36.368
+        },
+        {
+          "text": "and",
+          "start": 36.368,
+          "end": 36.549
+        },
+        {
+          "text": "towers,",
+          "start": 36.549,
+          "end": 37.031
+        },
+        {
+          "text": "part",
+          "start": 37.031,
+          "end": 37.273
+        }
+      ]
+    },
+    {
+      "start": 37.273,
+      "end": 38.841,
+      "text": "of the Kingdom of Bavaria.",
+      "words": [
+        {
+          "text": "of",
+          "start": 37.273,
+          "end": 37.393
+        },
+        {
+          "text": "the",
+          "start": 37.393,
+          "end": 37.574
+        },
+        {
+          "text": "Kingdom",
+          "start": 37.574,
+          "end": 37.996
+        },
+        {
+          "text": "of",
+          "start": 37.996,
+          "end": 38.117
+        },
+        {
+          "text": "Bavaria.",
+          "start": 38.117,
+          "end": 38.841
+        }
+      ]
+    },
+    {
+      "start": 38.841,
+      "end": 40.409,
+      "text": "It was a place where a strange",
+      "words": [
+        {
+          "text": "It",
+          "start": 38.841,
+          "end": 38.961
+        },
+        {
+          "text": "was",
+          "start": 38.961,
+          "end": 39.142
+        },
+        {
+          "text": "a",
+          "start": 39.142,
+          "end": 39.263
+        },
+        {
+          "text": "place",
+          "start": 39.263,
+          "end": 39.564
+        },
+        {
+          "text": "where",
+          "start": 39.564,
+          "end": 39.866
+        },
+        {
+          "text": "a",
+          "start": 39.866,
+          "end": 39.987
+        },
+        {
+          "text": "strange",
+          "start": 39.987,
+          "end": 40.409
+        }
+      ]
+    },
+    {
+      "start": 40.409,
+      "end": 41.917,
+      "text": "boy could be found in a square",
+      "words": [
+        {
+          "text": "boy",
+          "start": 40.409,
+          "end": 40.59
+        },
+        {
+          "text": "could",
+          "start": 40.59,
+          "end": 40.891
+        },
+        {
+          "text": "be",
+          "start": 40.891,
+          "end": 41.012
+        },
+        {
+          "text": "found",
+          "start": 41.012,
+          "end": 41.313
+        },
+        {
+          "text": "in",
+          "start": 41.313,
+          "end": 41.434
+        },
+        {
+          "text": "a",
+          "start": 41.434,
+          "end": 41.555
+        },
+        {
+          "text": "square",
+          "start": 41.555,
+          "end": 41.917
+        }
+      ]
+    },
+    {
+      "start": 41.917,
+      "end": 43.364,
+      "text": "and brought to a tower in the",
+      "words": [
+        {
+          "text": "and",
+          "start": 41.917,
+          "end": 42.098
+        },
+        {
+          "text": "brought",
+          "start": 42.098,
+          "end": 42.52
+        },
+        {
+          "text": "to",
+          "start": 42.52,
+          "end": 42.64
+        },
+        {
+          "text": "a",
+          "start": 42.64,
+          "end": 42.761
+        },
+        {
+          "text": "tower",
+          "start": 42.761,
+          "end": 43.063
+        },
+        {
+          "text": "in",
+          "start": 43.063,
+          "end": 43.183
+        },
+        {
+          "text": "the",
+          "start": 43.183,
+          "end": 43.364
+        }
+      ]
+    },
+    {
+      "start": 43.364,
+      "end": 44.329,
+      "text": "town's castle.",
+      "words": [
+        {
+          "text": "town's",
+          "start": 43.364,
+          "end": 43.666
+        },
+        {
+          "text": "castle.",
+          "start": 43.666,
+          "end": 44.329
+        }
+      ]
+    },
+    {
+      "start": 44.329,
+      "end": 45.957,
+      "text": "The boy carried two papers.",
+      "words": [
+        {
+          "text": "The",
+          "start": 44.329,
+          "end": 44.51
+        },
+        {
+          "text": "boy",
+          "start": 44.51,
+          "end": 44.691
+        },
+        {
+          "text": "carried",
+          "start": 44.691,
+          "end": 45.113
+        },
+        {
+          "text": "two",
+          "start": 45.113,
+          "end": 45.294
+        },
+        {
+          "text": "papers.",
+          "start": 45.294,
+          "end": 45.957
+        }
+      ]
+    },
+    {
+      "start": 45.957,
+      "end": 47.707,
+      "text": "One was addressed to the captain of",
+      "words": [
+        {
+          "text": "One",
+          "start": 45.957,
+          "end": 46.138
+        },
+        {
+          "text": "was",
+          "start": 46.138,
+          "end": 46.319
+        },
+        {
+          "text": "addressed",
+          "start": 46.319,
+          "end": 46.862
+        },
+        {
+          "text": "to",
+          "start": 46.862,
+          "end": 46.983
+        },
+        {
+          "text": "the",
+          "start": 46.983,
+          "end": 47.164
+        },
+        {
+          "text": "captain",
+          "start": 47.164,
+          "end": 47.586
+        },
+        {
+          "text": "of",
+          "start": 47.586,
+          "end": 47.707
+        }
+      ]
+    },
+    {
+      "start": 47.707,
+      "end": 50.24,
+      "text": "a cavalry squadron, Captain von Wessenig.",
+      "words": [
+        {
+          "text": "a",
+          "start": 47.707,
+          "end": 47.827
+        },
+        {
+          "text": "cavalry",
+          "start": 47.827,
+          "end": 48.249
+        },
+        {
+          "text": "squadron,",
+          "start": 48.249,
+          "end": 48.852
+        },
+        {
+          "text": "Captain",
+          "start": 48.852,
+          "end": 49.275
+        },
+        {
+          "text": "von",
+          "start": 49.275,
+          "end": 49.456
+        },
+        {
+          "text": "Wessenig.",
+          "start": 49.456,
+          "end": 50.24
+        }
+      ]
+    },
+    {
+      "start": 50.24,
+      "end": 51.627,
+      "text": "It said the boy had been left",
+      "words": [
+        {
+          "text": "It",
+          "start": 50.24,
+          "end": 50.36
+        },
+        {
+          "text": "said",
+          "start": 50.36,
+          "end": 50.601
+        },
+        {
+          "text": "the",
+          "start": 50.601,
+          "end": 50.782
+        },
+        {
+          "text": "boy",
+          "start": 50.782,
+          "end": 50.963
+        },
+        {
+          "text": "had",
+          "start": 50.963,
+          "end": 51.144
+        },
+        {
+          "text": "been",
+          "start": 51.144,
+          "end": 51.386
+        },
+        {
+          "text": "left",
+          "start": 51.386,
+          "end": 51.627
+        }
+      ]
+    },
+    {
+      "start": 51.627,
+      "end": 53.315,
+      "text": "at the writer's door as an infant,",
+      "words": [
+        {
+          "text": "at",
+          "start": 51.627,
+          "end": 51.747
+        },
+        {
+          "text": "the",
+          "start": 51.747,
+          "end": 51.928
+        },
+        {
+          "text": "writer's",
+          "start": 51.928,
+          "end": 52.351
+        },
+        {
+          "text": "door",
+          "start": 52.351,
+          "end": 52.592
+        },
+        {
+          "text": "as",
+          "start": 52.592,
+          "end": 52.712
+        },
+        {
+          "text": "an",
+          "start": 52.712,
+          "end": 52.833
+        },
+        {
+          "text": "infant,",
+          "start": 52.833,
+          "end": 53.315
+        }
+      ]
+    },
+    {
+      "start": 53.315,
+      "end": 55.245,
+      "text": "in eighteen twelve, and asked that he",
+      "words": [
+        {
+          "text": "in",
+          "start": 53.315,
+          "end": 53.436
+        },
+        {
+          "text": "eighteen",
+          "start": 53.436,
+          "end": 53.919
+        },
+        {
+          "text": "twelve,",
+          "start": 53.919,
+          "end": 54.401
+        },
+        {
+          "text": "and",
+          "start": 54.401,
+          "end": 54.582
+        },
+        {
+          "text": "asked",
+          "start": 54.582,
+          "end": 54.884
+        },
+        {
+          "text": "that",
+          "start": 54.884,
+          "end": 55.125
+        },
+        {
+          "text": "he",
+          "start": 55.125,
+          "end": 55.245
+        }
+      ]
+    },
+    {
+      "start": 55.245,
+      "end": 56.753,
+      "text": "be taken in as a soldier.",
+      "words": [
+        {
+          "text": "be",
+          "start": 55.245,
+          "end": 55.366
+        },
+        {
+          "text": "taken",
+          "start": 55.366,
+          "end": 55.668
+        },
+        {
+          "text": "in",
+          "start": 55.668,
+          "end": 55.788
+        },
+        {
+          "text": "as",
+          "start": 55.788,
+          "end": 55.909
+        },
+        {
+          "text": "a",
+          "start": 55.909,
+          "end": 56.03
+        },
+        {
+          "text": "soldier.",
+          "start": 56.03,
+          "end": 56.753
+        }
+      ]
+    },
+    {
+      "start": 56.753,
+      "end": 58.502,
+      "text": "The second paper claimed to be from",
+      "words": [
+        {
+          "text": "The",
+          "start": 56.753,
+          "end": 56.934
+        },
+        {
+          "text": "second",
+          "start": 56.934,
+          "end": 57.296
+        },
+        {
+          "text": "paper",
+          "start": 57.296,
+          "end": 57.598
+        },
+        {
+          "text": "claimed",
+          "start": 57.598,
+          "end": 58.02
+        },
+        {
+          "text": "to",
+          "start": 58.02,
+          "end": 58.14
+        },
+        {
+          "text": "be",
+          "start": 58.14,
+          "end": 58.261
+        },
+        {
+          "text": "from",
+          "start": 58.261,
+          "end": 58.502
+        }
+      ]
+    },
+    {
+      "start": 58.502,
+      "end": 60.191,
+      "text": "his mother, and was written to an",
+      "words": [
+        {
+          "text": "his",
+          "start": 58.502,
+          "end": 58.683
+        },
+        {
+          "text": "mother,",
+          "start": 58.683,
+          "end": 59.166
+        },
+        {
+          "text": "and",
+          "start": 59.166,
+          "end": 59.347
+        },
+        {
+          "text": "was",
+          "start": 59.347,
+          "end": 59.528
+        },
+        {
+          "text": "written",
+          "start": 59.528,
+          "end": 59.95
+        },
+        {
+          "text": "to",
+          "start": 59.95,
+          "end": 60.07
+        },
+        {
+          "text": "an",
+          "start": 60.07,
+          "end": 60.191
+        }
+      ]
+    },
+    {
+      "start": 60.191,
+      "end": 61.458,
+      "text": "earlier caretaker.",
+      "words": [
+        {
+          "text": "earlier",
+          "start": 60.191,
+          "end": 60.613
+        },
+        {
+          "text": "caretaker.",
+          "start": 60.613,
+          "end": 61.458
+        }
+      ]
+    },
+    {
+      "start": 61.458,
+      "end": 63.629,
+      "text": "Neither document named the boy's parents or",
+      "words": [
+        {
+          "text": "Neither",
+          "start": 61.458,
+          "end": 61.88
+        },
+        {
+          "text": "document",
+          "start": 61.88,
+          "end": 62.362
+        },
+        {
+          "text": "named",
+          "start": 62.362,
+          "end": 62.664
+        },
+        {
+          "text": "the",
+          "start": 62.664,
+          "end": 62.845
+        },
+        {
+          "text": "boy's",
+          "start": 62.845,
+          "end": 63.086
+        },
+        {
+          "text": "parents",
+          "start": 63.086,
+          "end": 63.508
+        },
+        {
+          "text": "or",
+          "start": 63.508,
+          "end": 63.629
+        }
+      ]
+    },
+    {
+      "start": 63.629,
+      "end": 65.86,
+      "text": "his birthplace, and both seemed written by",
+      "words": [
+        {
+          "text": "his",
+          "start": 63.629,
+          "end": 63.81
+        },
+        {
+          "text": "birthplace,",
+          "start": 63.81,
+          "end": 64.533
+        },
+        {
+          "text": "and",
+          "start": 64.533,
+          "end": 64.714
+        },
+        {
+          "text": "both",
+          "start": 64.714,
+          "end": 64.956
+        },
+        {
+          "text": "seemed",
+          "start": 64.956,
+          "end": 65.318
+        },
+        {
+          "text": "written",
+          "start": 65.318,
+          "end": 65.74
+        },
+        {
+          "text": "by",
+          "start": 65.74,
+          "end": 65.86
+        }
+      ]
+    },
+    {
+      "start": 65.86,
+      "end": 66.825,
+      "text": "the same hand.",
+      "words": [
+        {
+          "text": "the",
+          "start": 65.86,
+          "end": 66.041
+        },
+        {
+          "text": "same",
+          "start": 66.041,
+          "end": 66.282
+        },
+        {
+          "text": "hand.",
+          "start": 66.282,
+          "end": 66.825
+        }
+      ]
+    },
+    {
+      "start": 66.825,
+      "end": 69.539,
+      "text": "In nineteenth century Europe, noble houses guarded",
+      "words": [
+        {
+          "text": "In",
+          "start": 66.825,
+          "end": 66.946
+        },
+        {
+          "text": "nineteenth",
+          "start": 66.946,
+          "end": 67.549
+        },
+        {
+          "text": "century",
+          "start": 67.549,
+          "end": 67.971
+        },
+        {
+          "text": "Europe,",
+          "start": 67.971,
+          "end": 68.454
+        },
+        {
+          "text": "noble",
+          "start": 68.454,
+          "end": 68.755
+        },
+        {
+          "text": "houses",
+          "start": 68.755,
+          "end": 69.117
+        },
+        {
+          "text": "guarded",
+          "start": 69.117,
+          "end": 69.539
+        }
+      ]
+    },
+    {
+      "start": 69.539,
+      "end": 71.288,
+      "text": "their succession carefully.",
+      "words": [
+        {
+          "text": "their",
+          "start": 69.539,
+          "end": 69.841
+        },
+        {
+          "text": "succession",
+          "start": 69.841,
+          "end": 70.444
+        },
+        {
+          "text": "carefully.",
+          "start": 70.444,
+          "end": 71.288
+        }
+      ]
+    },
+    {
+      "start": 71.288,
+      "end": 73.158,
+      "text": "A foundling with an unknown past was",
+      "words": [
+        {
+          "text": "A",
+          "start": 71.288,
+          "end": 71.409
+        },
+        {
+          "text": "foundling",
+          "start": 71.409,
+          "end": 71.952
+        },
+        {
+          "text": "with",
+          "start": 71.952,
+          "end": 72.193
+        },
+        {
+          "text": "an",
+          "start": 72.193,
+          "end": 72.314
+        },
+        {
+          "text": "unknown",
+          "start": 72.314,
+          "end": 72.736
+        },
+        {
+          "text": "past",
+          "start": 72.736,
+          "end": 72.977
+        },
+        {
+          "text": "was",
+          "start": 72.977,
+          "end": 73.158
+        }
+      ]
+    },
+    {
+      "start": 73.158,
+      "end": 75.39,
+      "text": "a source of curiosity, and rumour quickly",
+      "words": [
+        {
+          "text": "a",
+          "start": 73.158,
+          "end": 73.279
+        },
+        {
+          "text": "source",
+          "start": 73.279,
+          "end": 73.641
+        },
+        {
+          "text": "of",
+          "start": 73.641,
+          "end": 73.761
+        },
+        {
+          "text": "curiosity,",
+          "start": 73.761,
+          "end": 74.425
+        },
+        {
+          "text": "and",
+          "start": 74.425,
+          "end": 74.605
+        },
+        {
+          "text": "rumour",
+          "start": 74.605,
+          "end": 74.967
+        },
+        {
+          "text": "quickly",
+          "start": 74.967,
+          "end": 75.39
+        }
+      ]
+    },
+    {
+      "start": 75.39,
+      "end": 77.44,
+      "text": "suggested he might be of high birth.",
+      "words": [
+        {
+          "text": "suggested",
+          "start": 75.39,
+          "end": 75.932
+        },
+        {
+          "text": "he",
+          "start": 75.932,
+          "end": 76.053
+        },
+        {
+          "text": "might",
+          "start": 76.053,
+          "end": 76.355
+        },
+        {
+          "text": "be",
+          "start": 76.355,
+          "end": 76.475
+        },
+        {
+          "text": "of",
+          "start": 76.475,
+          "end": 76.596
+        },
+        {
+          "text": "high",
+          "start": 76.596,
+          "end": 76.837
+        },
+        {
+          "text": "birth.",
+          "start": 76.837,
+          "end": 77.44
+        }
+      ]
+    },
+    {
+      "start": 77.44,
+      "end": 79.189,
+      "text": "Hauser was taken to a prison tower",
+      "words": [
+        {
+          "text": "Hauser",
+          "start": 77.44,
+          "end": 77.802
+        },
+        {
+          "text": "was",
+          "start": 77.802,
+          "end": 77.983
+        },
+        {
+          "text": "taken",
+          "start": 77.983,
+          "end": 78.285
+        },
+        {
+          "text": "to",
+          "start": 78.285,
+          "end": 78.405
+        },
+        {
+          "text": "a",
+          "start": 78.405,
+          "end": 78.526
+        },
+        {
+          "text": "prison",
+          "start": 78.526,
+          "end": 78.888
+        },
+        {
+          "text": "tower",
+          "start": 78.888,
+          "end": 79.189
+        }
+      ]
+    },
+    {
+      "start": 79.189,
+      "end": 80.999,
+      "text": "in Nuremberg, where he was kept and",
+      "words": [
+        {
+          "text": "in",
+          "start": 79.189,
+          "end": 79.31
+        },
+        {
+          "text": "Nuremberg,",
+          "start": 79.31,
+          "end": 79.973
+        },
+        {
+          "text": "where",
+          "start": 79.973,
+          "end": 80.275
+        },
+        {
+          "text": "he",
+          "start": 80.275,
+          "end": 80.395
+        },
+        {
+          "text": "was",
+          "start": 80.395,
+          "end": 80.576
+        },
+        {
+          "text": "kept",
+          "start": 80.576,
+          "end": 80.818
+        },
+        {
+          "text": "and",
+          "start": 80.818,
+          "end": 80.999
+        }
+      ]
+    },
+    {
+      "start": 80.999,
+      "end": 81.722,
+      "text": "watched.",
+      "words": [
+        {
+          "text": "watched.",
+          "start": 80.999,
+          "end": 81.722
+        }
+      ]
+    },
+    {
+      "start": 81.722,
+      "end": 83.893,
+      "text": "Officials noticed that he had very limited",
+      "words": [
+        {
+          "text": "Officials",
+          "start": 81.722,
+          "end": 82.265
+        },
+        {
+          "text": "noticed",
+          "start": 82.265,
+          "end": 82.687
+        },
+        {
+          "text": "that",
+          "start": 82.687,
+          "end": 82.929
+        },
+        {
+          "text": "he",
+          "start": 82.929,
+          "end": 83.049
+        },
+        {
+          "text": "had",
+          "start": 83.049,
+          "end": 83.23
+        },
+        {
+          "text": "very",
+          "start": 83.23,
+          "end": 83.471
+        },
+        {
+          "text": "limited",
+          "start": 83.471,
+          "end": 83.893
+        }
+      ]
+    },
+    {
+      "start": 83.893,
+      "end": 86.246,
+      "text": "speech, walked awkwardly, and cried when he",
+      "words": [
+        {
+          "text": "speech,",
+          "start": 83.893,
+          "end": 84.376
+        },
+        {
+          "text": "walked",
+          "start": 84.376,
+          "end": 84.738
+        },
+        {
+          "text": "awkwardly,",
+          "start": 84.738,
+          "end": 85.401
+        },
+        {
+          "text": "and",
+          "start": 85.401,
+          "end": 85.582
+        },
+        {
+          "text": "cried",
+          "start": 85.582,
+          "end": 85.884
+        },
+        {
+          "text": "when",
+          "start": 85.884,
+          "end": 86.125
+        },
+        {
+          "text": "he",
+          "start": 86.125,
+          "end": 86.246
+        }
+      ]
+    },
+    {
+      "start": 86.246,
+      "end": 87.814,
+      "text": "was left alone in the dark.",
+      "words": [
+        {
+          "text": "was",
+          "start": 86.246,
+          "end": 86.427
+        },
+        {
+          "text": "left",
+          "start": 86.427,
+          "end": 86.668
+        },
+        {
+          "text": "alone",
+          "start": 86.668,
+          "end": 86.969
+        },
+        {
+          "text": "in",
+          "start": 86.969,
+          "end": 87.09
+        },
+        {
+          "text": "the",
+          "start": 87.09,
+          "end": 87.271
+        },
+        {
+          "text": "dark.",
+          "start": 87.271,
+          "end": 87.814
+        }
+      ]
+    },
+    {
+      "start": 87.814,
+      "end": 89.442,
+      "text": "The town adopted him as a ward,",
+      "words": [
+        {
+          "text": "The",
+          "start": 87.814,
+          "end": 87.995
+        },
+        {
+          "text": "town",
+          "start": 87.995,
+          "end": 88.236
+        },
+        {
+          "text": "adopted",
+          "start": 88.236,
+          "end": 88.658
+        },
+        {
+          "text": "him",
+          "start": 88.658,
+          "end": 88.839
+        },
+        {
+          "text": "as",
+          "start": 88.839,
+          "end": 88.96
+        },
+        {
+          "text": "a",
+          "start": 88.96,
+          "end": 89.08
+        },
+        {
+          "text": "ward,",
+          "start": 89.08,
+          "end": 89.442
+        }
+      ]
+    },
+    {
+      "start": 89.442,
+      "end": 91.131,
+      "text": "and donors paid for his care.",
+      "words": [
+        {
+          "text": "and",
+          "start": 89.442,
+          "end": 89.623
+        },
+        {
+          "text": "donors",
+          "start": 89.623,
+          "end": 89.985
+        },
+        {
+          "text": "paid",
+          "start": 89.985,
+          "end": 90.226
+        },
+        {
+          "text": "for",
+          "start": 90.226,
+          "end": 90.407
+        },
+        {
+          "text": "his",
+          "start": 90.407,
+          "end": 90.588
+        },
+        {
+          "text": "care.",
+          "start": 90.588,
+          "end": 91.131
+        }
+      ]
+    },
+    {
+      "start": 91.131,
+      "end": 93.483,
+      "text": "He was placed with the schoolmaster Friedrich",
+      "words": [
+        {
+          "text": "He",
+          "start": 91.131,
+          "end": 91.252
+        },
+        {
+          "text": "was",
+          "start": 91.252,
+          "end": 91.432
+        },
+        {
+          "text": "placed",
+          "start": 91.432,
+          "end": 91.794
+        },
+        {
+          "text": "with",
+          "start": 91.794,
+          "end": 92.036
+        },
+        {
+          "text": "the",
+          "start": 92.036,
+          "end": 92.216
+        },
+        {
+          "text": "schoolmaster",
+          "start": 92.216,
+          "end": 92.94
+        },
+        {
+          "text": "Friedrich",
+          "start": 92.94,
+          "end": 93.483
+        }
+      ]
+    },
+    {
+      "start": 93.483,
+      "end": 96.016,
+      "text": "Daumer in July eighteen twenty-eight, who taught",
+      "words": [
+        {
+          "text": "Daumer",
+          "start": 93.483,
+          "end": 93.845
+        },
+        {
+          "text": "in",
+          "start": 93.845,
+          "end": 93.966
+        },
+        {
+          "text": "July",
+          "start": 93.966,
+          "end": 94.207
+        },
+        {
+          "text": "eighteen",
+          "start": 94.207,
+          "end": 94.689
+        },
+        {
+          "text": "twenty-eight,",
+          "start": 94.689,
+          "end": 95.473
+        },
+        {
+          "text": "who",
+          "start": 95.473,
+          "end": 95.654
+        },
+        {
+          "text": "taught",
+          "start": 95.654,
+          "end": 96.016
+        }
+      ]
+    },
+    {
+      "start": 96.016,
+      "end": 97.765,
+      "text": "him, and discovered that he had a",
+      "words": [
+        {
+          "text": "him,",
+          "start": 96.016,
+          "end": 96.318
+        },
+        {
+          "text": "and",
+          "start": 96.318,
+          "end": 96.499
+        },
+        {
+          "text": "discovered",
+          "start": 96.499,
+          "end": 97.102
+        },
+        {
+          "text": "that",
+          "start": 97.102,
+          "end": 97.343
+        },
+        {
+          "text": "he",
+          "start": 97.343,
+          "end": 97.464
+        },
+        {
+          "text": "had",
+          "start": 97.464,
+          "end": 97.645
+        },
+        {
+          "text": "a",
+          "start": 97.645,
+          "end": 97.765
+        }
+      ]
+    },
+    {
+      "start": 97.765,
+      "end": 99.032,
+      "text": "talent for drawing.",
+      "words": [
+        {
+          "text": "talent",
+          "start": 97.765,
+          "end": 98.127
+        },
+        {
+          "text": "for",
+          "start": 98.127,
+          "end": 98.308
+        },
+        {
+          "text": "drawing.",
+          "start": 98.308,
+          "end": 99.032
+        }
+      ]
+    },
+    {
+      "start": 99.032,
+      "end": 100.539,
+      "text": "Hauser learned quickly.",
+      "words": [
+        {
+          "text": "Hauser",
+          "start": 99.032,
+          "end": 99.394
+        },
+        {
+          "text": "learned",
+          "start": 99.394,
+          "end": 99.816
+        },
+        {
+          "text": "quickly.",
+          "start": 99.816,
+          "end": 100.539
+        }
+      ]
+    },
+    {
+      "start": 100.539,
+      "end": 102.831,
+      "text": "Within months, he was reading, writing and",
+      "words": [
+        {
+          "text": "Within",
+          "start": 100.539,
+          "end": 100.901
+        },
+        {
+          "text": "months,",
+          "start": 100.901,
+          "end": 101.384
+        },
+        {
+          "text": "he",
+          "start": 101.384,
+          "end": 101.504
+        },
+        {
+          "text": "was",
+          "start": 101.504,
+          "end": 101.685
+        },
+        {
+          "text": "reading,",
+          "start": 101.685,
+          "end": 102.228
+        },
+        {
+          "text": "writing",
+          "start": 102.228,
+          "end": 102.65
+        },
+        {
+          "text": "and",
+          "start": 102.65,
+          "end": 102.831
+        }
+      ]
+    },
+    {
+      "start": 102.831,
+      "end": 104.942,
+      "text": "speaking in full sentences, and he began",
+      "words": [
+        {
+          "text": "speaking",
+          "start": 102.831,
+          "end": 103.314
+        },
+        {
+          "text": "in",
+          "start": 103.314,
+          "end": 103.434
+        },
+        {
+          "text": "full",
+          "start": 103.434,
+          "end": 103.676
+        },
+        {
+          "text": "sentences,",
+          "start": 103.676,
+          "end": 104.339
+        },
+        {
+          "text": "and",
+          "start": 104.339,
+          "end": 104.52
+        },
+        {
+          "text": "he",
+          "start": 104.52,
+          "end": 104.641
+        },
+        {
+          "text": "began",
+          "start": 104.641,
+          "end": 104.942
+        }
+      ]
+    },
+    {
+      "start": 104.942,
+      "end": 106.269,
+      "text": "to describe his past.",
+      "words": [
+        {
+          "text": "to",
+          "start": 104.942,
+          "end": 105.063
+        },
+        {
+          "text": "describe",
+          "start": 105.063,
+          "end": 105.545
+        },
+        {
+          "text": "his",
+          "start": 105.545,
+          "end": 105.726
+        },
+        {
+          "text": "past.",
+          "start": 105.726,
+          "end": 106.269
+        }
+      ]
+    },
+    {
+      "start": 106.269,
+      "end": 107.475,
+      "text": "He said he had lived in a",
+      "words": [
+        {
+          "text": "He",
+          "start": 106.269,
+          "end": 106.39
+        },
+        {
+          "text": "said",
+          "start": 106.39,
+          "end": 106.631
+        },
+        {
+          "text": "he",
+          "start": 106.631,
+          "end": 106.752
+        },
+        {
+          "text": "had",
+          "start": 106.752,
+          "end": 106.933
+        },
+        {
+          "text": "lived",
+          "start": 106.933,
+          "end": 107.234
+        },
+        {
+          "text": "in",
+          "start": 107.234,
+          "end": 107.355
+        },
+        {
+          "text": "a",
+          "start": 107.355,
+          "end": 107.475
+        }
+      ]
+    },
+    {
+      "start": 107.475,
+      "end": 109.526,
+      "text": "small dark space, fed bread and water,",
+      "words": [
+        {
+          "text": "small",
+          "start": 107.475,
+          "end": 107.777
+        },
+        {
+          "text": "dark",
+          "start": 107.777,
+          "end": 108.018
+        },
+        {
+          "text": "space,",
+          "start": 108.018,
+          "end": 108.44
+        },
+        {
+          "text": "fed",
+          "start": 108.44,
+          "end": 108.621
+        },
+        {
+          "text": "bread",
+          "start": 108.621,
+          "end": 108.923
+        },
+        {
+          "text": "and",
+          "start": 108.923,
+          "end": 109.104
+        },
+        {
+          "text": "water,",
+          "start": 109.104,
+          "end": 109.526
+        }
+      ]
+    },
+    {
+      "start": 109.526,
+      "end": 111.034,
+      "text": "and had seen only one man.",
+      "words": [
+        {
+          "text": "and",
+          "start": 109.526,
+          "end": 109.707
+        },
+        {
+          "text": "had",
+          "start": 109.707,
+          "end": 109.888
+        },
+        {
+          "text": "seen",
+          "start": 109.888,
+          "end": 110.129
+        },
+        {
+          "text": "only",
+          "start": 110.129,
+          "end": 110.37
+        },
+        {
+          "text": "one",
+          "start": 110.37,
+          "end": 110.551
+        },
+        {
+          "text": "man.",
+          "start": 110.551,
+          "end": 111.034
+        }
+      ]
+    },
+    {
+      "start": 111.034,
+      "end": 113.627,
+      "text": "In October eighteen twenty-nine, Hauser was found",
+      "words": [
+        {
+          "text": "In",
+          "start": 111.034,
+          "end": 111.154
+        },
+        {
+          "text": "October",
+          "start": 111.154,
+          "end": 111.577
+        },
+        {
+          "text": "eighteen",
+          "start": 111.577,
+          "end": 112.059
+        },
+        {
+          "text": "twenty-nine,",
+          "start": 112.059,
+          "end": 112.783
+        },
+        {
+          "text": "Hauser",
+          "start": 112.783,
+          "end": 113.145
+        },
+        {
+          "text": "was",
+          "start": 113.145,
+          "end": 113.326
+        },
+        {
+          "text": "found",
+          "start": 113.326,
+          "end": 113.627
+        }
+      ]
+    },
+    {
+      "start": 113.627,
+      "end": 115.014,
+      "text": "bleeding in the house.",
+      "words": [
+        {
+          "text": "bleeding",
+          "start": 113.627,
+          "end": 114.11
+        },
+        {
+          "text": "in",
+          "start": 114.11,
+          "end": 114.23
+        },
+        {
+          "text": "the",
+          "start": 114.23,
+          "end": 114.411
+        },
+        {
+          "text": "house.",
+          "start": 114.411,
+          "end": 115.014
+        }
+      ]
+    },
+    {
+      "start": 115.014,
+      "end": 116.401,
+      "text": "He said a hooded man had cut",
+      "words": [
+        {
+          "text": "He",
+          "start": 115.014,
+          "end": 115.135
+        },
+        {
+          "text": "said",
+          "start": 115.135,
+          "end": 115.376
+        },
+        {
+          "text": "a",
+          "start": 115.376,
+          "end": 115.497
+        },
+        {
+          "text": "hooded",
+          "start": 115.497,
+          "end": 115.859
+        },
+        {
+          "text": "man",
+          "start": 115.859,
+          "end": 116.04
+        },
+        {
+          "text": "had",
+          "start": 116.04,
+          "end": 116.221
+        },
+        {
+          "text": "cut",
+          "start": 116.221,
+          "end": 116.401
+        }
+      ]
+    },
+    {
+      "start": 116.401,
+      "end": 118.15,
+      "text": "his forehead, and told him that he",
+      "words": [
+        {
+          "text": "his",
+          "start": 116.401,
+          "end": 116.582
+        },
+        {
+          "text": "forehead,",
+          "start": 116.582,
+          "end": 117.186
+        },
+        {
+          "text": "and",
+          "start": 117.186,
+          "end": 117.366
+        },
+        {
+          "text": "told",
+          "start": 117.366,
+          "end": 117.608
+        },
+        {
+          "text": "him",
+          "start": 117.608,
+          "end": 117.789
+        },
+        {
+          "text": "that",
+          "start": 117.789,
+          "end": 118.03
+        },
+        {
+          "text": "he",
+          "start": 118.03,
+          "end": 118.15
+        }
+      ]
+    },
+    {
+      "start": 118.15,
+      "end": 120.141,
+      "text": "must die before he left Nuremberg.",
+      "words": [
+        {
+          "text": "must",
+          "start": 118.15,
+          "end": 118.392
+        },
+        {
+          "text": "die",
+          "start": 118.392,
+          "end": 118.573
+        },
+        {
+          "text": "before",
+          "start": 118.573,
+          "end": 118.935
+        },
+        {
+          "text": "he",
+          "start": 118.935,
+          "end": 119.055
+        },
+        {
+          "text": "left",
+          "start": 119.055,
+          "end": 119.296
+        },
+        {
+          "text": "Nuremberg.",
+          "start": 119.296,
+          "end": 120.141
+        }
+      ]
+    },
+    {
+      "start": 120.141,
+      "end": 122.433,
+      "text": "Skeptics believed he had cut himself, after",
+      "words": [
+        {
+          "text": "Skeptics",
+          "start": 120.141,
+          "end": 120.623
+        },
+        {
+          "text": "believed",
+          "start": 120.623,
+          "end": 121.106
+        },
+        {
+          "text": "he",
+          "start": 121.106,
+          "end": 121.226
+        },
+        {
+          "text": "had",
+          "start": 121.226,
+          "end": 121.407
+        },
+        {
+          "text": "cut",
+          "start": 121.407,
+          "end": 121.588
+        },
+        {
+          "text": "himself,",
+          "start": 121.588,
+          "end": 122.131
+        },
+        {
+          "text": "after",
+          "start": 122.131,
+          "end": 122.433
+        }
+      ]
+    },
+    {
+      "start": 122.433,
+      "end": 123.88,
+      "text": "a quarrel with Daumer.",
+      "words": [
+        {
+          "text": "a",
+          "start": 122.433,
+          "end": 122.553
+        },
+        {
+          "text": "quarrel",
+          "start": 122.553,
+          "end": 122.975
+        },
+        {
+          "text": "with",
+          "start": 122.975,
+          "end": 123.217
+        },
+        {
+          "text": "Daumer.",
+          "start": 123.217,
+          "end": 123.88
+        }
+      ]
+    },
+    {
+      "start": 123.88,
+      "end": 125.991,
+      "text": "In April eighteen thirty, a pistol shot",
+      "words": [
+        {
+          "text": "In",
+          "start": 123.88,
+          "end": 124.001
+        },
+        {
+          "text": "April",
+          "start": 124.001,
+          "end": 124.302
+        },
+        {
+          "text": "eighteen",
+          "start": 124.302,
+          "end": 124.785
+        },
+        {
+          "text": "thirty,",
+          "start": 124.785,
+          "end": 125.267
+        },
+        {
+          "text": "a",
+          "start": 125.267,
+          "end": 125.388
+        },
+        {
+          "text": "pistol",
+          "start": 125.388,
+          "end": 125.75
+        },
+        {
+          "text": "shot",
+          "start": 125.75,
+          "end": 125.991
+        }
+      ]
+    },
+    {
+      "start": 125.991,
+      "end": 127.318,
+      "text": "was heard in his room.",
+      "words": [
+        {
+          "text": "was",
+          "start": 125.991,
+          "end": 126.172
+        },
+        {
+          "text": "heard",
+          "start": 126.172,
+          "end": 126.474
+        },
+        {
+          "text": "in",
+          "start": 126.474,
+          "end": 126.594
+        },
+        {
+          "text": "his",
+          "start": 126.594,
+          "end": 126.775
+        },
+        {
+          "text": "room.",
+          "start": 126.775,
+          "end": 127.318
+        }
+      ]
+    },
+    {
+      "start": 127.318,
+      "end": 129.127,
+      "text": "Hauser said he had been startled and",
+      "words": [
+        {
+          "text": "Hauser",
+          "start": 127.318,
+          "end": 127.68
+        },
+        {
+          "text": "said",
+          "start": 127.68,
+          "end": 127.921
+        },
+        {
+          "text": "he",
+          "start": 127.921,
+          "end": 128.042
+        },
+        {
+          "text": "had",
+          "start": 128.042,
+          "end": 128.223
+        },
+        {
+          "text": "been",
+          "start": 128.223,
+          "end": 128.464
+        },
+        {
+          "text": "startled",
+          "start": 128.464,
+          "end": 128.946
+        },
+        {
+          "text": "and",
+          "start": 128.946,
+          "end": 129.127
+        }
+      ]
+    },
+    {
+      "start": 129.127,
+      "end": 130.695,
+      "text": "shot himself by accident.",
+      "words": [
+        {
+          "text": "shot",
+          "start": 129.127,
+          "end": 129.368
+        },
+        {
+          "text": "himself",
+          "start": 129.368,
+          "end": 129.791
+        },
+        {
+          "text": "by",
+          "start": 129.791,
+          "end": 129.911
+        },
+        {
+          "text": "accident.",
+          "start": 129.911,
+          "end": 130.695
+        }
+      ]
+    },
+    {
+      "start": 130.695,
+      "end": 132.867,
+      "text": "The Nuremberg authorities moved him to the",
+      "words": [
+        {
+          "text": "The",
+          "start": 130.695,
+          "end": 130.876
+        },
+        {
+          "text": "Nuremberg",
+          "start": 130.876,
+          "end": 131.419
+        },
+        {
+          "text": "authorities",
+          "start": 131.419,
+          "end": 132.082
+        },
+        {
+          "text": "moved",
+          "start": 132.082,
+          "end": 132.384
+        },
+        {
+          "text": "him",
+          "start": 132.384,
+          "end": 132.565
+        },
+        {
+          "text": "to",
+          "start": 132.565,
+          "end": 132.686
+        },
+        {
+          "text": "the",
+          "start": 132.686,
+          "end": 132.867
+        }
+      ]
+    },
+    {
+      "start": 132.867,
+      "end": 134.676,
+      "text": "home of Baron von Tucher, who later",
+      "words": [
+        {
+          "text": "home",
+          "start": 132.867,
+          "end": 133.108
+        },
+        {
+          "text": "of",
+          "start": 133.108,
+          "end": 133.228
+        },
+        {
+          "text": "Baron",
+          "start": 133.228,
+          "end": 133.53
+        },
+        {
+          "text": "von",
+          "start": 133.53,
+          "end": 133.711
+        },
+        {
+          "text": "Tucher,",
+          "start": 133.711,
+          "end": 134.193
+        },
+        {
+          "text": "who",
+          "start": 134.193,
+          "end": 134.374
+        },
+        {
+          "text": "later",
+          "start": 134.374,
+          "end": 134.676
+        }
+      ]
+    },
+    {
+      "start": 134.676,
+      "end": 136.847,
+      "text": "complained about his vanity and lies.",
+      "words": [
+        {
+          "text": "complained",
+          "start": 134.676,
+          "end": 135.279
+        },
+        {
+          "text": "about",
+          "start": 135.279,
+          "end": 135.581
+        },
+        {
+          "text": "his",
+          "start": 135.581,
+          "end": 135.761
+        },
+        {
+          "text": "vanity",
+          "start": 135.761,
+          "end": 136.123
+        },
+        {
+          "text": "and",
+          "start": 136.123,
+          "end": 136.304
+        },
+        {
+          "text": "lies.",
+          "start": 136.304,
+          "end": 136.847
+        }
+      ]
+    },
+    {
+      "start": 136.847,
+      "end": 139.501,
+      "text": "In eighteen thirty-one, a British nobleman, Lord",
+      "words": [
+        {
+          "text": "In",
+          "start": 136.847,
+          "end": 136.968
+        },
+        {
+          "text": "eighteen",
+          "start": 136.968,
+          "end": 137.45
+        },
+        {
+          "text": "thirty-one,",
+          "start": 137.45,
+          "end": 138.114
+        },
+        {
+          "text": "a",
+          "start": 138.114,
+          "end": 138.234
+        },
+        {
+          "text": "British",
+          "start": 138.234,
+          "end": 138.656
+        },
+        {
+          "text": "nobleman,",
+          "start": 138.656,
+          "end": 139.26
+        },
+        {
+          "text": "Lord",
+          "start": 139.26,
+          "end": 139.501
+        }
+      ]
+    },
+    {
+      "start": 139.501,
+      "end": 141.551,
+      "text": "Stanhope, took an interest in him, and",
+      "words": [
+        {
+          "text": "Stanhope,",
+          "start": 139.501,
+          "end": 140.104
+        },
+        {
+          "text": "took",
+          "start": 140.104,
+          "end": 140.345
+        },
+        {
+          "text": "an",
+          "start": 140.345,
+          "end": 140.466
+        },
+        {
+          "text": "interest",
+          "start": 140.466,
+          "end": 140.948
+        },
+        {
+          "text": "in",
+          "start": 140.948,
+          "end": 141.069
+        },
+        {
+          "text": "him,",
+          "start": 141.069,
+          "end": 141.37
+        },
+        {
+          "text": "and",
+          "start": 141.37,
+          "end": 141.551
+        }
+      ]
+    },
+    {
+      "start": 141.551,
+      "end": 143.24,
+      "text": "in time became his guardian.",
+      "words": [
+        {
+          "text": "in",
+          "start": 141.551,
+          "end": 141.672
+        },
+        {
+          "text": "time",
+          "start": 141.672,
+          "end": 141.913
+        },
+        {
+          "text": "became",
+          "start": 141.913,
+          "end": 142.275
+        },
+        {
+          "text": "his",
+          "start": 142.275,
+          "end": 142.456
+        },
+        {
+          "text": "guardian.",
+          "start": 142.456,
+          "end": 143.24
+        }
+      ]
+    },
+    {
+      "start": 143.24,
+      "end": 145.653,
+      "text": "Stanhope took Hauser to Ansbach, and arranged",
+      "words": [
+        {
+          "text": "Stanhope",
+          "start": 143.24,
+          "end": 143.723
+        },
+        {
+          "text": "took",
+          "start": 143.723,
+          "end": 143.964
+        },
+        {
+          "text": "Hauser",
+          "start": 143.964,
+          "end": 144.326
+        },
+        {
+          "text": "to",
+          "start": 144.326,
+          "end": 144.446
+        },
+        {
+          "text": "Ansbach,",
+          "start": 144.446,
+          "end": 144.989
+        },
+        {
+          "text": "and",
+          "start": 144.989,
+          "end": 145.17
+        },
+        {
+          "text": "arranged",
+          "start": 145.17,
+          "end": 145.653
+        }
+      ]
+    },
+    {
+      "start": 145.653,
+      "end": 147.583,
+      "text": "for him to live with a schoolmaster,",
+      "words": [
+        {
+          "text": "for",
+          "start": 145.653,
+          "end": 145.834
+        },
+        {
+          "text": "him",
+          "start": 145.834,
+          "end": 146.014
+        },
+        {
+          "text": "to",
+          "start": 146.014,
+          "end": 146.135
+        },
+        {
+          "text": "live",
+          "start": 146.135,
+          "end": 146.376
+        },
+        {
+          "text": "with",
+          "start": 146.376,
+          "end": 146.618
+        },
+        {
+          "text": "a",
+          "start": 146.618,
+          "end": 146.738
+        },
+        {
+          "text": "schoolmaster,",
+          "start": 146.738,
+          "end": 147.583
+        }
+      ]
+    },
+    {
+      "start": 147.583,
+      "end": 148.849,
+      "text": "Johann Georg Meyer.",
+      "words": [
+        {
+          "text": "Johann",
+          "start": 147.583,
+          "end": 147.944
+        },
+        {
+          "text": "Georg",
+          "start": 147.944,
+          "end": 148.246
+        },
+        {
+          "text": "Meyer.",
+          "start": 148.246,
+          "end": 148.849
+        }
+      ]
+    },
+    {
+      "start": 148.849,
+      "end": 151.201,
+      "text": "Stanhope hoped to prove Hauser's origins.",
+      "words": [
+        {
+          "text": "Stanhope",
+          "start": 148.849,
+          "end": 149.332
+        },
+        {
+          "text": "hoped",
+          "start": 149.332,
+          "end": 149.633
+        },
+        {
+          "text": "to",
+          "start": 149.633,
+          "end": 149.754
+        },
+        {
+          "text": "prove",
+          "start": 149.754,
+          "end": 150.055
+        },
+        {
+          "text": "Hauser's",
+          "start": 150.055,
+          "end": 150.478
+        },
+        {
+          "text": "origins.",
+          "start": 150.478,
+          "end": 151.201
+        }
+      ]
+    },
+    {
+      "start": 151.201,
+      "end": 153.252,
+      "text": "Two trips to Hungary, where Hauser's few",
+      "words": [
+        {
+          "text": "Two",
+          "start": 151.201,
+          "end": 151.382
+        },
+        {
+          "text": "trips",
+          "start": 151.382,
+          "end": 151.684
+        },
+        {
+          "text": "to",
+          "start": 151.684,
+          "end": 151.804
+        },
+        {
+          "text": "Hungary,",
+          "start": 151.804,
+          "end": 152.347
+        },
+        {
+          "text": "where",
+          "start": 152.347,
+          "end": 152.649
+        },
+        {
+          "text": "Hauser's",
+          "start": 152.649,
+          "end": 153.071
+        },
+        {
+          "text": "few",
+          "start": 153.071,
+          "end": 153.252
+        }
+      ]
+    },
+    {
+      "start": 153.252,
+      "end": 155.544,
+      "text": "remembered words were thought to come from,",
+      "words": [
+        {
+          "text": "remembered",
+          "start": 153.252,
+          "end": 153.855
+        },
+        {
+          "text": "words",
+          "start": 153.855,
+          "end": 154.157
+        },
+        {
+          "text": "were",
+          "start": 154.157,
+          "end": 154.398
+        },
+        {
+          "text": "thought",
+          "start": 154.398,
+          "end": 154.82
+        },
+        {
+          "text": "to",
+          "start": 154.82,
+          "end": 154.941
+        },
+        {
+          "text": "come",
+          "start": 154.941,
+          "end": 155.182
+        },
+        {
+          "text": "from,",
+          "start": 155.182,
+          "end": 155.544
+        }
+      ]
+    },
+    {
+      "start": 155.544,
+      "end": 157.655,
+      "text": "led nowhere, and Stanhope began to doubt",
+      "words": [
+        {
+          "text": "led",
+          "start": 155.544,
+          "end": 155.725
+        },
+        {
+          "text": "nowhere,",
+          "start": 155.725,
+          "end": 156.267
+        },
+        {
+          "text": "and",
+          "start": 156.267,
+          "end": 156.448
+        },
+        {
+          "text": "Stanhope",
+          "start": 156.448,
+          "end": 156.931
+        },
+        {
+          "text": "began",
+          "start": 156.931,
+          "end": 157.232
+        },
+        {
+          "text": "to",
+          "start": 157.232,
+          "end": 157.353
+        },
+        {
+          "text": "doubt",
+          "start": 157.353,
+          "end": 157.655
+        }
+      ]
+    },
+    {
+      "start": 157.655,
+      "end": 158.559,
+      "text": "his protege.",
+      "words": [
+        {
+          "text": "his",
+          "start": 157.655,
+          "end": 157.836
+        },
+        {
+          "text": "protege.",
+          "start": 157.836,
+          "end": 158.559
+        }
+      ]
+    },
+    {
+      "start": 158.559,
+      "end": 160.067,
+      "text": "He saw Hauser for the last time",
+      "words": [
+        {
+          "text": "He",
+          "start": 158.559,
+          "end": 158.68
+        },
+        {
+          "text": "saw",
+          "start": 158.68,
+          "end": 158.861
+        },
+        {
+          "text": "Hauser",
+          "start": 158.861,
+          "end": 159.223
+        },
+        {
+          "text": "for",
+          "start": 159.223,
+          "end": 159.404
+        },
+        {
+          "text": "the",
+          "start": 159.404,
+          "end": 159.585
+        },
+        {
+          "text": "last",
+          "start": 159.585,
+          "end": 159.826
+        },
+        {
+          "text": "time",
+          "start": 159.826,
+          "end": 160.067
+        }
+      ]
+    },
+    {
+      "start": 160.067,
+      "end": 161.937,
+      "text": "in January eighteen thirty-two.",
+      "words": [
+        {
+          "text": "in",
+          "start": 160.067,
+          "end": 160.188
+        },
+        {
+          "text": "January",
+          "start": 160.188,
+          "end": 160.61
+        },
+        {
+          "text": "eighteen",
+          "start": 160.61,
+          "end": 161.092
+        },
+        {
+          "text": "thirty-two.",
+          "start": 161.092,
+          "end": 161.937
+        }
+      ]
+    },
+    {
+      "start": 161.937,
+      "end": 163.987,
+      "text": "In Ansbach, Hauser worked as a copyist",
+      "words": [
+        {
+          "text": "In",
+          "start": 161.937,
+          "end": 162.057
+        },
+        {
+          "text": "Ansbach,",
+          "start": 162.057,
+          "end": 162.6
+        },
+        {
+          "text": "Hauser",
+          "start": 162.6,
+          "end": 162.962
+        },
+        {
+          "text": "worked",
+          "start": 162.962,
+          "end": 163.324
+        },
+        {
+          "text": "as",
+          "start": 163.324,
+          "end": 163.445
+        },
+        {
+          "text": "a",
+          "start": 163.445,
+          "end": 163.565
+        },
+        {
+          "text": "copyist",
+          "start": 163.565,
+          "end": 163.987
+        }
+      ]
+    },
+    {
+      "start": 163.987,
+      "end": 165.073,
+      "text": "in a law office.",
+      "words": [
+        {
+          "text": "in",
+          "start": 163.987,
+          "end": 164.108
+        },
+        {
+          "text": "a",
+          "start": 164.108,
+          "end": 164.229
+        },
+        {
+          "text": "law",
+          "start": 164.229,
+          "end": 164.41
+        },
+        {
+          "text": "office.",
+          "start": 164.41,
+          "end": 165.073
+        }
+      ]
+    },
+    {
+      "start": 165.073,
+      "end": 167.485,
+      "text": "Meyer was strict and disliked his excuses.",
+      "words": [
+        {
+          "text": "Meyer",
+          "start": 165.073,
+          "end": 165.375
+        },
+        {
+          "text": "was",
+          "start": 165.375,
+          "end": 165.555
+        },
+        {
+          "text": "strict",
+          "start": 165.555,
+          "end": 165.917
+        },
+        {
+          "text": "and",
+          "start": 165.917,
+          "end": 166.098
+        },
+        {
+          "text": "disliked",
+          "start": 166.098,
+          "end": 166.581
+        },
+        {
+          "text": "his",
+          "start": 166.581,
+          "end": 166.762
+        },
+        {
+          "text": "excuses.",
+          "start": 166.762,
+          "end": 167.485
+        }
+      ]
+    },
+    {
+      "start": 167.485,
+      "end": 169.777,
+      "text": "Hauser, hoping that Stanhope would take him",
+      "words": [
+        {
+          "text": "Hauser,",
+          "start": 167.485,
+          "end": 167.968
+        },
+        {
+          "text": "hoping",
+          "start": 167.968,
+          "end": 168.33
+        },
+        {
+          "text": "that",
+          "start": 168.33,
+          "end": 168.571
+        },
+        {
+          "text": "Stanhope",
+          "start": 168.571,
+          "end": 169.054
+        },
+        {
+          "text": "would",
+          "start": 169.054,
+          "end": 169.355
+        },
+        {
+          "text": "take",
+          "start": 169.355,
+          "end": 169.596
+        },
+        {
+          "text": "him",
+          "start": 169.596,
+          "end": 169.777
+        }
+      ]
+    },
+    {
+      "start": 169.777,
+      "end": 171.948,
+      "text": "to England, grew unhappy, and his patron",
+      "words": [
+        {
+          "text": "to",
+          "start": 169.777,
+          "end": 169.898
+        },
+        {
+          "text": "England,",
+          "start": 169.898,
+          "end": 170.441
+        },
+        {
+          "text": "grew",
+          "start": 170.441,
+          "end": 170.682
+        },
+        {
+          "text": "unhappy,",
+          "start": 170.682,
+          "end": 171.225
+        },
+        {
+          "text": "and",
+          "start": 171.225,
+          "end": 171.406
+        },
+        {
+          "text": "his",
+          "start": 171.406,
+          "end": 171.587
+        },
+        {
+          "text": "patron",
+          "start": 171.587,
+          "end": 171.948
+        }
+      ]
+    },
+    {
+      "start": 171.948,
+      "end": 174.059,
+      "text": "Anselm von Feuerbach died in May eighteen",
+      "words": [
+        {
+          "text": "Anselm",
+          "start": 171.948,
+          "end": 172.31
+        },
+        {
+          "text": "von",
+          "start": 172.31,
+          "end": 172.491
+        },
+        {
+          "text": "Feuerbach",
+          "start": 172.491,
+          "end": 173.034
+        },
+        {
+          "text": "died",
+          "start": 173.034,
+          "end": 173.275
+        },
+        {
+          "text": "in",
+          "start": 173.275,
+          "end": 173.396
+        },
+        {
+          "text": "May",
+          "start": 173.396,
+          "end": 173.577
+        },
+        {
+          "text": "eighteen",
+          "start": 173.577,
+          "end": 174.059
+        }
+      ]
+    },
+    {
+      "start": 174.059,
+      "end": 175.024,
+      "text": "thirty-three.",
+      "words": [
+        {
+          "text": "thirty-three.",
+          "start": 174.059,
+          "end": 175.024
+        }
+      ]
+    },
+    {
+      "start": 175.024,
+      "end": 176.894,
+      "text": "On the ninth of December, Hauser and",
+      "words": [
+        {
+          "text": "On",
+          "start": 175.024,
+          "end": 175.145
+        },
+        {
+          "text": "the",
+          "start": 175.145,
+          "end": 175.326
+        },
+        {
+          "text": "ninth",
+          "start": 175.326,
+          "end": 175.627
+        },
+        {
+          "text": "of",
+          "start": 175.627,
+          "end": 175.748
+        },
+        {
+          "text": "December,",
+          "start": 175.748,
+          "end": 176.351
+        },
+        {
+          "text": "Hauser",
+          "start": 176.351,
+          "end": 176.713
+        },
+        {
+          "text": "and",
+          "start": 176.713,
+          "end": 176.894
+        }
+      ]
+    },
+    {
+      "start": 176.894,
+      "end": 178.703,
+      "text": "Meyer had a serious argument.",
+      "words": [
+        {
+          "text": "Meyer",
+          "start": 176.894,
+          "end": 177.196
+        },
+        {
+          "text": "had",
+          "start": 177.196,
+          "end": 177.377
+        },
+        {
+          "text": "a",
+          "start": 177.377,
+          "end": 177.497
+        },
+        {
+          "text": "serious",
+          "start": 177.497,
+          "end": 177.919
+        },
+        {
+          "text": "argument.",
+          "start": 177.919,
+          "end": 178.703
+        }
+      ]
+    },
+    {
+      "start": 178.703,
+      "end": 181.056,
+      "text": "Stanhope was expected to visit at Christmas,",
+      "words": [
+        {
+          "text": "Stanhope",
+          "start": 178.703,
+          "end": 179.186
+        },
+        {
+          "text": "was",
+          "start": 179.186,
+          "end": 179.367
+        },
+        {
+          "text": "expected",
+          "start": 179.367,
+          "end": 179.849
+        },
+        {
+          "text": "to",
+          "start": 179.849,
+          "end": 179.97
+        },
+        {
+          "text": "visit",
+          "start": 179.97,
+          "end": 180.271
+        },
+        {
+          "text": "at",
+          "start": 180.271,
+          "end": 180.392
+        },
+        {
+          "text": "Christmas,",
+          "start": 180.392,
+          "end": 181.056
+        }
+      ]
+    },
+    {
+      "start": 181.056,
+      "end": 182.503,
+      "text": "and Meyer said he did not know",
+      "words": [
+        {
+          "text": "and",
+          "start": 181.056,
+          "end": 181.236
+        },
+        {
+          "text": "Meyer",
+          "start": 181.236,
+          "end": 181.538
+        },
+        {
+          "text": "said",
+          "start": 181.538,
+          "end": 181.779
+        },
+        {
+          "text": "he",
+          "start": 181.779,
+          "end": 181.9
+        },
+        {
+          "text": "did",
+          "start": 181.9,
+          "end": 182.081
+        },
+        {
+          "text": "not",
+          "start": 182.081,
+          "end": 182.262
+        },
+        {
+          "text": "know",
+          "start": 182.262,
+          "end": 182.503
+        }
+      ]
+    },
+    {
+      "start": 182.503,
+      "end": 183.83,
+      "text": "how he would face him.",
+      "words": [
+        {
+          "text": "how",
+          "start": 182.503,
+          "end": 182.684
+        },
+        {
+          "text": "he",
+          "start": 182.684,
+          "end": 182.805
+        },
+        {
+          "text": "would",
+          "start": 182.805,
+          "end": 183.106
+        },
+        {
+          "text": "face",
+          "start": 183.106,
+          "end": 183.347
+        },
+        {
+          "text": "him.",
+          "start": 183.347,
+          "end": 183.83
+        }
+      ]
+    },
+    {
+      "start": 183.83,
+      "end": 186.061,
+      "text": "On the fourteenth of December, Hauser came",
+      "words": [
+        {
+          "text": "On",
+          "start": 183.83,
+          "end": 183.95
+        },
+        {
+          "text": "the",
+          "start": 183.95,
+          "end": 184.131
+        },
+        {
+          "text": "fourteenth",
+          "start": 184.131,
+          "end": 184.735
+        },
+        {
+          "text": "of",
+          "start": 184.735,
+          "end": 184.855
+        },
+        {
+          "text": "December,",
+          "start": 184.855,
+          "end": 185.458
+        },
+        {
+          "text": "Hauser",
+          "start": 185.458,
+          "end": 185.82
+        },
+        {
+          "text": "came",
+          "start": 185.82,
+          "end": 186.061
+        }
+      ]
+    },
+    {
+      "start": 186.061,
+      "end": 187.81,
+      "text": "home with a deep chest wound.",
+      "words": [
+        {
+          "text": "home",
+          "start": 186.061,
+          "end": 186.303
+        },
+        {
+          "text": "with",
+          "start": 186.303,
+          "end": 186.544
+        },
+        {
+          "text": "a",
+          "start": 186.544,
+          "end": 186.665
+        },
+        {
+          "text": "deep",
+          "start": 186.665,
+          "end": 186.906
+        },
+        {
+          "text": "chest",
+          "start": 186.906,
+          "end": 187.207
+        },
+        {
+          "text": "wound.",
+          "start": 187.207,
+          "end": 187.81
+        }
+      ]
+    },
+    {
+      "start": 187.81,
+      "end": 189.439,
+      "text": "He said a stranger had lured him",
+      "words": [
+        {
+          "text": "He",
+          "start": 187.81,
+          "end": 187.931
+        },
+        {
+          "text": "said",
+          "start": 187.931,
+          "end": 188.172
+        },
+        {
+          "text": "a",
+          "start": 188.172,
+          "end": 188.293
+        },
+        {
+          "text": "stranger",
+          "start": 188.293,
+          "end": 188.775
+        },
+        {
+          "text": "had",
+          "start": 188.775,
+          "end": 188.956
+        },
+        {
+          "text": "lured",
+          "start": 188.956,
+          "end": 189.258
+        },
+        {
+          "text": "him",
+          "start": 189.258,
+          "end": 189.439
+        }
+      ]
+    },
+    {
+      "start": 189.439,
+      "end": 191.489,
+      "text": "to the Ansbach Court Garden, handed him",
+      "words": [
+        {
+          "text": "to",
+          "start": 189.439,
+          "end": 189.559
+        },
+        {
+          "text": "the",
+          "start": 189.559,
+          "end": 189.74
+        },
+        {
+          "text": "Ansbach",
+          "start": 189.74,
+          "end": 190.163
+        },
+        {
+          "text": "Court",
+          "start": 190.163,
+          "end": 190.464
+        },
+        {
+          "text": "Garden,",
+          "start": 190.464,
+          "end": 190.947
+        },
+        {
+          "text": "handed",
+          "start": 190.947,
+          "end": 191.309
+        },
+        {
+          "text": "him",
+          "start": 191.309,
+          "end": 191.489
+        }
+      ]
+    },
+    {
+      "start": 191.489,
+      "end": 193.118,
+      "text": "a purse, and stabbed him.",
+      "words": [
+        {
+          "text": "a",
+          "start": 191.489,
+          "end": 191.61
+        },
+        {
+          "text": "purse,",
+          "start": 191.61,
+          "end": 192.032
+        },
+        {
+          "text": "and",
+          "start": 192.032,
+          "end": 192.213
+        },
+        {
+          "text": "stabbed",
+          "start": 192.213,
+          "end": 192.635
+        },
+        {
+          "text": "him.",
+          "start": 192.635,
+          "end": 193.118
+        }
+      ]
+    },
+    {
+      "start": 193.118,
+      "end": 195.289,
+      "text": "Three days later, on the seventeenth, he",
+      "words": [
+        {
+          "text": "Three",
+          "start": 193.118,
+          "end": 193.419
+        },
+        {
+          "text": "days",
+          "start": 193.419,
+          "end": 193.661
+        },
+        {
+          "text": "later,",
+          "start": 193.661,
+          "end": 194.083
+        },
+        {
+          "text": "on",
+          "start": 194.083,
+          "end": 194.203
+        },
+        {
+          "text": "the",
+          "start": 194.203,
+          "end": 194.384
+        },
+        {
+          "text": "seventeenth,",
+          "start": 194.384,
+          "end": 195.168
+        },
+        {
+          "text": "he",
+          "start": 195.168,
+          "end": 195.289
+        }
+      ]
+    },
+    {
+      "start": 195.289,
+      "end": 195.832,
+      "text": "died.",
+      "words": [
+        {
+          "text": "died.",
+          "start": 195.289,
+          "end": 195.832
+        }
+      ]
+    },
+    {
+      "start": 195.832,
+      "end": 197.581,
+      "text": "A search of the Court Garden found",
+      "words": [
+        {
+          "text": "A",
+          "start": 195.832,
+          "end": 195.953
+        },
+        {
+          "text": "search",
+          "start": 195.953,
+          "end": 196.314
+        },
+        {
+          "text": "of",
+          "start": 196.314,
+          "end": 196.435
+        },
+        {
+          "text": "the",
+          "start": 196.435,
+          "end": 196.616
+        },
+        {
+          "text": "Court",
+          "start": 196.616,
+          "end": 196.917
+        },
+        {
+          "text": "Garden",
+          "start": 196.917,
+          "end": 197.279
+        },
+        {
+          "text": "found",
+          "start": 197.279,
+          "end": 197.581
+        }
+      ]
+    },
+    {
+      "start": 197.581,
+      "end": 199.451,
+      "text": "a purse containing a note in mirror",
+      "words": [
+        {
+          "text": "a",
+          "start": 197.581,
+          "end": 197.702
+        },
+        {
+          "text": "purse",
+          "start": 197.702,
+          "end": 198.003
+        },
+        {
+          "text": "containing",
+          "start": 198.003,
+          "end": 198.606
+        },
+        {
+          "text": "a",
+          "start": 198.606,
+          "end": 198.727
+        },
+        {
+          "text": "note",
+          "start": 198.727,
+          "end": 198.968
+        },
+        {
+          "text": "in",
+          "start": 198.968,
+          "end": 199.089
+        },
+        {
+          "text": "mirror",
+          "start": 199.089,
+          "end": 199.451
+        }
+      ]
+    },
+    {
+      "start": 199.451,
+      "end": 200.174,
+      "text": "writing.",
+      "words": [
+        {
+          "text": "writing.",
+          "start": 199.451,
+          "end": 200.174
+        }
+      ]
+    },
+    {
+      "start": 200.174,
+      "end": 201.923,
+      "text": "The note said Hauser could tell the",
+      "words": [
+        {
+          "text": "The",
+          "start": 200.174,
+          "end": 200.355
+        },
+        {
+          "text": "note",
+          "start": 200.355,
+          "end": 200.597
+        },
+        {
+          "text": "said",
+          "start": 200.597,
+          "end": 200.838
+        },
+        {
+          "text": "Hauser",
+          "start": 200.838,
+          "end": 201.2
+        },
+        {
+          "text": "could",
+          "start": 201.2,
+          "end": 201.501
+        },
+        {
+          "text": "tell",
+          "start": 201.501,
+          "end": 201.742
+        },
+        {
+          "text": "the",
+          "start": 201.742,
+          "end": 201.923
+        }
+      ]
+    },
+    {
+      "start": 201.923,
+      "end": 203.733,
+      "text": "police where the man came from, and",
+      "words": [
+        {
+          "text": "police",
+          "start": 201.923,
+          "end": 202.285
+        },
+        {
+          "text": "where",
+          "start": 202.285,
+          "end": 202.587
+        },
+        {
+          "text": "the",
+          "start": 202.587,
+          "end": 202.768
+        },
+        {
+          "text": "man",
+          "start": 202.768,
+          "end": 202.949
+        },
+        {
+          "text": "came",
+          "start": 202.949,
+          "end": 203.19
+        },
+        {
+          "text": "from,",
+          "start": 203.19,
+          "end": 203.552
+        },
+        {
+          "text": "and",
+          "start": 203.552,
+          "end": 203.733
+        }
+      ]
+    },
+    {
+      "start": 203.733,
+      "end": 204.758,
+      "text": "gave initials.",
+      "words": [
+        {
+          "text": "gave",
+          "start": 203.733,
+          "end": 203.974
+        },
+        {
+          "text": "initials.",
+          "start": 203.974,
+          "end": 204.758
+        }
+      ]
+    },
+    {
+      "start": 204.758,
+      "end": 206.507,
+      "text": "The writing could only be read when",
+      "words": [
+        {
+          "text": "The",
+          "start": 204.758,
+          "end": 204.939
+        },
+        {
+          "text": "writing",
+          "start": 204.939,
+          "end": 205.361
+        },
+        {
+          "text": "could",
+          "start": 205.361,
+          "end": 205.663
+        },
+        {
+          "text": "only",
+          "start": 205.663,
+          "end": 205.904
+        },
+        {
+          "text": "be",
+          "start": 205.904,
+          "end": 206.025
+        },
+        {
+          "text": "read",
+          "start": 206.025,
+          "end": 206.266
+        },
+        {
+          "text": "when",
+          "start": 206.266,
+          "end": 206.507
+        }
+      ]
+    },
+    {
+      "start": 206.507,
+      "end": 207.653,
+      "text": "held to a mirror.",
+      "words": [
+        {
+          "text": "held",
+          "start": 206.507,
+          "end": 206.748
+        },
+        {
+          "text": "to",
+          "start": 206.748,
+          "end": 206.869
+        },
+        {
+          "text": "a",
+          "start": 206.869,
+          "end": 206.99
+        },
+        {
+          "text": "mirror.",
+          "start": 206.99,
+          "end": 207.653
+        }
+      ]
+    },
+    {
+      "start": 207.653,
+      "end": 210.005,
+      "text": "Police searched for the stabber, and offered",
+      "words": [
+        {
+          "text": "Police",
+          "start": 207.653,
+          "end": 208.015
+        },
+        {
+          "text": "searched",
+          "start": 208.015,
+          "end": 208.497
+        },
+        {
+          "text": "for",
+          "start": 208.497,
+          "end": 208.678
+        },
+        {
+          "text": "the",
+          "start": 208.678,
+          "end": 208.859
+        },
+        {
+          "text": "stabber,",
+          "start": 208.859,
+          "end": 209.402
+        },
+        {
+          "text": "and",
+          "start": 209.402,
+          "end": 209.583
+        },
+        {
+          "text": "offered",
+          "start": 209.583,
+          "end": 210.005
+        }
+      ]
+    },
+    {
+      "start": 210.005,
+      "end": 210.789,
+      "text": "a reward.",
+      "words": [
+        {
+          "text": "a",
+          "start": 210.005,
+          "end": 210.126
+        },
+        {
+          "text": "reward.",
+          "start": 210.126,
+          "end": 210.789
+        }
+      ]
+    },
+    {
+      "start": 210.789,
+      "end": 212.056,
+      "text": "They found nothing.",
+      "words": [
+        {
+          "text": "They",
+          "start": 210.789,
+          "end": 211.03
+        },
+        {
+          "text": "found",
+          "start": 211.03,
+          "end": 211.332
+        },
+        {
+          "text": "nothing.",
+          "start": 211.332,
+          "end": 212.056
+        }
+      ]
+    },
+    {
+      "start": 212.056,
+      "end": 213.684,
+      "text": "No man was ever arrested, and no",
+      "words": [
+        {
+          "text": "No",
+          "start": 212.056,
+          "end": 212.176
+        },
+        {
+          "text": "man",
+          "start": 212.176,
+          "end": 212.357
+        },
+        {
+          "text": "was",
+          "start": 212.357,
+          "end": 212.538
+        },
+        {
+          "text": "ever",
+          "start": 212.538,
+          "end": 212.779
+        },
+        {
+          "text": "arrested,",
+          "start": 212.779,
+          "end": 213.383
+        },
+        {
+          "text": "and",
+          "start": 213.383,
+          "end": 213.564
+        },
+        {
+          "text": "no",
+          "start": 213.564,
+          "end": 213.684
+        }
+      ]
+    },
+    {
+      "start": 213.684,
+      "end": 215.071,
+      "text": "witness came forward.",
+      "words": [
+        {
+          "text": "witness",
+          "start": 213.684,
+          "end": 214.106
+        },
+        {
+          "text": "came",
+          "start": 214.106,
+          "end": 214.348
+        },
+        {
+          "text": "forward.",
+          "start": 214.348,
+          "end": 215.071
+        }
+      ]
+    },
+    {
+      "start": 215.071,
+      "end": 216.941,
+      "text": "The two papers he carried in eighteen",
+      "words": [
+        {
+          "text": "The",
+          "start": 215.071,
+          "end": 215.252
+        },
+        {
+          "text": "two",
+          "start": 215.252,
+          "end": 215.433
+        },
+        {
+          "text": "papers",
+          "start": 215.433,
+          "end": 215.795
+        },
+        {
+          "text": "he",
+          "start": 215.795,
+          "end": 215.916
+        },
+        {
+          "text": "carried",
+          "start": 215.916,
+          "end": 216.338
+        },
+        {
+          "text": "in",
+          "start": 216.338,
+          "end": 216.458
+        },
+        {
+          "text": "eighteen",
+          "start": 216.458,
+          "end": 216.941
+        }
+      ]
+    },
+    {
+      "start": 216.941,
+      "end": 218.509,
+      "text": "twenty-eight are central.",
+      "words": [
+        {
+          "text": "twenty-eight",
+          "start": 216.941,
+          "end": 217.604
+        },
+        {
+          "text": "are",
+          "start": 217.604,
+          "end": 217.785
+        },
+        {
+          "text": "central.",
+          "start": 217.785,
+          "end": 218.509
+        }
+      ]
+    },
+    {
+      "start": 218.509,
+      "end": 220.741,
+      "text": "They suggest an unknown writer arranged his",
+      "words": [
+        {
+          "text": "They",
+          "start": 218.509,
+          "end": 218.75
+        },
+        {
+          "text": "suggest",
+          "start": 218.75,
+          "end": 219.172
+        },
+        {
+          "text": "an",
+          "start": 219.172,
+          "end": 219.293
+        },
+        {
+          "text": "unknown",
+          "start": 219.293,
+          "end": 219.715
+        },
+        {
+          "text": "writer",
+          "start": 219.715,
+          "end": 220.077
+        },
+        {
+          "text": "arranged",
+          "start": 220.077,
+          "end": 220.56
+        },
+        {
+          "text": "his",
+          "start": 220.56,
+          "end": 220.741
+        }
+      ]
+    },
+    {
+      "start": 220.741,
+      "end": 223.032,
+      "text": "arrival, but they did not identify anyone,",
+      "words": [
+        {
+          "text": "arrival,",
+          "start": 220.741,
+          "end": 221.283
+        },
+        {
+          "text": "but",
+          "start": 221.283,
+          "end": 221.464
+        },
+        {
+          "text": "they",
+          "start": 221.464,
+          "end": 221.706
+        },
+        {
+          "text": "did",
+          "start": 221.706,
+          "end": 221.887
+        },
+        {
+          "text": "not",
+          "start": 221.887,
+          "end": 222.067
+        },
+        {
+          "text": "identify",
+          "start": 222.067,
+          "end": 222.55
+        },
+        {
+          "text": "anyone,",
+          "start": 222.55,
+          "end": 223.032
+        }
+      ]
+    },
+    {
+      "start": 223.032,
+      "end": 225.686,
+      "text": "and later handwriting analysis suggested they were",
+      "words": [
+        {
+          "text": "and",
+          "start": 223.032,
+          "end": 223.213
+        },
+        {
+          "text": "later",
+          "start": 223.213,
+          "end": 223.515
+        },
+        {
+          "text": "handwriting",
+          "start": 223.515,
+          "end": 224.178
+        },
+        {
+          "text": "analysis",
+          "start": 224.178,
+          "end": 224.661
+        },
+        {
+          "text": "suggested",
+          "start": 224.661,
+          "end": 225.204
+        },
+        {
+          "text": "they",
+          "start": 225.204,
+          "end": 225.445
+        },
+        {
+          "text": "were",
+          "start": 225.445,
+          "end": 225.686
+        }
+      ]
+    },
+    {
+      "start": 225.686,
+      "end": 227.315,
+      "text": "written by the same person.",
+      "words": [
+        {
+          "text": "written",
+          "start": 225.686,
+          "end": 226.108
+        },
+        {
+          "text": "by",
+          "start": 226.108,
+          "end": 226.229
+        },
+        {
+          "text": "the",
+          "start": 226.229,
+          "end": 226.41
+        },
+        {
+          "text": "same",
+          "start": 226.41,
+          "end": 226.651
+        },
+        {
+          "text": "person.",
+          "start": 226.651,
+          "end": 227.315
+        }
+      ]
+    },
+    {
+      "start": 227.315,
+      "end": 229.124,
+      "text": "Hauser's account of a cell cannot be",
+      "words": [
+        {
+          "text": "Hauser's",
+          "start": 227.315,
+          "end": 227.737
+        },
+        {
+          "text": "account",
+          "start": 227.737,
+          "end": 228.159
+        },
+        {
+          "text": "of",
+          "start": 228.159,
+          "end": 228.28
+        },
+        {
+          "text": "a",
+          "start": 228.28,
+          "end": 228.4
+        },
+        {
+          "text": "cell",
+          "start": 228.4,
+          "end": 228.641
+        },
+        {
+          "text": "cannot",
+          "start": 228.641,
+          "end": 229.003
+        },
+        {
+          "text": "be",
+          "start": 229.003,
+          "end": 229.124
+        }
+      ]
+    },
+    {
+      "start": 229.124,
+      "end": 229.908,
+      "text": "verified.",
+      "words": [
+        {
+          "text": "verified.",
+          "start": 229.124,
+          "end": 229.908
+        }
+      ]
+    },
+    {
+      "start": 229.908,
+      "end": 231.295,
+      "text": "No cell was ever found.",
+      "words": [
+        {
+          "text": "No",
+          "start": 229.908,
+          "end": 230.029
+        },
+        {
+          "text": "cell",
+          "start": 230.029,
+          "end": 230.27
+        },
+        {
+          "text": "was",
+          "start": 230.27,
+          "end": 230.451
+        },
+        {
+          "text": "ever",
+          "start": 230.451,
+          "end": 230.692
+        },
+        {
+          "text": "found.",
+          "start": 230.692,
+          "end": 231.295
+        }
+      ]
+    },
+    {
+      "start": 231.295,
+      "end": 233.828,
+      "text": "His physical condition, including his weak legs",
+      "words": [
+        {
+          "text": "His",
+          "start": 231.295,
+          "end": 231.476
+        },
+        {
+          "text": "physical",
+          "start": 231.476,
+          "end": 231.959
+        },
+        {
+          "text": "condition,",
+          "start": 231.959,
+          "end": 232.622
+        },
+        {
+          "text": "including",
+          "start": 232.622,
+          "end": 233.165
+        },
+        {
+          "text": "his",
+          "start": 233.165,
+          "end": 233.346
+        },
+        {
+          "text": "weak",
+          "start": 233.346,
+          "end": 233.587
+        },
+        {
+          "text": "legs",
+          "start": 233.587,
+          "end": 233.828
+        }
+      ]
+    },
+    {
+      "start": 233.828,
+      "end": 236.301,
+      "text": "and his tender feet, matched some descriptions",
+      "words": [
+        {
+          "text": "and",
+          "start": 233.828,
+          "end": 234.009
+        },
+        {
+          "text": "his",
+          "start": 234.009,
+          "end": 234.19
+        },
+        {
+          "text": "tender",
+          "start": 234.19,
+          "end": 234.552
+        },
+        {
+          "text": "feet,",
+          "start": 234.552,
+          "end": 234.914
+        },
+        {
+          "text": "matched",
+          "start": 234.914,
+          "end": 235.336
+        },
+        {
+          "text": "some",
+          "start": 235.336,
+          "end": 235.577
+        },
+        {
+          "text": "descriptions",
+          "start": 235.577,
+          "end": 236.301
+        }
+      ]
+    },
+    {
+      "start": 236.301,
+      "end": 238.412,
+      "text": "of long confinement, but a doctor could",
+      "words": [
+        {
+          "text": "of",
+          "start": 236.301,
+          "end": 236.422
+        },
+        {
+          "text": "long",
+          "start": 236.422,
+          "end": 236.663
+        },
+        {
+          "text": "confinement,",
+          "start": 236.663,
+          "end": 237.447
+        },
+        {
+          "text": "but",
+          "start": 237.447,
+          "end": 237.628
+        },
+        {
+          "text": "a",
+          "start": 237.628,
+          "end": 237.748
+        },
+        {
+          "text": "doctor",
+          "start": 237.748,
+          "end": 238.11
+        },
+        {
+          "text": "could",
+          "start": 238.11,
+          "end": 238.412
+        }
+      ]
+    },
+    {
+      "start": 238.412,
+      "end": 239.98,
+      "text": "not rule out other causes.",
+      "words": [
+        {
+          "text": "not",
+          "start": 238.412,
+          "end": 238.593
+        },
+        {
+          "text": "rule",
+          "start": 238.593,
+          "end": 238.834
+        },
+        {
+          "text": "out",
+          "start": 238.834,
+          "end": 239.015
+        },
+        {
+          "text": "other",
+          "start": 239.015,
+          "end": 239.317
+        },
+        {
+          "text": "causes.",
+          "start": 239.317,
+          "end": 239.98
+        }
+      ]
+    },
+    {
+      "start": 239.98,
+      "end": 241.91,
+      "text": "The attacks are the most debated.",
+      "words": [
+        {
+          "text": "The",
+          "start": 239.98,
+          "end": 240.161
+        },
+        {
+          "text": "attacks",
+          "start": 240.161,
+          "end": 240.583
+        },
+        {
+          "text": "are",
+          "start": 240.583,
+          "end": 240.764
+        },
+        {
+          "text": "the",
+          "start": 240.764,
+          "end": 240.945
+        },
+        {
+          "text": "most",
+          "start": 240.945,
+          "end": 241.186
+        },
+        {
+          "text": "debated.",
+          "start": 241.186,
+          "end": 241.91
+        }
+      ]
+    },
+    {
+      "start": 241.91,
+      "end": 244.443,
+      "text": "Several people who knew him, including Daumer,",
+      "words": [
+        {
+          "text": "Several",
+          "start": 241.91,
+          "end": 242.332
+        },
+        {
+          "text": "people",
+          "start": 242.332,
+          "end": 242.694
+        },
+        {
+          "text": "who",
+          "start": 242.694,
+          "end": 242.875
+        },
+        {
+          "text": "knew",
+          "start": 242.875,
+          "end": 243.116
+        },
+        {
+          "text": "him,",
+          "start": 243.116,
+          "end": 243.418
+        },
+        {
+          "text": "including",
+          "start": 243.418,
+          "end": 243.961
+        },
+        {
+          "text": "Daumer,",
+          "start": 243.961,
+          "end": 244.443
+        }
+      ]
+    },
+    {
+      "start": 244.443,
+      "end": 245.589,
+      "text": "believed in them.",
+      "words": [
+        {
+          "text": "believed",
+          "start": 244.443,
+          "end": 244.926
+        },
+        {
+          "text": "in",
+          "start": 244.926,
+          "end": 245.046
+        },
+        {
+          "text": "them.",
+          "start": 245.046,
+          "end": 245.589
+        }
+      ]
+    },
+    {
+      "start": 245.589,
+      "end": 247.64,
+      "text": "Others believed that Hauser, a boy who",
+      "words": [
+        {
+          "text": "Others",
+          "start": 245.589,
+          "end": 245.951
+        },
+        {
+          "text": "believed",
+          "start": 245.951,
+          "end": 246.433
+        },
+        {
+          "text": "that",
+          "start": 246.433,
+          "end": 246.675
+        },
+        {
+          "text": "Hauser,",
+          "start": 246.675,
+          "end": 247.157
+        },
+        {
+          "text": "a",
+          "start": 247.157,
+          "end": 247.278
+        },
+        {
+          "text": "boy",
+          "start": 247.278,
+          "end": 247.459
+        },
+        {
+          "text": "who",
+          "start": 247.459,
+          "end": 247.64
+        }
+      ]
+    },
+    {
+      "start": 247.64,
+      "end": 250.414,
+      "text": "loved attention, had invented or exaggerated them,",
+      "words": [
+        {
+          "text": "loved",
+          "start": 247.64,
+          "end": 247.941
+        },
+        {
+          "text": "attention,",
+          "start": 247.941,
+          "end": 248.605
+        },
+        {
+          "text": "had",
+          "start": 248.605,
+          "end": 248.786
+        },
+        {
+          "text": "invented",
+          "start": 248.786,
+          "end": 249.268
+        },
+        {
+          "text": "or",
+          "start": 249.268,
+          "end": 249.389
+        },
+        {
+          "text": "exaggerated",
+          "start": 249.389,
+          "end": 250.052
+        },
+        {
+          "text": "them,",
+          "start": 250.052,
+          "end": 250.414
+        }
+      ]
+    },
+    {
+      "start": 250.414,
+      "end": 252.525,
+      "text": "and the wound in eighteen thirty-three was",
+      "words": [
+        {
+          "text": "and",
+          "start": 250.414,
+          "end": 250.595
+        },
+        {
+          "text": "the",
+          "start": 250.595,
+          "end": 250.776
+        },
+        {
+          "text": "wound",
+          "start": 250.776,
+          "end": 251.077
+        },
+        {
+          "text": "in",
+          "start": 251.077,
+          "end": 251.198
+        },
+        {
+          "text": "eighteen",
+          "start": 251.198,
+          "end": 251.68
+        },
+        {
+          "text": "thirty-three",
+          "start": 251.68,
+          "end": 252.344
+        },
+        {
+          "text": "was",
+          "start": 252.344,
+          "end": 252.525
+        }
+      ]
+    },
+    {
+      "start": 252.525,
+      "end": 253.61,
+      "text": "self-inflicted.",
+      "words": [
+        {
+          "text": "self-inflicted.",
+          "start": 252.525,
+          "end": 253.61
+        }
+      ]
+    },
+    {
+      "start": 253.61,
+      "end": 256.083,
+      "text": "The mirror-writing note is another mystery.",
+      "words": [
+        {
+          "text": "The",
+          "start": 253.61,
+          "end": 253.791
+        },
+        {
+          "text": "mirror-writing",
+          "start": 253.791,
+          "end": 254.575
+        },
+        {
+          "text": "note",
+          "start": 254.575,
+          "end": 254.817
+        },
+        {
+          "text": "is",
+          "start": 254.817,
+          "end": 254.937
+        },
+        {
+          "text": "another",
+          "start": 254.937,
+          "end": 255.359
+        },
+        {
+          "text": "mystery.",
+          "start": 255.359,
+          "end": 256.083
+        }
+      ]
+    },
+    {
+      "start": 256.083,
+      "end": 257.712,
+      "text": "It was found where Hauser said it",
+      "words": [
+        {
+          "text": "It",
+          "start": 256.083,
+          "end": 256.204
+        },
+        {
+          "text": "was",
+          "start": 256.204,
+          "end": 256.385
+        },
+        {
+          "text": "found",
+          "start": 256.385,
+          "end": 256.686
+        },
+        {
+          "text": "where",
+          "start": 256.686,
+          "end": 256.988
+        },
+        {
+          "text": "Hauser",
+          "start": 256.988,
+          "end": 257.35
+        },
+        {
+          "text": "said",
+          "start": 257.35,
+          "end": 257.591
+        },
+        {
+          "text": "it",
+          "start": 257.591,
+          "end": 257.712
+        }
+      ]
+    },
+    {
+      "start": 257.712,
+      "end": 259.581,
+      "text": "would be, but skeptics asked how the",
+      "words": [
+        {
+          "text": "would",
+          "start": 257.712,
+          "end": 258.013
+        },
+        {
+          "text": "be,",
+          "start": 258.013,
+          "end": 258.254
+        },
+        {
+          "text": "but",
+          "start": 258.254,
+          "end": 258.435
+        },
+        {
+          "text": "skeptics",
+          "start": 258.435,
+          "end": 258.918
+        },
+        {
+          "text": "asked",
+          "start": 258.918,
+          "end": 259.219
+        },
+        {
+          "text": "how",
+          "start": 259.219,
+          "end": 259.4
+        },
+        {
+          "text": "the",
+          "start": 259.4,
+          "end": 259.581
+        }
+      ]
+    },
+    {
+      "start": 259.581,
+      "end": 261.632,
+      "text": "stabber could have arranged for it, and",
+      "words": [
+        {
+          "text": "stabber",
+          "start": 259.581,
+          "end": 260.003
+        },
+        {
+          "text": "could",
+          "start": 260.003,
+          "end": 260.305
+        },
+        {
+          "text": "have",
+          "start": 260.305,
+          "end": 260.546
+        },
+        {
+          "text": "arranged",
+          "start": 260.546,
+          "end": 261.029
+        },
+        {
+          "text": "for",
+          "start": 261.029,
+          "end": 261.21
+        },
+        {
+          "text": "it,",
+          "start": 261.21,
+          "end": 261.451
+        },
+        {
+          "text": "and",
+          "start": 261.451,
+          "end": 261.632
+        }
+      ]
+    },
+    {
+      "start": 261.632,
+      "end": 264.225,
+      "text": "whether Hauser could have written it himself.",
+      "words": [
+        {
+          "text": "whether",
+          "start": 261.632,
+          "end": 262.054
+        },
+        {
+          "text": "Hauser",
+          "start": 262.054,
+          "end": 262.416
+        },
+        {
+          "text": "could",
+          "start": 262.416,
+          "end": 262.717
+        },
+        {
+          "text": "have",
+          "start": 262.717,
+          "end": 262.959
+        },
+        {
+          "text": "written",
+          "start": 262.959,
+          "end": 263.381
+        },
+        {
+          "text": "it",
+          "start": 263.381,
+          "end": 263.502
+        },
+        {
+          "text": "himself.",
+          "start": 263.502,
+          "end": 264.225
+        }
+      ]
+    },
+    {
+      "start": 264.225,
+      "end": 266.095,
+      "text": "The most famous theory is that Hauser",
+      "words": [
+        {
+          "text": "The",
+          "start": 264.225,
+          "end": 264.406
+        },
+        {
+          "text": "most",
+          "start": 264.406,
+          "end": 264.647
+        },
+        {
+          "text": "famous",
+          "start": 264.647,
+          "end": 265.009
+        },
+        {
+          "text": "theory",
+          "start": 265.009,
+          "end": 265.371
+        },
+        {
+          "text": "is",
+          "start": 265.371,
+          "end": 265.492
+        },
+        {
+          "text": "that",
+          "start": 265.492,
+          "end": 265.733
+        },
+        {
+          "text": "Hauser",
+          "start": 265.733,
+          "end": 266.095
+        }
+      ]
+    },
+    {
+      "start": 266.095,
+      "end": 267.542,
+      "text": "was the lost heir of the Grand",
+      "words": [
+        {
+          "text": "was",
+          "start": 266.095,
+          "end": 266.276
+        },
+        {
+          "text": "the",
+          "start": 266.276,
+          "end": 266.457
+        },
+        {
+          "text": "lost",
+          "start": 266.457,
+          "end": 266.698
+        },
+        {
+          "text": "heir",
+          "start": 266.698,
+          "end": 266.939
+        },
+        {
+          "text": "of",
+          "start": 266.939,
+          "end": 267.06
+        },
+        {
+          "text": "the",
+          "start": 267.06,
+          "end": 267.241
+        },
+        {
+          "text": "Grand",
+          "start": 267.241,
+          "end": 267.542
+        }
+      ]
+    },
+    {
+      "start": 267.542,
+      "end": 269.231,
+      "text": "Duchy of Baden, a prince born in",
+      "words": [
+        {
+          "text": "Duchy",
+          "start": 267.542,
+          "end": 267.844
+        },
+        {
+          "text": "of",
+          "start": 267.844,
+          "end": 267.965
+        },
+        {
+          "text": "Baden,",
+          "start": 267.965,
+          "end": 268.387
+        },
+        {
+          "text": "a",
+          "start": 268.387,
+          "end": 268.507
+        },
+        {
+          "text": "prince",
+          "start": 268.507,
+          "end": 268.869
+        },
+        {
+          "text": "born",
+          "start": 268.869,
+          "end": 269.111
+        },
+        {
+          "text": "in",
+          "start": 269.111,
+          "end": 269.231
+        }
+      ]
+    },
+    {
+      "start": 269.231,
+      "end": 271.583,
+      "text": "eighteen twelve and secretly replaced with a",
+      "words": [
+        {
+          "text": "eighteen",
+          "start": 269.231,
+          "end": 269.714
+        },
+        {
+          "text": "twelve",
+          "start": 269.714,
+          "end": 270.076
+        },
+        {
+          "text": "and",
+          "start": 270.076,
+          "end": 270.256
+        },
+        {
+          "text": "secretly",
+          "start": 270.256,
+          "end": 270.739
+        },
+        {
+          "text": "replaced",
+          "start": 270.739,
+          "end": 271.221
+        },
+        {
+          "text": "with",
+          "start": 271.221,
+          "end": 271.463
+        },
+        {
+          "text": "a",
+          "start": 271.463,
+          "end": 271.583
+        }
+      ]
+    },
+    {
+      "start": 271.583,
+      "end": 273.453,
+      "text": "dying child, to help a rival branch",
+      "words": [
+        {
+          "text": "dying",
+          "start": 271.583,
+          "end": 271.885
+        },
+        {
+          "text": "child,",
+          "start": 271.885,
+          "end": 272.307
+        },
+        {
+          "text": "to",
+          "start": 272.307,
+          "end": 272.428
+        },
+        {
+          "text": "help",
+          "start": 272.428,
+          "end": 272.669
+        },
+        {
+          "text": "a",
+          "start": 272.669,
+          "end": 272.79
+        },
+        {
+          "text": "rival",
+          "start": 272.79,
+          "end": 273.091
+        },
+        {
+          "text": "branch",
+          "start": 273.091,
+          "end": 273.453
+        }
+      ]
+    },
+    {
+      "start": 273.453,
+      "end": 275.202,
+      "text": "of the family gain the throne.",
+      "words": [
+        {
+          "text": "of",
+          "start": 273.453,
+          "end": 273.574
+        },
+        {
+          "text": "the",
+          "start": 273.574,
+          "end": 273.755
+        },
+        {
+          "text": "family",
+          "start": 273.755,
+          "end": 274.116
+        },
+        {
+          "text": "gain",
+          "start": 274.116,
+          "end": 274.358
+        },
+        {
+          "text": "the",
+          "start": 274.358,
+          "end": 274.539
+        },
+        {
+          "text": "throne.",
+          "start": 274.539,
+          "end": 275.202
+        }
+      ]
+    },
+    {
+      "start": 275.202,
+      "end": 277.072,
+      "text": "It made Hauser a symbol of political",
+      "words": [
+        {
+          "text": "It",
+          "start": 275.202,
+          "end": 275.323
+        },
+        {
+          "text": "made",
+          "start": 275.323,
+          "end": 275.564
+        },
+        {
+          "text": "Hauser",
+          "start": 275.564,
+          "end": 275.926
+        },
+        {
+          "text": "a",
+          "start": 275.926,
+          "end": 276.046
+        },
+        {
+          "text": "symbol",
+          "start": 276.046,
+          "end": 276.408
+        },
+        {
+          "text": "of",
+          "start": 276.408,
+          "end": 276.529
+        },
+        {
+          "text": "political",
+          "start": 276.529,
+          "end": 277.072
+        }
+      ]
+    },
+    {
+      "start": 277.072,
+      "end": 277.675,
+      "text": "crime.",
+      "words": [
+        {
+          "text": "crime.",
+          "start": 277.072,
+          "end": 277.675
+        }
+      ]
+    },
+    {
+      "start": 277.675,
+      "end": 280.389,
+      "text": "In twenty twenty-four, a scientific study compared",
+      "words": [
+        {
+          "text": "In",
+          "start": 277.675,
+          "end": 277.795
+        },
+        {
+          "text": "twenty",
+          "start": 277.795,
+          "end": 278.157
+        },
+        {
+          "text": "twenty-four,",
+          "start": 278.157,
+          "end": 278.881
+        },
+        {
+          "text": "a",
+          "start": 278.881,
+          "end": 279.002
+        },
+        {
+          "text": "scientific",
+          "start": 279.002,
+          "end": 279.605
+        },
+        {
+          "text": "study",
+          "start": 279.605,
+          "end": 279.906
+        },
+        {
+          "text": "compared",
+          "start": 279.906,
+          "end": 280.389
+        }
+      ]
+    },
+    {
+      "start": 280.389,
+      "end": 282.198,
+      "text": "DNA from items linked to Hauser with",
+      "words": [
+        {
+          "text": "DNA",
+          "start": 280.389,
+          "end": 280.57
+        },
+        {
+          "text": "from",
+          "start": 280.57,
+          "end": 280.811
+        },
+        {
+          "text": "items",
+          "start": 280.811,
+          "end": 281.113
+        },
+        {
+          "text": "linked",
+          "start": 281.113,
+          "end": 281.474
+        },
+        {
+          "text": "to",
+          "start": 281.474,
+          "end": 281.595
+        },
+        {
+          "text": "Hauser",
+          "start": 281.595,
+          "end": 281.957
+        },
+        {
+          "text": "with",
+          "start": 281.957,
+          "end": 282.198
+        }
+      ]
+    },
+    {
+      "start": 282.198,
+      "end": 283.766,
+      "text": "that of the House of Baden.",
+      "words": [
+        {
+          "text": "that",
+          "start": 282.198,
+          "end": 282.439
+        },
+        {
+          "text": "of",
+          "start": 282.439,
+          "end": 282.56
+        },
+        {
+          "text": "the",
+          "start": 282.56,
+          "end": 282.741
+        },
+        {
+          "text": "House",
+          "start": 282.741,
+          "end": 283.043
+        },
+        {
+          "text": "of",
+          "start": 283.043,
+          "end": 283.163
+        },
+        {
+          "text": "Baden.",
+          "start": 283.163,
+          "end": 283.766
+        }
+      ]
+    },
+    {
+      "start": 283.766,
+      "end": 285.515,
+      "text": "The samples did not match, and the",
+      "words": [
+        {
+          "text": "The",
+          "start": 283.766,
+          "end": 283.947
+        },
+        {
+          "text": "samples",
+          "start": 283.947,
+          "end": 284.369
+        },
+        {
+          "text": "did",
+          "start": 284.369,
+          "end": 284.55
+        },
+        {
+          "text": "not",
+          "start": 284.55,
+          "end": 284.731
+        },
+        {
+          "text": "match,",
+          "start": 284.731,
+          "end": 285.153
+        },
+        {
+          "text": "and",
+          "start": 285.153,
+          "end": 285.334
+        },
+        {
+          "text": "the",
+          "start": 285.334,
+          "end": 285.515
+        }
+      ]
+    },
+    {
+      "start": 285.515,
+      "end": 288.229,
+      "text": "researchers concluded that the princely descent was",
+      "words": [
+        {
+          "text": "researchers",
+          "start": 285.515,
+          "end": 286.179
+        },
+        {
+          "text": "concluded",
+          "start": 286.179,
+          "end": 286.722
+        },
+        {
+          "text": "that",
+          "start": 286.722,
+          "end": 286.963
+        },
+        {
+          "text": "the",
+          "start": 286.963,
+          "end": 287.144
+        },
+        {
+          "text": "princely",
+          "start": 287.144,
+          "end": 287.626
+        },
+        {
+          "text": "descent",
+          "start": 287.626,
+          "end": 288.048
+        },
+        {
+          "text": "was",
+          "start": 288.048,
+          "end": 288.229
+        }
+      ]
+    },
+    {
+      "start": 288.229,
+      "end": 289.013,
+      "text": "ruled out.",
+      "words": [
+        {
+          "text": "ruled",
+          "start": 288.229,
+          "end": 288.531
+        },
+        {
+          "text": "out.",
+          "start": 288.531,
+          "end": 289.013
+        }
+      ]
+    },
+    {
+      "start": 289.013,
+      "end": 290.762,
+      "text": "A second theory is that Hauser was",
+      "words": [
+        {
+          "text": "A",
+          "start": 289.013,
+          "end": 289.134
+        },
+        {
+          "text": "second",
+          "start": 289.134,
+          "end": 289.496
+        },
+        {
+          "text": "theory",
+          "start": 289.496,
+          "end": 289.858
+        },
+        {
+          "text": "is",
+          "start": 289.858,
+          "end": 289.978
+        },
+        {
+          "text": "that",
+          "start": 289.978,
+          "end": 290.22
+        },
+        {
+          "text": "Hauser",
+          "start": 290.22,
+          "end": 290.581
+        },
+        {
+          "text": "was",
+          "start": 290.581,
+          "end": 290.762
+        }
+      ]
+    },
+    {
+      "start": 290.762,
+      "end": 292.572,
+      "text": "an impostor, who built his story on",
+      "words": [
+        {
+          "text": "an",
+          "start": 290.762,
+          "end": 290.883
+        },
+        {
+          "text": "impostor,",
+          "start": 290.883,
+          "end": 291.486
+        },
+        {
+          "text": "who",
+          "start": 291.486,
+          "end": 291.667
+        },
+        {
+          "text": "built",
+          "start": 291.667,
+          "end": 291.969
+        },
+        {
+          "text": "his",
+          "start": 291.969,
+          "end": 292.15
+        },
+        {
+          "text": "story",
+          "start": 292.15,
+          "end": 292.451
+        },
+        {
+          "text": "on",
+          "start": 292.451,
+          "end": 292.572
+        }
+      ]
+    },
+    {
+      "start": 292.572,
+      "end": 293.235,
+      "text": "a hoax.",
+      "words": [
+        {
+          "text": "a",
+          "start": 292.572,
+          "end": 292.692
+        },
+        {
+          "text": "hoax.",
+          "start": 292.692,
+          "end": 293.235
+        }
+      ]
+    },
+    {
+      "start": 293.235,
+      "end": 295.889,
+      "text": "Supporters point to his inconsistencies, his love",
+      "words": [
+        {
+          "text": "Supporters",
+          "start": 293.235,
+          "end": 293.838
+        },
+        {
+          "text": "point",
+          "start": 293.838,
+          "end": 294.14
+        },
+        {
+          "text": "to",
+          "start": 294.14,
+          "end": 294.26
+        },
+        {
+          "text": "his",
+          "start": 294.26,
+          "end": 294.441
+        },
+        {
+          "text": "inconsistencies,",
+          "start": 294.441,
+          "end": 295.467
+        },
+        {
+          "text": "his",
+          "start": 295.467,
+          "end": 295.648
+        },
+        {
+          "text": "love",
+          "start": 295.648,
+          "end": 295.889
+        }
+      ]
+    },
+    {
+      "start": 295.889,
+      "end": 298.543,
+      "text": "of attention, and the failed Hungarian trips.",
+      "words": [
+        {
+          "text": "of",
+          "start": 295.889,
+          "end": 296.01
+        },
+        {
+          "text": "attention,",
+          "start": 296.01,
+          "end": 296.673
+        },
+        {
+          "text": "and",
+          "start": 296.673,
+          "end": 296.854
+        },
+        {
+          "text": "the",
+          "start": 296.854,
+          "end": 297.035
+        },
+        {
+          "text": "failed",
+          "start": 297.035,
+          "end": 297.397
+        },
+        {
+          "text": "Hungarian",
+          "start": 297.397,
+          "end": 297.939
+        },
+        {
+          "text": "trips.",
+          "start": 297.939,
+          "end": 298.543
+        }
+      ]
+    },
+    {
+      "start": 298.543,
+      "end": 300.774,
+      "text": "Against this, his early physical state and",
+      "words": [
+        {
+          "text": "Against",
+          "start": 298.543,
+          "end": 298.965
+        },
+        {
+          "text": "this,",
+          "start": 298.965,
+          "end": 299.327
+        },
+        {
+          "text": "his",
+          "start": 299.327,
+          "end": 299.508
+        },
+        {
+          "text": "early",
+          "start": 299.508,
+          "end": 299.809
+        },
+        {
+          "text": "physical",
+          "start": 299.809,
+          "end": 300.292
+        },
+        {
+          "text": "state",
+          "start": 300.292,
+          "end": 300.593
+        },
+        {
+          "text": "and",
+          "start": 300.593,
+          "end": 300.774
+        }
+      ]
+    },
+    {
+      "start": 300.774,
+      "end": 302.463,
+      "text": "the speed of his learning are hard",
+      "words": [
+        {
+          "text": "the",
+          "start": 300.774,
+          "end": 300.955
+        },
+        {
+          "text": "speed",
+          "start": 300.955,
+          "end": 301.257
+        },
+        {
+          "text": "of",
+          "start": 301.257,
+          "end": 301.377
+        },
+        {
+          "text": "his",
+          "start": 301.377,
+          "end": 301.558
+        },
+        {
+          "text": "learning",
+          "start": 301.558,
+          "end": 302.041
+        },
+        {
+          "text": "are",
+          "start": 302.041,
+          "end": 302.222
+        },
+        {
+          "text": "hard",
+          "start": 302.222,
+          "end": 302.463
+        }
+      ]
+    },
+    {
+      "start": 302.463,
+      "end": 303.307,
+      "text": "to explain.",
+      "words": [
+        {
+          "text": "to",
+          "start": 302.463,
+          "end": 302.583
+        },
+        {
+          "text": "explain.",
+          "start": 302.583,
+          "end": 303.307
+        }
+      ]
+    },
+    {
+      "start": 303.307,
+      "end": 305.056,
+      "text": "A third theory is that he suffered",
+      "words": [
+        {
+          "text": "A",
+          "start": 303.307,
+          "end": 303.428
+        },
+        {
+          "text": "third",
+          "start": 303.428,
+          "end": 303.729
+        },
+        {
+          "text": "theory",
+          "start": 303.729,
+          "end": 304.091
+        },
+        {
+          "text": "is",
+          "start": 304.091,
+          "end": 304.212
+        },
+        {
+          "text": "that",
+          "start": 304.212,
+          "end": 304.453
+        },
+        {
+          "text": "he",
+          "start": 304.453,
+          "end": 304.574
+        },
+        {
+          "text": "suffered",
+          "start": 304.574,
+          "end": 305.056
+        }
+      ]
+    },
+    {
+      "start": 305.056,
+      "end": 307.167,
+      "text": "abuse and neglect in childhood, and that",
+      "words": [
+        {
+          "text": "abuse",
+          "start": 305.056,
+          "end": 305.358
+        },
+        {
+          "text": "and",
+          "start": 305.358,
+          "end": 305.539
+        },
+        {
+          "text": "neglect",
+          "start": 305.539,
+          "end": 305.961
+        },
+        {
+          "text": "in",
+          "start": 305.961,
+          "end": 306.082
+        },
+        {
+          "text": "childhood,",
+          "start": 306.082,
+          "end": 306.745
+        },
+        {
+          "text": "and",
+          "start": 306.745,
+          "end": 306.926
+        },
+        {
+          "text": "that",
+          "start": 306.926,
+          "end": 307.167
+        }
+      ]
+    },
+    {
+      "start": 307.167,
+      "end": 309.037,
+      "text": "his story was the confused product of",
+      "words": [
+        {
+          "text": "his",
+          "start": 307.167,
+          "end": 307.348
+        },
+        {
+          "text": "story",
+          "start": 307.348,
+          "end": 307.65
+        },
+        {
+          "text": "was",
+          "start": 307.65,
+          "end": 307.831
+        },
+        {
+          "text": "the",
+          "start": 307.831,
+          "end": 308.012
+        },
+        {
+          "text": "confused",
+          "start": 308.012,
+          "end": 308.494
+        },
+        {
+          "text": "product",
+          "start": 308.494,
+          "end": 308.916
+        },
+        {
+          "text": "of",
+          "start": 308.916,
+          "end": 309.037
+        }
+      ]
+    },
+    {
+      "start": 309.037,
+      "end": 310.183,
+      "text": "that experience.",
+      "words": [
+        {
+          "text": "that",
+          "start": 309.037,
+          "end": 309.278
+        },
+        {
+          "text": "experience.",
+          "start": 309.278,
+          "end": 310.183
+        }
+      ]
+    },
+    {
+      "start": 310.183,
+      "end": 312.294,
+      "text": "This fits the evidence of his condition,",
+      "words": [
+        {
+          "text": "This",
+          "start": 310.183,
+          "end": 310.424
+        },
+        {
+          "text": "fits",
+          "start": 310.424,
+          "end": 310.665
+        },
+        {
+          "text": "the",
+          "start": 310.665,
+          "end": 310.846
+        },
+        {
+          "text": "evidence",
+          "start": 310.846,
+          "end": 311.329
+        },
+        {
+          "text": "of",
+          "start": 311.329,
+          "end": 311.449
+        },
+        {
+          "text": "his",
+          "start": 311.449,
+          "end": 311.63
+        },
+        {
+          "text": "condition,",
+          "start": 311.63,
+          "end": 312.294
+        }
+      ]
+    },
+    {
+      "start": 312.294,
+      "end": 313.741,
+      "text": "but it does not explain how he",
+      "words": [
+        {
+          "text": "but",
+          "start": 312.294,
+          "end": 312.475
+        },
+        {
+          "text": "it",
+          "start": 312.475,
+          "end": 312.595
+        },
+        {
+          "text": "does",
+          "start": 312.595,
+          "end": 312.836
+        },
+        {
+          "text": "not",
+          "start": 312.836,
+          "end": 313.017
+        },
+        {
+          "text": "explain",
+          "start": 313.017,
+          "end": 313.44
+        },
+        {
+          "text": "how",
+          "start": 313.44,
+          "end": 313.621
+        },
+        {
+          "text": "he",
+          "start": 313.621,
+          "end": 313.741
+        }
+      ]
+    },
+    {
+      "start": 313.741,
+      "end": 315.128,
+      "text": "arrived in Nuremberg.",
+      "words": [
+        {
+          "text": "arrived",
+          "start": 313.741,
+          "end": 314.163
+        },
+        {
+          "text": "in",
+          "start": 314.163,
+          "end": 314.284
+        },
+        {
+          "text": "Nuremberg.",
+          "start": 314.284,
+          "end": 315.128
+        }
+      ]
+    },
+    {
+      "start": 315.128,
+      "end": 317.3,
+      "text": "The most widely held view among historians",
+      "words": [
+        {
+          "text": "The",
+          "start": 315.128,
+          "end": 315.309
+        },
+        {
+          "text": "most",
+          "start": 315.309,
+          "end": 315.55
+        },
+        {
+          "text": "widely",
+          "start": 315.55,
+          "end": 315.912
+        },
+        {
+          "text": "held",
+          "start": 315.912,
+          "end": 316.154
+        },
+        {
+          "text": "view",
+          "start": 316.154,
+          "end": 316.395
+        },
+        {
+          "text": "among",
+          "start": 316.395,
+          "end": 316.696
+        },
+        {
+          "text": "historians",
+          "start": 316.696,
+          "end": 317.3
+        }
+      ]
+    },
+    {
+      "start": 317.3,
+      "end": 319.471,
+      "text": "is that Hauser wounded himself in eighteen",
+      "words": [
+        {
+          "text": "is",
+          "start": 317.3,
+          "end": 317.42
+        },
+        {
+          "text": "that",
+          "start": 317.42,
+          "end": 317.661
+        },
+        {
+          "text": "Hauser",
+          "start": 317.661,
+          "end": 318.023
+        },
+        {
+          "text": "wounded",
+          "start": 318.023,
+          "end": 318.445
+        },
+        {
+          "text": "himself",
+          "start": 318.445,
+          "end": 318.868
+        },
+        {
+          "text": "in",
+          "start": 318.868,
+          "end": 318.988
+        },
+        {
+          "text": "eighteen",
+          "start": 318.988,
+          "end": 319.471
+        }
+      ]
+    },
+    {
+      "start": 319.471,
+      "end": 321.401,
+      "text": "thirty-three, and went too deep.",
+      "words": [
+        {
+          "text": "thirty-three,",
+          "start": 319.471,
+          "end": 320.255
+        },
+        {
+          "text": "and",
+          "start": 320.255,
+          "end": 320.436
+        },
+        {
+          "text": "went",
+          "start": 320.436,
+          "end": 320.677
+        },
+        {
+          "text": "too",
+          "start": 320.677,
+          "end": 320.858
+        },
+        {
+          "text": "deep.",
+          "start": 320.858,
+          "end": 321.401
+        }
+      ]
+    },
+    {
+      "start": 321.401,
+      "end": 323.873,
+      "text": "This explains the missing stabber, though many",
+      "words": [
+        {
+          "text": "This",
+          "start": 321.401,
+          "end": 321.642
+        },
+        {
+          "text": "explains",
+          "start": 321.642,
+          "end": 322.124
+        },
+        {
+          "text": "the",
+          "start": 322.124,
+          "end": 322.305
+        },
+        {
+          "text": "missing",
+          "start": 322.305,
+          "end": 322.728
+        },
+        {
+          "text": "stabber,",
+          "start": 322.728,
+          "end": 323.27
+        },
+        {
+          "text": "though",
+          "start": 323.27,
+          "end": 323.632
+        },
+        {
+          "text": "many",
+          "start": 323.632,
+          "end": 323.873
+        }
+      ]
+    },
+    {
+      "start": 323.873,
+      "end": 325.562,
+      "text": "people have not accepted it.",
+      "words": [
+        {
+          "text": "people",
+          "start": 323.873,
+          "end": 324.235
+        },
+        {
+          "text": "have",
+          "start": 324.235,
+          "end": 324.477
+        },
+        {
+          "text": "not",
+          "start": 324.477,
+          "end": 324.658
+        },
+        {
+          "text": "accepted",
+          "start": 324.658,
+          "end": 325.14
+        },
+        {
+          "text": "it.",
+          "start": 325.14,
+          "end": 325.562
+        }
+      ]
+    },
+    {
+      "start": 325.562,
+      "end": 327.191,
+      "text": "What is settled is limited.",
+      "words": [
+        {
+          "text": "What",
+          "start": 325.562,
+          "end": 325.803
+        },
+        {
+          "text": "is",
+          "start": 325.803,
+          "end": 325.924
+        },
+        {
+          "text": "settled",
+          "start": 325.924,
+          "end": 326.346
+        },
+        {
+          "text": "is",
+          "start": 326.346,
+          "end": 326.467
+        },
+        {
+          "text": "limited.",
+          "start": 326.467,
+          "end": 327.191
+        }
+      ]
+    },
+    {
+      "start": 327.191,
+      "end": 328.94,
+      "text": "A boy appeared in Nuremberg on the",
+      "words": [
+        {
+          "text": "A",
+          "start": 327.191,
+          "end": 327.311
+        },
+        {
+          "text": "boy",
+          "start": 327.311,
+          "end": 327.492
+        },
+        {
+          "text": "appeared",
+          "start": 327.492,
+          "end": 327.975
+        },
+        {
+          "text": "in",
+          "start": 327.975,
+          "end": 328.095
+        },
+        {
+          "text": "Nuremberg",
+          "start": 328.095,
+          "end": 328.638
+        },
+        {
+          "text": "on",
+          "start": 328.638,
+          "end": 328.759
+        },
+        {
+          "text": "the",
+          "start": 328.759,
+          "end": 328.94
+        }
+      ]
+    },
+    {
+      "start": 328.94,
+      "end": 331.835,
+      "text": "twenty-sixth of May, eighteen twenty-eight, claimed to",
+      "words": [
+        {
+          "text": "twenty-sixth",
+          "start": 328.94,
+          "end": 329.603
+        },
+        {
+          "text": "of",
+          "start": 329.603,
+          "end": 329.724
+        },
+        {
+          "text": "May,",
+          "start": 329.724,
+          "end": 330.025
+        },
+        {
+          "text": "eighteen",
+          "start": 330.025,
+          "end": 330.508
+        },
+        {
+          "text": "twenty-eight,",
+          "start": 330.508,
+          "end": 331.292
+        },
+        {
+          "text": "claimed",
+          "start": 331.292,
+          "end": 331.714
+        },
+        {
+          "text": "to",
+          "start": 331.714,
+          "end": 331.835
+        }
+      ]
+    },
+    {
+      "start": 331.835,
+      "end": 334.006,
+      "text": "have been imprisoned, and died in Ansbach",
+      "words": [
+        {
+          "text": "have",
+          "start": 331.835,
+          "end": 332.076
+        },
+        {
+          "text": "been",
+          "start": 332.076,
+          "end": 332.317
+        },
+        {
+          "text": "imprisoned,",
+          "start": 332.317,
+          "end": 333.041
+        },
+        {
+          "text": "and",
+          "start": 333.041,
+          "end": 333.222
+        },
+        {
+          "text": "died",
+          "start": 333.222,
+          "end": 333.463
+        },
+        {
+          "text": "in",
+          "start": 333.463,
+          "end": 333.584
+        },
+        {
+          "text": "Ansbach",
+          "start": 333.584,
+          "end": 334.006
+        }
+      ]
+    },
+    {
+      "start": 334.006,
+      "end": 337.142,
+      "text": "on the seventeenth of December, eighteen thirty-three.",
+      "words": [
+        {
+          "text": "on",
+          "start": 334.006,
+          "end": 334.126
+        },
+        {
+          "text": "the",
+          "start": 334.126,
+          "end": 334.307
+        },
+        {
+          "text": "seventeenth",
+          "start": 334.307,
+          "end": 334.971
+        },
+        {
+          "text": "of",
+          "start": 334.971,
+          "end": 335.091
+        },
+        {
+          "text": "December,",
+          "start": 335.091,
+          "end": 335.695
+        },
+        {
+          "text": "eighteen",
+          "start": 335.695,
+          "end": 336.177
+        },
+        {
+          "text": "thirty-three.",
+          "start": 336.177,
+          "end": 337.142
+        }
+      ]
+    },
+    {
+      "start": 337.142,
+      "end": 339.253,
+      "text": "His grave in Ansbach bears an inscription",
+      "words": [
+        {
+          "text": "His",
+          "start": 337.142,
+          "end": 337.323
+        },
+        {
+          "text": "grave",
+          "start": 337.323,
+          "end": 337.625
+        },
+        {
+          "text": "in",
+          "start": 337.625,
+          "end": 337.745
+        },
+        {
+          "text": "Ansbach",
+          "start": 337.745,
+          "end": 338.167
+        },
+        {
+          "text": "bears",
+          "start": 338.167,
+          "end": 338.469
+        },
+        {
+          "text": "an",
+          "start": 338.469,
+          "end": 338.59
+        },
+        {
+          "text": "inscription",
+          "start": 338.59,
+          "end": 339.253
+        }
+      ]
+    },
+    {
+      "start": 339.253,
+      "end": 341.062,
+      "text": "calling him the riddle of his time,",
+      "words": [
+        {
+          "text": "calling",
+          "start": 339.253,
+          "end": 339.675
+        },
+        {
+          "text": "him",
+          "start": 339.675,
+          "end": 339.856
+        },
+        {
+          "text": "the",
+          "start": 339.856,
+          "end": 340.037
+        },
+        {
+          "text": "riddle",
+          "start": 340.037,
+          "end": 340.399
+        },
+        {
+          "text": "of",
+          "start": 340.399,
+          "end": 340.52
+        },
+        {
+          "text": "his",
+          "start": 340.52,
+          "end": 340.7
+        },
+        {
+          "text": "time,",
+          "start": 340.7,
+          "end": 341.062
+        }
+      ]
+    },
+    {
+      "start": 341.062,
+      "end": 343.053,
+      "text": "with an unknown birth and a mysterious",
+      "words": [
+        {
+          "text": "with",
+          "start": 341.062,
+          "end": 341.304
+        },
+        {
+          "text": "an",
+          "start": 341.304,
+          "end": 341.424
+        },
+        {
+          "text": "unknown",
+          "start": 341.424,
+          "end": 341.846
+        },
+        {
+          "text": "birth",
+          "start": 341.846,
+          "end": 342.148
+        },
+        {
+          "text": "and",
+          "start": 342.148,
+          "end": 342.329
+        },
+        {
+          "text": "a",
+          "start": 342.329,
+          "end": 342.449
+        },
+        {
+          "text": "mysterious",
+          "start": 342.449,
+          "end": 343.053
+        }
+      ]
+    },
+    {
+      "start": 343.053,
+      "end": 343.656,
+      "text": "death.",
+      "words": [
+        {
+          "text": "death.",
+          "start": 343.053,
+          "end": 343.656
+        }
+      ]
+    },
+    {
+      "start": 343.656,
+      "end": 345.103,
+      "text": "It describes the case as it is",
+      "words": [
+        {
+          "text": "It",
+          "start": 343.656,
+          "end": 343.776
+        },
+        {
+          "text": "describes",
+          "start": 343.776,
+          "end": 344.319
+        },
+        {
+          "text": "the",
+          "start": 344.319,
+          "end": 344.5
+        },
+        {
+          "text": "case",
+          "start": 344.5,
+          "end": 344.741
+        },
+        {
+          "text": "as",
+          "start": 344.741,
+          "end": 344.862
+        },
+        {
+          "text": "it",
+          "start": 344.862,
+          "end": 344.983
+        },
+        {
+          "text": "is",
+          "start": 344.983,
+          "end": 345.103
+        }
+      ]
+    },
+    {
+      "start": 345.103,
+      "end": 346.309,
+      "text": "understood today.",
+      "words": [
+        {
+          "text": "understood",
+          "start": 345.103,
+          "end": 345.706
+        },
+        {
+          "text": "today.",
+          "start": 345.706,
+          "end": 346.309
+        }
+      ]
+    },
+    {
+      "start": 346.309,
+      "end": 348.541,
+      "text": "The case inspired books, plays and films,",
+      "words": [
+        {
+          "text": "The",
+          "start": 346.309,
+          "end": 346.49
+        },
+        {
+          "text": "case",
+          "start": 346.49,
+          "end": 346.732
+        },
+        {
+          "text": "inspired",
+          "start": 346.732,
+          "end": 347.214
+        },
+        {
+          "text": "books,",
+          "start": 347.214,
+          "end": 347.636
+        },
+        {
+          "text": "plays",
+          "start": 347.636,
+          "end": 347.938
+        },
+        {
+          "text": "and",
+          "start": 347.938,
+          "end": 348.119
+        },
+        {
+          "text": "films,",
+          "start": 348.119,
+          "end": 348.541
+        }
+      ]
+    },
+    {
+      "start": 348.541,
+      "end": 350.23,
+      "text": "and the term Kaspar Hauser is used",
+      "words": [
+        {
+          "text": "and",
+          "start": 348.541,
+          "end": 348.722
+        },
+        {
+          "text": "the",
+          "start": 348.722,
+          "end": 348.903
+        },
+        {
+          "text": "term",
+          "start": 348.903,
+          "end": 349.144
+        },
+        {
+          "text": "Kaspar",
+          "start": 349.144,
+          "end": 349.506
+        },
+        {
+          "text": "Hauser",
+          "start": 349.506,
+          "end": 349.868
+        },
+        {
+          "text": "is",
+          "start": 349.868,
+          "end": 349.988
+        },
+        {
+          "text": "used",
+          "start": 349.988,
+          "end": 350.23
+        }
+      ]
+    },
+    {
+      "start": 350.23,
+      "end": 352.522,
+      "text": "in psychology for children raised in extreme",
+      "words": [
+        {
+          "text": "in",
+          "start": 350.23,
+          "end": 350.35
+        },
+        {
+          "text": "psychology",
+          "start": 350.35,
+          "end": 350.953
+        },
+        {
+          "text": "for",
+          "start": 350.953,
+          "end": 351.134
+        },
+        {
+          "text": "children",
+          "start": 351.134,
+          "end": 351.617
+        },
+        {
+          "text": "raised",
+          "start": 351.617,
+          "end": 351.979
+        },
+        {
+          "text": "in",
+          "start": 351.979,
+          "end": 352.099
+        },
+        {
+          "text": "extreme",
+          "start": 352.099,
+          "end": 352.522
+        }
+      ]
+    },
+    {
+      "start": 352.522,
+      "end": 353.366,
+      "text": "isolation.",
+      "words": [
+        {
+          "text": "isolation.",
+          "start": 352.522,
+          "end": 353.366
+        }
+      ]
+    },
+    {
+      "start": 353.366,
+      "end": 355.718,
+      "text": "Kaspar Hauser is remembered as a foundling,",
+      "words": [
+        {
+          "text": "Kaspar",
+          "start": 353.366,
+          "end": 353.728
+        },
+        {
+          "text": "Hauser",
+          "start": 353.728,
+          "end": 354.09
+        },
+        {
+          "text": "is",
+          "start": 354.09,
+          "end": 354.21
+        },
+        {
+          "text": "remembered",
+          "start": 354.21,
+          "end": 354.813
+        },
+        {
+          "text": "as",
+          "start": 354.813,
+          "end": 354.934
+        },
+        {
+          "text": "a",
+          "start": 354.934,
+          "end": 355.055
+        },
+        {
+          "text": "foundling,",
+          "start": 355.055,
+          "end": 355.718
+        }
+      ]
+    },
+    {
+      "start": 355.718,
+      "end": 357.708,
+      "text": "a prince, a victim and a fraud.",
+      "words": [
+        {
+          "text": "a",
+          "start": 355.718,
+          "end": 355.839
+        },
+        {
+          "text": "prince,",
+          "start": 355.839,
+          "end": 356.321
+        },
+        {
+          "text": "a",
+          "start": 356.321,
+          "end": 356.442
+        },
+        {
+          "text": "victim",
+          "start": 356.442,
+          "end": 356.804
+        },
+        {
+          "text": "and",
+          "start": 356.804,
+          "end": 356.985
+        },
+        {
+          "text": "a",
+          "start": 356.985,
+          "end": 357.105
+        },
+        {
+          "text": "fraud.",
+          "start": 357.105,
+          "end": 357.708
+        }
+      ]
+    },
+    {
+      "start": 357.708,
+      "end": 359.819,
+      "text": "Each description fits some of the facts,",
+      "words": [
+        {
+          "text": "Each",
+          "start": 357.708,
+          "end": 357.95
+        },
+        {
+          "text": "description",
+          "start": 357.95,
+          "end": 358.613
+        },
+        {
+          "text": "fits",
+          "start": 358.613,
+          "end": 358.854
+        },
+        {
+          "text": "some",
+          "start": 358.854,
+          "end": 359.095
+        },
+        {
+          "text": "of",
+          "start": 359.095,
+          "end": 359.216
+        },
+        {
+          "text": "the",
+          "start": 359.216,
+          "end": 359.397
+        },
+        {
+          "text": "facts,",
+          "start": 359.397,
+          "end": 359.819
+        }
+      ]
+    },
+    {
+      "start": 359.819,
+      "end": 361.206,
+      "text": "and none fits them all.",
+      "words": [
+        {
+          "text": "and",
+          "start": 359.819,
+          "end": 360.0
+        },
+        {
+          "text": "none",
+          "start": 360.0,
+          "end": 360.241
+        },
+        {
+          "text": "fits",
+          "start": 360.241,
+          "end": 360.483
+        },
+        {
+          "text": "them",
+          "start": 360.483,
+          "end": 360.724
+        },
+        {
+          "text": "all.",
+          "start": 360.724,
+          "end": 361.206
+        }
+      ]
+    },
+    {
+      "start": 361.206,
+      "end": 363.317,
+      "text": "Nearly two centuries later, the boy from",
+      "words": [
+        {
+          "text": "Nearly",
+          "start": 361.206,
+          "end": 361.568
+        },
+        {
+          "text": "two",
+          "start": 361.568,
+          "end": 361.749
+        },
+        {
+          "text": "centuries",
+          "start": 361.749,
+          "end": 362.292
+        },
+        {
+          "text": "later,",
+          "start": 362.292,
+          "end": 362.714
+        },
+        {
+          "text": "the",
+          "start": 362.714,
+          "end": 362.895
+        },
+        {
+          "text": "boy",
+          "start": 362.895,
+          "end": 363.076
+        },
+        {
+          "text": "from",
+          "start": 363.076,
+          "end": 363.317
+        }
+      ]
+    },
+    {
+      "start": 363.317,
+      "end": 365.609,
+      "text": "Nuremberg remains what his grave calls him,",
+      "words": [
+        {
+          "text": "Nuremberg",
+          "start": 363.317,
+          "end": 363.86
+        },
+        {
+          "text": "remains",
+          "start": 363.86,
+          "end": 364.282
+        },
+        {
+          "text": "what",
+          "start": 364.282,
+          "end": 364.524
+        },
+        {
+          "text": "his",
+          "start": 364.524,
+          "end": 364.704
+        },
+        {
+          "text": "grave",
+          "start": 364.704,
+          "end": 365.006
+        },
+        {
+          "text": "calls",
+          "start": 365.006,
+          "end": 365.308
+        },
+        {
+          "text": "him,",
+          "start": 365.308,
+          "end": 365.609
+        }
+      ]
+    },
+    {
+      "start": 365.609,
+      "end": 366.936,
+      "text": "an enigma of his time.",
+      "words": [
+        {
+          "text": "an",
+          "start": 365.609,
+          "end": 365.73
+        },
+        {
+          "text": "enigma",
+          "start": 365.73,
+          "end": 366.092
+        },
+        {
+          "text": "of",
+          "start": 366.092,
+          "end": 366.212
+        },
+        {
+          "text": "his",
+          "start": 366.212,
+          "end": 366.393
+        },
+        {
+          "text": "time.",
+          "start": 366.393,
+          "end": 366.936
+        }
+      ]
+    }
+  ]
+}

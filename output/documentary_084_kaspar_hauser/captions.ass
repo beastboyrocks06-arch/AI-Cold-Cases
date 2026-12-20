@@ -1,0 +1,221 @@
+﻿[Script Info]
+Title: Cold Case Captions
+; ColdCaseCaptionFormat: steady-karaoke-v6
+; DataFingerprint: 0ed839d017f9d106
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Lato,48,&H00F4F4F4,&H008ED9F5,&H000A0705,&H80000000,0,0,0,0,100,85,0,0,1,3,2,1,120,360,115,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.88,Caption,,0,0,0,,{\k13}On{\k0} {\k20}the{\k0} {\k72}twenty-sixth{\k0} {\k13}of{\k0} {\k33}May,{\k0} {\k52}eighteen{\k0} {\k85}twenty-eight,
+Dialogue: 0,0:00:02.88,0:00:05.11,Caption,,0,0,0,,{\k13}a{\k0} {\k46}cobbler{\k0} {\k33}named{\k0} {\k39}George{\k0} {\k59}Weichmann{\k0} {\k20}saw{\k0} {\k13}a
+Dialogue: 0,0:00:05.11,0:00:07.60,Caption,,0,0,0,,{\k46}teenage{\k0} {\k20}boy{\k0} {\k53}standing{\k0} {\k66}unsteadily{\k0} {\k13}in{\k0} {\k13}a{\k0} {\k39}square
+Dialogue: 0,0:00:07.60,0:00:09.24,Caption,,0,0,0,,{\k13}in{\k0} {\k72}Nuremberg,{\k0} {\k79}Germany.
+Dialogue: 0,0:00:09.24,0:00:11.60,Caption,,0,0,0,,{\k20}The{\k0} {\k20}boy{\k0} {\k33}could{\k0} {\k39}barely{\k0} {\k39}walk,{\k0} {\k39}hardly{\k0} {\k46}speak,
+Dialogue: 0,0:00:11.60,0:00:13.37,Caption,,0,0,0,,{\k20}and{\k0} {\k26}held{\k0} {\k20}two{\k0} {\k39}folded{\k0} {\k39}papers{\k0} {\k13}in{\k0} {\k20}his
+Dialogue: 0,0:00:13.37,0:00:13.96,Caption,,0,0,0,,{\k59}hand.
+Dialogue: 0,0:00:13.96,0:00:15.40,Caption,,0,0,0,,{\k13}He{\k0} {\k20}was{\k0} {\k33}about{\k0} {\k79}sixteen.
+Dialogue: 0,0:00:15.40,0:00:17.50,Caption,,0,0,0,,{\k13}He{\k0} {\k26}said{\k0} {\k39}little{\k0} {\k39}beyond{\k0} {\k13}a{\k0} {\k20}few{\k0} {\k59}phrases,
+Dialogue: 0,0:00:17.50,0:00:19.21,Caption,,0,0,0,,{\k20}one{\k0} {\k13}of{\k0} {\k33}which{\k0} {\k13}he{\k0} {\k39}seemed{\k0} {\k13}to{\k0} {\k39}repeat
+Dialogue: 0,0:00:19.21,0:00:20.85,Caption,,0,0,0,,{\k46}without{\k0} {\k118}understanding.
+Dialogue: 0,0:00:20.85,0:00:22.68,Caption,,0,0,0,,{\k26}Over{\k0} {\k20}the{\k0} {\k26}next{\k0} {\k26}five{\k0} {\k46}years,{\k0} {\k20}the{\k0} {\k20}boy
+Dialogue: 0,0:00:22.68,0:00:25.11,Caption,,0,0,0,,{\k33}would{\k0} {\k39}become{\k0} {\k39}famous{\k0} {\k39}across{\k0} {\k39}Europe{\k0} {\k13}as{\k0} {\k39}Kaspar
+Dialogue: 0,0:00:25.11,0:00:25.83,Caption,,0,0,0,,{\k72}Hauser.
+Dialogue: 0,0:00:25.83,0:00:27.40,Caption,,0,0,0,,{\k13}He{\k0} {\k46}claimed{\k0} {\k13}to{\k0} {\k26}have{\k0} {\k33}grown{\k0} {\k13}up{\k0} {\k13}in
+Dialogue: 0,0:00:27.40,0:00:29.70,Caption,,0,0,0,,{\k13}a{\k0} {\k26}dark{\k0} {\k39}cell,{\k0} {\k33}never{\k0} {\k39}seeing{\k0} {\k46}another{\k0} {\k33}human
+Dialogue: 0,0:00:29.70,0:00:30.29,Caption,,0,0,0,,{\k59}face.
+Dialogue: 0,0:00:30.29,0:00:31.66,Caption,,0,0,0,,{\k13}He{\k0} {\k26}died{\k0} {\k13}of{\k0} {\k13}a{\k0} {\k26}stab{\k0} {\k33}wound{\k0} {\k13}in
+Dialogue: 0,0:00:31.66,0:00:33.24,Caption,,0,0,0,,{\k52}nineteen{\k0} {\k105}thirty-three.
+Dialogue: 0,0:00:33.24,0:00:34.88,Caption,,0,0,0,,{\k20}Who{\k0} {\k20}was{\k0} {\k26}he,{\k0} {\k20}and{\k0} {\k20}who{\k0} {\k39}wanted{\k0} {\k20}him
+Dialogue: 0,0:00:34.88,0:00:35.47,Caption,,0,0,0,,{\k59}gone?
+Dialogue: 0,0:00:35.47,0:00:38.28,Caption,,0,0,0,,{\k59}Nuremberg{\k0} {\k13}in{\k0} {\k53}eighteen{\k0} {\k72}twenty-eight{\k0} {\k20}was{\k0} {\k13}a{\k0} {\k52}Bavarian
+Dialogue: 0,0:00:38.28,0:00:40.51,Caption,,0,0,0,,{\k26}city{\k0} {\k13}of{\k0} {\k52}medieval{\k0} {\k33}walls{\k0} {\k20}and{\k0} {\k52}towers,{\k0} {\k26}part
+Dialogue: 0,0:00:40.51,0:00:42.22,Caption,,0,0,0,,{\k13}of{\k0} {\k20}the{\k0} {\k46}Kingdom{\k0} {\k13}of{\k0} {\k79}Bavaria.
+Dialogue: 0,0:00:42.22,0:00:43.92,Caption,,0,0,0,,{\k13}It{\k0} {\k20}was{\k0} {\k13}a{\k0} {\k33}place{\k0} {\k33}where{\k0} {\k13}a{\k0} {\k46}strange
+Dialogue: 0,0:00:43.92,0:00:45.56,Caption,,0,0,0,,{\k20}boy{\k0} {\k33}could{\k0} {\k13}be{\k0} {\k33}found{\k0} {\k13}in{\k0} {\k13}a{\k0} {\k39}square
+Dialogue: 0,0:00:45.56,0:00:47.13,Caption,,0,0,0,,{\k20}and{\k0} {\k46}brought{\k0} {\k13}to{\k0} {\k13}a{\k0} {\k33}tower{\k0} {\k13}in{\k0} {\k20}the
+Dialogue: 0,0:00:47.13,0:00:48.18,Caption,,0,0,0,,{\k33}town's{\k0} {\k72}castle.
+Dialogue: 0,0:00:48.18,0:00:49.95,Caption,,0,0,0,,{\k20}The{\k0} {\k20}boy{\k0} {\k46}carried{\k0} {\k20}two{\k0} {\k72}papers.
+Dialogue: 0,0:00:49.95,0:00:51.85,Caption,,0,0,0,,{\k20}One{\k0} {\k20}was{\k0} {\k59}addressed{\k0} {\k13}to{\k0} {\k20}the{\k0} {\k46}captain{\k0} {\k13}of
+Dialogue: 0,0:00:51.85,0:00:54.61,Caption,,0,0,0,,{\k13}a{\k0} {\k46}cavalry{\k0} {\k66}squadron,{\k0} {\k46}Captain{\k0} {\k20}von{\k0} {\k85}Wessenig.
+Dialogue: 0,0:00:54.61,0:00:56.12,Caption,,0,0,0,,{\k13}It{\k0} {\k26}said{\k0} {\k20}the{\k0} {\k20}boy{\k0} {\k20}had{\k0} {\k26}been{\k0} {\k26}left
+Dialogue: 0,0:00:56.12,0:00:57.95,Caption,,0,0,0,,{\k13}at{\k0} {\k20}the{\k0} {\k46}writer's{\k0} {\k26}door{\k0} {\k13}as{\k0} {\k13}an{\k0} {\k52}infant,
+Dialogue: 0,0:00:57.95,0:01:00.05,Caption,,0,0,0,,{\k13}in{\k0} {\k52}eighteen{\k0} {\k52}twelve,{\k0} {\k20}and{\k0} {\k33}asked{\k0} {\k26}that{\k0} {\k13}he
+Dialogue: 0,0:01:00.05,0:01:01.69,Caption,,0,0,0,,{\k13}be{\k0} {\k33}taken{\k0} {\k13}in{\k0} {\k13}as{\k0} {\k13}a{\k0} {\k79}soldier.
+Dialogue: 0,0:01:01.69,0:01:03.59,Caption,,0,0,0,,{\k20}The{\k0} {\k39}second{\k0} {\k33}paper{\k0} {\k46}claimed{\k0} {\k13}to{\k0} {\k13}be{\k0} {\k26}from
+Dialogue: 0,0:01:03.59,0:01:05.42,Caption,,0,0,0,,{\k20}his{\k0} {\k53}mother,{\k0} {\k20}and{\k0} {\k20}was{\k0} {\k46}written{\k0} {\k13}to{\k0} {\k13}an
+Dialogue: 0,0:01:05.42,0:01:06.80,Caption,,0,0,0,,{\k46}earlier{\k0} {\k92}caretaker.
+Dialogue: 0,0:01:06.80,0:01:09.16,Caption,,0,0,0,,{\k46}Neither{\k0} {\k52}document{\k0} {\k33}named{\k0} {\k20}the{\k0} {\k26}boy's{\k0} {\k46}parents{\k0} {\k13}or
+Dialogue: 0,0:01:09.16,0:01:11.59,Caption,,0,0,0,,{\k20}his{\k0} {\k79}birthplace,{\k0} {\k20}and{\k0} {\k26}both{\k0} {\k39}seemed{\k0} {\k46}written{\k0} {\k13}by
+Dialogue: 0,0:01:11.59,0:01:12.64,Caption,,0,0,0,,{\k20}the{\k0} {\k26}same{\k0} {\k59}hand.
+Dialogue: 0,0:01:12.64,0:01:15.59,Caption,,0,0,0,,{\k13}In{\k0} {\k66}nineteenth{\k0} {\k46}century{\k0} {\k52}Europe,{\k0} {\k33}noble{\k0} {\k39}houses{\k0} {\k46}guarded
+Dialogue: 0,0:01:15.59,0:01:17.49,Caption,,0,0,0,,{\k33}their{\k0} {\k66}succession{\k0} {\k92}carefully.
+Dialogue: 0,0:01:17.49,0:01:19.52,Caption,,0,0,0,,{\k13}A{\k0} {\k59}foundling{\k0} {\k26}with{\k0} {\k13}an{\k0} {\k46}unknown{\k0} {\k26}past{\k0} {\k20}was
+Dialogue: 0,0:01:19.52,0:01:21.95,Caption,,0,0,0,,{\k13}a{\k0} {\k39}source{\k0} {\k13}of{\k0} {\k72}curiosity,{\k0} {\k19}and{\k0} {\k39}rumour{\k0} {\k46}quickly
+Dialogue: 0,0:01:21.95,0:01:24.17,Caption,,0,0,0,,{\k59}suggested{\k0} {\k13}he{\k0} {\k33}might{\k0} {\k13}be{\k0} {\k13}of{\k0} {\k26}high{\k0} {\k66}birth.
+Dialogue: 0,0:01:24.17,0:01:26.08,Caption,,0,0,0,,{\k39}Hauser{\k0} {\k20}was{\k0} {\k33}taken{\k0} {\k13}to{\k0} {\k13}a{\k0} {\k39}prison{\k0} {\k33}tower
+Dialogue: 0,0:01:26.08,0:01:28.04,Caption,,0,0,0,,{\k13}in{\k0} {\k72}Nuremberg,{\k0} {\k33}where{\k0} {\k13}he{\k0} {\k20}was{\k0} {\k26}kept{\k0} {\k20}and
+Dialogue: 0,0:01:28.04,0:01:28.83,Caption,,0,0,0,,{\k79}watched.
+Dialogue: 0,0:01:28.83,0:01:31.19,Caption,,0,0,0,,{\k59}Officials{\k0} {\k46}noticed{\k0} {\k26}that{\k0} {\k13}he{\k0} {\k20}had{\k0} {\k26}very{\k0} {\k46}limited
+Dialogue: 0,0:01:31.19,0:01:33.75,Caption,,0,0,0,,{\k52}speech,{\k0} {\k39}walked{\k0} {\k72}awkwardly,{\k0} {\k20}and{\k0} {\k33}cried{\k0} {\k26}when{\k0} {\k13}he
+Dialogue: 0,0:01:33.75,0:01:35.45,Caption,,0,0,0,,{\k20}was{\k0} {\k26}left{\k0} {\k33}alone{\k0} {\k13}in{\k0} {\k20}the{\k0} {\k59}dark.
+Dialogue: 0,0:01:35.45,0:01:37.22,Caption,,0,0,0,,{\k20}The{\k0} {\k26}town{\k0} {\k46}adopted{\k0} {\k20}him{\k0} {\k13}as{\k0} {\k13}a{\k0} {\k39}ward,
+Dialogue: 0,0:01:37.22,0:01:39.06,Caption,,0,0,0,,{\k20}and{\k0} {\k39}donors{\k0} {\k26}paid{\k0} {\k20}for{\k0} {\k20}his{\k0} {\k59}care.
+Dialogue: 0,0:01:39.06,0:01:41.61,Caption,,0,0,0,,{\k13}He{\k0} {\k20}was{\k0} {\k39}placed{\k0} {\k26}with{\k0} {\k20}the{\k0} {\k79}schoolmaster{\k0} {\k59}Friedrich
+Dialogue: 0,0:01:41.61,0:01:44.36,Caption,,0,0,0,,{\k39}Daumer{\k0} {\k13}in{\k0} {\k26}July{\k0} {\k52}eighteen{\k0} {\k85}twenty-eight,{\k0} {\k20}who{\k0} {\k39}taught
+Dialogue: 0,0:01:44.36,0:01:46.27,Caption,,0,0,0,,{\k33}him,{\k0} {\k20}and{\k0} {\k66}discovered{\k0} {\k26}that{\k0} {\k13}he{\k0} {\k20}had{\k0} {\k13}a
+Dialogue: 0,0:01:46.27,0:01:47.64,Caption,,0,0,0,,{\k39}talent{\k0} {\k20}for{\k0} {\k79}drawing.
+Dialogue: 0,0:01:47.64,0:01:49.28,Caption,,0,0,0,,{\k39}Hauser{\k0} {\k46}learned{\k0} {\k79}quickly.
+Dialogue: 0,0:01:49.28,0:01:51.77,Caption,,0,0,0,,{\k39}Within{\k0} {\k53}months,{\k0} {\k13}he{\k0} {\k20}was{\k0} {\k59}reading,{\k0} {\k46}writing{\k0} {\k20}and
+Dialogue: 0,0:01:51.77,0:01:54.07,Caption,,0,0,0,,{\k53}speaking{\k0} {\k13}in{\k0} {\k26}full{\k0} {\k72}sentences,{\k0} {\k20}and{\k0} {\k13}he{\k0} {\k33}began
+Dialogue: 0,0:01:54.07,0:01:55.51,Caption,,0,0,0,,{\k13}to{\k0} {\k52}describe{\k0} {\k20}his{\k0} {\k59}past.
+Dialogue: 0,0:01:55.51,0:01:56.82,Caption,,0,0,0,,{\k13}He{\k0} {\k26}said{\k0} {\k13}he{\k0} {\k20}had{\k0} {\k33}lived{\k0} {\k13}in{\k0} {\k13}a
+Dialogue: 0,0:01:56.82,0:01:59.05,Caption,,0,0,0,,{\k33}small{\k0} {\k26}dark{\k0} {\k46}space,{\k0} {\k20}fed{\k0} {\k33}bread{\k0} {\k20}and{\k0} {\k46}water,
+Dialogue: 0,0:01:59.05,0:02:00.69,Caption,,0,0,0,,{\k20}and{\k0} {\k20}had{\k0} {\k26}seen{\k0} {\k26}only{\k0} {\k20}one{\k0} {\k52}man.
+Dialogue: 0,0:02:00.69,0:02:03.51,Caption,,0,0,0,,{\k13}In{\k0} {\k46}October{\k0} {\k52}eighteen{\k0} {\k79}twenty-nine,{\k0} {\k39}Hauser{\k0} {\k20}was{\k0} {\k33}found
+Dialogue: 0,0:02:03.51,0:02:05.02,Caption,,0,0,0,,{\k53}bleeding{\k0} {\k13}in{\k0} {\k20}the{\k0} {\k66}house.
+Dialogue: 0,0:02:05.02,0:02:06.52,Caption,,0,0,0,,{\k13}He{\k0} {\k26}said{\k0} {\k13}a{\k0} {\k39}hooded{\k0} {\k20}man{\k0} {\k20}had{\k0} {\k20}cut
+Dialogue: 0,0:02:06.52,0:02:08.42,Caption,,0,0,0,,{\k20}his{\k0} {\k66}forehead,{\k0} {\k20}and{\k0} {\k26}told{\k0} {\k20}him{\k0} {\k26}that{\k0} {\k13}he
+Dialogue: 0,0:02:08.42,0:02:10.59,Caption,,0,0,0,,{\k26}must{\k0} {\k20}die{\k0} {\k39}before{\k0} {\k13}he{\k0} {\k26}left{\k0} {\k92}Nuremberg.
+Dialogue: 0,0:02:10.59,0:02:13.08,Caption,,0,0,0,,{\k52}Skeptics{\k0} {\k53}believed{\k0} {\k13}he{\k0} {\k20}had{\k0} {\k20}cut{\k0} {\k59}himself,{\k0} {\k33}after
+Dialogue: 0,0:02:13.08,0:02:14.65,Caption,,0,0,0,,{\k13}a{\k0} {\k46}quarrel{\k0} {\k26}with{\k0} {\k72}Daumer.
+Dialogue: 0,0:02:14.65,0:02:16.95,Caption,,0,0,0,,{\k13}In{\k0} {\k33}April{\k0} {\k53}eighteen{\k0} {\k52}thirty,{\k0} {\k13}a{\k0} {\k39}pistol{\k0} {\k26}shot
+Dialogue: 0,0:02:16.95,0:02:18.39,Caption,,0,0,0,,{\k20}was{\k0} {\k33}heard{\k0} {\k13}in{\k0} {\k20}his{\k0} {\k59}room.
+Dialogue: 0,0:02:18.39,0:02:20.35,Caption,,0,0,0,,{\k39}Hauser{\k0} {\k26}said{\k0} {\k13}he{\k0} {\k20}had{\k0} {\k26}been{\k0} {\k52}startled{\k0} {\k20}and
+Dialogue: 0,0:02:20.35,0:02:22.06,Caption,,0,0,0,,{\k26}shot{\k0} {\k46}himself{\k0} {\k13}by{\k0} {\k85}accident.
+Dialogue: 0,0:02:22.06,0:02:24.42,Caption,,0,0,0,,{\k20}The{\k0} {\k59}Nuremberg{\k0} {\k72}authorities{\k0} {\k33}moved{\k0} {\k20}him{\k0} {\k13}to{\k0} {\k20}the
+Dialogue: 0,0:02:24.42,0:02:26.39,Caption,,0,0,0,,{\k26}home{\k0} {\k13}of{\k0} {\k33}Baron{\k0} {\k20}von{\k0} {\k52}Tucher,{\k0} {\k20}who{\k0} {\k33}later
+Dialogue: 0,0:02:26.39,0:02:28.75,Caption,,0,0,0,,{\k66}complained{\k0} {\k33}about{\k0} {\k19}his{\k0} {\k39}vanity{\k0} {\k20}and{\k0} {\k59}lies.
+Dialogue: 0,0:02:28.75,0:02:31.63,Caption,,0,0,0,,{\k13}In{\k0} {\k52}eighteen{\k0} {\k72}thirty-one,{\k0} {\k13}a{\k0} {\k46}British{\k0} {\k66}nobleman,{\k0} {\k26}Lord
+Dialogue: 0,0:02:31.63,0:02:33.86,Caption,,0,0,0,,{\k66}Stanhope,{\k0} {\k26}took{\k0} {\k13}an{\k0} {\k52}interest{\k0} {\k13}in{\k0} {\k33}him,{\k0} {\k20}and
+Dialogue: 0,0:02:33.86,0:02:35.70,Caption,,0,0,0,,{\k13}in{\k0} {\k26}time{\k0} {\k39}became{\k0} {\k20}his{\k0} {\k85}guardian.
+Dialogue: 0,0:02:35.70,0:02:38.32,Caption,,0,0,0,,{\k53}Stanhope{\k0} {\k26}took{\k0} {\k39}Hauser{\k0} {\k13}to{\k0} {\k59}Ansbach,{\k0} {\k20}and{\k0} {\k53}arranged
+Dialogue: 0,0:02:38.32,0:02:40.42,Caption,,0,0,0,,{\k20}for{\k0} {\k20}him{\k0} {\k13}to{\k0} {\k26}live{\k0} {\k26}with{\k0} {\k13}a{\k0} {\k92}schoolmaster,
+Dialogue: 0,0:02:40.42,0:02:41.79,Caption,,0,0,0,,{\k39}Johann{\k0} {\k33}Georg{\k0} {\k66}Meyer.
+Dialogue: 0,0:02:41.79,0:02:44.35,Caption,,0,0,0,,{\k53}Stanhope{\k0} {\k33}hoped{\k0} {\k13}to{\k0} {\k33}prove{\k0} {\k46}Hauser's{\k0} {\k79}origins.
+Dialogue: 0,0:02:44.35,0:02:46.58,Caption,,0,0,0,,{\k20}Two{\k0} {\k33}trips{\k0} {\k13}to{\k0} {\k59}Hungary,{\k0} {\k33}where{\k0} {\k46}Hauser's{\k0} {\k20}few
+Dialogue: 0,0:02:46.58,0:02:49.07,Caption,,0,0,0,,{\k66}remembered{\k0} {\k33}words{\k0} {\k26}were{\k0} {\k46}thought{\k0} {\k13}to{\k0} {\k26}come{\k0} {\k39}from,
+Dialogue: 0,0:02:49.07,0:02:51.36,Caption,,0,0,0,,{\k20}led{\k0} {\k59}nowhere,{\k0} {\k20}and{\k0} {\k53}Stanhope{\k0} {\k33}began{\k0} {\k13}to{\k0} {\k33}doubt
+Dialogue: 0,0:02:51.36,0:02:52.35,Caption,,0,0,0,,{\k20}his{\k0} {\k79}protege.
+Dialogue: 0,0:02:52.35,0:02:53.99,Caption,,0,0,0,,{\k13}He{\k0} {\k20}saw{\k0} {\k39}Hauser{\k0} {\k20}for{\k0} {\k20}the{\k0} {\k26}last{\k0} {\k26}time
+Dialogue: 0,0:02:53.99,0:02:56.02,Caption,,0,0,0,,{\k13}in{\k0} {\k46}January{\k0} {\k52}eighteen{\k0} {\k92}thirty-two.
+Dialogue: 0,0:02:56.02,0:02:58.25,Caption,,0,0,0,,{\k13}In{\k0} {\k59}Ansbach,{\k0} {\k39}Hauser{\k0} {\k39}worked{\k0} {\k13}as{\k0} {\k13}a{\k0} {\k46}copyist
+Dialogue: 0,0:02:58.25,0:02:59.43,Caption,,0,0,0,,{\k13}in{\k0} {\k13}a{\k0} {\k20}law{\k0} {\k72}office.
+Dialogue: 0,0:02:59.43,0:03:02.05,Caption,,0,0,0,,{\k33}Meyer{\k0} {\k20}was{\k0} {\k39}strict{\k0} {\k20}and{\k0} {\k53}disliked{\k0} {\k20}his{\k0} {\k79}excuses.
+Dialogue: 0,0:03:02.05,0:03:04.54,Caption,,0,0,0,,{\k53}Hauser,{\k0} {\k39}hoping{\k0} {\k26}that{\k0} {\k52}Stanhope{\k0} {\k33}would{\k0} {\k26}take{\k0} {\k20}him
+Dialogue: 0,0:03:04.54,0:03:06.90,Caption,,0,0,0,,{\k13}to{\k0} {\k59}England,{\k0} {\k26}grew{\k0} {\k59}unhappy,{\k0} {\k20}and{\k0} {\k20}his{\k0} {\k39}patron
+Dialogue: 0,0:03:06.90,0:03:09.19,Caption,,0,0,0,,{\k39}Anselm{\k0} {\k20}von{\k0} {\k59}Feuerbach{\k0} {\k26}died{\k0} {\k13}in{\k0} {\k20}May{\k0} {\k52}eighteen
+Dialogue: 0,0:03:09.19,0:03:10.24,Caption,,0,0,0,,{\k105}thirty-three.
+Dialogue: 0,0:03:10.24,0:03:12.28,Caption,,0,0,0,,{\k13}On{\k0} {\k20}the{\k0} {\k33}ninth{\k0} {\k13}of{\k0} {\k66}December,{\k0} {\k39}Hauser{\k0} {\k20}and
+Dialogue: 0,0:03:12.28,0:03:14.24,Caption,,0,0,0,,{\k33}Meyer{\k0} {\k20}had{\k0} {\k13}a{\k0} {\k46}serious{\k0} {\k85}argument.
+Dialogue: 0,0:03:14.24,0:03:16.80,Caption,,0,0,0,,{\k53}Stanhope{\k0} {\k20}was{\k0} {\k52}expected{\k0} {\k13}to{\k0} {\k33}visit{\k0} {\k13}at{\k0} {\k72}Christmas,
+Dialogue: 0,0:03:16.80,0:03:18.37,Caption,,0,0,0,,{\k20}and{\k0} {\k33}Meyer{\k0} {\k26}said{\k0} {\k13}he{\k0} {\k20}did{\k0} {\k20}not{\k0} {\k26}know
+Dialogue: 0,0:03:18.37,0:03:19.81,Caption,,0,0,0,,{\k20}how{\k0} {\k13}he{\k0} {\k33}would{\k0} {\k26}face{\k0} {\k53}him.
+Dialogue: 0,0:03:19.81,0:03:22.24,Caption,,0,0,0,,{\k13}On{\k0} {\k20}the{\k0} {\k66}fourteenth{\k0} {\k13}of{\k0} {\k66}December,{\k0} {\k39}Hauser{\k0} {\k26}came
+Dialogue: 0,0:03:22.24,0:03:24.14,Caption,,0,0,0,,{\k26}home{\k0} {\k26}with{\k0} {\k13}a{\k0} {\k26}deep{\k0} {\k33}chest{\k0} {\k66}wound.
+Dialogue: 0,0:03:24.14,0:03:25.91,Caption,,0,0,0,,{\k13}He{\k0} {\k26}said{\k0} {\k13}a{\k0} {\k52}stranger{\k0} {\k20}had{\k0} {\k33}lured{\k0} {\k20}him
+Dialogue: 0,0:03:25.91,0:03:28.14,Caption,,0,0,0,,{\k13}to{\k0} {\k20}the{\k0} {\k46}Ansbach{\k0} {\k33}Court{\k0} {\k52}Garden,{\k0} {\k39}handed{\k0} {\k19}him
+Dialogue: 0,0:03:28.14,0:03:29.91,Caption,,0,0,0,,{\k13}a{\k0} {\k46}purse,{\k0} {\k20}and{\k0} {\k46}stabbed{\k0} {\k53}him.
+Dialogue: 0,0:03:29.91,0:03:32.27,Caption,,0,0,0,,{\k33}Three{\k0} {\k26}days{\k0} {\k46}later,{\k0} {\k13}on{\k0} {\k20}the{\k0} {\k85}seventeenth,{\k0} {\k13}he
+Dialogue: 0,0:03:32.27,0:03:32.86,Caption,,0,0,0,,{\k59}died.
+Dialogue: 0,0:03:32.86,0:03:34.76,Caption,,0,0,0,,{\k13}A{\k0} {\k39}search{\k0} {\k13}of{\k0} {\k20}the{\k0} {\k33}Court{\k0} {\k39}Garden{\k0} {\k33}found
+Dialogue: 0,0:03:34.76,0:03:36.79,Caption,,0,0,0,,{\k13}a{\k0} {\k33}purse{\k0} {\k66}containing{\k0} {\k13}a{\k0} {\k26}note{\k0} {\k13}in{\k0} {\k39}mirror
+Dialogue: 0,0:03:36.79,0:03:37.58,Caption,,0,0,0,,{\k79}writing.
+Dialogue: 0,0:03:37.58,0:03:39.48,Caption,,0,0,0,,{\k20}The{\k0} {\k26}note{\k0} {\k26}said{\k0} {\k39}Hauser{\k0} {\k33}could{\k0} {\k26}tell{\k0} {\k20}the
+Dialogue: 0,0:03:39.48,0:03:41.45,Caption,,0,0,0,,{\k39}police{\k0} {\k33}where{\k0} {\k20}the{\k0} {\k20}man{\k0} {\k26}came{\k0} {\k39}from,{\k0} {\k20}and
+Dialogue: 0,0:03:41.45,0:03:42.56,Caption,,0,0,0,,{\k26}gave{\k0} {\k85}initials.
+Dialogue: 0,0:03:42.56,0:03:44.46,Caption,,0,0,0,,{\k20}The{\k0} {\k46}writing{\k0} {\k33}could{\k0} {\k26}only{\k0} {\k13}be{\k0} {\k26}read{\k0} {\k26}when
+Dialogue: 0,0:03:44.46,0:03:45.71,Caption,,0,0,0,,{\k26}held{\k0} {\k13}to{\k0} {\k13}a{\k0} {\k72}mirror.
+Dialogue: 0,0:03:45.71,0:03:48.27,Caption,,0,0,0,,{\k39}Police{\k0} {\k52}searched{\k0} {\k20}for{\k0} {\k20}the{\k0} {\k59}stabber,{\k0} {\k20}and{\k0} {\k46}offered
+Dialogue: 0,0:03:48.27,0:03:49.12,Caption,,0,0,0,,{\k13}a{\k0} {\k72}reward.
+Dialogue: 0,0:03:49.12,0:03:50.50,Caption,,0,0,0,,{\k26}They{\k0} {\k33}found{\k0} {\k79}nothing.
+Dialogue: 0,0:03:50.50,0:03:52.26,Caption,,0,0,0,,{\k13}No{\k0} {\k20}man{\k0} {\k20}was{\k0} {\k26}ever{\k0} {\k66}arrested,{\k0} {\k20}and{\k0} {\k13}no
+Dialogue: 0,0:03:52.26,0:03:53.77,Caption,,0,0,0,,{\k46}witness{\k0} {\k26}came{\k0} {\k79}forward.
+Dialogue: 0,0:03:53.77,0:03:55.81,Caption,,0,0,0,,{\k20}The{\k0} {\k20}two{\k0} {\k39}papers{\k0} {\k13}he{\k0} {\k46}carried{\k0} {\k13}in{\k0} {\k53}eighteen
+Dialogue: 0,0:03:55.81,0:03:57.51,Caption,,0,0,0,,{\k72}twenty-eight{\k0} {\k20}are{\k0} {\k79}central.
+Dialogue: 0,0:03:57.51,0:03:59.94,Caption,,0,0,0,,{\k26}They{\k0} {\k46}suggest{\k0} {\k13}an{\k0} {\k46}unknown{\k0} {\k39}writer{\k0} {\k53}arranged{\k0} {\k20}his
+Dialogue: 0,0:03:59.94,0:04:02.43,Caption,,0,0,0,,{\k59}arrival,{\k0} {\k20}but{\k0} {\k26}they{\k0} {\k20}did{\k0} {\k20}not{\k0} {\k52}identify{\k0} {\k52}anyone,
+Dialogue: 0,0:04:02.43,0:04:05.31,Caption,,0,0,0,,{\k20}and{\k0} {\k33}later{\k0} {\k72}handwriting{\k0} {\k53}analysis{\k0} {\k59}suggested{\k0} {\k26}they{\k0} {\k26}were
+Dialogue: 0,0:04:05.31,0:04:07.08,Caption,,0,0,0,,{\k46}written{\k0} {\k13}by{\k0} {\k20}the{\k0} {\k26}same{\k0} {\k72}person.
+Dialogue: 0,0:04:07.08,0:04:09.05,Caption,,0,0,0,,{\k46}Hauser's{\k0} {\k46}account{\k0} {\k13}of{\k0} {\k13}a{\k0} {\k26}cell{\k0} {\k39}cannot{\k0} {\k13}be
+Dialogue: 0,0:04:09.05,0:04:09.90,Caption,,0,0,0,,{\k85}verified.
+Dialogue: 0,0:04:09.90,0:04:11.41,Caption,,0,0,0,,{\k13}No{\k0} {\k26}cell{\k0} {\k20}was{\k0} {\k26}ever{\k0} {\k66}found.
+Dialogue: 0,0:04:11.41,0:04:14.16,Caption,,0,0,0,,{\k20}His{\k0} {\k52}physical{\k0} {\k72}condition,{\k0} {\k59}including{\k0} {\k20}his{\k0} {\k26}weak{\k0} {\k26}legs
+Dialogue: 0,0:04:14.16,0:04:16.85,Caption,,0,0,0,,{\k20}and{\k0} {\k20}his{\k0} {\k39}tender{\k0} {\k39}feet,{\k0} {\k46}matched{\k0} {\k26}some{\k0} {\k79}descriptions
+Dialogue: 0,0:04:16.85,0:04:19.14,Caption,,0,0,0,,{\k13}of{\k0} {\k26}long{\k0} {\k85}confinement,{\k0} {\k20}but{\k0} {\k13}a{\k0} {\k39}doctor{\k0} {\k33}could
+Dialogue: 0,0:04:19.14,0:04:20.85,Caption,,0,0,0,,{\k20}not{\k0} {\k26}rule{\k0} {\k20}out{\k0} {\k33}other{\k0} {\k72}causes.
+Dialogue: 0,0:04:20.85,0:04:22.95,Caption,,0,0,0,,{\k20}The{\k0} {\k46}attacks{\k0} {\k20}are{\k0} {\k20}the{\k0} {\k26}most{\k0} {\k79}debated.
+Dialogue: 0,0:04:22.95,0:04:25.70,Caption,,0,0,0,,{\k46}Several{\k0} {\k39}people{\k0} {\k20}who{\k0} {\k26}knew{\k0} {\k33}him,{\k0} {\k59}including{\k0} {\k52}Daumer,
+Dialogue: 0,0:04:25.70,0:04:26.94,Caption,,0,0,0,,{\k52}believed{\k0} {\k13}in{\k0} {\k59}them.
+Dialogue: 0,0:04:26.94,0:04:29.17,Caption,,0,0,0,,{\k39}Others{\k0} {\k52}believed{\k0} {\k26}that{\k0} {\k52}Hauser,{\k0} {\k13}a{\k0} {\k20}boy{\k0} {\k20}who
+Dialogue: 0,0:04:29.17,0:04:32.19,Caption,,0,0,0,,{\k33}loved{\k0} {\k72}attention,{\k0} {\k20}had{\k0} {\k52}invented{\k0} {\k13}or{\k0} {\k72}exaggerated{\k0} {\k39}them,
+Dialogue: 0,0:04:32.19,0:04:34.48,Caption,,0,0,0,,{\k20}and{\k0} {\k20}the{\k0} {\k33}wound{\k0} {\k13}in{\k0} {\k52}eighteen{\k0} {\k72}thirty-three{\k0} {\k20}was
+Dialogue: 0,0:04:34.48,0:04:35.66,Caption,,0,0,0,,{\k118}self-inflicted.
+Dialogue: 0,0:04:35.66,0:04:38.35,Caption,,0,0,0,,{\k20}The{\k0} {\k85}mirror-writing{\k0} {\k26}note{\k0} {\k13}is{\k0} {\k46}another{\k0} {\k79}mystery.
+Dialogue: 0,0:04:38.35,0:04:40.12,Caption,,0,0,0,,{\k13}It{\k0} {\k20}was{\k0} {\k33}found{\k0} {\k33}where{\k0} {\k39}Hauser{\k0} {\k26}said{\k0} {\k13}it
+Dialogue: 0,0:04:40.12,0:04:42.15,Caption,,0,0,0,,{\k33}would{\k0} {\k26}be,{\k0} {\k20}but{\k0} {\k52}skeptics{\k0} {\k33}asked{\k0} {\k20}how{\k0} {\k20}the
+Dialogue: 0,0:04:42.15,0:04:44.38,Caption,,0,0,0,,{\k46}stabber{\k0} {\k33}could{\k0} {\k26}have{\k0} {\k52}arranged{\k0} {\k20}for{\k0} {\k26}it,{\k0} {\k20}and
+Dialogue: 0,0:04:44.38,0:04:47.20,Caption,,0,0,0,,{\k46}whether{\k0} {\k39}Hauser{\k0} {\k33}could{\k0} {\k26}have{\k0} {\k46}written{\k0} {\k13}it{\k0} {\k79}himself.
+Dialogue: 0,0:04:47.20,0:04:49.23,Caption,,0,0,0,,{\k20}The{\k0} {\k26}most{\k0} {\k39}famous{\k0} {\k39}theory{\k0} {\k13}is{\k0} {\k26}that{\k0} {\k39}Hauser
+Dialogue: 0,0:04:49.23,0:04:50.81,Caption,,0,0,0,,{\k20}was{\k0} {\k20}the{\k0} {\k26}lost{\k0} {\k26}heir{\k0} {\k13}of{\k0} {\k20}the{\k0} {\k33}Grand
+Dialogue: 0,0:04:50.81,0:04:52.64,Caption,,0,0,0,,{\k33}Duchy{\k0} {\k13}of{\k0} {\k46}Baden,{\k0} {\k13}a{\k0} {\k39}prince{\k0} {\k26}born{\k0} {\k13}in
+Dialogue: 0,0:04:52.64,0:04:55.20,Caption,,0,0,0,,{\k52}eighteen{\k0} {\k39}twelve{\k0} {\k20}and{\k0} {\k52}secretly{\k0} {\k52}replaced{\k0} {\k26}with{\k0} {\k13}a
+Dialogue: 0,0:04:55.20,0:04:57.23,Caption,,0,0,0,,{\k33}dying{\k0} {\k46}child,{\k0} {\k13}to{\k0} {\k26}help{\k0} {\k13}a{\k0} {\k33}rival{\k0} {\k39}branch
+Dialogue: 0,0:04:57.23,0:04:59.13,Caption,,0,0,0,,{\k13}of{\k0} {\k20}the{\k0} {\k39}family{\k0} {\k26}gain{\k0} {\k20}the{\k0} {\k72}throne.
+Dialogue: 0,0:04:59.13,0:05:01.17,Caption,,0,0,0,,{\k13}It{\k0} {\k26}made{\k0} {\k39}Hauser{\k0} {\k13}a{\k0} {\k39}symbol{\k0} {\k13}of{\k0} {\k59}political
+Dialogue: 0,0:05:01.17,0:05:01.82,Caption,,0,0,0,,{\k66}crime.
+Dialogue: 0,0:05:01.82,0:05:04.77,Caption,,0,0,0,,{\k13}In{\k0} {\k39}twenty{\k0} {\k79}twenty-four,{\k0} {\k13}a{\k0} {\k66}scientific{\k0} {\k33}study{\k0} {\k53}compared
+Dialogue: 0,0:05:04.77,0:05:06.74,Caption,,0,0,0,,{\k20}DNA{\k0} {\k26}from{\k0} {\k33}items{\k0} {\k39}linked{\k0} {\k13}to{\k0} {\k39}Hauser{\k0} {\k26}with
+Dialogue: 0,0:05:06.74,0:05:08.44,Caption,,0,0,0,,{\k26}that{\k0} {\k13}of{\k0} {\k20}the{\k0} {\k33}House{\k0} {\k13}of{\k0} {\k65}Baden.
+Dialogue: 0,0:05:08.44,0:05:10.34,Caption,,0,0,0,,{\k20}The{\k0} {\k46}samples{\k0} {\k20}did{\k0} {\k20}not{\k0} {\k46}match,{\k0} {\k20}and{\k0} {\k20}the
+Dialogue: 0,0:05:10.34,0:05:13.29,Caption,,0,0,0,,{\k72}researchers{\k0} {\k59}concluded{\k0} {\k26}that{\k0} {\k20}the{\k0} {\k52}princely{\k0} {\k46}descent{\k0} {\k20}was
+Dialogue: 0,0:05:13.29,0:05:14.14,Caption,,0,0,0,,{\k33}ruled{\k0} {\k52}out.
+Dialogue: 0,0:05:14.14,0:05:16.05,Caption,,0,0,0,,{\k13}A{\k0} {\k39}second{\k0} {\k39}theory{\k0} {\k13}is{\k0} {\k26}that{\k0} {\k39}Hauser{\k0} {\k20}was
+Dialogue: 0,0:05:16.05,0:05:18.01,Caption,,0,0,0,,{\k13}an{\k0} {\k66}impostor,{\k0} {\k20}who{\k0} {\k33}built{\k0} {\k20}his{\k0} {\k33}story{\k0} {\k13}on
+Dialogue: 0,0:05:18.01,0:05:18.73,Caption,,0,0,0,,{\k13}a{\k0} {\k59}hoax.
+Dialogue: 0,0:05:18.73,0:05:21.62,Caption,,0,0,0,,{\k66}Supporters{\k0} {\k33}point{\k0} {\k13}to{\k0} {\k20}his{\k0} {\k112}inconsistencies,{\k0} {\k20}his{\k0} {\k26}love
+Dialogue: 0,0:05:21.62,0:05:24.50,Caption,,0,0,0,,{\k13}of{\k0} {\k72}attention,{\k0} {\k20}and{\k0} {\k20}the{\k0} {\k39}failed{\k0} {\k59}Hungarian{\k0} {\k66}trips.
+Dialogue: 0,0:05:24.50,0:05:26.93,Caption,,0,0,0,,{\k46}Against{\k0} {\k39}this,{\k0} {\k20}his{\k0} {\k33}early{\k0} {\k52}physical{\k0} {\k33}state{\k0} {\k20}and
+Dialogue: 0,0:05:26.93,0:05:28.76,Caption,,0,0,0,,{\k20}the{\k0} {\k33}speed{\k0} {\k13}of{\k0} {\k20}his{\k0} {\k53}learning{\k0} {\k20}are{\k0} {\k26}hard
+Dialogue: 0,0:05:28.76,0:05:29.68,Caption,,0,0,0,,{\k13}to{\k0} {\k79}explain.
+Dialogue: 0,0:05:29.68,0:05:31.58,Caption,,0,0,0,,{\k13}A{\k0} {\k33}third{\k0} {\k39}theory{\k0} {\k13}is{\k0} {\k26}that{\k0} {\k13}he{\k0} {\k52}suffered
+Dialogue: 0,0:05:31.58,0:05:33.88,Caption,,0,0,0,,{\k33}abuse{\k0} {\k20}and{\k0} {\k46}neglect{\k0} {\k13}in{\k0} {\k72}childhood,{\k0} {\k20}and{\k0} {\k26}that
+Dialogue: 0,0:05:33.88,0:05:35.91,Caption,,0,0,0,,{\k20}his{\k0} {\k33}story{\k0} {\k20}was{\k0} {\k20}the{\k0} {\k52}confused{\k0} {\k46}product{\k0} {\k13}of
+Dialogue: 0,0:05:35.91,0:05:37.15,Caption,,0,0,0,,{\k26}that{\k0} {\k98}experience.
+Dialogue: 0,0:05:37.15,0:05:39.45,Caption,,0,0,0,,{\k26}This{\k0} {\k26}fits{\k0} {\k20}the{\k0} {\k53}evidence{\k0} {\k13}of{\k0} {\k20}his{\k0} {\k72}condition,
+Dialogue: 0,0:05:39.45,0:05:41.02,Caption,,0,0,0,,{\k20}but{\k0} {\k13}it{\k0} {\k26}does{\k0} {\k20}not{\k0} {\k46}explain{\k0} {\k20}how{\k0} {\k13}he
+Dialogue: 0,0:05:41.02,0:05:42.53,Caption,,0,0,0,,{\k46}arrived{\k0} {\k13}in{\k0} {\k92}Nuremberg.
+Dialogue: 0,0:05:42.53,0:05:44.89,Caption,,0,0,0,,{\k20}The{\k0} {\k26}most{\k0} {\k39}widely{\k0} {\k26}held{\k0} {\k26}view{\k0} {\k33}among{\k0} {\k66}historians
+Dialogue: 0,0:05:44.89,0:05:47.25,Caption,,0,0,0,,{\k13}is{\k0} {\k26}that{\k0} {\k39}Hauser{\k0} {\k46}wounded{\k0} {\k46}himself{\k0} {\k13}in{\k0} {\k52}eighteen
+Dialogue: 0,0:05:47.25,0:05:49.35,Caption,,0,0,0,,{\k85}thirty-three,{\k0} {\k20}and{\k0} {\k26}went{\k0} {\k20}too{\k0} {\k59}deep.
+Dialogue: 0,0:05:49.35,0:05:52.04,Caption,,0,0,0,,{\k26}This{\k0} {\k52}explains{\k0} {\k20}the{\k0} {\k46}missing{\k0} {\k59}stabber,{\k0} {\k39}though{\k0} {\k26}many
+Dialogue: 0,0:05:52.04,0:05:53.87,Caption,,0,0,0,,{\k39}people{\k0} {\k26}have{\k0} {\k20}not{\k0} {\k52}accepted{\k0} {\k46}it.
+Dialogue: 0,0:05:53.87,0:05:55.64,Caption,,0,0,0,,{\k26}What{\k0} {\k13}is{\k0} {\k46}settled{\k0} {\k13}is{\k0} {\k79}limited.
+Dialogue: 0,0:05:55.64,0:05:57.54,Caption,,0,0,0,,{\k13}A{\k0} {\k20}boy{\k0} {\k52}appeared{\k0} {\k13}in{\k0} {\k59}Nuremberg{\k0} {\k13}on{\k0} {\k20}the
+Dialogue: 0,0:05:57.54,0:06:00.69,Caption,,0,0,0,,{\k72}twenty-sixth{\k0} {\k13}of{\k0} {\k33}May,{\k0} {\k52}eighteen{\k0} {\k85}twenty-eight,{\k0} {\k46}claimed{\k0} {\k13}to
+Dialogue: 0,0:06:00.69,0:06:03.05,Caption,,0,0,0,,{\k26}have{\k0} {\k26}been{\k0} {\k79}imprisoned,{\k0} {\k20}and{\k0} {\k26}died{\k0} {\k13}in{\k0} {\k46}Ansbach
+Dialogue: 0,0:06:03.05,0:06:06.46,Caption,,0,0,0,,{\k13}on{\k0} {\k20}the{\k0} {\k72}seventeenth{\k0} {\k13}of{\k0} {\k66}December,{\k0} {\k52}eighteen{\k0} {\k105}thirty-three.
+Dialogue: 0,0:06:06.46,0:06:08.75,Caption,,0,0,0,,{\k20}His{\k0} {\k33}grave{\k0} {\k13}in{\k0} {\k46}Ansbach{\k0} {\k33}bears{\k0} {\k13}an{\k0} {\k72}inscription
+Dialogue: 0,0:06:08.75,0:06:10.72,Caption,,0,0,0,,{\k46}calling{\k0} {\k20}him{\k0} {\k20}the{\k0} {\k39}riddle{\k0} {\k13}of{\k0} {\k20}his{\k0} {\k39}time,
+Dialogue: 0,0:06:10.72,0:06:12.88,Caption,,0,0,0,,{\k26}with{\k0} {\k13}an{\k0} {\k46}unknown{\k0} {\k33}birth{\k0} {\k20}and{\k0} {\k13}a{\k0} {\k66}mysterious
+Dialogue: 0,0:06:12.88,0:06:13.54,Caption,,0,0,0,,{\k65}death.
+Dialogue: 0,0:06:13.54,0:06:15.11,Caption,,0,0,0,,{\k13}It{\k0} {\k59}describes{\k0} {\k20}the{\k0} {\k26}case{\k0} {\k13}as{\k0} {\k13}it{\k0} {\k13}is
+Dialogue: 0,0:06:15.11,0:06:16.42,Caption,,0,0,0,,{\k65}understood{\k0} {\k66}today.
+Dialogue: 0,0:06:16.42,0:06:18.85,Caption,,0,0,0,,{\k20}The{\k0} {\k26}case{\k0} {\k52}inspired{\k0} {\k46}books,{\k0} {\k33}plays{\k0} {\k20}and{\k0} {\k46}films,
+Dialogue: 0,0:06:18.85,0:06:20.69,Caption,,0,0,0,,{\k20}and{\k0} {\k20}the{\k0} {\k26}term{\k0} {\k39}Kaspar{\k0} {\k39}Hauser{\k0} {\k13}is{\k0} {\k26}used
+Dialogue: 0,0:06:20.69,0:06:23.18,Caption,,0,0,0,,{\k13}in{\k0} {\k66}psychology{\k0} {\k20}for{\k0} {\k53}children{\k0} {\k39}raised{\k0} {\k13}in{\k0} {\k46}extreme
+Dialogue: 0,0:06:23.18,0:06:24.09,Caption,,0,0,0,,{\k92}isolation.
+Dialogue: 0,0:06:24.09,0:06:26.65,Caption,,0,0,0,,{\k39}Kaspar{\k0} {\k39}Hauser{\k0} {\k13}is{\k0} {\k65}remembered{\k0} {\k13}as{\k0} {\k13}a{\k0} {\k72}foundling,
+Dialogue: 0,0:06:26.65,0:06:28.81,Caption,,0,0,0,,{\k13}a{\k0} {\k52}prince,{\k0} {\k13}a{\k0} {\k39}victim{\k0} {\k20}and{\k0} {\k13}a{\k0} {\k65}fraud.
+Dialogue: 0,0:06:28.81,0:06:31.11,Caption,,0,0,0,,{\k26}Each{\k0} {\k72}description{\k0} {\k26}fits{\k0} {\k26}some{\k0} {\k13}of{\k0} {\k20}the{\k0} {\k46}facts,
+Dialogue: 0,0:06:31.11,0:06:32.62,Caption,,0,0,0,,{\k20}and{\k0} {\k26}none{\k0} {\k26}fits{\k0} {\k26}them{\k0} {\k52}all.
+Dialogue: 0,0:06:32.62,0:06:34.91,Caption,,0,0,0,,{\k39}Nearly{\k0} {\k20}two{\k0} {\k59}centuries{\k0} {\k46}later,{\k0} {\k20}the{\k0} {\k20}boy{\k0} {\k26}from
+Dialogue: 0,0:06:34.91,0:06:37.40,Caption,,0,0,0,,{\k59}Nuremberg{\k0} {\k46}remains{\k0} {\k26}what{\k0} {\k19}his{\k0} {\k33}grave{\k0} {\k33}calls{\k0} {\k33}him,
+Dialogue: 0,0:06:37.40,0:06:38.84,Caption,,0,0,0,,{\k13}an{\k0} {\k39}enigma{\k0} {\k13}of{\k0} {\k20}his{\k0} {\k59}time.

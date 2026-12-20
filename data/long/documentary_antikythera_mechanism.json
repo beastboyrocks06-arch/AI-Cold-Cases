@@ -1,4 +1,3 @@
-
 {
   "video_id": "documentary_antikythera_mechanism",
   "title": "The Antikythera Mechanism: An Ancient Computer?",
@@ -90,7 +89,7 @@
       "image_prompt": "Close-up of a corroded greenish-brown bronze gear fragment with fine triangular teeth lying on a dark velvet cloth in a museum case, soft spotlight",
       "visual_spec": null,
       "archive_query": null,
-      "duration": 11,
+      "duration": 14,
       "image_generated": false,
       "media_path": "output/documentary_antikythera_mechanism/images (2).jpg"
     },
@@ -119,7 +118,7 @@
     {
       "scene_id": 5,
       "chapter": "THE BACKGROUND",
-      "narration": "Antikythera is a small island between the Greek mainland and Crete. The ship that sank there is dated to about the first century BC, and carried statues, jewelry and coins.",
+      "narration": "Antikythera is a small island between the Peloponnese and Crete. The ship that sank there is dated to about the first century BC, and it was sailing with a rich cargo.",
       "visual_type": "MAP",
       "image_prompt": "Aerial view of a rocky Greek island with white cliffs and clear turquoise water, bright light",
       "visual_spec": {
@@ -139,12 +138,18 @@
           }
         ],
         "route": [
-          [35.87, 23.31],
-          [37.98, 23.73]
+          [
+            35.87,
+            23.31
+          ],
+          [
+            37.98,
+            23.73
+          ]
         ]
       },
       "archive_query": null,
-      "duration": 10,
+      "duration": 13,
       "image_generated": false
     },
     {
@@ -155,7 +160,7 @@
       "image_prompt": "Over-the-shoulder shot of a man in a dark suit examining a lump of encrusted bronze at a wooden table, window light",
       "visual_spec": null,
       "archive_query": null,
-      "duration": 9,
+      "duration": 11,
       "media_path": "output/documentary_antikythera_mechanism/Parts-mechanism-trading-ship-Antikythera-device-wreck-1901.webp",
       "image_generated": false
     },
@@ -167,7 +172,7 @@
       "image_prompt": "Close-up of several small fragments of dark corroded metal on a white tray, even cold light",
       "visual_spec": null,
       "archive_query": null,
-      "duration": 10,
+      "duration": 13,
       "image_generated": false
     },
     {
@@ -184,12 +189,12 @@
     {
       "scene_id": 9,
       "chapter": "WHAT HAPPENED",
-      "narration": "In the nineteen fifties, and again in the nineteen seventies, historian Derek de Solla Price studied the fragments with X-rays. He concluded that the machine was a sophisticated astronomical calculator.",
+      "narration": "From the nineteen fifties, historian Derek de Solla Price studied the fragments, and in the nineteen seventies he used radiography to look inside them. He concluded that the machine was a sophisticated astronomical calculator.",
       "visual_type": "HISTORICAL_PHOTOGRAPH",
       "image_prompt": "Period-style reconstruction of a scholar in a laboratory coat beside an old X-ray machine, seen from behind, dim light",
       "visual_spec": null,
       "archive_query": "Derek de Solla Price Antikythera Mechanism X-ray 1970s photograph",
-      "duration": 10,
+      "duration": 14,
       "image_generated": false
     },
     {
@@ -223,45 +228,45 @@
       "image_prompt": "Quiet university library reading room with long wooden tables and green lamps, warm evening light",
       "visual_spec": null,
       "archive_query": null,
-      "duration": 8,
+      "duration": 10,
       "image_generated": false
     },
     {
       "scene_id": 13,
       "chapter": "WHAT HAPPENED",
-      "narration": "From discovery to understanding took more than a century. Each new technology, from X-rays to computed tomography, uncovered another layer of the mechanism.",
+      "narration": "It was found in nineteen hundred, and its first gear was spotted in nineteen oh two. Price published his major study in nineteen seventy-four. Modern scanning followed in two thousand five, and the results appeared in two thousand six.",
       "visual_type": "TIMELINE",
       "image_prompt": "Empty desk in a dim study with a single lamp and a blank notebook, dust in the light",
       "visual_spec": null,
       "date_cues": [
         {
           "year": 1900,
-          "at_sec": 0,
-          "hold_sec": 2
+          "at_sec": 1.2,
+          "hold_sec": 3.0
         },
         {
           "year": 1902,
-          "at_sec": 2,
-          "hold_sec": 2
+          "at_sec": 4.5,
+          "hold_sec": 3.3
         },
         {
           "year": 1974,
-          "at_sec": 4,
-          "hold_sec": 2
+          "at_sec": 8.1,
+          "hold_sec": 2.3
         },
         {
           "year": 2005,
-          "at_sec": 6,
-          "hold_sec": 2
+          "at_sec": 10.7,
+          "hold_sec": 2.6
         },
         {
           "year": 2006,
-          "at_sec": 8,
-          "hold_sec": 2
+          "at_sec": 13.6,
+          "hold_sec": 3.4
         }
       ],
       "archive_query": null,
-      "duration": 8,
+      "duration": 17,
       "image_generated": false
     },
     {
@@ -272,7 +277,7 @@
       "image_prompt": "Night sky with a bright full moon partly shadowed in a dark blue star field above a quiet hillside",
       "visual_spec": null,
       "archive_query": null,
-      "duration": 10,
+      "duration": 13,
       "image_generated": false
     },
     {
@@ -283,7 +288,7 @@
       "image_prompt": "Sunlit ancient Greek stone temple columns at dawn with a thin crescent moon still in the pale sky",
       "visual_spec": null,
       "archive_query": null,
-      "duration": 8,
+      "duration": 10,
       "image_generated": false
     },
     {
@@ -313,7 +318,7 @@
       "chapter": "THE INVESTIGATION",
       "narration": "To do this, the makers cut tiny triangular teeth into bronze wheels and meshed them with great precision. Nothing of this mechanical skill is known again in Europe until medieval astronomical clocks, around the fourteenth century.",
       "visual_type": "EVIDENCE_CLOSEUP",
-      "image_prompt": "Macro shot of fine triangular teeth on a corroded greenish-brown bronze gear fragment with fine triangular teeth, shallow depth of field, cool light",
+      "image_prompt": "Macro shot of fine triangular teeth on a corroded greenish-brown bronze gear, shallow depth of field, cool light",
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
@@ -327,7 +332,7 @@
       "image_prompt": "Close-up of a worn bronze tool and a small clay model on a dusty workbench, warm side light",
       "visual_spec": null,
       "archive_query": null,
-      "duration": 11,
+      "duration": 14,
       "image_generated": false
     },
     {
@@ -335,10 +340,10 @@
       "chapter": "THE EVIDENCE",
       "narration": "The first piece of evidence is the gears themselves. About thirty survive, and their tooth counts fit the astronomical cycles that the inscriptions describe. That match shows the device was a deliberate astronomical calculator.",
       "visual_type": "EVIDENCE_CLOSEUP",
-      "image_prompt": "Overhead-free close-up three-quarter view of two meshed bronze wheels like a corroded greenish-brown bronze gear fragment with fine triangular teeth, museum light",
+      "image_prompt": "Close-up three-quarter view of two meshed corroded greenish-brown bronze gears with fine triangular teeth, museum light",
       "visual_spec": null,
       "archive_query": null,
-      "duration": 11,
+      "duration": 14,
       "image_generated": false
     },
     {
@@ -355,7 +360,7 @@
     {
       "scene_id": 22,
       "chapter": "THE EVIDENCE",
-      "narration": "The third is the wreck. The ship carried statues, jewelry and coins, which dates it to about the first century BC. That dating sets a latest possible date for the mechanism.",
+      "narration": "The third is the wreck. Coins and pottery recovered from it date the sinking to about the first century BC. That sets a latest possible date for the mechanism.",
       "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
       "image_prompt": "Underwater view of scattered amphorae and a fallen marble figure on a sandy seabed, green-blue light",
       "visual_spec": null,
@@ -426,7 +431,7 @@
       "image_prompt": "Silhouette of a seated robed figure turning a small crank in a dim stone room, candle glow",
       "visual_spec": null,
       "archive_query": null,
-      "duration": 11,
+      "duration": 14,
       "image_generated": false
     },
     {
@@ -454,7 +459,7 @@
     {
       "scene_id": 31,
       "chapter": "THE THEORIES",
-      "narration": "The fourth is the planetary display. If it existed, the mechanism was more ambitious than anyone thought. If it did not, it was still the most advanced known geared device of its time. Either way, the debate continues.",
+      "narration": "The fourth question is the planetary display. If it existed, the mechanism was more ambitious than anyone thought. If it did not, it was still the most advanced known geared device of its time. Either way, the debate continues.",
       "visual_type": "SCIENTIFIC_DIAGRAM",
       "image_prompt": "Night sky with five small bright points of light arranged in a gentle arc over a dark hill",
       "visual_spec": null,
@@ -470,7 +475,7 @@
       "image_prompt": "Close-up of a corroded greenish-brown bronze gear fragment with fine triangular teeth resting on a neutral grey cloth, even museum light",
       "visual_spec": null,
       "archive_query": null,
-      "duration": 12,
+      "duration": 15,
       "image_generated": false
     },
     {
@@ -481,7 +486,7 @@
       "image_prompt": "Macro shot of a small circular scale with plain evenly spaced notches on dark bronze, side light",
       "visual_spec": null,
       "archive_query": null,
-      "duration": 10,
+      "duration": 13,
       "image_generated": false
     },
     {
@@ -498,7 +503,7 @@
     {
       "scene_id": 35,
       "chapter": "THE CONCLUSION",
-      "narration": "The Antikythera Mechanism was made by people who understood the sky well enough to build a model of it in bronze. Then it sank, and it lay forgotten for two thousand years.",
+      "narration": "The Antikythera Mechanism was made by people who understood the sky well enough to build a model of it in bronze. Then it sank, and it lay forgotten for nearly two thousand years.",
       "visual_type": "CINEMATIC_RECONSTRUCTION",
       "image_prompt": "Slow descent view of a dark wooden ship hull sinking in blue water, shafts of light from the surface",
       "visual_spec": null,
@@ -514,7 +519,7 @@
       "image_prompt": "Wide shot of a bright morning sky over ancient Greek ruins on a hillside, warm light",
       "visual_spec": null,
       "archive_query": null,
-      "duration": 10,
+      "duration": 13,
       "image_generated": false
     }
   ],
