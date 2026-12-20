@@ -1,4 +1,3 @@
-
 import hashlib
 import json
 import re
@@ -365,8 +364,8 @@ def generate_caption_data(
 
     # Documentary and Shorts have independent timing/grouping.
     if long_video:
-        max_words = 7
-        max_duration = 3.2
+        max_words = 8
+        max_duration = 3.6
     else:
         max_words = 4
         max_duration = 2.2
