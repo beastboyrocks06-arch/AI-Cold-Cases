@@ -1,0 +1,86 @@
+﻿[Script Info]
+Title: Cold Case Captions
+; ColdCaseCaptionFormat: steady-karaoke-v5
+; DataFingerprint: 2c303a403e72e1fe
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Bangers,180,&H00FFFFFF,&H00FBA018,&H000A0705,&H80000000,0,0,0,0,100,85,0,0,1,9,4,2,65,65,500,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.23,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k27}NINE{\k0} {\k41}HIKERS
+Dialogue: 0,0:00:00.00,0:00:01.23,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k68} {\k20}CUT{\k0} {\k34}THEIR
+Dialogue: 0,0:00:01.23,0:00:02.12,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k21}WAY{\k0} {\k20}OUT{\k0} {\k14}OF
+Dialogue: 0,0:00:01.23,0:00:02.12,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k55} {\k34}THEIR
+Dialogue: 0,0:00:02.12,0:00:03.21,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k21}OWN{\k0} {\k27}TENT{\k0} {\k14}AT
+Dialogue: 0,0:00:02.12,0:00:03.21,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k61} {\k48}NIGHT,
+Dialogue: 0,0:00:03.21,0:00:04.03,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k20}AND{\k0} {\k27}DIED{\k0} {\k14}IN
+Dialogue: 0,0:00:03.21,0:00:04.03,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k61} {\k20}THE
+Dialogue: 0,0:00:04.03,0:00:04.64,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k0} {\k61}SNOW.
+Dialogue: 0,0:00:04.64,0:00:06.55,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k27}URAL
+Dialogue: 0,0:00:04.64,0:00:06.55,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k27} {\k75}MOUNTAINS,{\k0} {\k41}SOVIET{\k0} {\k48}UNION,
+Dialogue: 0,0:00:06.55,0:00:08.60,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k55}FEBRUARY
+Dialogue: 0,0:00:06.55,0:00:08.60,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k55} {\k55}NINETEEN{\k0} {\k96}FIFTY-NINE.
+Dialogue: 0,0:00:08.60,0:00:09.97,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k14}A{\k0} {\k34}GROUP{\k0} {\k14}OF
+Dialogue: 0,0:00:08.60,0:00:09.97,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k61} {\k75}EXPERIENCED
+Dialogue: 0,0:00:09.97,0:00:10.99,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k41}HIKERS{\k0} {\k20}LED
+Dialogue: 0,0:00:09.97,0:00:10.99,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k61} {\k14}BY{\k0} {\k27}IGOR
+Dialogue: 0,0:00:10.99,0:00:11.81,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k0} {\k82}DYATLOV.
+Dialogue: 0,0:00:11.81,0:00:13.24,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k41}SEARCH{\k0} {\k34}TEAMS
+Dialogue: 0,0:00:11.81,0:00:13.24,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k75} {\k34}FOUND{\k0} {\k34}THEIR
+Dialogue: 0,0:00:13.24,0:00:14.47,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k41}TENT,{\k0} {\k27}TORN
+Dialogue: 0,0:00:13.24,0:00:14.47,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k68} {\k27}OPEN{\k0} {\k27}FROM
+Dialogue: 0,0:00:14.47,0:00:15.77,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k20}THE{\k0} {\k55}INSIDE,
+Dialogue: 0,0:00:14.47,0:00:15.77,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k75} {\k27}WITH{\k0} {\k27}MOST
+Dialogue: 0,0:00:15.77,0:00:17.41,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k68}BELONGINGS
+Dialogue: 0,0:00:15.77,0:00:17.41,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k68} {\k34}STILL{\k0} {\k14}IN{\k0} {\k48}IT.
+Dialogue: 0,0:00:17.41,0:00:18.98,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k68}FOOTPRINTS
+Dialogue: 0,0:00:17.41,0:00:18.98,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k68} {\k21}LED{\k0} {\k27}AWAY{\k0} {\k41}TOWARD
+Dialogue: 0,0:00:18.98,0:00:19.93,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k0} {\k20}THE{\k0} {\k75}FOREST.
+Dialogue: 0,0:00:19.93,0:00:21.23,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k27}SOME{\k0} {\k41}HIKERS
+Dialogue: 0,0:00:19.93,0:00:21.23,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k68} {\k27}WERE{\k0} {\k34}FOUND
+Dialogue: 0,0:00:21.23,0:00:22.73,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k55}BAREFOOT{\k0} {\k14}OR
+Dialogue: 0,0:00:21.23,0:00:22.73,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k68} {\k14}IN{\k0} {\k68}SOCKS.
+Dialogue: 0,0:00:22.73,0:00:24.23,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k20}THE{\k0} {\k41}SOVIET
+Dialogue: 0,0:00:22.73,0:00:24.23,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k61} {\k48}INQUIRY{\k0} {\k41}BLAMED
+Dialogue: 0,0:00:24.23,0:00:26.01,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k14}A{\k0} {\k68}COMPELLING
+Dialogue: 0,0:00:24.23,0:00:26.01,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k82} {\k48}NATURAL{\k0} {\k48}FORCE,
+Dialogue: 0,0:00:26.01,0:00:27.44,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k20}AND{\k0} {\k41}CLOSED
+Dialogue: 0,0:00:26.01,0:00:27.44,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k61} {\k21}THE{\k0} {\k61}CASE.
+Dialogue: 0,0:00:27.44,0:00:29.22,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k21}FOR{\k0} {\k61}DECADES,
+Dialogue: 0,0:00:27.44,0:00:29.22,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k82} {\k55}THEORIES{\k0} {\k41}RANGED
+Dialogue: 0,0:00:29.22,0:00:30.65,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k27}FROM
+Dialogue: 0,0:00:29.22,0:00:30.65,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k27} {\k61}AVALANCHE{\k0} {\k14}TO{\k0} {\k41}SECRET
+Dialogue: 0,0:00:30.65,0:00:31.74,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k48}WEAPONS
+Dialogue: 0,0:00:30.65,0:00:31.74,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k48} {\k34}TESTS{\k0} {\k14}TO{\k0} {\k14}A
+Dialogue: 0,0:00:31.74,0:00:33.17,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k55}MILITARY
+Dialogue: 0,0:00:31.74,0:00:33.17,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k55} {\k89}ACCIDENT.
+Dialogue: 0,0:00:33.17,0:00:34.40,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k14}IN{\k0} {\k41}TWENTY
+Dialogue: 0,0:00:33.17,0:00:34.40,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k55} {\k55}TWENTY,{\k0} {\k14}A
+Dialogue: 0,0:00:34.40,0:00:36.18,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k34}STUDY
+Dialogue: 0,0:00:34.40,0:00:36.18,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k34} {\k68}ATTRIBUTED{\k0} {\k21}THE{\k0} {\k54}INCIDENT
+Dialogue: 0,0:00:36.18,0:00:37.68,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k14}TO{\k0} {\k14}A{\k0} {\k27}SLAB
+Dialogue: 0,0:00:36.18,0:00:37.68,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k55} {\k95}AVALANCHE.
+Dialogue: 0,0:00:37.68,0:00:38.98,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k48}CRITICS
+Dialogue: 0,0:00:37.68,0:00:38.98,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k48} {\k34}POINT{\k0} {\k20}OUT{\k0} {\k27}THAT
+Dialogue: 0,0:00:38.98,0:00:40.27,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k21}THE{\k0} {\k34}SLOPE
+Dialogue: 0,0:00:38.98,0:00:40.27,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k55} {\k20}WAS{\k0} {\k55}GENTLE,
+Dialogue: 0,0:00:40.27,0:00:41.44,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k20}AND{\k0} {\k20}THE
+Dialogue: 0,0:00:40.27,0:00:41.44,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k41} {\k55}INJURIES{\k0} {\k21}ARE
+Dialogue: 0,0:00:41.44,0:00:42.66,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k27}HARD{\k0} {\k14}TO
+Dialogue: 0,0:00:41.44,0:00:42.66,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k41} {\k82}EXPLAIN.
+Dialogue: 0,0:00:42.66,0:00:43.82,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k14}SO{\k0} {\k14}IS{\k0} {\k14}IT
+Dialogue: 0,0:00:42.66,0:00:43.82,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k41} {\k75}SOLVED?
+Dialogue: 0,0:00:43.82,0:00:45.12,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k20}THE{\k0} {\k55}OFFICIAL
+Dialogue: 0,0:00:43.82,0:00:45.12,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k75} {\k41}ANSWER{\k0} {\k14}IS
+Dialogue: 0,0:00:45.12,0:00:46.21,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k14}AN
+Dialogue: 0,0:00:45.12,0:00:46.21,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k14} {\k95}AVALANCHE.
+Dialogue: 0,0:00:46.21,0:00:47.37,Caption,,0,0,0,,{\an5\pos(540,1181)}{\k0} {\k20}THE{\k0} {\k55}QUESTION
+Dialogue: 0,0:00:46.21,0:00:47.37,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k75} {\k20}HAS{\k0} {\k21}NOT
+Dialogue: 0,0:00:47.37,0:00:48.26,Caption,,0,0,0,,{\an5\pos(540,1321)}{\k0} {\k27}GONE{\k0} {\k61}AWAY.

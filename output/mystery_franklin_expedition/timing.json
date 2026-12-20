@@ -1,0 +1,592 @@
+[
+  {
+    "word": "One",
+    "start": 0,
+    "end": 0.19
+  },
+  {
+    "word": "hundred",
+    "start": 0.19,
+    "end": 0.635
+  },
+  {
+    "word": "twenty-nine",
+    "start": 0.635,
+    "end": 1.269
+  },
+  {
+    "word": "men",
+    "start": 1.269,
+    "end": 1.46
+  },
+  {
+    "word": "sailed",
+    "start": 1.46,
+    "end": 1.84
+  },
+  {
+    "word": "into",
+    "start": 1.84,
+    "end": 2.094
+  },
+  {
+    "word": "the",
+    "start": 2.094,
+    "end": 2.285
+  },
+  {
+    "word": "Arctic.",
+    "start": 2.285,
+    "end": 2.983
+  },
+  {
+    "word": "Not",
+    "start": 2.983,
+    "end": 3.173
+  },
+  {
+    "word": "one",
+    "start": 3.173,
+    "end": 3.363
+  },
+  {
+    "word": "came",
+    "start": 3.363,
+    "end": 3.617
+  },
+  {
+    "word": "home.",
+    "start": 3.617,
+    "end": 4.188
+  },
+  {
+    "word": "Sir",
+    "start": 4.188,
+    "end": 4.379
+  },
+  {
+    "word": "John",
+    "start": 4.379,
+    "end": 4.633
+  },
+  {
+    "word": "Franklin",
+    "start": 4.633,
+    "end": 5.14
+  },
+  {
+    "word": "left",
+    "start": 5.14,
+    "end": 5.394
+  },
+  {
+    "word": "England",
+    "start": 5.394,
+    "end": 5.838
+  },
+  {
+    "word": "in",
+    "start": 5.838,
+    "end": 5.965
+  },
+  {
+    "word": "eighteen",
+    "start": 5.965,
+    "end": 6.473
+  },
+  {
+    "word": "forty-five,",
+    "start": 6.473,
+    "end": 7.171
+  },
+  {
+    "word": "searching",
+    "start": 7.171,
+    "end": 7.742
+  },
+  {
+    "word": "for",
+    "start": 7.742,
+    "end": 7.933
+  },
+  {
+    "word": "the",
+    "start": 7.933,
+    "end": 8.123
+  },
+  {
+    "word": "Northwest",
+    "start": 8.123,
+    "end": 8.694
+  },
+  {
+    "word": "Passage.",
+    "start": 8.694,
+    "end": 9.456
+  },
+  {
+    "word": "His",
+    "start": 9.456,
+    "end": 9.646
+  },
+  {
+    "word": "ships,",
+    "start": 9.646,
+    "end": 10.09
+  },
+  {
+    "word": "Erebus",
+    "start": 10.09,
+    "end": 10.471
+  },
+  {
+    "word": "and",
+    "start": 10.471,
+    "end": 10.661
+  },
+  {
+    "word": "Terror,",
+    "start": 10.661,
+    "end": 11.169
+  },
+  {
+    "word": "carried",
+    "start": 11.169,
+    "end": 11.613
+  },
+  {
+    "word": "food",
+    "start": 11.613,
+    "end": 11.867
+  },
+  {
+    "word": "for",
+    "start": 11.867,
+    "end": 12.058
+  },
+  {
+    "word": "three",
+    "start": 12.058,
+    "end": 12.375
+  },
+  {
+    "word": "years.",
+    "start": 12.375,
+    "end": 13.009
+  },
+  {
+    "word": "Two",
+    "start": 13.009,
+    "end": 13.2
+  },
+  {
+    "word": "whalers",
+    "start": 13.2,
+    "end": 13.644
+  },
+  {
+    "word": "saw",
+    "start": 13.644,
+    "end": 13.834
+  },
+  {
+    "word": "them",
+    "start": 13.834,
+    "end": 14.088
+  },
+  {
+    "word": "in",
+    "start": 14.088,
+    "end": 14.215
+  },
+  {
+    "word": "Baffin",
+    "start": 14.215,
+    "end": 14.596
+  },
+  {
+    "word": "Bay",
+    "start": 14.596,
+    "end": 14.786
+  },
+  {
+    "word": "in",
+    "start": 14.786,
+    "end": 14.913
+  },
+  {
+    "word": "July.",
+    "start": 14.913,
+    "end": 15.484
+  },
+  {
+    "word": "No",
+    "start": 15.484,
+    "end": 15.611
+  },
+  {
+    "word": "European",
+    "start": 15.611,
+    "end": 16.119
+  },
+  {
+    "word": "ever",
+    "start": 16.119,
+    "end": 16.373
+  },
+  {
+    "word": "saw",
+    "start": 16.373,
+    "end": 16.563
+  },
+  {
+    "word": "them",
+    "start": 16.563,
+    "end": 16.817
+  },
+  {
+    "word": "again.",
+    "start": 16.817,
+    "end": 17.452
+  },
+  {
+    "word": "Years",
+    "start": 17.452,
+    "end": 17.769
+  },
+  {
+    "word": "later,",
+    "start": 17.769,
+    "end": 18.213
+  },
+  {
+    "word": "searchers",
+    "start": 18.213,
+    "end": 18.784
+  },
+  {
+    "word": "found",
+    "start": 18.784,
+    "end": 19.102
+  },
+  {
+    "word": "a",
+    "start": 19.102,
+    "end": 19.229
+  },
+  {
+    "word": "note",
+    "start": 19.229,
+    "end": 19.482
+  },
+  {
+    "word": "in",
+    "start": 19.482,
+    "end": 19.609
+  },
+  {
+    "word": "a",
+    "start": 19.609,
+    "end": 19.736
+  },
+  {
+    "word": "stone",
+    "start": 19.736,
+    "end": 20.054
+  },
+  {
+    "word": "cairn",
+    "start": 20.054,
+    "end": 20.371
+  },
+  {
+    "word": "on",
+    "start": 20.371,
+    "end": 20.498
+  },
+  {
+    "word": "King",
+    "start": 20.498,
+    "end": 20.752
+  },
+  {
+    "word": "William",
+    "start": 20.752,
+    "end": 21.196
+  },
+  {
+    "word": "Island.",
+    "start": 21.196,
+    "end": 21.894
+  },
+  {
+    "word": "It",
+    "start": 21.894,
+    "end": 22.021
+  },
+  {
+    "word": "said",
+    "start": 22.021,
+    "end": 22.275
+  },
+  {
+    "word": "Franklin",
+    "start": 22.275,
+    "end": 22.782
+  },
+  {
+    "word": "had",
+    "start": 22.782,
+    "end": 22.973
+  },
+  {
+    "word": "died",
+    "start": 22.973,
+    "end": 23.227
+  },
+  {
+    "word": "in",
+    "start": 23.227,
+    "end": 23.354
+  },
+  {
+    "word": "eighteen",
+    "start": 23.354,
+    "end": 23.861
+  },
+  {
+    "word": "forty-seven,",
+    "start": 23.861,
+    "end": 24.623
+  },
+  {
+    "word": "and",
+    "start": 24.623,
+    "end": 24.813
+  },
+  {
+    "word": "the",
+    "start": 24.813,
+    "end": 25.004
+  },
+  {
+    "word": "crews",
+    "start": 25.004,
+    "end": 25.321
+  },
+  {
+    "word": "had",
+    "start": 25.321,
+    "end": 25.511
+  },
+  {
+    "word": "abandoned",
+    "start": 25.511,
+    "end": 26.082
+  },
+  {
+    "word": "both",
+    "start": 26.082,
+    "end": 26.336
+  },
+  {
+    "word": "ships.",
+    "start": 26.336,
+    "end": 26.971
+  },
+  {
+    "word": "Inuit",
+    "start": 26.971,
+    "end": 27.288
+  },
+  {
+    "word": "accounts",
+    "start": 27.288,
+    "end": 27.796
+  },
+  {
+    "word": "described",
+    "start": 27.796,
+    "end": 28.367
+  },
+  {
+    "word": "starving",
+    "start": 28.367,
+    "end": 28.875
+  },
+  {
+    "word": "men",
+    "start": 28.875,
+    "end": 29.065
+  },
+  {
+    "word": "walking",
+    "start": 29.065,
+    "end": 29.509
+  },
+  {
+    "word": "south",
+    "start": 29.509,
+    "end": 29.827
+  },
+  {
+    "word": "across",
+    "start": 29.827,
+    "end": 30.207
+  },
+  {
+    "word": "the",
+    "start": 30.207,
+    "end": 30.398
+  },
+  {
+    "word": "ice.",
+    "start": 30.398,
+    "end": 30.905
+  },
+  {
+    "word": "Divers",
+    "start": 30.905,
+    "end": 31.286
+  },
+  {
+    "word": "found",
+    "start": 31.286,
+    "end": 31.603
+  },
+  {
+    "word": "Erebus",
+    "start": 31.603,
+    "end": 31.984
+  },
+  {
+    "word": "in",
+    "start": 31.984,
+    "end": 32.111
+  },
+  {
+    "word": "twenty",
+    "start": 32.111,
+    "end": 32.492
+  },
+  {
+    "word": "fourteen",
+    "start": 32.492,
+    "end": 33.0
+  },
+  {
+    "word": "and",
+    "start": 33.0,
+    "end": 33.19
+  },
+  {
+    "word": "Terror",
+    "start": 33.19,
+    "end": 33.571
+  },
+  {
+    "word": "in",
+    "start": 33.571,
+    "end": 33.698
+  },
+  {
+    "word": "twenty",
+    "start": 33.698,
+    "end": 34.078
+  },
+  {
+    "word": "sixteen,",
+    "start": 34.078,
+    "end": 34.65
+  },
+  {
+    "word": "both",
+    "start": 34.65,
+    "end": 34.903
+  },
+  {
+    "word": "preserved",
+    "start": 34.903,
+    "end": 35.475
+  },
+  {
+    "word": "on",
+    "start": 35.475,
+    "end": 35.602
+  },
+  {
+    "word": "the",
+    "start": 35.602,
+    "end": 35.792
+  },
+  {
+    "word": "seabed.",
+    "start": 35.792,
+    "end": 36.49
+  },
+  {
+    "word": "Why",
+    "start": 36.49,
+    "end": 36.68
+  },
+  {
+    "word": "the",
+    "start": 36.68,
+    "end": 36.871
+  },
+  {
+    "word": "ships",
+    "start": 36.871,
+    "end": 37.188
+  },
+  {
+    "word": "were",
+    "start": 37.188,
+    "end": 37.442
+  },
+  {
+    "word": "deserted,",
+    "start": 37.442,
+    "end": 38.076
+  },
+  {
+    "word": "and",
+    "start": 38.076,
+    "end": 38.267
+  },
+  {
+    "word": "how",
+    "start": 38.267,
+    "end": 38.457
+  },
+  {
+    "word": "each",
+    "start": 38.457,
+    "end": 38.711
+  },
+  {
+    "word": "man",
+    "start": 38.711,
+    "end": 38.901
+  },
+  {
+    "word": "died,",
+    "start": 38.901,
+    "end": 39.282
+  },
+  {
+    "word": "is",
+    "start": 39.282,
+    "end": 39.409
+  },
+  {
+    "word": "still",
+    "start": 39.409,
+    "end": 39.726
+  },
+  {
+    "word": "debated.",
+    "start": 39.726,
+    "end": 40.488
+  }
+]
