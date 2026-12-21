@@ -1,0 +1,106 @@
+﻿[Script Info]
+Title: Cold Case Captions
+; ColdCaseCaptionFormat: steady-karaoke-v7
+; DataFingerprint: bb42bc1f7ea0d9c8
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Bangers,210,&H00FFFFFF,&H00FBA018,&H000A0705,&H80000000,0,0,0,0,100,85,0,0,1,9,4,2,110,110,360,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.26,Caption,,110,110,0,,{\an5\pos(540,1176)}{\k0} {\k13}A{\k0} {\k46}GRANITE
+Dialogue: 0,0:00:00.00,0:00:01.26,Caption,,110,110,0,,{\an5\pos(540,1368)}{\k60} {\k53}MONUMENT
+Dialogue: 0,0:00:00.00,0:00:01.26,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k113} {\k13}IN
+Dialogue: 0,0:00:01.26,0:00:02.66,Caption,,110,110,0,,{\an5\pos(540,1176)}{\k0} {\k13}A{\k0} {\k47}GEORGIA
+Dialogue: 0,0:00:01.26,0:00:02.66,Caption,,110,110,0,,{\an5\pos(540,1368)}{\k60} {\k33}FIELD
+Dialogue: 0,0:00:01.26,0:00:02.66,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k93} {\k47}CARRIED
+Dialogue: 0,0:00:02.66,0:00:04.05,Caption,,110,110,0,,{\an5\pos(540,1176)}{\k0} {\k20}TEN{\k0} {\k33}RULES
+Dialogue: 0,0:00:02.66,0:00:04.05,Caption,,110,110,0,,{\an5\pos(540,1368)}{\k53} {\k20}FOR
+Dialogue: 0,0:00:02.66,0:00:04.05,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k73} {\k66}HUMANITY,
+Dialogue: 0,0:00:04.05,0:00:05.91,Caption,,110,110,0,,{\an5\pos(540,1176)}{\k0} {\k46}WRITTEN{\k0} {\k13}BY
+Dialogue: 0,0:00:04.05,0:00:05.91,Caption,,110,110,0,,{\an5\pos(540,1368)}{\k60} {\k46}SOMEONE
+Dialogue: 0,0:00:04.05,0:00:05.91,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k106} {\k80}UNKNOWN.
+Dialogue: 0,0:00:05.91,0:00:07.37,Caption,,110,110,0,,{\an5\pos(540,1176)}{\k0} {\k53}NINETEEN
+Dialogue: 0,0:00:05.91,0:00:07.37,Caption,,110,110,0,,{\an5\pos(540,1368)}{\k53} {\k53}EIGHTY,
+Dialogue: 0,0:00:05.91,0:00:07.37,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k106} {\k40}ELBERT
+Dialogue: 0,0:00:07.37,0:00:08.10,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k0} {\k73}COUNTY.
+Dialogue: 0,0:00:08.10,0:00:09.36,Caption,,110,110,0,,{\an5\pos(540,1176)}{\k0} {\k13}A{\k0} {\k20}MAN
+Dialogue: 0,0:00:08.10,0:00:09.36,Caption,,110,110,0,,{\an5\pos(540,1368)}{\k33} {\k46}CALLING
+Dialogue: 0,0:00:08.10,0:00:09.36,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k80} {\k46}HIMSELF
+Dialogue: 0,0:00:09.36,0:00:09.83,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k0} {\k46}R.
+Dialogue: 0,0:00:09.83,0:00:10.29,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k0} {\k46}C.
+Dialogue: 0,0:00:10.29,0:00:11.82,Caption,,110,110,0,,{\an5\pos(540,1368)}{\k0} {\k60}CHRISTIAN
+Dialogue: 0,0:00:10.29,0:00:11.82,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k60} {\k27}PAID{\k0} {\k20}FOR{\k0} {\k47}IT.
+Dialogue: 0,0:00:11.82,0:00:12.75,Caption,,110,110,0,,{\an5\pos(540,1368)}{\k0} {\k27}BOTH{\k0} {\k20}THE
+Dialogue: 0,0:00:11.82,0:00:12.75,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k46} {\k27}NAME{\k0} {\k20}AND
+Dialogue: 0,0:00:12.75,0:00:13.88,Caption,,110,110,0,,{\an5\pos(540,1368)}{\k0} {\k20}THE{\k0} {\k33}GROUP
+Dialogue: 0,0:00:12.75,0:00:13.88,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k53} {\k13}HE{\k0} {\k46}CLAIMED
+Dialogue: 0,0:00:13.88,0:00:15.21,Caption,,110,110,0,,{\an5\pos(540,1176)}{\k0} {\k13}TO
+Dialogue: 0,0:00:13.88,0:00:15.21,Caption,,110,110,0,,{\an5\pos(540,1368)}{\k13} {\k60}REPRESENT
+Dialogue: 0,0:00:13.88,0:00:15.21,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k73} {\k27}WERE{\k0} {\k33}NEVER
+Dialogue: 0,0:00:15.21,0:00:16.07,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k0} {\k86}VERIFIED.
+Dialogue: 0,0:00:16.07,0:00:17.27,Caption,,110,110,0,,{\an5\pos(540,1176)}{\k0} {\k20}THE{\k0} {\k33}SLABS
+Dialogue: 0,0:00:16.07,0:00:17.27,Caption,,110,110,0,,{\an5\pos(540,1368)}{\k53} {\k33}STOOD
+Dialogue: 0,0:00:16.07,0:00:17.27,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k86} {\k33}ABOUT
+Dialogue: 0,0:00:17.27,0:00:18.73,Caption,,110,110,0,,{\an5\pos(540,1176)}{\k0} {\k53}NINETEEN
+Dialogue: 0,0:00:17.27,0:00:18.73,Caption,,110,110,0,,{\an5\pos(540,1368)}{\k53} {\k27}FEET{\k0} {\k40}TALL,
+Dialogue: 0,0:00:17.27,0:00:18.73,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k120} {\k27}WITH
+Dialogue: 0,0:00:18.73,0:00:19.79,Caption,,110,110,0,,{\an5\pos(540,1368)}{\k0} {\k20}THE{\k0} {\k40}GUIDES
+Dialogue: 0,0:00:18.73,0:00:19.79,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k60} {\k13}IN{\k0} {\k33}EIGHT
+Dialogue: 0,0:00:19.79,0:00:21.12,Caption,,110,110,0,,{\an5\pos(540,1368)}{\k0} {\k40}MODERN
+Dialogue: 0,0:00:19.79,0:00:21.12,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k40} {\k93}LANGUAGES.
+Dialogue: 0,0:00:21.12,0:00:22.31,Caption,,110,110,0,,{\an5\pos(540,1176)}{\k0} {\k27}FOUR
+Dialogue: 0,0:00:21.12,0:00:22.31,Caption,,110,110,0,,{\an5\pos(540,1368)}{\k27} {\k46}ANCIENT
+Dialogue: 0,0:00:21.12,0:00:22.31,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k73} {\k46}SCRIPTS
+Dialogue: 0,0:00:22.31,0:00:22.58,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k0} {\k27}ALSO
+Dialogue: 0,0:00:22.58,0:00:24.50,Caption,,110,110,0,,{\an5\pos(540,1176)}{\k0} {\k66}APPEARED,
+Dialogue: 0,0:00:22.58,0:00:24.50,Caption,,110,110,0,,{\an5\pos(540,1368)}{\k66} {\k60}INCLUDING
+Dialogue: 0,0:00:22.58,0:00:24.50,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k126} {\k66}BABYLONIAN
+Dialogue: 0,0:00:24.50,0:00:25.83,Caption,,110,110,0,,{\an5\pos(540,1176)}{\k0} {\k60}CUNEIFORM
+Dialogue: 0,0:00:24.50,0:00:25.83,Caption,,110,110,0,,{\an5\pos(540,1368)}{\k60} {\k20}AND
+Dialogue: 0,0:00:24.50,0:00:25.83,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k80} {\k53}EGYPTIAN
+Dialogue: 0,0:00:25.83,0:00:26.89,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k0} {\k106}HIEROGLYPHS.
+Dialogue: 0,0:00:26.89,0:00:28.16,Caption,,110,110,0,,{\an5\pos(540,1176)}{\k0} {\k20}THE{\k0} {\k33}FIRST
+Dialogue: 0,0:00:26.89,0:00:28.16,Caption,,110,110,0,,{\an5\pos(540,1368)}{\k53} {\k33}GUIDE
+Dialogue: 0,0:00:26.89,0:00:28.16,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k86} {\k40}CALLED
+Dialogue: 0,0:00:28.16,0:00:29.35,Caption,,110,110,0,,{\an5\pos(540,1176)}{\k0} {\k20}FOR
+Dialogue: 0,0:00:28.16,0:00:29.35,Caption,,110,110,0,,{\an5\pos(540,1368)}{\k20} {\k47}KEEPING
+Dialogue: 0,0:00:28.16,0:00:29.35,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k66} {\k53}HUMANITY
+Dialogue: 0,0:00:29.35,0:00:29.68,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k0} {\k33}UNDER
+Dialogue: 0,0:00:29.68,0:00:31.21,Caption,,110,110,0,,{\an5\pos(540,1176)}{\k0} {\k27}FIVE
+Dialogue: 0,0:00:29.68,0:00:31.21,Caption,,110,110,0,,{\an5\pos(540,1368)}{\k27} {\k46}HUNDRED
+Dialogue: 0,0:00:29.68,0:00:31.21,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k73} {\k80}MILLION.
+Dialogue: 0,0:00:31.21,0:00:32.14,Caption,,110,110,0,,{\an5\pos(540,1368)}{\k0} {\k27}OVER{\k0} {\k20}THE
+Dialogue: 0,0:00:31.21,0:00:32.14,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k46} {\k33}YEARS{\k0} {\k13}IT
+Dialogue: 0,0:00:32.14,0:00:33.73,Caption,,110,110,0,,{\an5\pos(540,1176)}{\k0} {\k27}DREW
+Dialogue: 0,0:00:32.14,0:00:33.73,Caption,,110,110,0,,{\an5\pos(540,1368)}{\k27} {\k66}CONSPIRACY
+Dialogue: 0,0:00:32.14,0:00:33.73,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k93} {\k66}THEORIES,
+Dialogue: 0,0:00:33.73,0:00:34.27,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k0} {\k53}PROTESTS
+Dialogue: 0,0:00:34.27,0:00:35.40,Caption,,110,110,0,,{\an5\pos(540,1368)}{\k0} {\k20}AND
+Dialogue: 0,0:00:34.27,0:00:35.40,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k20} {\k93}VANDALISM.
+Dialogue: 0,0:00:35.40,0:00:36.92,Caption,,110,110,0,,{\an5\pos(540,1176)}{\k0} {\k13}IN{\k0} {\k27}JULY
+Dialogue: 0,0:00:35.40,0:00:36.92,Caption,,110,110,0,,{\an5\pos(540,1368)}{\k40} {\k40}TWENTY
+Dialogue: 0,0:00:35.40,0:00:36.92,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k80} {\k73}TWENTY-TWO,
+Dialogue: 0,0:00:36.92,0:00:38.25,Caption,,110,110,0,,{\an5\pos(540,1176)}{\k0} {\k13}AN
+Dialogue: 0,0:00:36.92,0:00:38.25,Caption,,110,110,0,,{\an5\pos(540,1368)}{\k13} {\k60}EXPLOSION
+Dialogue: 0,0:00:36.92,0:00:38.25,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k73} {\k60}DESTROYED
+Dialogue: 0,0:00:38.25,0:00:38.45,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k0} {\k20}ONE
+Dialogue: 0,0:00:38.45,0:00:39.05,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k0} {\k60}SLAB.
+Dialogue: 0,0:00:39.05,0:00:40.77,Caption,,110,110,0,,{\an5\pos(540,1176)}{\k0} {\k73}AUTHORITIES
+Dialogue: 0,0:00:39.05,0:00:40.77,Caption,,110,110,0,,{\an5\pos(540,1368)}{\k73} {\k33}LATER
+Dialogue: 0,0:00:39.05,0:00:40.77,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k106} {\k66}DEMOLISHED
+Dialogue: 0,0:00:40.77,0:00:40.97,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k0} {\k20}THE
+Dialogue: 0,0:00:40.97,0:00:41.57,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k0} {\k60}REST.
+Dialogue: 0,0:00:41.57,0:00:43.03,Caption,,110,110,0,,{\an5\pos(540,1176)}{\k0} {\k40}NOBODY
+Dialogue: 0,0:00:41.57,0:00:43.03,Caption,,110,110,0,,{\an5\pos(540,1368)}{\k40} {\k20}HAS{\k0} {\k27}BEEN
+Dialogue: 0,0:00:41.57,0:00:43.03,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k86} {\k60}CHARGED,
+Dialogue: 0,0:00:43.03,0:00:44.36,Caption,,110,110,0,,{\an5\pos(540,1176)}{\k0} {\k20}AND{\k0} {\k20}ITS
+Dialogue: 0,0:00:43.03,0:00:44.36,Caption,,110,110,0,,{\an5\pos(540,1368)}{\k40} {\k47}CREATOR
+Dialogue: 0,0:00:43.03,0:00:44.36,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k86} {\k46}REMAINS
+Dialogue: 0,0:00:44.36,0:00:45.16,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k0} {\k80}UNKNOWN.

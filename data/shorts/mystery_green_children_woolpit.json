@@ -18,7 +18,7 @@
       "image_prompt": "Two small silhouetted children in rough medieval tunics standing at the edge of a golden wheat field at dusk, wide shot",
       "visual_spec": null,
       "duration": 7,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 2,
@@ -27,7 +27,7 @@
       "image_prompt": "Wide shot of a medieval English village with thatched roofs and a deep pit in a field, late afternoon light",
       "visual_spec": null,
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 3,
@@ -36,7 +36,7 @@
       "image_prompt": "Close-up of green bean pods in a rough wooden bowl on a medieval table, candle light",
       "visual_spec": null,
       "duration": 5,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 4,
@@ -45,7 +45,7 @@
       "image_prompt": "Medium shot of a small girl in a plain wool dress seen from behind, sitting by a hearth fire",
       "visual_spec": null,
       "duration": 5,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 5,
@@ -54,7 +54,7 @@
       "image_prompt": "Close-up of a pair of small hands resting on a rough linen cloth, warm firelight",
       "visual_spec": null,
       "duration": 5,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 6,
@@ -63,7 +63,7 @@
       "image_prompt": "Wide shot of a misty green valley glowing in dim twilight with no sun, quiet stillness",
       "visual_spec": null,
       "duration": 5,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 7,
@@ -72,7 +72,7 @@
       "image_prompt": "Close-up of a quill pen resting beside an inkwell on a blank vellum sheet, candle light",
       "visual_spec": null,
       "duration": 5,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 8,
@@ -81,7 +81,7 @@
       "image_prompt": "Wide shot of a muddy medieval road leading into a dark forest, overcast",
       "visual_spec": null,
       "duration": 5,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 9,
@@ -90,11 +90,11 @@
       "image_prompt": "Distant silhouette of a small child walking away through tall grass into soft glowing mist",
       "visual_spec": null,
       "duration": 4,
-      "image_generated": false
+      "image_generated": true
     }
   ],
-  "voiceover_generated": false,
-  "slides_generated": false,
+  "voiceover_generated": true,
+  "slides_generated": true,
   "video_generated": false,
   "uploaded": false,
   "captions_generated": false,

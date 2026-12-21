@@ -469,7 +469,7 @@
       "image_generated": true
     }
   ],
-  "voiceover_generated": false,
+  "voiceover_generated": true,
   "slides_generated": false,
   "video_generated": false,
   "uploaded": false,

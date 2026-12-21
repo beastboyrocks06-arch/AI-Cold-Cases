@@ -1,0 +1,582 @@
+[
+  {
+    "word": "Two",
+    "start": 0,
+    "end": 0.186
+  },
+  {
+    "word": "children",
+    "start": 0.186,
+    "end": 0.68
+  },
+  {
+    "word": "appeared",
+    "start": 0.68,
+    "end": 1.175
+  },
+  {
+    "word": "in",
+    "start": 1.175,
+    "end": 1.299
+  },
+  {
+    "word": "an",
+    "start": 1.299,
+    "end": 1.422
+  },
+  {
+    "word": "English",
+    "start": 1.422,
+    "end": 1.855
+  },
+  {
+    "word": "village.",
+    "start": 1.855,
+    "end": 2.597
+  },
+  {
+    "word": "Their",
+    "start": 2.597,
+    "end": 2.906
+  },
+  {
+    "word": "skin",
+    "start": 2.906,
+    "end": 3.154
+  },
+  {
+    "word": "was",
+    "start": 3.154,
+    "end": 3.339
+  },
+  {
+    "word": "green,",
+    "start": 3.339,
+    "end": 3.772
+  },
+  {
+    "word": "and",
+    "start": 3.772,
+    "end": 3.958
+  },
+  {
+    "word": "they",
+    "start": 3.958,
+    "end": 4.205
+  },
+  {
+    "word": "spoke",
+    "start": 4.205,
+    "end": 4.514
+  },
+  {
+    "word": "no",
+    "start": 4.514,
+    "end": 4.638
+  },
+  {
+    "word": "known",
+    "start": 4.638,
+    "end": 4.947
+  },
+  {
+    "word": "language.",
+    "start": 4.947,
+    "end": 5.751
+  },
+  {
+    "word": "Woolpit,",
+    "start": 5.751,
+    "end": 6.307
+  },
+  {
+    "word": "Suffolk,",
+    "start": 6.307,
+    "end": 6.864
+  },
+  {
+    "word": "in",
+    "start": 6.864,
+    "end": 6.988
+  },
+  {
+    "word": "the",
+    "start": 6.988,
+    "end": 7.173
+  },
+  {
+    "word": "twelfth",
+    "start": 7.173,
+    "end": 7.606
+  },
+  {
+    "word": "century.",
+    "start": 7.606,
+    "end": 8.348
+  },
+  {
+    "word": "Villagers",
+    "start": 8.348,
+    "end": 8.905
+  },
+  {
+    "word": "found",
+    "start": 8.905,
+    "end": 9.214
+  },
+  {
+    "word": "them",
+    "start": 9.214,
+    "end": 9.461
+  },
+  {
+    "word": "near",
+    "start": 9.461,
+    "end": 9.709
+  },
+  {
+    "word": "the",
+    "start": 9.709,
+    "end": 9.894
+  },
+  {
+    "word": "pits",
+    "start": 9.894,
+    "end": 10.141
+  },
+  {
+    "word": "at",
+    "start": 10.141,
+    "end": 10.265
+  },
+  {
+    "word": "harvest",
+    "start": 10.265,
+    "end": 10.698
+  },
+  {
+    "word": "time.",
+    "start": 10.698,
+    "end": 11.254
+  },
+  {
+    "word": "They",
+    "start": 11.254,
+    "end": 11.502
+  },
+  {
+    "word": "refused",
+    "start": 11.502,
+    "end": 11.935
+  },
+  {
+    "word": "all",
+    "start": 11.935,
+    "end": 12.12
+  },
+  {
+    "word": "food",
+    "start": 12.12,
+    "end": 12.368
+  },
+  {
+    "word": "at",
+    "start": 12.368,
+    "end": 12.491
+  },
+  {
+    "word": "first.",
+    "start": 12.491,
+    "end": 13.11
+  },
+  {
+    "word": "Then",
+    "start": 13.11,
+    "end": 13.357
+  },
+  {
+    "word": "they",
+    "start": 13.357,
+    "end": 13.604
+  },
+  {
+    "word": "ate",
+    "start": 13.604,
+    "end": 13.79
+  },
+  {
+    "word": "only",
+    "start": 13.79,
+    "end": 14.037
+  },
+  {
+    "word": "raw",
+    "start": 14.037,
+    "end": 14.223
+  },
+  {
+    "word": "beans.",
+    "start": 14.223,
+    "end": 14.841
+  },
+  {
+    "word": "The",
+    "start": 14.841,
+    "end": 15.027
+  },
+  {
+    "word": "boy",
+    "start": 15.027,
+    "end": 15.212
+  },
+  {
+    "word": "grew",
+    "start": 15.212,
+    "end": 15.459
+  },
+  {
+    "word": "sick",
+    "start": 15.459,
+    "end": 15.707
+  },
+  {
+    "word": "and",
+    "start": 15.707,
+    "end": 15.892
+  },
+  {
+    "word": "died.",
+    "start": 15.892,
+    "end": 16.449
+  },
+  {
+    "word": "The",
+    "start": 16.449,
+    "end": 16.634
+  },
+  {
+    "word": "girl",
+    "start": 16.634,
+    "end": 16.882
+  },
+  {
+    "word": "survived,",
+    "start": 16.882,
+    "end": 17.5
+  },
+  {
+    "word": "and",
+    "start": 17.5,
+    "end": 17.686
+  },
+  {
+    "word": "slowly",
+    "start": 17.686,
+    "end": 18.057
+  },
+  {
+    "word": "learned",
+    "start": 18.057,
+    "end": 18.49
+  },
+  {
+    "word": "English.",
+    "start": 18.49,
+    "end": 19.232
+  },
+  {
+    "word": "Eventually",
+    "start": 19.232,
+    "end": 19.85
+  },
+  {
+    "word": "she",
+    "start": 19.85,
+    "end": 20.035
+  },
+  {
+    "word": "lost",
+    "start": 20.035,
+    "end": 20.283
+  },
+  {
+    "word": "her",
+    "start": 20.283,
+    "end": 20.468
+  },
+  {
+    "word": "green",
+    "start": 20.468,
+    "end": 20.778
+  },
+  {
+    "word": "tint,",
+    "start": 20.778,
+    "end": 21.149
+  },
+  {
+    "word": "and",
+    "start": 21.149,
+    "end": 21.334
+  },
+  {
+    "word": "reportedly",
+    "start": 21.334,
+    "end": 21.952
+  },
+  {
+    "word": "married",
+    "start": 21.952,
+    "end": 22.385
+  },
+  {
+    "word": "a",
+    "start": 22.385,
+    "end": 22.509
+  },
+  {
+    "word": "local",
+    "start": 22.509,
+    "end": 22.818
+  },
+  {
+    "word": "man.",
+    "start": 22.818,
+    "end": 23.313
+  },
+  {
+    "word": "She",
+    "start": 23.313,
+    "end": 23.498
+  },
+  {
+    "word": "said",
+    "start": 23.498,
+    "end": 23.746
+  },
+  {
+    "word": "they",
+    "start": 23.746,
+    "end": 23.993
+  },
+  {
+    "word": "came",
+    "start": 23.993,
+    "end": 24.24
+  },
+  {
+    "word": "from",
+    "start": 24.24,
+    "end": 24.488
+  },
+  {
+    "word": "a",
+    "start": 24.488,
+    "end": 24.611
+  },
+  {
+    "word": "twilight",
+    "start": 24.611,
+    "end": 25.106
+  },
+  {
+    "word": "land",
+    "start": 25.106,
+    "end": 25.354
+  },
+  {
+    "word": "called",
+    "start": 25.354,
+    "end": 25.725
+  },
+  {
+    "word": "St",
+    "start": 25.725,
+    "end": 25.848
+  },
+  {
+    "word": "Martin's",
+    "start": 25.848,
+    "end": 26.281
+  },
+  {
+    "word": "Land.",
+    "start": 26.281,
+    "end": 26.838
+  },
+  {
+    "word": "Two",
+    "start": 26.838,
+    "end": 27.023
+  },
+  {
+    "word": "medieval",
+    "start": 27.023,
+    "end": 27.518
+  },
+  {
+    "word": "chroniclers",
+    "start": 27.518,
+    "end": 28.198
+  },
+  {
+    "word": "recorded",
+    "start": 28.198,
+    "end": 28.693
+  },
+  {
+    "word": "the",
+    "start": 28.693,
+    "end": 28.878
+  },
+  {
+    "word": "story:",
+    "start": 28.878,
+    "end": 29.311
+  },
+  {
+    "word": "Ralph",
+    "start": 29.311,
+    "end": 29.62
+  },
+  {
+    "word": "of",
+    "start": 29.62,
+    "end": 29.744
+  },
+  {
+    "word": "Coggeshall",
+    "start": 29.744,
+    "end": 30.362
+  },
+  {
+    "word": "and",
+    "start": 30.362,
+    "end": 30.548
+  },
+  {
+    "word": "William",
+    "start": 30.548,
+    "end": 30.981
+  },
+  {
+    "word": "of",
+    "start": 30.981,
+    "end": 31.104
+  },
+  {
+    "word": "Newburgh.",
+    "start": 31.104,
+    "end": 31.908
+  },
+  {
+    "word": "Theories",
+    "start": 31.908,
+    "end": 32.403
+  },
+  {
+    "word": "suggest",
+    "start": 32.403,
+    "end": 32.836
+  },
+  {
+    "word": "malnutrition,",
+    "start": 32.836,
+    "end": 33.702
+  },
+  {
+    "word": "or",
+    "start": 33.702,
+    "end": 33.825
+  },
+  {
+    "word": "orphans",
+    "start": 33.825,
+    "end": 34.258
+  },
+  {
+    "word": "of",
+    "start": 34.258,
+    "end": 34.382
+  },
+  {
+    "word": "persecuted",
+    "start": 34.382,
+    "end": 35.0
+  },
+  {
+    "word": "Flemish",
+    "start": 35.0,
+    "end": 35.433
+  },
+  {
+    "word": "immigrants.",
+    "start": 35.433,
+    "end": 36.361
+  },
+  {
+    "word": "None",
+    "start": 36.361,
+    "end": 36.608
+  },
+  {
+    "word": "is",
+    "start": 36.608,
+    "end": 36.732
+  },
+  {
+    "word": "confirmed.",
+    "start": 36.732,
+    "end": 37.597
+  },
+  {
+    "word": "Eight",
+    "start": 37.597,
+    "end": 37.907
+  },
+  {
+    "word": "centuries",
+    "start": 37.907,
+    "end": 38.463
+  },
+  {
+    "word": "later,",
+    "start": 38.463,
+    "end": 38.896
+  },
+  {
+    "word": "nobody",
+    "start": 38.896,
+    "end": 39.267
+  },
+  {
+    "word": "knows",
+    "start": 39.267,
+    "end": 39.576
+  },
+  {
+    "word": "where",
+    "start": 39.576,
+    "end": 39.885
+  },
+  {
+    "word": "St",
+    "start": 39.885,
+    "end": 40.009
+  },
+  {
+    "word": "Martin's",
+    "start": 40.009,
+    "end": 40.442
+  },
+  {
+    "word": "Land",
+    "start": 40.442,
+    "end": 40.689
+  },
+  {
+    "word": "was.",
+    "start": 40.689,
+    "end": 41.184
+  }
+]
