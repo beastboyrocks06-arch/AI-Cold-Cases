@@ -80,7 +80,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 15,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": "output/documentary_b59_arkhipov/Vasili_Arkhipov_(cropped).jpg"
     },
     {
@@ -92,7 +92,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 16,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 3,
@@ -121,7 +121,7 @@
       ],
       "archive_query": null,
       "duration": 17,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 5,
@@ -150,7 +150,7 @@
       },
       "archive_query": null,
       "duration": 14,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 6,
@@ -161,7 +161,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 15,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 7,
@@ -172,7 +172,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 15,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 8,
@@ -183,7 +183,7 @@
       "visual_spec": null,
       "archive_query": "Soviet submarine K-19 1961 Hotel class photograph",
       "duration": 14,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 9,
@@ -194,7 +194,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 10,
@@ -205,7 +205,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 11,
@@ -216,7 +216,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 16,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 12,
@@ -227,7 +227,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 15,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 13,
@@ -238,7 +238,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 14,
@@ -249,7 +249,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 15,
@@ -260,7 +260,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 16,
@@ -271,7 +271,7 @@
       "visual_spec": null,
       "archive_query": "Soviet Foxtrot class submarine surfaced Caribbean October 1962 US Navy photograph",
       "duration": 14,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 17,
@@ -282,7 +282,7 @@
       "visual_spec": null,
       "archive_query": "Khrushchev message Kennedy October 28 1962 withdrawal of missiles Cuba",
       "duration": 15,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 18,
@@ -293,7 +293,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 19,
@@ -304,7 +304,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 20,
@@ -315,7 +315,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 21,
@@ -326,7 +326,7 @@
       "visual_spec": null,
       "archive_query": "Soviet submarine B-59 1962 Savranskaya archive documents",
       "duration": 13,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 22,
@@ -337,7 +337,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 15,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 23,
@@ -348,7 +348,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 15,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 24,
@@ -378,7 +378,7 @@
       },
       "archive_query": null,
       "duration": 14,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 25,
@@ -389,7 +389,7 @@
       "visual_spec": null,
       "archive_query": "USS Randolph CVS-15 October 1962 Atlantic Soviet submarine",
       "duration": 15,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 26,
@@ -400,7 +400,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 27,
@@ -411,7 +411,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 15,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 28,
@@ -422,7 +422,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 16,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 29,
@@ -433,7 +433,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 30,
@@ -444,7 +444,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 31,
@@ -472,7 +472,7 @@
       ],
       "archive_query": null,
       "duration": 17,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 32,
@@ -483,7 +483,7 @@
       "visual_spec": null,
       "archive_query": "Vasili Arkhipov Soviet naval officer portrait",
       "duration": 14,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 33,
@@ -501,7 +501,7 @@
       ],
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 34,
@@ -512,7 +512,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 35,
@@ -523,7 +523,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": true
     }
   ],
   "voiceover_generated": false,
