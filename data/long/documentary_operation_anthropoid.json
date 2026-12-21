@@ -5,12 +5,28 @@
   "category": "documentary",
   "aspect_ratio": "16:9",
   "target_duration_minutes": 10,
-  "voice": {"provider": "edge_tts", "name": "en-US-AndrewNeural", "rate": "+5%"},
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
   "characters": [
-    {"name": "Jozef Gabcik", "description": "a lean young man in a dark overcoat and brimmed hat, seen only from behind or as a silhouette, never shown face-on"},
-    {"name": "Jan Kubis", "description": "a young man in a gray raincoat and flat cap, seen only from behind or as a distant silhouette, never shown face-on"},
-    {"name": "The open car", "description": "a dark green vintage open convertible car, folded fabric roof, chrome trim, side view"},
-    {"name": "The church", "description": "a stone Orthodox church with a green dome on a quiet Prague street, plain walls, arched doorway"}
+    {
+      "name": "Jozef Gabcik",
+      "description": "a lean young man in a dark overcoat and brimmed hat, seen only from behind or as a silhouette, never shown face-on"
+    },
+    {
+      "name": "Jan Kubis",
+      "description": "a young man in a gray raincoat and flat cap, seen only from behind or as a distant silhouette, never shown face-on"
+    },
+    {
+      "name": "The open car",
+      "description": "a dark green vintage open convertible car, folded fabric roof, chrome trim, side view"
+    },
+    {
+      "name": "The church",
+      "description": "a stone Orthodox church with a green dome on a quiet Prague street, plain walls, arched doorway"
+    }
   ],
   "research_summary": {
     "mystery_type": "HISTORICAL_MYSTERY",
@@ -41,46 +57,570 @@
     ]
   },
   "scenes": [
-    {"scene_id": 1, "chapter": "THE HOOK", "narration": "Prague, May twenty-seventh, nineteen forty-two. A green open car slows for a hairpin bend, carrying Reinhard Heydrich, one of the most powerful men in Nazi Germany. A man steps into the road and raises a submachine gun.", "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT", "image_prompt": "A tram stop at a hairpin bend on a quiet Prague street in bright morning light, empty cobbles, a distant tram line, wide shot.", "visual_spec": null, "archive_query": null, "duration": 15, "image_generated": false},
-    {"scene_id": 2, "chapter": "THE HOOK", "narration": "The gun jams. The attack should have failed on that bend. Instead, a second man throws a grenade, and eight days later Heydrich is dead.", "visual_type": "OBJECT", "image_prompt": "A dark submachine gun lying on a cobbled street in harsh morning light, close-up, shallow focus.", "visual_spec": null, "archive_query": null, "duration": 11, "image_generated": false},
-    {"scene_id": 3, "chapter": "THE HOOK", "narration": "What followed destroyed a village, crippled the Czech resistance, and left a question that Czechs still debate: was the killing worth the price? This film follows the mission, the betrayal that undid it, and the last stand in a Prague church.", "visual_type": "HISTORICAL_RECONSTRUCTION", "image_prompt": "A lean young man in a dark overcoat and brimmed hat seen from behind at a street corner at dawn, medium shot.", "visual_spec": null, "archive_query": null, "duration": 16, "image_generated": false},
-
-    {"scene_id": 4, "chapter": "THE BACKGROUND", "narration": "In nineteen thirty-nine, Germany occupied what remained of Czechoslovakia and turned Bohemia and Moravia into a protectorate. The Czech leadership went abroad, and Edvard Benes set up a government in exile in London.", "visual_type": "MAP", "image_prompt": "Aerial view of rolling green hills and small red-roofed villages in central Europe, soft mist, wide shot.", "visual_spec": {"highlight": ["Czechia: Bohemia", "Czechia: Moravia"], "markers": [{"label": "Prague", "lat": 50.08, "lon": 14.43}, {"label": "London", "lat": 51.5, "lon": -0.12}], "route": null}, "archive_query": null, "duration": 14, "image_generated": false},
-    {"scene_id": 5, "chapter": "THE BACKGROUND", "narration": "In September nineteen forty-one, Reinhard Heydrich arrived in Prague as deputy Reich Protector. He headed the Reich Security Main Office, and in January nineteen forty-two he chaired the Wannsee Conference on the so-called Final Solution.", "visual_type": "HISTORICAL_PHOTOGRAPH", "image_prompt": "A tall stone castle on a hill above a river city under gray sky, non-authentic period-style reconstruction, wide shot.", "visual_spec": null, "archive_query": "Reinhard Heydrich Prague Castle 1941 photograph", "duration": 15, "image_generated": false},
-    {"scene_id": 6, "chapter": "THE BACKGROUND", "narration": "Under his rule, resistance groups were hunted down, many people were executed, and the Czech underground was badly weakened. In London, Benes wanted a bold act to show the Allies that Czechs were still fighting.", "visual_type": "HISTORICAL_RECONSTRUCTION", "image_prompt": "A silhouetted man in a dark suit standing at a tall window in a London office at night, city lights beyond, seen from behind.", "visual_spec": null, "archive_query": null, "duration": 14, "image_generated": false},
-    {"scene_id": 7, "chapter": "THE BACKGROUND", "narration": "Two soldiers were chosen: Jozef Gabcik, a Slovak, and Jan Kubis, a Czech. Trained by British special forces in Scotland, they were given a mission called Operation Anthropoid.", "visual_type": "HISTORICAL_RECONSTRUCTION", "image_prompt": "Two young men in field jackets seen from behind walking across a windswept Scottish moor at dawn, wide shot.", "visual_spec": null, "archive_query": null, "duration": 12, "image_generated": false},
-    {"scene_id": 8, "chapter": "THE BACKGROUND", "narration": "On the night of December twenty-eighth, nineteen forty-one, a British bomber dropped them over the Protectorate. They landed some distance from their intended drop zone, and spent months in hiding in Prague with the help of local families.", "visual_type": "CINEMATIC_RECONSTRUCTION", "image_prompt": "A single vintage four-engine bomber flying low over a snowy moonlit countryside, side view, dark sky.", "visual_spec": null, "archive_query": null, "duration": 16, "image_generated": false},
-
-    {"scene_id": 9, "chapter": "WHAT HAPPENED", "narration": "By late spring they had chosen the spot: a sharp bend in Prague's Liben district, on the road Heydrich took each day from his country residence to Prague Castle. He often rode in an open car, with a driver and no escort.", "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT", "image_prompt": "A hairpin bend in a wide road at the edge of a city, with a tram stop and trees, morning light, wide aerial-angle view.", "visual_spec": null, "archive_query": null, "duration": 16, "image_generated": false},
-    {"scene_id": 10, "chapter": "WHAT HAPPENED", "narration": "On the morning of May twenty-seventh, three men took positions. Gabcik and Kubis waited at the bend. A third paratrooper, Josef Valcik, stood up the road to signal when the car approached.", "visual_type": "HISTORICAL_RECONSTRUCTION", "image_prompt": "Two men in overcoats seen from behind waiting at a tram stop, a third small figure far up the road, bright morning light.", "visual_spec": null, "archive_query": null, "duration": 13, "image_generated": false},
-    {"scene_id": 11, "chapter": "WHAT HAPPENED", "narration": "As the car slowed, Gabcik stepped out and aimed a Sten gun at Heydrich. It jammed. Heydrich ordered the driver to stop, and stood in the car to draw his pistol.", "visual_type": "OBJECT", "image_prompt": "A close-up of a dark submachine gun held low in a gloved hand against a gray overcoat, shallow focus.", "visual_spec": null, "archive_query": null, "duration": 12, "image_generated": false},
-    {"scene_id": 12, "chapter": "WHAT HAPPENED", "narration": "Kubis threw a modified anti-tank grenade. It exploded beside the car, tearing a hole in its side and wounding Kubis in the face. Fragments of steel and upholstery tore into Heydrich's body.", "visual_type": "CINEMATIC_RECONSTRUCTION", "image_prompt": "A cloud of gray smoke and dust rising beside a dark green open car on a city street, bright daylight, side view.", "visual_spec": null, "archive_query": null, "duration": 14, "image_generated": false},
-    {"scene_id": 13, "chapter": "WHAT HAPPENED", "narration": "Heydrich jumped from the car and fired at the attackers, then collapsed. Gabcik and Kubis escaped through the streets. Heydrich was taken to Bulovka hospital with serious injuries.", "visual_type": "HISTORICAL_RECONSTRUCTION", "image_prompt": "A lone figure in a dark overcoat running away down a city street, seen from behind, long shadow, wide shot.", "visual_spec": null, "archive_query": null, "duration": 12, "image_generated": false},
-    {"scene_id": 14, "chapter": "WHAT HAPPENED", "narration": "Surgeons operated, and for several days he seemed to recover. Then infection set in. On June fourth, nineteen forty-two, Reinhard Heydrich died of sepsis at the age of thirty-eight.", "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT", "image_prompt": "A single hospital window with pale curtains and soft gray light, bare room, quiet, close view.", "visual_spec": null, "archive_query": null, "duration": 13, "image_generated": false},
-
-    {"scene_id": 15, "chapter": "THE INVESTIGATION", "narration": "Heydrich received a state funeral in Berlin, and Adolf Hitler attended. Within days, German officials moved to punish the Czech people for his death.", "visual_type": "HISTORICAL_PHOTOGRAPH", "image_prompt": "A long procession of dark silhouettes in a large stone courtyard, overcast sky, non-authentic period-style reconstruction, wide shot.", "visual_spec": null, "archive_query": "Heydrich funeral Berlin June 1942 photograph", "duration": 11, "image_generated": false},
-    {"scene_id": 16, "chapter": "THE INVESTIGATION", "narration": "Martial law was declared. Thousands were arrested, and the Gestapo offered a reward for information. On June tenth, the village of Lidice was destroyed. One hundred seventy-three of its men were shot, and its women were sent to concentration camps.", "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT", "image_prompt": "An empty open green field with scattered stones and one lone tree under a gray sky, a faint haze, wide shot.", "visual_spec": null, "archive_query": null, "duration": 17, "image_generated": false},
-    {"scene_id": 17, "chapter": "THE INVESTIGATION", "narration": "For weeks the Gestapo found nothing. Then, on June sixteenth, a paratrooper named Karel Curda walked into their headquarters. He gave names and addresses, and received a reward of one million Reichsmarks.", "visual_type": "HISTORICAL_RECONSTRUCTION", "image_prompt": "A lone man in a worn coat seen from behind pushing open a heavy wooden door of a stone building, dim light inside.", "visual_spec": null, "archive_query": null, "duration": 14, "image_generated": false},
-    {"scene_id": 18, "chapter": "THE INVESTIGATION", "narration": "The Gestapo raided safe houses across Prague. Under interrogation, a helper revealed that the paratroopers were hiding in the Orthodox church of Saints Cyril and Methodius, in Resslova Street.", "visual_type": "HISTORICAL_RECONSTRUCTION", "image_prompt": "Dark silhouettes of men in long coats at a doorway in a narrow Prague street at night, lamp glow, wide shot.", "visual_spec": null, "archive_query": null, "duration": 13, "image_generated": false},
-    {"scene_id": 19, "chapter": "THE INVESTIGATION", "narration": "The whole story took twenty-two days. The attack on May twenty-seventh, Heydrich's death on June fourth, Lidice on June tenth, Curda's betrayal on June sixteenth, and the siege of the church on June eighteenth.", "visual_type": "TIMELINE", "image_prompt": "A quiet old Prague street at dawn, wet cobbles, soft mist, empty, wide shot.", "visual_spec": {"events": [{"date": "1942-05-27", "label": "Attack on Heydrich"}, {"date": "1942-06-04", "label": "Heydrich dies"}, {"date": "1942-06-10", "label": "Lidice destroyed"}, {"date": "1942-06-16", "label": "Curda betrays the group"}, {"date": "1942-06-18", "label": "Siege of the church"}]}, "archive_query": null, "duration": 15, "image_generated": false},
-    {"scene_id": 20, "chapter": "THE INVESTIGATION", "narration": "Before dawn on June eighteenth, hundreds of SS soldiers surrounded the church. Seven paratroopers, including Gabcik and Kubis, held them off for hours, first from the choir loft and then from the crypt.", "visual_type": "CINEMATIC_RECONSTRUCTION", "image_prompt": "A stone Orthodox church with a green dome on a quiet Prague street at first light, many dark silhouettes of soldiers in the distance, wide shot.", "visual_spec": null, "archive_query": null, "duration": 15, "image_generated": false},
-
-    {"scene_id": 21, "chapter": "THE EVIDENCE", "narration": "The first evidence is the medical record. It describes surgery, an apparent recovery, and then infection. It shows the attack worked. It cannot tell us whether different treatment would have saved him.", "visual_type": "ARCHIVAL_DOCUMENT", "image_prompt": "A blank sheet of aged paper and a stethoscope on a dark table, soft lamp light, close-up.", "visual_spec": null, "archive_query": "Heydrich medical report June 1942 Bulovka hospital", "duration": 14, "image_generated": false},
-    {"scene_id": 22, "chapter": "THE EVIDENCE", "narration": "The second evidence is Curda's testimony to the Gestapo. It shows where helpers lived and how the hideouts were found. It cannot tell us why he did it beyond the reward and his fear.", "visual_type": "EVIDENCE_CLOSEUP", "image_prompt": "Extreme close-up of an old heavy iron key resting on a dark wooden table, warm side light, shallow focus.", "visual_spec": null, "archive_query": null, "duration": 14, "image_generated": false},
-    {"scene_id": 23, "chapter": "THE EVIDENCE", "narration": "The third evidence is the church itself. The marks on its walls, and the crypt where the men died, are preserved as a memorial. They prove the siege. They cannot settle whether the men were killed or took their own lives.", "visual_type": "HISTORICAL_PHOTOGRAPH", "image_prompt": "A bare stone crypt with a narrow arched window and a shaft of light on rough walls, empty, non-authentic period-style reconstruction.", "visual_spec": null, "archive_query": "Church of Saints Cyril and Methodius Prague crypt memorial", "duration": 15, "image_generated": false},
-    {"scene_id": 24, "chapter": "THE EVIDENCE", "narration": "Finally, there are messages between London and Prague. According to later accounts, resistance leaders in Prague urged London to call off the attack, fearing reprisals. London insisted. The messages show a decision made with open eyes, but not whether it was wise.", "visual_type": "ARCHIVAL_DOCUMENT", "image_prompt": "A vintage radio set with dials and a headset on a dark desk, a single lamp, close-up.", "visual_spec": null, "archive_query": "Benes Czechoslovak resistance message London Prague 1942 Heydrich assassination", "duration": 16, "image_generated": false},
-
-    {"scene_id": 25, "chapter": "THE THEORIES", "narration": "One view holds that the assassination was justified. Heydrich was a central figure in Nazi terror, and the act showed the Allies that Czechs resisted. Britain formally repudiated the Munich Agreement that August. The weakness is that historians differ on how much the mission influenced that decision.", "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT", "image_prompt": "A quiet river city at dusk with warm lights on a stone bridge and calm water, wide shot.", "visual_spec": null, "archive_query": null, "duration": 17, "image_generated": false},
-    {"scene_id": 26, "chapter": "THE THEORIES", "narration": "A second view says the price was too high. More than a thousand Czechs were executed, the resistance network was crushed, and Lidice and Lezaky were destroyed. The counterargument is that Heydrich's terror was already severe.", "visual_type": "OBJECT", "image_prompt": "A single wilted flower lying on a bare stone path, soft gray light, close-up, shallow focus.", "visual_spec": null, "archive_query": null, "duration": 15, "image_generated": false},
-    {"scene_id": 27, "chapter": "THE THEORIES", "narration": "A third view puts responsibility where it belongs. The reprisals were ordered by the German occupation authorities, not by the men who fired. The debate over whether the mission was wise does not change who committed the atrocities.", "visual_type": "HISTORICAL_RECONSTRUCTION", "image_prompt": "A lone silhouetted figure at a long desk in a dim office, seen from the side, a single lamp, medium shot.", "visual_spec": null, "archive_query": null, "duration": 14, "image_generated": false},
-    {"scene_id": 28, "chapter": "THE THEORIES", "narration": "All three views agree on the core facts. The mission succeeded, the reprisals were brutal, and a betrayal ended the paratroopers' hiding. They differ on how to weigh what came after.", "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT", "image_prompt": "A narrow Prague street at evening with warm windows and long shadows, empty, wide shot.", "visual_spec": null, "archive_query": null, "duration": 12, "image_generated": false},
-
-    {"scene_id": 29, "chapter": "WHAT WE KNOW TODAY", "narration": "What is settled: seven paratroopers died in the church, Lidice was destroyed and its men shot, and more than a thousand Czechs were executed in the weeks of reprisal. Karel Curda was tried for treason and executed in nineteen forty-seven.", "visual_type": "COMPARISON_GRAPHIC", "image_prompt": "A calm gray sky above an empty field, still and quiet, wide shot.", "visual_spec": {"items": [{"label": "Paratroopers who died in the church", "value": "seven"}, {"label": "Lidice men shot", "value": "173"}, {"label": "Executed in the reprisals", "value": "more than a thousand"}]}, "archive_query": null, "duration": 17, "image_generated": false},
-    {"scene_id": 30, "chapter": "WHAT WE KNOW TODAY", "narration": "The church in Resslova Street is now a memorial to the paratroopers. What is not settled is whether the mission was worth the lives lost. That judgment depends on what a person chooses to weigh.", "visual_type": "HISTORICAL_PHOTOGRAPH", "image_prompt": "A stone Orthodox church with a green dome on a quiet street, soft daylight, small bouquet at the door, non-authentic period-style reconstruction.", "visual_spec": null, "archive_query": "Church of Saints Cyril and Methodius Resslova Street Prague memorial paratroopers", "duration": 14, "image_generated": false},
-    {"scene_id": 31, "chapter": "WHAT WE KNOW TODAY", "narration": "Gabcik and Kubis are remembered in the Czech Republic and Slovakia as national heroes. The debate over the mission has continued alongside that memory, and the two have never been fully separated.", "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT", "image_prompt": "A small stone memorial with a bouquet at the edge of a green village field at dawn, mist, wide shot.", "visual_spec": null, "archive_query": null, "duration": 13, "image_generated": false},
-
-    {"scene_id": 32, "chapter": "THE CONCLUSION", "narration": "The seven men in the crypt were cornered, and fought until the end. Their courage is not in doubt. What remains in doubt is whether courage and consequence can be weighed on the same scale.", "visual_type": "CINEMATIC_RECONSTRUCTION", "image_prompt": "A narrow stone stairway descending into a dim crypt, a single shaft of light on the steps, low angle.", "visual_spec": null, "archive_query": null, "duration": 14, "image_generated": false},
-    {"scene_id": 33, "chapter": "THE CONCLUSION", "narration": "The mission worked. The price was enormous. History gives no clean verdict on that, only the names of those who paid.", "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT", "image_prompt": "A quiet Prague street at sunrise with golden light on wet cobbles and an old stone bridge, empty, wide shot.", "visual_spec": null, "archive_query": null, "duration": 10, "image_generated": false}
+    {
+      "scene_id": 1,
+      "chapter": "THE HOOK",
+      "narration": "Prague, May twenty-seventh, nineteen forty-two. A green open car slows for a hairpin bend, carrying Reinhard Heydrich, one of the most powerful men in Nazi Germany. A man steps into the road and raises a submachine gun.",
+      "visual_type": "MAP",
+      "image_prompt": "A tram stop at a hairpin bend on a quiet Prague street in bright morning light, empty cobbles, a distant tram line, wide shot.",
+      "visual_spec": {
+        "highlight": [
+          "Czechia"
+        ],
+        "markers": [
+          {
+            "label": "Prague",
+            "lat": 50.08,
+            "lon": 14.43
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 2,
+      "chapter": "THE HOOK",
+      "narration": "The gun jams. The attack should have failed on that bend. Instead, a second man throws a grenade, and eight days later Heydrich is dead.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A dark submachine gun lying on a cobbled street in harsh morning light, close-up, shallow focus.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 3,
+      "chapter": "THE HOOK",
+      "narration": "What followed destroyed a village, crippled the Czech resistance, and left a question that Czechs still debate: was the killing worth the price? This film follows the mission, the betrayal that undid it, and the last stand in a Prague church.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A lean young man in a dark overcoat and brimmed hat seen from behind at a street corner at dawn, medium shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 4,
+      "chapter": "THE BACKGROUND",
+      "narration": "In nineteen thirty-nine, Germany occupied what remained of Czechoslovakia and turned Bohemia and Moravia into a protectorate. The Czech leadership went abroad, and Edvard Benes set up a government in exile in London.",
+      "visual_type": "MAP",
+      "image_prompt": "Aerial view of rolling green hills and small red-roofed villages in central Europe, soft mist, wide shot.",
+      "visual_spec": {
+        "highlight": [
+          "Czechia: Bohemia",
+          "Czechia: Moravia"
+        ],
+        "markers": [
+          {
+            "label": "Prague",
+            "lat": 50.08,
+            "lon": 14.43
+          },
+          {
+            "label": "London",
+            "lat": 51.5,
+            "lon": -0.12
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 5,
+      "chapter": "THE BACKGROUND",
+      "narration": "In September nineteen forty-one, Reinhard Heydrich arrived in Prague as deputy Reich Protector. He headed the Reich Security Main Office, and in January nineteen forty-two he chaired the Wannsee Conference on the so-called Final Solution.",
+      "visual_type": "HISTORICAL_PHOTOGRAPH",
+      "image_prompt": "A tall stone castle on a hill above a river city under gray sky, non-authentic period-style reconstruction, wide shot.",
+      "visual_spec": null,
+      "archive_query": "Reinhard Heydrich Prague Castle 1941 photograph",
+      "duration": 15,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 6,
+      "chapter": "THE BACKGROUND",
+      "narration": "Under his rule, resistance groups were hunted down, many people were executed, and the Czech underground was badly weakened. In London, Benes wanted a bold act to show the Allies that Czechs were still fighting.",
+      "visual_type": "TIMELINE",
+      "image_prompt": "A silhouetted man in a dark suit standing at a tall window in a London office at night, city lights beyond, seen from behind.",
+      "visual_spec": {
+        "events": [
+          {
+            "date": "1939-03",
+            "label": "Germany occupies Prague"
+          },
+          {
+            "date": "1941-09",
+            "label": "Heydrich arrives"
+          },
+          {
+            "date": "1941-12",
+            "label": "Paratroopers dropped"
+          },
+          {
+            "date": "1942-01",
+            "label": "Wannsee Conference"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 7,
+      "chapter": "THE BACKGROUND",
+      "narration": "Two soldiers were chosen: Jozef Gabcik, a Slovak, and Jan Kubis, a Czech. Trained by British special forces in Scotland, they were given a mission called Operation Anthropoid.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Two young men in field jackets seen from behind walking across a windswept Scottish moor at dawn, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 8,
+      "chapter": "THE BACKGROUND",
+      "narration": "On the night of December twenty-eighth, nineteen forty-one, a British bomber dropped them over the Protectorate. They landed some distance from their intended drop zone, and spent months in hiding in Prague with the help of local families.",
+      "visual_type": "MAP",
+      "image_prompt": "A single vintage four-engine bomber flying low over a snowy moonlit countryside, side view, dark sky.",
+      "visual_spec": {
+        "highlight": [
+          "Czechia"
+        ],
+        "markers": [
+          {
+            "label": "Nehvizdy (landing)",
+            "lat": 50.13,
+            "lon": 14.73
+          },
+          {
+            "label": "Prague",
+            "lat": 50.08,
+            "lon": 14.43
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 9,
+      "chapter": "WHAT HAPPENED",
+      "narration": "By late spring they had chosen the spot: a sharp bend in Prague's Liben district, on the road Heydrich took each day from his country residence to Prague Castle. He often rode in an open car, with a driver and no escort.",
+      "visual_type": "MAP",
+      "image_prompt": "A hairpin bend in a wide road at the edge of a city, with a tram stop and trees, morning light, wide aerial-angle view.",
+      "visual_spec": {
+        "highlight": [
+          "Czechia"
+        ],
+        "markers": [
+          {
+            "label": "Panenske Brezany",
+            "lat": 50.23,
+            "lon": 14.43
+          },
+          {
+            "label": "Liben bend",
+            "lat": 50.117,
+            "lon": 14.464
+          },
+          {
+            "label": "Prague Castle",
+            "lat": 50.09,
+            "lon": 14.4
+          }
+        ],
+        "route": [
+          [
+            50.23,
+            14.43
+          ],
+          [
+            50.117,
+            14.464
+          ],
+          [
+            50.09,
+            14.4
+          ]
+        ]
+      },
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 10,
+      "chapter": "WHAT HAPPENED",
+      "narration": "On the morning of May twenty-seventh, three men took positions. Gabcik and Kubis waited at the bend. A third paratrooper, Josef Valcik, stood up the road to signal when the car approached.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Two men in overcoats seen from behind waiting at a tram stop, a third small figure far up the road, bright morning light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 11,
+      "chapter": "WHAT HAPPENED",
+      "narration": "As the car slowed, Gabcik stepped out and aimed a Sten gun at Heydrich. It jammed. Heydrich ordered the driver to stop, and stood in the car to draw his pistol.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A close-up of a dark submachine gun held low in a gloved hand against a gray overcoat, shallow focus.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 12,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Kubis threw a modified anti-tank grenade. It exploded beside the car, tearing a hole in its side and wounding Kubis in the face. Fragments of steel and upholstery tore into Heydrich's body.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "A cloud of gray smoke and dust rising beside a dark green open car on a city street, bright daylight, side view.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 13,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Heydrich jumped from the car and fired at the attackers, then collapsed. Gabcik and Kubis escaped through the streets. Heydrich was taken to Bulovka hospital with serious injuries.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A lone figure in a dark overcoat running away down a city street, seen from behind, long shadow, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 14,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Surgeons operated, and for several days he seemed to recover. Then infection set in. On June fourth, nineteen forty-two, Reinhard Heydrich died of sepsis at the age of thirty-eight.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A single hospital window with pale curtains and soft gray light, bare room, quiet, close view.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 15,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Heydrich received a state funeral in Berlin, and Adolf Hitler attended. Within days, German officials moved to punish the Czech people for his death.",
+      "visual_type": "HISTORICAL_PHOTOGRAPH",
+      "image_prompt": "A long procession of dark silhouettes in a large stone courtyard, overcast sky, non-authentic period-style reconstruction, wide shot.",
+      "visual_spec": null,
+      "archive_query": "Heydrich funeral Berlin June 1942 photograph",
+      "duration": 11,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 16,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Martial law was declared. Thousands were arrested, and the Gestapo offered a reward for information. On June tenth, the village of Lidice was destroyed. One hundred seventy-three of its men were shot, and its women were sent to concentration camps.",
+      "visual_type": "MAP",
+      "image_prompt": "An empty open green field with scattered stones and one lone tree under a gray sky, a faint haze, wide shot.",
+      "visual_spec": {
+        "highlight": [
+          "Czechia"
+        ],
+        "markers": [
+          {
+            "label": "Lidice",
+            "lat": 50.14,
+            "lon": 14.19
+          },
+          {
+            "label": "Prague",
+            "lat": 50.08,
+            "lon": 14.43
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "duration": 17,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 17,
+      "chapter": "THE INVESTIGATION",
+      "narration": "For weeks the Gestapo found nothing. Then, on June sixteenth, a paratrooper named Karel Curda walked into their headquarters. He gave names and addresses, and received a reward of one million Reichsmarks.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A lone man in a worn coat seen from behind pushing open a heavy wooden door of a stone building, dim light inside.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 18,
+      "chapter": "THE INVESTIGATION",
+      "narration": "The Gestapo raided safe houses across Prague. Under interrogation, a helper revealed that the paratroopers were hiding in the Orthodox church of Saints Cyril and Methodius, in Resslova Street.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Dark silhouettes of men in long coats at a doorway in a narrow Prague street at night, lamp glow, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 19,
+      "chapter": "THE INVESTIGATION",
+      "narration": "The whole story took twenty-two days. The attack on May twenty-seventh, Heydrich's death on June fourth, Lidice on June tenth, Curda's betrayal on June sixteenth, and the siege of the church on June eighteenth.",
+      "visual_type": "TIMELINE",
+      "image_prompt": "A quiet old Prague street at dawn, wet cobbles, soft mist, empty, wide shot.",
+      "visual_spec": {
+        "events": [
+          {
+            "date": "1942-05-27",
+            "label": "Attack on Heydrich"
+          },
+          {
+            "date": "1942-06-04",
+            "label": "Heydrich dies"
+          },
+          {
+            "date": "1942-06-10",
+            "label": "Lidice destroyed"
+          },
+          {
+            "date": "1942-06-16",
+            "label": "Curda betrays the group"
+          },
+          {
+            "date": "1942-06-18",
+            "label": "Siege of the church"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 20,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Before dawn on June eighteenth, hundreds of SS soldiers surrounded the church. Seven paratroopers, including Gabcik and Kubis, held them off for hours, first from the choir loft and then from the crypt.",
+      "visual_type": "MAP",
+      "image_prompt": "A stone Orthodox church with a green dome on a quiet Prague street at first light, many dark silhouettes of soldiers in the distance, wide shot.",
+      "visual_spec": {
+        "highlight": [
+          "Czechia"
+        ],
+        "markers": [
+          {
+            "label": "Church of Saints Cyril and Methodius",
+            "lat": 50.076,
+            "lon": 14.417
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 21,
+      "chapter": "THE EVIDENCE",
+      "narration": "The first evidence is the medical record. It describes surgery, an apparent recovery, and then infection. It shows the attack worked. It cannot tell us whether different treatment would have saved him.",
+      "visual_type": "ARCHIVAL_DOCUMENT",
+      "image_prompt": "A blank sheet of aged paper and a stethoscope on a dark table, soft lamp light, close-up.",
+      "visual_spec": null,
+      "archive_query": "Heydrich medical report June 1942 Bulovka hospital",
+      "duration": 14,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 22,
+      "chapter": "THE EVIDENCE",
+      "narration": "The second evidence is Curda's testimony to the Gestapo. It shows where helpers lived and how the hideouts were found. It cannot tell us why he did it beyond the reward and his fear.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Extreme close-up of an old heavy iron key resting on a dark wooden table, warm side light, shallow focus.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 23,
+      "chapter": "THE EVIDENCE",
+      "narration": "The third evidence is the church itself. The marks on its walls, and the crypt where the men died, are preserved as a memorial. They prove the siege. They cannot settle whether the men were killed or took their own lives.",
+      "visual_type": "HISTORICAL_PHOTOGRAPH",
+      "image_prompt": "A bare stone crypt with a narrow arched window and a shaft of light on rough walls, empty, non-authentic period-style reconstruction.",
+      "visual_spec": null,
+      "archive_query": "Church of Saints Cyril and Methodius Prague crypt memorial",
+      "duration": 15,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 24,
+      "chapter": "THE EVIDENCE",
+      "narration": "Finally, there are messages between London and Prague. According to later accounts, resistance leaders in Prague urged London to call off the attack, fearing reprisals. London insisted. The messages show a decision made with open eyes, but not whether it was wise.",
+      "visual_type": "ARCHIVAL_DOCUMENT",
+      "image_prompt": "A vintage radio set with dials and a headset on a dark desk, a single lamp, close-up.",
+      "visual_spec": null,
+      "archive_query": "Benes Czechoslovak resistance message London Prague 1942 Heydrich assassination",
+      "duration": 16,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 25,
+      "chapter": "THE THEORIES",
+      "narration": "One view holds that the assassination was justified. Heydrich was a central figure in Nazi terror, and the act showed the Allies that Czechs resisted. Britain formally repudiated the Munich Agreement that August. The weakness is that historians differ on how much the mission influenced that decision.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A quiet river city at dusk with warm lights on a stone bridge and calm water, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 17,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 26,
+      "chapter": "THE THEORIES",
+      "narration": "A second view says the price was too high. More than a thousand Czechs were executed, the resistance network was crushed, and Lidice and Lezaky were destroyed. The counterargument is that Heydrich's terror was already severe.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A single wilted flower lying on a bare stone path, soft gray light, close-up, shallow focus.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 27,
+      "chapter": "THE THEORIES",
+      "narration": "A third view puts responsibility where it belongs. The reprisals were ordered by the German occupation authorities, not by the men who fired. The debate over whether the mission was wise does not change who committed the atrocities.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A lone silhouetted figure at a long desk in a dim office, seen from the side, a single lamp, medium shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 28,
+      "chapter": "THE THEORIES",
+      "narration": "All three views agree on the core facts. The mission succeeded, the reprisals were brutal, and a betrayal ended the paratroopers' hiding. They differ on how to weigh what came after.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A narrow Prague street at evening with warm windows and long shadows, empty, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 29,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is settled: seven paratroopers died in the church, Lidice was destroyed and its men shot, and more than a thousand Czechs were executed in the weeks of reprisal. Karel Curda was tried for treason and executed in nineteen forty-seven.",
+      "visual_type": "COMPARISON_GRAPHIC",
+      "image_prompt": "A calm gray sky above an empty field, still and quiet, wide shot.",
+      "visual_spec": {
+        "items": [
+          {
+            "label": "Paratroopers who died in the church",
+            "value": "seven"
+          },
+          {
+            "label": "Lidice men shot",
+            "value": "173"
+          },
+          {
+            "label": "Executed in the reprisals",
+            "value": "more than a thousand"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 17,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 30,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "The church in Resslova Street is now a memorial to the paratroopers. What is not settled is whether the mission was worth the lives lost. That judgment depends on what a person chooses to weigh.",
+      "visual_type": "HISTORICAL_PHOTOGRAPH",
+      "image_prompt": "A stone Orthodox church with a green dome on a quiet street, soft daylight, small bouquet at the door, non-authentic period-style reconstruction.",
+      "visual_spec": null,
+      "archive_query": "Church of Saints Cyril and Methodius Resslova Street Prague memorial paratroopers",
+      "duration": 14,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 31,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "Gabcik and Kubis are remembered in the Czech Republic and Slovakia as national heroes. The debate over the mission has continued alongside that memory, and the two have never been fully separated.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A small stone memorial with a bouquet at the edge of a green village field at dawn, mist, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 32,
+      "chapter": "THE CONCLUSION",
+      "narration": "The seven men in the crypt were cornered, and fought until the end. Their courage is not in doubt. What remains in doubt is whether courage and consequence can be weighed on the same scale.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "A narrow stone stairway descending into a dim crypt, a single shaft of light on the steps, low angle.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 33,
+      "chapter": "THE CONCLUSION",
+      "narration": "The mission worked. The price was enormous. History gives no clean verdict on that, only the names of those who paid.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A quiet Prague street at sunrise with golden light on wet cobbles and an old stone bridge, empty, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 10,
+      "image_generated": false,
+      "media_path": null
+    }
   ],
   "voiceover_generated": false,
   "slides_generated": false,

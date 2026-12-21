@@ -47,12 +47,25 @@
       "scene_id": 1,
       "chapter": "THE HOOK",
       "narration": "In May nineteen twenty-five, a British explorer sent his wife a message from a camp deep in the Brazilian jungle. He said he was heading into unexplored territory. He had told those at home not to send a rescue.",
-      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "visual_type": "MAP",
       "image_prompt": "Wide shot of a dense green jungle river with low mist at dawn, a single canvas tent on the bank",
-      "visual_spec": null,
+      "visual_spec": {
+        "highlight": [
+          "Brazil: Mato Grosso"
+        ],
+        "markers": [
+          {
+            "label": "Dead Horse Camp",
+            "lat": -11.72,
+            "lon": -54.58
+          }
+        ],
+        "route": null
+      },
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 2,
@@ -63,7 +76,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 8,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": "output/documentary_percy_fawcett/PercyFawcett.jpg"
     },
     {
       "scene_id": 3,
@@ -74,7 +88,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 4,
@@ -85,7 +100,8 @@
       "visual_spec": null,
       "archive_query": "Percy Fawcett explorer photograph Royal Geographical Society",
       "duration": 10,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": "output/documentary_percy_fawcett/images (2).jpg"
     },
     {
       "scene_id": 5,
@@ -96,7 +112,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 9,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 6,
@@ -104,10 +121,11 @@
       "narration": "His belief rested partly on a Portuguese document known as Manuscript 512, held in a Brazilian library. It describes the discovery of ruins in the interior in the eighteenth century.",
       "visual_type": "ARCHIVAL_DOCUMENT",
       "image_prompt": "Old yellowed blank manuscript pages bound with string on a wooden desk, candle light",
-      "visual_spec": "",
+      "visual_spec": null,
       "archive_query": "Manuscript 512 Biblioteca Nacional Brasil documento 1753 ruinas",
       "duration": 10,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": "output/documentary_percy_fawcett/images (3).jpg"
     },
     {
       "scene_id": 7,
@@ -144,29 +162,70 @@
       },
       "archive_query": null,
       "duration": 10,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 8,
       "chapter": "WHAT HAPPENED",
       "narration": "In nineteen twenty-five, Fawcett set out from Cuiabá with his son Jack and Raleigh Rimell. They carried supplies and equipment for a long journey into the interior.",
-      "visual_type": "OBJECT",
+      "visual_type": "MAP",
       "image_prompt": "Close-up of canvas packs, rope and a tin pot lined up on dusty ground beside a mule, early morning light",
-      "visual_spec": null,
+      "visual_spec": {
+        "highlight": [
+          "Brazil: Mato Grosso"
+        ],
+        "markers": [
+          {
+            "label": "Cuiabá",
+            "lat": -15.6,
+            "lon": -56.1
+          }
+        ],
+        "route": null
+      },
       "archive_query": null,
       "duration": 9,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 9,
       "chapter": "WHAT HAPPENED",
       "narration": "Fawcett's last dispatch, sent to his wife Nina, is dated from a place called Dead Horse Camp at the end of May nineteen twenty-five. He wrote that they were entering unexplored territory.",
-      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "visual_type": "MAP",
       "image_prompt": "Wide shot of a muddy jungle clearing with a few canvas tents and a smoldering fire, grey dusk",
-      "visual_spec": null,
+      "visual_spec": {
+        "highlight": [
+          "Brazil: Mato Grosso"
+        ],
+        "markers": [
+          {
+            "label": "Cuiabá",
+            "lat": -15.6,
+            "lon": -56.1
+          },
+          {
+            "label": "Dead Horse Camp",
+            "lat": -11.72,
+            "lon": -54.58
+          }
+        ],
+        "route": [
+          [
+            -15.6,
+            -56.1
+          ],
+          [
+            -11.72,
+            -54.58
+          ]
+        ]
+      },
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 10,
@@ -177,18 +236,35 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 8,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 11,
       "chapter": "WHAT HAPPENED",
       "narration": "Months passed, then years. Newspapers followed the story, and the public watched for any sign of the party. Families waited for news. None came.",
-      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "visual_type": "TIMELINE",
       "image_prompt": "Empty old wooden jetty on a brown jungle river at dusk, a single lantern glowing, mist",
-      "visual_spec": null,
+      "visual_spec": {
+        "events": [
+          {
+            "date": "1867",
+            "label": "Fawcett is born"
+          },
+          {
+            "date": "1906",
+            "label": "Begins surveying in South America"
+          },
+          {
+            "date": "1925",
+            "label": "Vanishes in Brazil"
+          }
+        ]
+      },
       "archive_query": null,
       "duration": 8,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 12,
@@ -222,7 +298,8 @@
       },
       "archive_query": null,
       "duration": 9,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 13,
@@ -233,7 +310,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 9,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": "output/documentary_percy_fawcett/percyfawcett-xlarge_trans_NvBQzQNjv4BqRp36Ti1MFCYr8PMuS2fHb17hoDUspm84EYl8tHPMRlk.webp"
     },
     {
       "scene_id": 14,
@@ -244,7 +322,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 10,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 15,
@@ -255,7 +334,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 16,
@@ -266,7 +346,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 8,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 17,
@@ -277,7 +358,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 9,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 18,
@@ -288,7 +370,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 19,
@@ -299,7 +382,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 9,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": "output/documentary_percy_fawcett/8ee7347e0f9c1dad107cd834c49330351324e0a5-700x459.jpg"
     },
     {
       "scene_id": 20,
@@ -310,7 +394,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 21,
@@ -318,10 +403,11 @@
       "narration": "The second is Manuscript 512. It does describe ruins in the interior, but it does not prove that a city existed where Fawcett thought it did.",
       "visual_type": "ARCHIVAL_DOCUMENT",
       "image_prompt": "Old brown blank parchment sheets in a leather folder on a library table, soft lamp light",
-      "visual_spec": "",
+      "visual_spec": null,
       "archive_query": "Manuscript 512 Biblioteca Nacional Brasil documento 1753 ruinas",
       "duration": 9,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 22,
@@ -332,7 +418,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 9,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 23,
@@ -343,18 +430,32 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 10,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 24,
       "chapter": "THE EVIDENCE",
       "narration": "The fifth is what archaeologists have found. Since the two thousands, Michael Heckenberger and others have documented networks of planned settlements, roads and earthworks in the upper Xingu, dated roughly to between one thousand and fifteen hundred AD.",
-      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "visual_type": "MAP",
       "image_prompt": "Aerial view of a long straight earthen causeway and circular clearing in green forest, bright daylight",
-      "visual_spec": null,
+      "visual_spec": {
+        "highlight": [
+          "Brazil: Mato Grosso"
+        ],
+        "markers": [
+          {
+            "label": "Upper Xingu",
+            "lat": -12.2,
+            "lon": -53.2
+          }
+        ],
+        "route": null
+      },
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 25,
@@ -365,7 +466,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 26,
@@ -376,7 +478,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 27,
@@ -387,7 +490,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 28,
@@ -398,7 +502,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 8,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 29,
@@ -409,7 +514,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 30,
@@ -420,7 +526,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 31,
@@ -431,7 +538,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 32,
@@ -442,7 +550,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 33,
@@ -453,7 +562,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 10,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 34,
@@ -464,7 +574,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 35,
@@ -475,7 +586,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 36,
@@ -486,7 +598,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 9,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     }
   ],
   "voiceover_generated": false,

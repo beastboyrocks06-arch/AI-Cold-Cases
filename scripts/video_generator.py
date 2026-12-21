@@ -42,7 +42,7 @@ VIDEO_PRESET = "medium"
 
 MAX_VIDEOS_PER_RUN = 1
 
-CAPTION_FORMAT_MARKER = "; ColdCaseCaptionFormat: steady-karaoke-v7"
+CAPTION_FORMAT_MARKER = "; ColdCaseCaptionFormat: steady-karaoke-v8"
 
 MUSIC_EXTENSIONS = {".mp3", ".wav", ".m4a", ".aac", ".ogg", ".flac"}
 IMAGE_EXTENSIONS = {".jpg", ".jpeg", ".png", ".webp", ".bmp"}
@@ -82,6 +82,34 @@ LANDSCAPE_CAPTION_SHADOW = 2
 # The reference shows plain white text.  Set to True to bring back the
 # coloured karaoke highlight (style["highlight_color"]) on long videos.
 LANDSCAPE_KARAOKE_HIGHLIGHT = False
+
+# ---------------------------------------------------------------------------
+# Portrait Shorts (9:16) layout.  Long-form (16:9) does not use these values.
+# ---------------------------------------------------------------------------
+# media_path cutouts (real photos / PNG cutouts) are scaled UP or DOWN so their
+# width is always this share of the frame: 0.80 => 10% free space on the left
+# and 10% on the right, whatever the source resolution is.
+SHORTS_CUTOUT_WIDTH_RATIO = 0.80
+# Tall images would run off the frame at 80% width, so they are limited by height.
+SHORTS_CUTOUT_MAX_HEIGHT_RATIO = 0.86
+# True  : the AI background drifts (zoom/pan) while the cutout stays put, so the
+#         10% side margins are exact on every frame (same as map and timeline).
+# False : old behaviour, the cutout is baked into the background and drifts with
+#         it (its margins then swing between ~5% and ~10%).
+SHORTS_CUTOUT_STATIC = True
+
+# Timeline card: 5% free space on the left and on the right.
+SHORTS_TIMELINE_WIDTH_RATIO = 0.90
+
+# Captions: big and bold.  Bangers ships no bold face, so libass fakes the weight.
+# These win over whatever an older captions.json says, so no --force is needed.
+SHORTS_CAPTION_BOLD = True
+SHORTS_CAPTION_FONT_SIZE = 180           # ASS size; never rendered smaller than this
+SHORTS_CAPTION_SCALE_Y = 100             # 100 = natural glyph height (85 looked squashed)
+SHORTS_CAPTION_OUTLINE = 10
+SHORTS_CAPTION_SHADOW = 5
+SHORTS_CAPTION_LINE_FACTOR = 0.95        # line pitch = font size * this
+SHORTS_CAPTION_SIDE_MARGIN = 0.05        # a caption line never goes closer than 5% to a side
 
 
 def get_video_dimensions(data):
@@ -281,6 +309,86 @@ def _image_has_transparency(im, min_fraction=0.01):
     return see_through / float(max(1, im.width * im.height)) >= min_fraction
 
 
+def render_cutout_layer(cutout_paths, target_w, target_h, overlay_cfg=None):
+    """
+    Draw every media_path image onto a transparent, frame-sized RGBA layer.
+
+    Portrait Shorts: each image is scaled so it is SHORTS_CUTOUT_WIDTH_RATIO of
+    the frame wide (10% free space left and right), whether the source is tiny or
+    huge, and limited by SHORTS_CUTOUT_MAX_HEIGHT_RATIO when it is very tall.
+    """
+    overlay_cfg = overlay_cfg if isinstance(overlay_cfg, dict) else {}
+    layer = Image.new("RGBA", (target_w, target_h), (0, 0, 0, 0))
+
+    x_anchor = float(overlay_cfg.get("x", 0.50))
+    y_anchor = float(overlay_cfg.get("y", 0.50))
+    x_anchor = max(0.0, min(1.0, x_anchor))
+    y_anchor = max(0.0, min(1.0, y_anchor))
+
+    portrait = target_h > target_w
+    default_max_w = SHORTS_CUTOUT_WIDTH_RATIO if portrait else (0.46 if target_w > target_h else 0.76)
+    default_max_h = SHORTS_CUTOUT_MAX_HEIGHT_RATIO if portrait else 0.84
+    max_w_ratio = float(
+        overlay_cfg.get("max_width_ratio", default_max_w)
+    )
+    max_h_ratio = float(overlay_cfg.get("max_height_ratio", default_max_h))
+    max_w_ratio = max(0.05, min(1.0, max_w_ratio))
+    max_h_ratio = max(0.05, min(1.0, max_h_ratio))
+
+    max_w = int(target_w * max_w_ratio)
+    max_h = int(target_h * max_h_ratio)
+
+    # Each media_path image is composited as a foreground layer.
+    for index, cutout_path in enumerate(cutout_paths):
+        try:
+            cutout = Image.open(cutout_path).convert("RGBA")
+        except Exception as exc:
+            print(f"[MEDIA WARNING] Could not open cutout {cutout_path}: {exc}")
+            continue
+
+        if cutout.width <= 0 or cutout.height <= 0:
+            continue
+
+        if portrait:
+            # Trim empty transparent borders so the visible subject, not the
+            # canvas around it, gets the 80% width.
+            solid_box = cutout.getchannel("A").point(
+                lambda v: 255 if v > 8 else 0
+            ).getbbox()
+            if solid_box and solid_box != (0, 0, cutout.width, cutout.height):
+                cutout = cutout.crop(solid_box)
+
+        scale = min(max_w / cutout.width, max_h / cutout.height)
+        if not portrait:
+            # Long-form keeps the old behaviour: never enlarge a cutout.
+            scale = min(scale, 1.0)
+        new_w = max(1, int(cutout.width * scale))
+        new_h = max(1, int(cutout.height * scale))
+        cutout = cutout.resize(
+            (new_w, new_h), Image.Resampling.LANCZOS
+        )
+
+        # Optional per-image placement list, otherwise use the common anchor.
+        positions = overlay_cfg.get("positions")
+        if isinstance(positions, list) and index < len(positions):
+            pos = positions[index] if isinstance(positions[index], dict) else {}
+            px_anchor = max(0.0, min(1.0, float(pos.get("x", x_anchor))))
+            py_anchor = max(0.0, min(1.0, float(pos.get("y", y_anchor))))
+        else:
+            px_anchor, py_anchor = x_anchor, y_anchor
+
+        px = int(target_w * px_anchor - new_w / 2)
+        py = int(target_h * py_anchor - new_h / 2)
+
+        # Paste on a blank full-size sheet first: clips safely when an anchor puts
+        # part of the cutout outside the frame, then blend it onto the layer.
+        sheet = Image.new("RGBA", (target_w, target_h), (0, 0, 0, 0))
+        sheet.paste(cutout, (px, py))
+        layer = Image.alpha_composite(layer, sheet)
+
+    return layer
+
+
 def compose_scene_background_with_cutouts(
     background_path,
     cutout_paths,
@@ -294,6 +402,12 @@ def compose_scene_background_with_cutouts(
       2. Transparent media_path image(s) as foreground cutouts.
 
     PNG/WebP alpha is preserved. By default, cutouts are centred horizontally and vertically.
+
+    Portrait Shorts (9:16): the background is ALWAYS the AI scene image and every
+    media_path image is a foreground cutout.  Each cutout is scaled (up or down)
+    so it is SHORTS_CUTOUT_WIDTH_RATIO of the frame wide, i.e. 10% free space on
+    the left and right, whatever its source resolution.  Transparent padding of
+    PNG cutouts is trimmed first so the visible subject gets that width.
 
     Long-form (16:9) videos: an opaque media_path photo is the main visual and
     fills the whole frame (see LANDSCAPE_FULL_BLEED_TOLERANCE).  Media with real
@@ -343,54 +457,8 @@ def compose_scene_background_with_cutouts(
     if not cutout_paths:
         return background.convert("RGB")
 
-    x_anchor = float(overlay_cfg.get("x", 0.50))
-    y_anchor = float(overlay_cfg.get("y", 0.50))
-    x_anchor = max(0.0, min(1.0, x_anchor))
-    y_anchor = max(0.0, min(1.0, y_anchor))
-
-    default_max_w = 0.46 if target_w > target_h else 0.76
-    max_w_ratio = float(
-        overlay_cfg.get("max_width_ratio", default_max_w)
-    )
-    max_h_ratio = float(overlay_cfg.get("max_height_ratio", 0.84))
-    max_w_ratio = max(0.05, min(1.0, max_w_ratio))
-    max_h_ratio = max(0.05, min(1.0, max_h_ratio))
-
-    max_w = int(target_w * max_w_ratio)
-    max_h = int(target_h * max_h_ratio)
-
-    # Each media_path image is composited as a foreground layer.
-    for index, cutout_path in enumerate(cutout_paths):
-        try:
-            cutout = Image.open(cutout_path).convert("RGBA")
-        except Exception as exc:
-            print(f"[MEDIA WARNING] Could not open cutout {cutout_path}: {exc}")
-            continue
-
-        if cutout.width <= 0 or cutout.height <= 0:
-            continue
-
-        scale = min(max_w / cutout.width, max_h / cutout.height, 1.0)
-        new_w = max(1, int(cutout.width * scale))
-        new_h = max(1, int(cutout.height * scale))
-        cutout = cutout.resize(
-            (new_w, new_h), Image.Resampling.LANCZOS
-        )
-
-        # Optional per-image placement list, otherwise use the common anchor.
-        positions = overlay_cfg.get("positions")
-        if isinstance(positions, list) and index < len(positions):
-            pos = positions[index] if isinstance(positions[index], dict) else {}
-            px_anchor = max(0.0, min(1.0, float(pos.get("x", x_anchor))))
-            py_anchor = max(0.0, min(1.0, float(pos.get("y", y_anchor))))
-        else:
-            px_anchor, py_anchor = x_anchor, y_anchor
-
-        px = int(target_w * px_anchor - new_w / 2)
-        py = int(target_h * py_anchor - new_h / 2)
-
-        # Clip safely when an anchor places part of the cutout beyond the frame.
-        background.alpha_composite(cutout, (px, py))
+    layer = render_cutout_layer(cutout_paths, target_w, target_h, overlay_cfg)
+    background.alpha_composite(layer)
 
     return background.convert("RGB")
 
@@ -1289,6 +1357,7 @@ def render_scene_segment(
 
     print(f"[MOTION] Scene {scene.get('scene_id', scene_index)}: {motion}")
 
+    static_cutout_layer = None
     if video_media:
         vpath = video_media[0]
         v_dur = get_video_duration(vpath)
@@ -1332,13 +1401,23 @@ def render_scene_segment(
         # Always use the AI-generated scene image as the background, then
         # alpha-composite media_path on top before applying camera motion.
         fallback = get_fallback_scene_image(scene, story_output)
-        composed = compose_scene_background_with_cutouts(
-            background_path=fallback,
-            cutout_paths=image_media,
-            target_w=width,
-            target_h=height,
-            scene=scene,
-        )
+        static_cutout_layer = None
+        if not is_landscape_seg and SHORTS_CUTOUT_STATIC and image_media:
+            # Portrait Shorts: background = AI scene image only.  Cutouts go on
+            # top AFTER the camera motion (see the "cutout" overlay below).
+            composed = fit_image_with_blur_bg(fallback, width, height)
+            overlay_cfg = scene.get("media_overlay")
+            layer = render_cutout_layer(image_media, width, height, overlay_cfg)
+            static_cutout_layer = story_output / f"scene_{int(scene['scene_id']):02d}_cutouts.png"
+            layer.save(static_cutout_layer)
+        else:
+            composed = compose_scene_background_with_cutouts(
+                background_path=fallback,
+                cutout_paths=image_media,
+                target_w=width,
+                target_h=height,
+                scene=scene,
+            )
         composed.save(prep_img)
 
         base_filter = (
@@ -1368,6 +1447,9 @@ def render_scene_segment(
     date_cues = scene.get("date_cues") or []
     place_cues = scene.get("place_cues") or []
     overlays = []
+
+    if static_cutout_layer is not None:
+        overlays.append(("cutout", 0.0, actual_dur, static_cutout_layer))
 
     map_points, _ = _extract_scene_map_data(scene)
     if map_master_path and map_points:
@@ -1411,7 +1493,7 @@ def render_scene_segment(
             overlays.append(("timeline", start_t, end_t, target_x, crop_w, sprite_h, zoom_factor, scroll_sec))
 
     # Map sits lower; timeline sits above it (overlapping top edge); captions render last.
-    z_order = {"map": 0, "timeline": 1}
+    z_order = {"cutout": -1, "map": 0, "timeline": 1}
     overlays.sort(key=lambda item: (z_order.get(item[0], 9), item[1]))
 
     if overlays:
@@ -1424,7 +1506,19 @@ def render_scene_segment(
 
         for item in overlays:
             kind = item[0]
-            if kind == "map":
+            if kind == "cutout":
+                _, _, _, layer_path = item
+                inputs.extend(["-loop", "1", "-i", str(layer_path)])
+                fc.append(f"[{in_idx}:v]format=rgba[cut{in_idx}]")
+                nxt = f"[vov{in_idx}]"
+                fc.append(
+                    f"{cur}[cut{in_idx}]overlay=0:0[vov_tmp{in_idx}],"
+                    f"[vov_tmp{in_idx}]format=yuv420p{nxt}"
+                )
+                cur = nxt
+                in_idx += 1
+
+            elif kind == "map":
                 _, start_t, end_t, scene_map_path = item
 
                 if is_landscape:
@@ -1469,7 +1563,7 @@ def render_scene_segment(
 
                 inputs.extend(["-loop", "1", "-i", str(timeline_sprite_path)])
 
-                card_w = (width - 96) if not is_landscape else int(width * 0.46)
+                card_w = int(width * SHORTS_TIMELINE_WIDTH_RATIO) if not is_landscape else int(width * 0.46)
                 card_w -= card_w % 2
                 card_h = 280 if not is_landscape else 220
                 radius = 28
@@ -1515,20 +1609,47 @@ def render_scene_segment(
                     f"lte(hypot(X-(W-{radius})\\,Y-(H-{radius}))\\,{radius})\\,1))))"
                 )
 
-                fc.append(
-                    f"[{in_idx}:v]crop={win_w}:{sprite_h}:{win_start}:0,"
-                    f"format=rgba,"
-                    f"crop={crop_w}:{sprite_h}:'{rel_start}+({pan_delta})*{ease}':0,"
-                    f"scale={card_w}:{card_h}:force_original_aspect_ratio=decrease:flags=lanczos,"
-                    f"pad={card_w}:{card_h}:(ow-iw)/2:(oh-ih)/2:color=0x0E1016F2,"
-                    f"format=yuva420p,"
-                    f"geq=lum='lum(X,Y)':cb='cb(X,Y)':cr='cr(X,Y)':a='alpha(X,Y)*{r_expr}',"
-                    f"format=rgba,"
-                    f"scale='trunc(iw*({z_expr})/2)*2':'trunc(ih*({z_expr})/2)*2':eval=frame:flags=lanczos,"
-                    f"fade=t=in:st={start_t:.3f}:d={fade_dur:.3f}:alpha=1,"
-                    f"fade=t=out:st={fade_out_start:.3f}:d={fade_dur:.3f}:alpha=1,"
-                    f"format=rgba[tl{in_idx}]"
-                )
+                if is_landscape:
+                    fc.append(
+                        f"[{in_idx}:v]crop={win_w}:{sprite_h}:{win_start}:0,"
+                        f"format=rgba,"
+                        f"crop={crop_w}:{sprite_h}:'{rel_start}+({pan_delta})*{ease}':0,"
+                        f"scale={card_w}:{card_h}:force_original_aspect_ratio=decrease:flags=lanczos,"
+                        f"pad={card_w}:{card_h}:(ow-iw)/2:(oh-ih)/2:color=0x0E1016F2,"
+                        f"format=yuva420p,"
+                        f"geq=lum='lum(X,Y)':cb='cb(X,Y)':cr='cr(X,Y)':a='alpha(X,Y)*{r_expr}',"
+                        f"format=rgba,"
+                        f"scale='trunc(iw*({z_expr})/2)*2':'trunc(ih*({z_expr})/2)*2':eval=frame:flags=lanczos,"
+                        f"fade=t=in:st={start_t:.3f}:d={fade_dur:.3f}:alpha=1,"
+                        f"fade=t=out:st={fade_out_start:.3f}:d={fade_dur:.3f}:alpha=1,"
+                        f"format=rgba[tl{in_idx}]"
+                    )
+                else:
+                    # Portrait: the card is a FIXED 90%-wide box (5% free space on each
+                    # side).  The zoom happens on the content inside the box, so the
+                    # card itself never grows past its side margins.
+                    fc.append(
+                        f"color=c=0x0E1016FF:s={card_w}x{card_h}:r={FPS},format=rgba[tlbg{in_idx}]"
+                    )
+                    fc.append(
+                        f"[{in_idx}:v]crop={win_w}:{sprite_h}:{win_start}:0,"
+                        f"format=rgba,"
+                        f"crop={crop_w}:{sprite_h}:'{rel_start}+({pan_delta})*{ease}':0,"
+                        f"scale={card_w}:{card_h}:force_original_aspect_ratio=decrease:flags=lanczos,"
+                        f"format=rgba,"
+                        f"scale='trunc(iw*({z_expr})/2)*2':'trunc(ih*({z_expr})/2)*2':eval=frame:flags=lanczos"
+                        f"[tlc{in_idx}]"
+                    )
+                    fc.append(
+                        f"[tlbg{in_idx}][tlc{in_idx}]overlay=x='(W-w)/2':y='(H-h)/2':shortest=1:format=auto,"
+                        f"format=rgba,colorchannelmixer=aa=0.949,"
+                        f"format=yuva420p,"
+                        f"geq=lum='lum(X,Y)':cb='cb(X,Y)':cr='cr(X,Y)':a='alpha(X,Y)*{r_expr}',"
+                        f"format=rgba,"
+                        f"fade=t=in:st={start_t:.3f}:d={fade_dur:.3f}:alpha=1,"
+                        f"fade=t=out:st={fade_out_start:.3f}:d={fade_dur:.3f}:alpha=1,"
+                        f"format=rgba[tl{in_idx}]"
+                    )
                 nxt = f"[vov{in_idx}]"
                 fc.append(
                     f"{cur}[tl{in_idx}]overlay="
@@ -1550,6 +1671,9 @@ def render_scene_segment(
         ]
         run_command(cmd)
         ov_out.replace(seg_path)
+
+    if static_cutout_layer is not None and Path(static_cutout_layer).exists():
+        Path(static_cutout_layer).unlink()
 
     return actual_dur
 
@@ -1733,6 +1857,29 @@ def split_words_into_lines(
     pages = [raw_lines[i : i + max_lines] for i in range(0, len(raw_lines), max_lines)]
     return pages
 
+def make_libass_text_measurer(font_filename, font_size):
+    """
+    Return f(text) -> width in px as libass will draw it.  An ASS font size is the
+    line height (ascent + descent), not the em, so measure at the real em.
+    """
+    candidate = FONTS_DIR / font_filename if font_filename else None
+    if candidate is not None and candidate.is_file():
+        try:
+            probe = ImageFont.truetype(str(candidate), size=1000)
+            ascent, descent = probe.getmetrics()
+            em = max(8, int(round(font_size * 1000 / max(1, ascent + descent))))
+            measure_font = ImageFont.truetype(str(candidate), size=em)
+
+            def measure(text):
+                box = measure_font.getbbox(text)
+                return max(1, box[2] - box[0])
+
+            return measure
+        except OSError:
+            pass
+    return lambda text: max(1, int(len(text) * font_size * 0.55))
+
+
 def compute_ass_fingerprint(caption_data, width, height):
     fp = caption_data.get("fingerprint") or compute_fingerprint(caption_data)
     return hashlib.sha256(f"{fp}:{width}x{height}:{CAPTION_FORMAT_MARKER}".encode("utf-8")).hexdigest()[:16]
@@ -1770,7 +1917,7 @@ def generate_ass_file(caption_data, ass_path, width, height):
     font_size = int(round(int(style.get("font_size", 50)) * 1.05))
     bold_flag = -1 if style.get("bold", True) else 0
     italic_flag = -1 if style.get("italic", False) else 0
-    uppercase = bool(style.get("uppercase", width < height))
+    uppercase = True if width < height else bool(style.get("uppercase", False))
     is_landscape = width > height
 
     if is_landscape:
@@ -1785,8 +1932,12 @@ def generate_ass_file(caption_data, ass_path, width, height):
         scale_y = 100
     else:
         alignment, margin_l, margin_r, margin_v = 2, 110, 110, 360
-        outline_width, shadow = max(8, int(style.get("outline_width", 10))), max(4, int(style.get("shadow", 5)))
-        scale_y = 85
+        outline_width = max(SHORTS_CAPTION_OUTLINE, int(style.get("outline_width", 10)))
+        shadow = max(SHORTS_CAPTION_SHADOW, int(style.get("shadow", 5)))
+        scale_y = SHORTS_CAPTION_SCALE_Y
+        font_size = SHORTS_CAPTION_FONT_SIZE
+        if SHORTS_CAPTION_BOLD:
+            bold_flag = -1
 
     base_col = ass_color(style.get("base_color", "#FFFFFF"))
     highlight_col = ass_color(style.get("highlight_color", "#FFD21F"))
@@ -1836,11 +1987,13 @@ def generate_ass_file(caption_data, ass_path, width, height):
             margin_r,
             max_lines=LANDSCAPE_CAPTION_MAX_LINES if is_landscape else 3,
             font_filename=font_filename,
-            match_libass_em=is_landscape,
+            match_libass_em=True,
         )
         if not is_landscape:
-            s_size = int(style.get("font_size", 52))
-            line_step = max(1, int(s_size * 0.96))
+            line_step = max(1, int(font_size * (scale_y / 100.0) * SHORTS_CAPTION_LINE_FACTOR))
+            measure_px = make_libass_text_measurer(font_filename, font_size)
+            # Faux-bold + outline make glyphs a little wider than the plain outline.
+            max_line_px = width * (1.0 - 2 * SHORTS_CAPTION_SIDE_MARGIN) / 1.04
             bottom_line_y = min(height - 260, height - margin_v)
 
             for p_idx, line_groups in enumerate(pages):
@@ -1863,9 +2016,18 @@ def generate_ass_file(caption_data, ass_path, width, height):
                         cursor = we
 
                     line_y = max(160, bottom_line_y - ((line_count - 1 - line_idx) * line_step))
+
+                    # A single very long word could still be wider than the frame:
+                    # shrink only that line so it keeps its side margins.
+                    line_px = measure_px(" ".join(w["text"] for w in line_words))
+                    fit = min(1.0, max_line_px / float(line_px))
+                    fit_tag = ""
+                    if fit < 0.999:
+                        fit_tag = f"\\fscx{max(40, int(100 * fit))}\\fscy{max(40, int(scale_y * fit))}"
+
                     script.append(
                         f"Dialogue: 0,{ass_time(p_start)},{ass_time(p_end)},Caption,,{margin_l},{margin_r},0,,"
-                        f"{{\\an5\\pos({width // 2},{line_y})}}{''.join(parts)}"
+                        f"{{\\an5\\pos({width // 2},{line_y}){fit_tag}}}{''.join(parts)}"
                     )
         else:
             for p_idx, line_groups in enumerate(pages):

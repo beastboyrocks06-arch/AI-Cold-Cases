@@ -5,11 +5,24 @@
   "category": "documentary",
   "aspect_ratio": "16:9",
   "target_duration_minutes": 10,
-  "voice": {"provider": "edge_tts", "name": "en-US-AndrewNeural", "rate": "+5%"},
+  "voice": {
+    "provider": "edge_tts",
+    "name": "en-US-AndrewNeural",
+    "rate": "+5%"
+  },
   "characters": [
-    {"name": "Rudolf Hess", "description": "a man in a brown leather flying jacket and flying cap, seen only from behind or as a silhouette, never shown face-on"},
-    {"name": "The fighter plane", "description": "a vintage twin-engine fighter plane, gray fuselage, two propellers, side view"},
-    {"name": "The Scottish ploughman", "description": "a farmer in a flat cap and rough wool coat, seen only from behind or at a distance, in a green Scottish field"}
+    {
+      "name": "Rudolf Hess",
+      "description": "a man in a brown leather flying jacket and flying cap, seen only from behind or as a silhouette, never shown face-on"
+    },
+    {
+      "name": "The fighter plane",
+      "description": "a vintage twin-engine fighter plane, gray fuselage, two propellers, side view"
+    },
+    {
+      "name": "The Scottish ploughman",
+      "description": "a farmer in a flat cap and rough wool coat, seen only from behind or at a distance, in a green Scottish field"
+    }
   ],
   "research_summary": {
     "mystery_type": "HISTORICAL_MYSTERY",
@@ -40,47 +53,542 @@
     ]
   },
   "scenes": [
-    {"scene_id": 1, "chapter": "THE HOOK", "narration": "Saturday, May tenth, nineteen forty-one. Night falls over the Scottish lowlands. A ploughman hears an aircraft engine cut out, and sees a parachute drifting down into the dark.", "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT", "image_prompt": "A single parachute drifting down through a dark dusk sky over green rolling Scottish hills, small and distant, wide shot.", "visual_spec": null, "archive_query": null, "duration": 14, "image_generated": false},
-    {"scene_id": 2, "chapter": "THE HOOK", "narration": "The man on the end of that parachute wears a Luftwaffe uniform, and gives his name as Hauptmann Alfred Horn. He asks to be taken to a Scottish duke. His real name is Rudolf Hess, deputy to Adolf Hitler.", "visual_type": "HISTORICAL_RECONSTRUCTION", "image_prompt": "A man in a brown leather flying jacket seen from behind, standing alone in a dark field at night, a faint farm light in the distance.", "visual_spec": null, "archive_query": null, "duration": 15, "image_generated": false},
-    {"scene_id": 3, "chapter": "THE HOOK", "narration": "He has flown alone, nearly a thousand miles, in a fighter plane. Why? That question has never had a clean answer, and it has fed theories for decades. This film separates what is documented from what is rumor.", "visual_type": "CINEMATIC_RECONSTRUCTION", "image_prompt": "A vintage twin-engine fighter plane flying low over a dark gray sea at dusk, side view, lone and small.", "visual_spec": null, "archive_query": null, "duration": 15, "image_generated": false},
-
-    {"scene_id": 4, "chapter": "THE BACKGROUND", "narration": "Rudolf Hess had been loyal to Hitler since the nineteen twenties. He helped edit Mein Kampf while Hitler was in prison, and from nineteen thirty-three he served as deputy leader of the Nazi Party.", "visual_type": "HISTORICAL_PHOTOGRAPH", "image_prompt": "A stone prison fortress on a hill under gray sky, non-authentic period-style reconstruction, wide shot.", "visual_spec": null, "archive_query": "Rudolf Hess Hitler Landsberg 1924 photograph", "duration": 14, "image_generated": false},
-    {"scene_id": 5, "chapter": "THE BACKGROUND", "narration": "By spring nineteen forty-one, his influence had faded. Others close to Hitler held more power, and Hitler's attention had turned to the invasion of the Soviet Union, planned for that summer.", "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT", "image_prompt": "A long empty corridor in a large stone building with tall windows and pale light, wide shot, quiet.", "visual_spec": null, "archive_query": null, "duration": 13, "image_generated": false},
-    {"scene_id": 6, "chapter": "THE BACKGROUND", "narration": "Hess believed Britain and Germany should not be at war. He thought a peace agreement was possible if the right people in Britain could be reached, and he thought he could be the one to reach them.", "visual_type": "HISTORICAL_RECONSTRUCTION", "image_prompt": "A lone man in a dark suit seen from behind standing at a tall window, looking out over a city, soft evening light.", "visual_spec": null, "archive_query": null, "duration": 13, "image_generated": false},
-    {"scene_id": 7, "chapter": "THE BACKGROUND", "narration": "In September nineteen forty, Hess's friend Albrecht Haushofer wrote to the Duke of Hamilton suggesting a meeting abroad. British censors intercepted the letter. Hamilton was a Scottish peer and an RAF officer.", "visual_type": "ARCHIVAL_DOCUMENT", "image_prompt": "A blank sheet of aged paper and a closed envelope on a dark desk beside a lamp, warm light, close-up.", "visual_spec": null, "archive_query": "Albrecht Haushofer letter Duke of Hamilton September 1940", "duration": 15, "image_generated": false},
-    {"scene_id": 8, "chapter": "THE BACKGROUND", "narration": "Hess prepared in secret. He practiced flying a Messerschmitt one-ten fighter, and had extra fuel tanks fitted. Earlier attempts that year had been abandoned. Most historians believe Hitler knew nothing of the plan.", "visual_type": "CINEMATIC_RECONSTRUCTION", "image_prompt": "A vintage twin-engine fighter plane parked on a grass airfield at dawn, side view, soft mist, one ground crew silhouette.", "visual_spec": null, "archive_query": null, "duration": 15, "image_generated": false},
-
-    {"scene_id": 9, "chapter": "WHAT HAPPENED", "narration": "At about a quarter to six on the evening of May tenth, Hess took off from Augsburg, alone, and flew toward Scotland. He crossed the North Sea at dusk.", "visual_type": "CINEMATIC_RECONSTRUCTION", "image_prompt": "A vintage twin-engine fighter plane climbing into a pale evening sky above green fields, side view, long shadow.", "visual_spec": null, "archive_query": null, "duration": 11, "image_generated": false},
-    {"scene_id": 10, "chapter": "WHAT HAPPENED", "narration": "Near Glasgow he was running low on fuel. He had hoped to land near the Duke of Hamilton's home, Dungavel House. Instead, at about eleven at night, he decided to bail out.", "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT", "image_prompt": "A night sky over dark Scottish hills with a faint glow on the horizon and low clouds, wide shot, quiet.", "visual_spec": null, "archive_query": null, "duration": 13, "image_generated": false},
-    {"scene_id": 11, "chapter": "WHAT HAPPENED", "narration": "He landed in a field near the village of Eaglesham, with a sprained ankle. A ploughman named David McLean found him, and took him to his cottage. His aircraft had crashed nearby.", "visual_type": "HISTORICAL_RECONSTRUCTION", "image_prompt": "A farmer in a flat cap seen from behind walking across a dark field toward a small cottage with a lit window.", "visual_spec": null, "archive_query": null, "duration": 14, "image_generated": false},
-    {"scene_id": 12, "chapter": "WHAT HAPPENED", "narration": "Local Home Guard took him into custody. He insisted he was Captain Horn, with an urgent message for the Duke of Hamilton. When Hamilton interviewed him, Hess gave his real name.", "visual_type": "HISTORICAL_RECONSTRUCTION", "image_prompt": "Two silhouetted men in uniform seated across a plain wooden table in a dim room, a single lamp between them, medium shot.", "visual_spec": null, "archive_query": null, "duration": 13, "image_generated": false},
-    {"scene_id": 13, "chapter": "WHAT HAPPENED", "narration": "Hess said he had come on a mission of humanity. He proposed peace talks, and claimed Hitler did not know about the flight. According to reports of the meeting, his terms included a free hand for Germany in Europe.", "visual_type": "ARCHIVAL_DOCUMENT", "image_prompt": "A blank aged sheet and a fountain pen on a dark desk beside a brass lamp, close-up, warm light.", "visual_spec": null, "archive_query": "Duke of Hamilton interview Hess report May 1941", "duration": 15, "image_generated": false},
-    {"scene_id": 14, "chapter": "WHAT HAPPENED", "narration": "In Berlin, Hitler was told of the flight by Hess's adjutant. German radio announced that Hess had acted under hallucinations, and had flown without permission. His staff were arrested.", "visual_type": "HISTORICAL_PHOTOGRAPH", "image_prompt": "A radio set with a glowing dial on a wooden table in a dim room, non-authentic period-style reconstruction, close-up.", "visual_spec": null, "archive_query": "German radio announcement Hess flight May 12 1941", "duration": 14, "image_generated": false},
-    {"scene_id": 15, "chapter": "WHAT HAPPENED", "narration": "Britain did not negotiate. Churchill had Hess held as a prisoner of war, and he stayed in British custody for the rest of the war.", "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT", "image_prompt": "A plain brick country house with barred windows and a gravel drive under gray sky, wide shot, still.", "visual_spec": null, "archive_query": null, "duration": 11, "image_generated": false},
-
-    {"scene_id": 16, "chapter": "THE INVESTIGATION", "narration": "British doctors who examined him described a troubled man, and judged him fit to be held as a prisoner of war. Intelligence officers questioned him for weeks, but his offer was never taken up.", "visual_type": "HISTORICAL_RECONSTRUCTION", "image_prompt": "A seated man in plain clothes seen from behind in a bare room with a single window, pale daylight, quiet.", "visual_spec": null, "archive_query": null, "duration": 13, "image_generated": false},
-    {"scene_id": 17, "chapter": "THE INVESTIGATION", "narration": "At Nuremberg in nineteen forty-five and forty-six, Hess was tried as a major war criminal. He had claimed memory loss, then admitted it was a tactic. In nineteen forty-six, he was sentenced to life.", "visual_type": "HISTORICAL_PHOTOGRAPH", "image_prompt": "A large wood-paneled courtroom with rows of empty benches and tall windows, non-authentic period-style reconstruction, wide shot.", "visual_spec": null, "archive_query": "Nuremberg trial 1946 defendants dock photograph", "duration": 14, "image_generated": false},
-    {"scene_id": 18, "chapter": "THE INVESTIGATION", "narration": "He served his sentence in Spandau Prison in Berlin, with six others. One by one they were released. From nineteen sixty-six, Hess was the only prisoner, in a prison built for six hundred, guarded in rotation by four powers.", "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT", "image_prompt": "A tall red brick prison tower and high wall under a gray sky, a bare courtyard in front, wide shot.", "visual_spec": null, "archive_query": null, "duration": 16, "image_generated": false},
-    {"scene_id": 19, "chapter": "THE INVESTIGATION", "narration": "On August seventeenth, nineteen eighty-seven, Hess, aged ninety-three, was found dead in a garden summerhouse in the prison grounds. Officials ruled it a suicide. Spandau was demolished soon afterward.", "visual_type": "CINEMATIC_RECONSTRUCTION", "image_prompt": "A small wooden garden summerhouse in a walled courtyard at dusk, empty, still air, soft gray light.", "visual_spec": null, "archive_query": null, "duration": 14, "image_generated": false},
-    {"scene_id": 20, "chapter": "THE INVESTIGATION", "narration": "Between the flight and his death lay forty-six years in custody. The facts of those years are few, and the gaps between them are where the theories grew.", "visual_type": "TIMELINE", "image_prompt": "A quiet empty prison corridor with pale light from a high window, still, wide shot.", "visual_spec": {"events": [{"date": "1941-05-10", "label": "Hess flies to Scotland"}, {"date": "1941-05-11", "label": "Interviewed by the Duke of Hamilton"}, {"date": "1946", "label": "Sentenced to life at Nuremberg"}, {"date": "1966", "label": "Sole prisoner in Spandau"}, {"date": "1987-08-17", "label": "Found dead, aged 93"}]}, "archive_query": null, "duration": 14, "image_generated": false},
-
-    {"scene_id": 21, "chapter": "THE EVIDENCE", "narration": "The first evidence is the Haushofer letter. It shows the British had a channel into Hess's circle, and knew his friends hoped for contact with Hamilton. It does not show that British intelligence invited Hess to fly.", "visual_type": "ARCHIVAL_DOCUMENT", "image_prompt": "A closed leather folder tied with a ribbon on a dark wooden table, warm lamp light, close-up.", "visual_spec": null, "archive_query": "Haushofer Hamilton letter intercepted 1940 National Archives", "duration": 14, "image_generated": false},
-    {"scene_id": 22, "chapter": "THE EVIDENCE", "narration": "The second evidence is the letter Hess left for Hitler, and the reaction in Berlin. German records show Hitler moved against Hess's staff. They strongly support the view that Hitler did not sanction the flight.", "visual_type": "ARCHIVAL_DOCUMENT", "image_prompt": "A blank folded letter on a dark desk beside an unlit candle, close-up, dim warm light.", "visual_spec": null, "archive_query": "Pintsch Hess letter Hitler Berghof May 1941", "duration": 14, "image_generated": false},
-    {"scene_id": 23, "chapter": "THE EVIDENCE", "narration": "The third is Hamilton's own account of the interview. It describes Hess's proposal and his belief in a peace party in Britain. It cannot tell us what Hess expected to achieve beyond that.", "visual_type": "EVIDENCE_CLOSEUP", "image_prompt": "Extreme close-up of a fountain pen resting on a blank page, soft side light, shallow focus.", "visual_spec": null, "archive_query": null, "duration": 13, "image_generated": false},
-    {"scene_id": 24, "chapter": "THE EVIDENCE", "narration": "The fourth is Hess's conduct at Nuremberg. He admitted faking memory loss, and in his last statement said he regretted nothing. That shows he stood by the flight. It does not explain his motives.", "visual_type": "HISTORICAL_PHOTOGRAPH", "image_prompt": "A lone empty wooden chair in a large stone courtroom with a shaft of light, non-authentic period-style reconstruction.", "visual_spec": null, "archive_query": "Hess final statement Nuremberg 1946", "duration": 14, "image_generated": false},
-    {"scene_id": 25, "chapter": "THE EVIDENCE", "narration": "The last concerns the body. A blood sample taken in the nineteen forties was compared with a living relative in a 2019 study, reportedly finding a match with the Spandau prisoner. It tests identity. It does not address how he died.", "visual_type": "EVIDENCE_CLOSEUP", "image_prompt": "A glass laboratory vial rack with plain clear tubes under cool white light, shallow focus, close-up.", "visual_spec": null, "archive_query": null, "duration": 16, "image_generated": false},
-
-    {"scene_id": 26, "chapter": "THE THEORIES", "narration": "The mainstream view is that Hess acted alone, convinced he could broker peace. Support: Hitler's furious reaction, the arrests of Hess's staff, and Hess's own statements. Weakness: it leaves open how he obtained the aircraft and fuel unchallenged.", "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT", "image_prompt": "A lone airfield at dawn with a single parked fighter plane in the distance and mist over the grass, wide shot.", "visual_spec": null, "archive_query": null, "duration": 16, "image_generated": false},
-    {"scene_id": 27, "chapter": "THE THEORIES", "narration": "A second view says British intelligence lured him. Support: the intercepted letter and the long secrecy of the files. Weakness: no clear document has been produced showing a British plan, and secrecy may reflect embarrassment instead.", "visual_type": "OBJECT", "image_prompt": "A single iron padlock on a heavy wooden door, close-up, soft dim light, shallow focus.", "visual_spec": null, "archive_query": null, "duration": 15, "image_generated": false},
-    {"scene_id": 28, "chapter": "THE THEORIES", "narration": "A third claimed that the prisoner in Spandau was a double. A British surgeon, Hugh Thomas, pushed the idea in a nineteen seventy-nine book. Later identity tests, including the 2019 DNA study, found no support for it.", "visual_type": "HISTORICAL_RECONSTRUCTION", "image_prompt": "A silhouetted man in a gray coat walking alone along a high prison wall, long shadow, seen from behind, wide shot.", "visual_spec": null, "archive_query": null, "duration": 15, "image_generated": false},
-    {"scene_id": 29, "chapter": "THE THEORIES", "narration": "A fourth, held by Hess's family, is that he was murdered in nineteen eighty-seven to stop him speaking. Official findings said suicide. No court has found otherwise, but the long secrecy around Hess's file kept the suspicion alive.", "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT", "image_prompt": "A walled courtyard at dusk with a bare tree and gray stone, empty, quiet, wide shot.", "visual_spec": null, "archive_query": null, "duration": 15, "image_generated": false},
-
-    {"scene_id": 30, "chapter": "WHAT WE KNOW TODAY", "narration": "What is settled: Hess flew alone to Scotland on May tenth, nineteen forty-one, was held for the rest of his life, and died in Spandau in nineteen eighty-seven, officially a suicide.", "visual_type": "COMPARISON_GRAPHIC", "image_prompt": "A calm gray sky over an empty field, still and quiet, wide shot.", "visual_spec": {"items": [{"label": "Flight to Scotland", "value": "May 10, 1941"}, {"label": "Years in custody", "value": "46"}, {"label": "Age at death", "value": "93"}]}, "archive_query": null, "duration": 14, "image_generated": false},
-    {"scene_id": 31, "chapter": "WHAT WE KNOW TODAY", "narration": "What is not settled is what Hess expected from his flight, and how much he understood of Hitler's plans. The surviving files tell only part of the story, and some stayed closed for decades.", "visual_type": "ARCHIVAL_DOCUMENT", "image_prompt": "A tall shelf of closed archive boxes in a quiet reading room, dusk light through a window, wide shot.", "visual_spec": null, "archive_query": "Hess files released National Archives Kew", "duration": 14, "image_generated": false},
-    {"scene_id": 32, "chapter": "WHAT WE KNOW TODAY", "narration": "The man who dreamed of peace had stood beside a regime that made war and genocide. That is not in dispute, and the story of his flight does not change it.", "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT", "image_prompt": "A quiet gray sky above an empty stone courtyard, still air, wide shot, solemn mood.", "visual_spec": null, "archive_query": null, "duration": 12, "image_generated": false},
-
-    {"scene_id": 33, "chapter": "THE CONCLUSION", "narration": "A man took off alone from Germany with a plan he never fully explained, and spent forty-six years in custody without ever explaining it.", "visual_type": "CINEMATIC_RECONSTRUCTION", "image_prompt": "A lone fighter plane as a small dark shape crossing a vast pale evening sky above a gray sea, wide shot.", "visual_spec": null, "archive_query": null, "duration": 11, "image_generated": false},
-    {"scene_id": 34, "chapter": "THE CONCLUSION", "narration": "The facts of the flight are few and firm. The rest is theory, and it deserves to be labeled that way.", "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT", "image_prompt": "A calm Scottish hillside at sunrise with golden light over green fields, empty, wide shot, quiet.", "visual_spec": null, "archive_query": null, "duration": 9, "image_generated": false}
+    {
+      "scene_id": 1,
+      "chapter": "THE HOOK",
+      "narration": "Saturday, May tenth, nineteen forty-one. Night falls over the Scottish lowlands. A ploughman hears an aircraft engine cut out, and sees a parachute drifting down into the dark.",
+      "visual_type": "MAP",
+      "image_prompt": "A single parachute drifting down through a dark dusk sky over green rolling Scottish hills, small and distant, wide shot.",
+      "visual_spec": {
+        "highlight": [
+          "United Kingdom: Scotland"
+        ],
+        "markers": [
+          {
+            "label": "Eaglesham",
+            "lat": 55.74,
+            "lon": -4.27
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 2,
+      "chapter": "THE HOOK",
+      "narration": "The man on the end of that parachute wears a Luftwaffe uniform, and gives his name as Hauptmann Alfred Horn. He asks to be taken to a Scottish duke. His real name is Rudolf Hess, deputy to Adolf Hitler.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A man in a brown leather flying jacket seen from behind, standing alone in a dark field at night, a faint farm light in the distance.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false,
+      "media_path": "output/documentary_hess_flight/Bundesarchiv_Bild_183-1987-0313-507,_Rudolf_Hess_(cropped)(b)(2).jpg"
+    },
+    {
+      "scene_id": 3,
+      "chapter": "THE HOOK",
+      "narration": "He has flown alone, nearly a thousand miles, in a fighter plane. Why? That question has never had a clean answer, and it has fed theories for decades. This film separates what is documented from what is rumor.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "A vintage twin-engine fighter plane flying low over a dark gray sea at dusk, side view, lone and small.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 4,
+      "chapter": "THE BACKGROUND",
+      "narration": "Rudolf Hess had been loyal to Hitler since the nineteen twenties. He helped edit Mein Kampf while Hitler was in prison, and from nineteen thirty-three he served as deputy leader of the Nazi Party.",
+      "visual_type": "HISTORICAL_PHOTOGRAPH",
+      "image_prompt": "A stone prison fortress on a hill under gray sky, non-authentic period-style reconstruction, wide shot.",
+      "visual_spec": null,
+      "archive_query": "Rudolf Hess Hitler Landsberg 1924 photograph",
+      "duration": 14,
+      "image_generated": false,
+      "media_path": "output/documentary_hess_flight/ap_381230042jpg.webp"
+    },
+    {
+      "scene_id": 5,
+      "chapter": "THE BACKGROUND",
+      "narration": "By spring nineteen forty-one, his influence had faded. Others close to Hitler held more power, and Hitler's attention had turned to the invasion of the Soviet Union, planned for that summer.",
+      "visual_type": "TIMELINE",
+      "image_prompt": "A long empty corridor in a large stone building with tall windows and pale light, wide shot, quiet.",
+      "visual_spec": {
+        "events": [
+          {
+            "date": "1933",
+            "label": "Becomes deputy leader"
+          },
+          {
+            "date": "1940-09",
+            "label": "Haushofer writes to Hamilton"
+          },
+          {
+            "date": "1941-05-10",
+            "label": "Flies to Scotland"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 6,
+      "chapter": "THE BACKGROUND",
+      "narration": "Hess believed Britain and Germany should not be at war. He thought a peace agreement was possible if the right people in Britain could be reached, and he thought he could be the one to reach them.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A lone man in a dark suit seen from behind standing at a tall window, looking out over a city, soft evening light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 7,
+      "chapter": "THE BACKGROUND",
+      "narration": "In September nineteen forty, Hess's friend Albrecht Haushofer wrote to the Duke of Hamilton suggesting a meeting abroad. British censors intercepted the letter. Hamilton was a Scottish peer and an RAF officer.",
+      "visual_type": "ARCHIVAL_DOCUMENT",
+      "image_prompt": "A blank sheet of aged paper and a closed envelope on a dark desk beside a lamp, warm light, close-up.",
+      "visual_spec": null,
+      "archive_query": "Albrecht Haushofer letter Duke of Hamilton September 1940",
+      "duration": 15,
+      "image_generated": false,
+      "media_path": "output/documentary_hess_flight/Rudolf_hess.jpg"
+    },
+    {
+      "scene_id": 8,
+      "chapter": "THE BACKGROUND",
+      "narration": "Hess prepared in secret. He practiced flying a Messerschmitt one-ten fighter, and had extra fuel tanks fitted. Earlier attempts that year had been abandoned. Most historians believe Hitler knew nothing of the plan.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "A vintage twin-engine fighter plane parked on a grass airfield at dawn, side view, soft mist, one ground crew silhouette.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 9,
+      "chapter": "WHAT HAPPENED",
+      "narration": "At about a quarter to six on the evening of May tenth, Hess took off from Augsburg, alone, and flew toward Scotland. He crossed the North Sea at dusk.",
+      "visual_type": "MAP",
+      "image_prompt": "A vintage twin-engine fighter plane climbing into a pale evening sky above green fields, side view, long shadow.",
+      "visual_spec": {
+        "highlight": [
+          "United Kingdom: Scotland"
+        ],
+        "markers": [
+          {
+            "label": "Augsburg",
+            "lat": 48.37,
+            "lon": 10.9
+          },
+          {
+            "label": "Eaglesham",
+            "lat": 55.74,
+            "lon": -4.27
+          }
+        ],
+        "route": [
+          [
+            48.37,
+            10.9
+          ],
+          [
+            53.6,
+            6.7
+          ],
+          [
+            55.6,
+            -1.7
+          ],
+          [
+            55.74,
+            -4.27
+          ]
+        ]
+      },
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 10,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Near Glasgow he was running low on fuel. He had hoped to land near the Duke of Hamilton's home, Dungavel House. Instead, at about eleven at night, he decided to bail out.",
+      "visual_type": "MAP",
+      "image_prompt": "A night sky over dark Scottish hills with a faint glow on the horizon and low clouds, wide shot, quiet.",
+      "visual_spec": {
+        "highlight": [
+          "United Kingdom: Scotland"
+        ],
+        "markers": [
+          {
+            "label": "Glasgow",
+            "lat": 55.86,
+            "lon": -4.25
+          },
+          {
+            "label": "Dungavel House",
+            "lat": 55.65,
+            "lon": -4.13
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 11,
+      "chapter": "WHAT HAPPENED",
+      "narration": "He landed in a field near the village of Eaglesham, with a sprained ankle. A ploughman named David McLean found him, and took him to his cottage. His aircraft had crashed nearby.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A farmer in a flat cap seen from behind walking across a dark field toward a small cottage with a lit window.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 12,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Local Home Guard took him into custody. He insisted he was Captain Horn, with an urgent message for the Duke of Hamilton. When Hamilton interviewed him, Hess gave his real name.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "Two silhouetted men in uniform seated across a plain wooden table in a dim room, a single lamp between them, medium shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 13,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Hess said he had come on a mission of humanity. He proposed peace talks, and claimed Hitler did not know about the flight. According to reports of the meeting, his terms included a free hand for Germany in Europe.",
+      "visual_type": "ARCHIVAL_DOCUMENT",
+      "image_prompt": "A blank aged sheet and a fountain pen on a dark desk beside a brass lamp, close-up, warm light.",
+      "visual_spec": null,
+      "archive_query": "Duke of Hamilton interview Hess report May 1941",
+      "duration": 15,
+      "image_generated": false,
+      "media_path": "output/documentary_hess_flight/3602.jpg"
+    },
+    {
+      "scene_id": 14,
+      "chapter": "WHAT HAPPENED",
+      "narration": "In Berlin, Hitler was told of the flight by Hess's adjutant. German radio announced that Hess had acted under hallucinations, and had flown without permission. His staff were arrested.",
+      "visual_type": "HISTORICAL_PHOTOGRAPH",
+      "image_prompt": "A radio set with a glowing dial on a wooden table in a dim room, non-authentic period-style reconstruction, close-up.",
+      "visual_spec": null,
+      "archive_query": "German radio announcement Hess flight May 12 1941",
+      "duration": 14,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 15,
+      "chapter": "WHAT HAPPENED",
+      "narration": "Britain did not negotiate. Churchill had Hess held as a prisoner of war, and he stayed in British custody for the rest of the war.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A plain brick country house with barred windows and a gravel drive under gray sky, wide shot, still.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 16,
+      "chapter": "THE INVESTIGATION",
+      "narration": "British doctors who examined him described a troubled man, and judged him fit to be held as a prisoner of war. Intelligence officers questioned him for weeks, but his offer was never taken up.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A seated man in plain clothes seen from behind in a bare room with a single window, pale daylight, quiet.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 17,
+      "chapter": "THE INVESTIGATION",
+      "narration": "At Nuremberg in nineteen forty-five and forty-six, Hess was tried as a major war criminal. He had claimed memory loss, then admitted it was a tactic. In nineteen forty-six, he was sentenced to life.",
+      "visual_type": "HISTORICAL_PHOTOGRAPH",
+      "image_prompt": "A large wood-paneled courtroom with rows of empty benches and tall windows, non-authentic period-style reconstruction, wide shot.",
+      "visual_spec": null,
+      "archive_query": "Nuremberg trial 1946 defendants dock photograph",
+      "duration": 14,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 18,
+      "chapter": "THE INVESTIGATION",
+      "narration": "He served his sentence in Spandau Prison in Berlin, with six others. One by one they were released. From nineteen sixty-six, Hess was the only prisoner, in a prison built for six hundred, guarded in rotation by four powers.",
+      "visual_type": "MAP",
+      "image_prompt": "A tall red brick prison tower and high wall under a gray sky, a bare courtyard in front, wide shot.",
+      "visual_spec": {
+        "highlight": [
+          "Germany"
+        ],
+        "markers": [
+          {
+            "label": "Spandau Prison, Berlin",
+            "lat": 52.52,
+            "lon": 13.18
+          }
+        ],
+        "route": null
+      },
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 19,
+      "chapter": "THE INVESTIGATION",
+      "narration": "On August seventeenth, nineteen eighty-seven, Hess, aged ninety-three, was found dead in a garden summerhouse in the prison grounds. Officials ruled it a suicide. Spandau was demolished soon afterward.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "A small wooden garden summerhouse in a walled courtyard at dusk, empty, still air, soft gray light.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 20,
+      "chapter": "THE INVESTIGATION",
+      "narration": "Between the flight and his death lay forty-six years in custody. The facts of those years are few, and the gaps between them are where the theories grew.",
+      "visual_type": "TIMELINE",
+      "image_prompt": "A quiet empty prison corridor with pale light from a high window, still, wide shot.",
+      "visual_spec": {
+        "events": [
+          {
+            "date": "1941-05-10",
+            "label": "Hess flies to Scotland"
+          },
+          {
+            "date": "1941-05-11",
+            "label": "Interviewed by the Duke of Hamilton"
+          },
+          {
+            "date": "1946",
+            "label": "Sentenced to life at Nuremberg"
+          },
+          {
+            "date": "1966",
+            "label": "Sole prisoner in Spandau"
+          },
+          {
+            "date": "1987-08-17",
+            "label": "Found dead, aged 93"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 21,
+      "chapter": "THE EVIDENCE",
+      "narration": "The first evidence is the Haushofer letter. It shows the British had a channel into Hess's circle, and knew his friends hoped for contact with Hamilton. It does not show that British intelligence invited Hess to fly.",
+      "visual_type": "ARCHIVAL_DOCUMENT",
+      "image_prompt": "A closed leather folder tied with a ribbon on a dark wooden table, warm lamp light, close-up.",
+      "visual_spec": null,
+      "archive_query": "Haushofer Hamilton letter intercepted 1940 National Archives",
+      "duration": 14,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 22,
+      "chapter": "THE EVIDENCE",
+      "narration": "The second evidence is the letter Hess left for Hitler, and the reaction in Berlin. German records show Hitler moved against Hess's staff. They strongly support the view that Hitler did not sanction the flight.",
+      "visual_type": "ARCHIVAL_DOCUMENT",
+      "image_prompt": "A blank folded letter on a dark desk beside an unlit candle, close-up, dim warm light.",
+      "visual_spec": null,
+      "archive_query": "Pintsch Hess letter Hitler Berghof May 1941",
+      "duration": 14,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 23,
+      "chapter": "THE EVIDENCE",
+      "narration": "The third is Hamilton's own account of the interview. It describes Hess's proposal and his belief in a peace party in Britain. It cannot tell us what Hess expected to achieve beyond that.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "Extreme close-up of a fountain pen resting on a blank page, soft side light, shallow focus.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 13,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 24,
+      "chapter": "THE EVIDENCE",
+      "narration": "The fourth is Hess's conduct at Nuremberg. He admitted faking memory loss, and in his last statement said he regretted nothing. That shows he stood by the flight. It does not explain his motives.",
+      "visual_type": "HISTORICAL_PHOTOGRAPH",
+      "image_prompt": "A lone empty wooden chair in a large stone courtroom with a shaft of light, non-authentic period-style reconstruction.",
+      "visual_spec": null,
+      "archive_query": "Hess final statement Nuremberg 1946",
+      "duration": 14,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 25,
+      "chapter": "THE EVIDENCE",
+      "narration": "The last concerns the body. A blood sample taken in the nineteen forties was compared with a living relative in a 2019 study, reportedly finding a match with the Spandau prisoner. It tests identity. It does not address how he died.",
+      "visual_type": "EVIDENCE_CLOSEUP",
+      "image_prompt": "A glass laboratory vial rack with plain clear tubes under cool white light, shallow focus, close-up.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 26,
+      "chapter": "THE THEORIES",
+      "narration": "The mainstream view is that Hess acted alone, convinced he could broker peace. Support: Hitler's furious reaction, the arrests of Hess's staff, and Hess's own statements. Weakness: it leaves open how he obtained the aircraft and fuel unchallenged.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A lone airfield at dawn with a single parked fighter plane in the distance and mist over the grass, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 16,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 27,
+      "chapter": "THE THEORIES",
+      "narration": "A second view says British intelligence lured him. Support: the intercepted letter and the long secrecy of the files. Weakness: no clear document has been produced showing a British plan, and secrecy may reflect embarrassment instead.",
+      "visual_type": "OBJECT",
+      "image_prompt": "A single iron padlock on a heavy wooden door, close-up, soft dim light, shallow focus.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 28,
+      "chapter": "THE THEORIES",
+      "narration": "A third claimed that the prisoner in Spandau was a double. A British surgeon, Hugh Thomas, pushed the idea in a nineteen seventy-nine book. Later identity tests, including the 2019 DNA study, found no support for it.",
+      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "image_prompt": "A silhouetted man in a gray coat walking alone along a high prison wall, long shadow, seen from behind, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 29,
+      "chapter": "THE THEORIES",
+      "narration": "A fourth, held by Hess's family, is that he was murdered in nineteen eighty-seven to stop him speaking. Official findings said suicide. No court has found otherwise, but the long secrecy around Hess's file kept the suspicion alive.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A walled courtyard at dusk with a bare tree and gray stone, empty, quiet, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 15,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 30,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is settled: Hess flew alone to Scotland on May tenth, nineteen forty-one, was held for the rest of his life, and died in Spandau in nineteen eighty-seven, officially a suicide.",
+      "visual_type": "COMPARISON_GRAPHIC",
+      "image_prompt": "A calm gray sky over an empty field, still and quiet, wide shot.",
+      "visual_spec": {
+        "items": [
+          {
+            "label": "Flight to Scotland",
+            "value": "May 10, 1941"
+          },
+          {
+            "label": "Years in custody",
+            "value": "46"
+          },
+          {
+            "label": "Age at death",
+            "value": "93"
+          }
+        ]
+      },
+      "archive_query": null,
+      "duration": 14,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 31,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "What is not settled is what Hess expected from his flight, and how much he understood of Hitler's plans. The surviving files tell only part of the story, and some stayed closed for decades.",
+      "visual_type": "ARCHIVAL_DOCUMENT",
+      "image_prompt": "A tall shelf of closed archive boxes in a quiet reading room, dusk light through a window, wide shot.",
+      "visual_spec": null,
+      "archive_query": "Hess files released National Archives Kew",
+      "duration": 14,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 32,
+      "chapter": "WHAT WE KNOW TODAY",
+      "narration": "The man who dreamed of peace had stood beside a regime that made war and genocide. That is not in dispute, and the story of his flight does not change it.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A quiet gray sky above an empty stone courtyard, still air, wide shot, solemn mood.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 12,
+      "image_generated": false,
+      "media_path": "output/documentary_hess_flight/_118232925_gettyimages-3091375.jpg.webp"
+    },
+    {
+      "scene_id": 33,
+      "chapter": "THE CONCLUSION",
+      "narration": "A man took off alone from Germany with a plan he never fully explained, and spent forty-six years in custody without ever explaining it.",
+      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "image_prompt": "A lone fighter plane as a small dark shape crossing a vast pale evening sky above a gray sea, wide shot.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 11,
+      "image_generated": false,
+      "media_path": null
+    },
+    {
+      "scene_id": 34,
+      "chapter": "THE CONCLUSION",
+      "narration": "The facts of the flight are few and firm. The rest is theory, and it deserves to be labeled that way.",
+      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "image_prompt": "A calm Scottish hillside at sunrise with golden light over green fields, empty, wide shot, quiet.",
+      "visual_spec": null,
+      "archive_query": null,
+      "duration": 9,
+      "image_generated": false,
+      "media_path": "output/documentary_hess_flight/1705.jpg"
+    }
   ],
   "voiceover_generated": false,
   "slides_generated": false,

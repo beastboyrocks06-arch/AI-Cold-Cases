@@ -47,12 +47,25 @@
       "scene_id": 1,
       "chapter": "THE HOOK",
       "narration": "High in the Indian Himalayas, at around five thousand meters, a small frozen lake lies ringed by human skeletons. Hundreds of people are thought to be scattered in and around it.",
-      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "visual_type": "MAP",
       "image_prompt": "Wide shot of a small dark glacial lake ringed by grey scree and patches of snow, high Himalayan peaks behind, pale bones faintly visible on the shore, cold morning light",
-      "visual_spec": null,
+      "visual_spec": {
+        "highlight": [
+          "India: Uttarakhand"
+        ],
+        "markers": [
+          {
+            "label": "Roopkund",
+            "lat": 30.26,
+            "lon": 79.73
+          }
+        ],
+        "route": null
+      },
       "archive_query": null,
       "duration": 10,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 2,
@@ -63,7 +76,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 9,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": "output/documentary_roopkund_lake/original.jpg"
     },
     {
       "scene_id": 3,
@@ -74,7 +88,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 10,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": "output/documentary_roopkund_lake/Human_Skeletons_in_Roopkund_Lake.jpg"
     },
     {
       "scene_id": 4,
@@ -97,7 +112,8 @@
       },
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 5,
@@ -108,7 +124,8 @@
       "visual_spec": null,
       "archive_query": "Roopkund skeleton lake 1942 discovery photograph",
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 6,
@@ -119,7 +136,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 9,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 7,
@@ -130,7 +148,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 9,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": "output/documentary_roopkund_lake/Roopkund_Lake.jpg"
     },
     {
       "scene_id": 8,
@@ -141,7 +160,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 9,
@@ -152,7 +172,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 7,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 10,
@@ -163,7 +184,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 8,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 11,
@@ -174,7 +196,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 10,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": "output/documentary_roopkund_lake/p09n5pnl.jpg.webp"
     },
     {
       "scene_id": 12,
@@ -200,7 +223,8 @@
       },
       "archive_query": null,
       "duration": 8,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 13,
@@ -211,7 +235,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 14,
@@ -222,7 +247,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 15,
@@ -248,18 +274,38 @@
       },
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 16,
       "chapter": "THE INVESTIGATION",
       "narration": "That alone was surprising. People of Mediterranean ancestry are not expected in the high Himalayas, and no historical record explains why they were there, or how they came to die at this particular lake.",
-      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "visual_type": "MAP",
       "image_prompt": "Wide shot of a narrow rocky mountain pass with a thin trail and drifting mist, grey light",
-      "visual_spec": null,
+      "visual_spec": {
+        "highlight": [
+          "Greece",
+          "India: Uttarakhand"
+        ],
+        "markers": [
+          {
+            "label": "Crete",
+            "lat": 35.24,
+            "lon": 24.9
+          },
+          {
+            "label": "Roopkund",
+            "lat": 30.26,
+            "lon": 79.73
+          }
+        ],
+        "route": null
+      },
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 17,
@@ -281,7 +327,8 @@
       },
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 18,
@@ -292,7 +339,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 9,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 19,
@@ -303,7 +351,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 8,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 20,
@@ -314,7 +363,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 21,
@@ -325,7 +375,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 22,
@@ -336,18 +387,64 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 23,
       "chapter": "THE EVIDENCE",
       "narration": "The fourth is the pilgrim route. The lake lies on the path of the Nanda Devi Raj Jat. That fits the idea that many of the dead were travelers, although the evidence for it is circumstantial.",
-      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "visual_type": "MAP",
       "image_prompt": "Wide shot of a long winding mountain trail climbing toward snowy peaks, tiny figures far away, morning light",
-      "visual_spec": null,
+      "visual_spec": {
+        "highlight": [
+          "India: Uttarakhand"
+        ],
+        "markers": [
+          {
+            "label": "Nauti",
+            "lat": 30.19,
+            "lon": 79.27
+          },
+          {
+            "label": "Wan",
+            "lat": 30.18,
+            "lon": 79.58
+          },
+          {
+            "label": "Bedni Bugyal",
+            "lat": 30.2,
+            "lon": 79.66
+          },
+          {
+            "label": "Roopkund",
+            "lat": 30.26,
+            "lon": 79.73
+          }
+        ],
+        "route": [
+          [
+            30.19,
+            79.27
+          ],
+          [
+            30.18,
+            79.58
+          ],
+          [
+            30.2,
+            79.66
+          ],
+          [
+            30.26,
+            79.73
+          ]
+        ]
+      },
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 24,
@@ -358,7 +455,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 25,
@@ -369,7 +467,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 26,
@@ -380,7 +479,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 27,
@@ -391,7 +491,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 28,
@@ -402,7 +503,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 9,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 29,
@@ -413,7 +515,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 8,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 30,
@@ -424,7 +527,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 31,
@@ -446,7 +550,8 @@
       },
       "archive_query": null,
       "duration": 8,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 32,
@@ -457,7 +562,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 10,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 33,
@@ -468,7 +574,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 9,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 34,
@@ -479,7 +586,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 10,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 35,
@@ -490,7 +598,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 9,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 36,
@@ -501,7 +610,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": "output/documentary_roopkund_lake/roopkund-7539616.webp"
     }
   ],
   "voiceover_generated": false,

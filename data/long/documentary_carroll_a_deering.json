@@ -47,12 +47,30 @@
       "scene_id": 1,
       "chapter": "THE HOOK",
       "narration": "On the last day of January, nineteen twenty-one, the Coast Guard found a five-masted schooner stuck on a shoal off North Carolina. Her sails were set, her decks were empty, and no one was on board.",
-      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "visual_type": "MAP",
       "image_prompt": "Side view of a large five-masted wooden schooner with all sails set, side view stuck on a shoal in rough grey surf, low winter light",
-      "visual_spec": null,
+      "visual_spec": {
+        "highlight": [
+          "United States: North Carolina"
+        ],
+        "markers": [
+          {
+            "label": "Cape Hatteras",
+            "lat": 35.25,
+            "lon": -75.53
+          },
+          {
+            "label": "Diamond Shoals",
+            "lat": 35.15,
+            "lon": -75.4
+          }
+        ],
+        "route": null
+      },
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 2,
@@ -63,7 +81,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": "output/documentary_carroll_a_deering/DeeringNewsClip.jpg"
     },
     {
       "scene_id": 3,
@@ -74,18 +93,32 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 10,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": "output/documentary_carroll_a_deering/carroll-a-deering-wreck.webp"
     },
     {
       "scene_id": 4,
       "chapter": "THE BACKGROUND",
       "narration": "The Deering was built in nineteen nineteen in Bath, Maine, by the G. G. Deering Company, a family shipbuilding firm. She was a big, five-masted schooner, designed to carry cargo along the Atlantic coast.",
-      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "visual_type": "MAP",
       "image_prompt": "Wide shot of a wooden shipyard on a river with tall masts rising from a half-built hull, morning light",
-      "visual_spec": null,
+      "visual_spec": {
+        "highlight": [
+          "United States: Maine"
+        ],
+        "markers": [
+          {
+            "label": "Bath, Maine",
+            "lat": 43.91,
+            "lon": -69.82
+          }
+        ],
+        "route": null
+      },
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 5,
@@ -96,7 +129,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 6,
@@ -107,7 +141,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 7,
@@ -167,18 +202,32 @@
       },
       "archive_query": null,
       "duration": 10,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 8,
       "chapter": "WHAT HAPPENED",
       "narration": "In late January, nineteen twenty-one, the Deering passed the Cape Lookout lightship, off North Carolina. A crewman on deck shouted through a megaphone that the ship had lost both anchors.",
-      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "visual_type": "MAP",
       "image_prompt": "Side view of a large five-masted wooden schooner with all sails set, side view passing a small red lightship in grey seas, wind-blown spray",
-      "visual_spec": null,
+      "visual_spec": {
+        "highlight": [
+          "United States: North Carolina"
+        ],
+        "markers": [
+          {
+            "label": "Cape Lookout lightship",
+            "lat": 34.4,
+            "lon": -76.4
+          }
+        ],
+        "route": null
+      },
       "archive_query": null,
       "duration": 10,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 9,
@@ -189,7 +238,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 10,
@@ -200,18 +250,32 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": "output/documentary_carroll_a_deering/3_ CL lightship.jpg"
     },
     {
       "scene_id": 11,
       "chapter": "WHAT HAPPENED",
       "narration": "On the thirty-first of January, the Deering ran aground on Diamond Shoals. The Coast Guard saw her sails set and her decks deserted, and they could not get a boat out to her until the sea calmed.",
-      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "visual_type": "MAP",
       "image_prompt": "Silhouette of a coast guard crew pulling a small boat through high surf, side view, grey dawn",
-      "visual_spec": null,
+      "visual_spec": {
+        "highlight": [
+          "United States: North Carolina"
+        ],
+        "markers": [
+          {
+            "label": "Diamond Shoals",
+            "lat": 35.15,
+            "lon": -75.4
+          }
+        ],
+        "route": null
+      },
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 12,
@@ -245,7 +309,8 @@
       },
       "archive_query": null,
       "duration": 8,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 13,
@@ -256,7 +321,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 14,
@@ -267,7 +333,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 9,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 15,
@@ -278,7 +345,8 @@
       "visual_spec": null,
       "archive_query": "Carroll A. Deering schooner 1921 investigation Department of Commerce report",
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 16,
@@ -289,7 +357,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 17,
@@ -300,7 +369,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 18,
@@ -311,7 +381,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 19,
@@ -322,18 +393,20 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 10,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 20,
       "chapter": "THE EVIDENCE",
       "narration": "The first piece of evidence is the empty ship. The sails were set, the lifeboats were gone, and no one was on board. That shows that the crew left, but not why or how.",
       "visual_type": "EVIDENCE_CLOSEUP",
-      "image_prompt": "Wide shot of a large five-masted wooden schooner with all sails set, side view with sails set and a deserted deck, grey light, side view",
+      "image_prompt": "Wide shot of a large five-masted wooden schooner with all sails set, side view with sails set and a deserted deck, grey light",
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": "output/documentary_carroll_a_deering/carroll-deering-900x675.jpg"
     },
     {
       "scene_id": 21,
@@ -344,7 +417,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 22,
@@ -355,7 +429,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 23,
@@ -366,7 +441,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 9,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 24,
@@ -377,7 +453,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 10,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 25,
@@ -388,7 +465,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 9,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 26,
@@ -399,7 +477,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 27,
@@ -410,7 +489,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 28,
@@ -421,7 +501,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 29,
@@ -432,7 +513,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 10,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 30,
@@ -443,7 +525,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 10,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 31,
@@ -454,18 +537,35 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 32,
       "chapter": "WHAT WE KNOW TODAY",
       "narration": "What is settled: the Carroll A. Deering was found aground on Diamond Shoals on the thirty-first of January, nineteen twenty-one, with her sails set and no one aboard. Her crew has never been found.",
-      "visual_type": "OBJECT",
+      "visual_type": "TIMELINE",
       "image_prompt": "Close-up of an old tarnished ship's wheel on an empty deck, grey light",
-      "visual_spec": null,
+      "visual_spec": {
+        "events": [
+          {
+            "date": "1921-01",
+            "label": "Passes Cape Lookout"
+          },
+          {
+            "date": "1921-01-31",
+            "label": "Found aground"
+          },
+          {
+            "date": "1921-06",
+            "label": "Bottle note appears"
+          }
+        ]
+      },
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 33,
@@ -476,7 +576,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 10,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 34,
@@ -487,18 +588,20 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 10,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 35,
       "chapter": "THE CONCLUSION",
       "narration": "The Deering was a young ship with a new captain, a troubled mate and a long way to go. She came home alone, and the sea kept everything else.",
       "visual_type": "HISTORICAL_RECONSTRUCTION",
-      "image_prompt": "Silhouette of a large five-masted wooden schooner with all sails set, side view sailing alone at sunset, side view, calm sea",
+      "image_prompt": "Silhouette of a large five-masted wooden schooner with all sails set, side view sailing alone at sunset, calm sea",
       "visual_spec": null,
       "archive_query": null,
       "duration": 10,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 36,
@@ -509,7 +612,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 9,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     }
   ],
   "voiceover_generated": false,

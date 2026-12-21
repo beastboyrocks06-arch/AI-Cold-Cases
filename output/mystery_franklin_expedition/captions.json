@@ -1,79 +1,79 @@
 {
   "video_id": "mystery_franklin_expedition",
-  "width": 1920,
-  "height": 1080,
-  "style_name": "cinematic_documentary",
+  "width": 1080,
+  "height": 1920,
+  "style_name": "streamer_dynamic",
   "font": {
-    "filename": "Lato-Bold.ttf",
-    "path": "D:\\Project\\AI-Cold-Cases\\fonts\\Lato-Bold.ttf"
+    "filename": "Bangers-Regular.ttf",
+    "path": "D:\\Project\\AI-Cold-Cases\\fonts\\Bangers-Regular.ttf"
   },
   "style": {
-    "mode": "long",
-    "base_font_size": 52,
-    "uppercase": false,
-    "base_color": "#F4F4F4",
-    "highlight_color": "#F5D98E",
-    "outline_color": "#0A0C10",
-    "outline_width": 3,
-    "shadow": 2,
-    "bold": false,
+    "mode": "shorts",
+    "base_font_size": 210,
+    "uppercase": true,
+    "base_color": "#FFFFFF",
+    "highlight_color": "#18A0FB",
+    "outline_color": "#000000",
+    "outline_width": 10,
+    "shadow": 5,
+    "bold": true,
     "italic": false,
-    "pop_effect": false,
-    "position": "lower_third",
-    "font_size": 46
+    "pop_effect": true,
+    "position": "lower_center",
+    "font_size": 210
   },
-  "fingerprint": "4054d3a255fcaee2",
-  "caption_count": 22,
+  "fingerprint": "024c971fe86def86",
+  "caption_count": 34,
   "captions": [
     {
       "start": 0.0,
-      "end": 2.285,
-      "text": "One hundred twenty-nine men sailed into the",
+      "end": 1.46,
+      "text": "ONE HUNDRED TWENTY-NINE MEN",
       "words": [
         {
-          "text": "One",
+          "text": "ONE",
           "start": 0.0,
           "end": 0.19
         },
         {
-          "text": "hundred",
+          "text": "HUNDRED",
           "start": 0.19,
           "end": 0.635
         },
         {
-          "text": "twenty-nine",
+          "text": "TWENTY-NINE",
           "start": 0.635,
           "end": 1.269
         },
         {
-          "text": "men",
+          "text": "MEN",
           "start": 1.269,
           "end": 1.46
-        },
-        {
-          "text": "sailed",
-          "start": 1.46,
-          "end": 1.84
-        },
-        {
-          "text": "into",
-          "start": 1.84,
-          "end": 2.094
-        },
-        {
-          "text": "the",
-          "start": 2.094,
-          "end": 2.285
         }
       ]
     },
     {
-      "start": 2.285,
+      "start": 1.46,
       "end": 2.983,
-      "text": "Arctic.",
+      "text": "SAILED INTO THE ARCTIC.",
       "words": [
         {
-          "text": "Arctic.",
+          "text": "SAILED",
+          "start": 1.46,
+          "end": 1.84
+        },
+        {
+          "text": "INTO",
+          "start": 1.84,
+          "end": 2.094
+        },
+        {
+          "text": "THE",
+          "start": 2.094,
+          "end": 2.285
+        },
+        {
+          "text": "ARCTIC.",
           "start": 2.285,
           "end": 2.983
         }
@@ -82,25 +82,25 @@
     {
       "start": 2.983,
       "end": 4.188,
-      "text": "Not one came home.",
+      "text": "NOT ONE CAME HOME.",
       "words": [
         {
-          "text": "Not",
+          "text": "NOT",
           "start": 2.983,
           "end": 3.173
         },
         {
-          "text": "one",
+          "text": "ONE",
           "start": 3.173,
           "end": 3.363
         },
         {
-          "text": "came",
+          "text": "CAME",
           "start": 3.363,
           "end": 3.617
         },
         {
-          "text": "home.",
+          "text": "HOME.",
           "start": 3.617,
           "end": 4.188
         }
@@ -108,78 +108,92 @@
     },
     {
       "start": 4.188,
-      "end": 6.473,
-      "text": "Sir John Franklin left England in eighteen",
+      "end": 5.394,
+      "text": "SIR JOHN FRANKLIN LEFT",
       "words": [
         {
-          "text": "Sir",
+          "text": "SIR",
           "start": 4.188,
           "end": 4.379
         },
         {
-          "text": "John",
+          "text": "JOHN",
           "start": 4.379,
           "end": 4.633
         },
         {
-          "text": "Franklin",
+          "text": "FRANKLIN",
           "start": 4.633,
           "end": 5.14
         },
         {
-          "text": "left",
+          "text": "LEFT",
           "start": 5.14,
           "end": 5.394
-        },
-        {
-          "text": "England",
-          "start": 5.394,
-          "end": 5.838
-        },
-        {
-          "text": "in",
-          "start": 5.838,
-          "end": 5.965
-        },
-        {
-          "text": "eighteen",
-          "start": 5.965,
-          "end": 6.473
         }
       ]
     },
     {
-      "start": 6.473,
-      "end": 9.456,
-      "text": "forty-five, searching for the Northwest Passage.",
+      "start": 5.394,
+      "end": 7.171,
+      "text": "ENGLAND IN EIGHTEEN FORTY-FIVE,",
       "words": [
         {
-          "text": "forty-five,",
-          "start": 6.473,
-          "end": 7.171
+          "text": "ENGLAND",
+          "start": 5.394,
+          "end": 5.838
         },
         {
-          "text": "searching",
+          "text": "IN",
+          "start": 5.838,
+          "end": 5.965
+        },
+        {
+          "text": "EIGHTEEN",
+          "start": 5.965,
+          "end": 6.473
+        },
+        {
+          "text": "FORTY-FIVE,",
+          "start": 6.473,
+          "end": 7.171
+        }
+      ]
+    },
+    {
+      "start": 7.171,
+      "end": 8.694,
+      "text": "SEARCHING FOR THE NORTHWEST",
+      "words": [
+        {
+          "text": "SEARCHING",
           "start": 7.171,
           "end": 7.742
         },
         {
-          "text": "for",
+          "text": "FOR",
           "start": 7.742,
           "end": 7.933
         },
         {
-          "text": "the",
+          "text": "THE",
           "start": 7.933,
           "end": 8.123
         },
         {
-          "text": "Northwest",
+          "text": "NORTHWEST",
           "start": 8.123,
           "end": 8.694
-        },
+        }
+      ]
+    },
+    {
+      "start": 8.694,
+      "end": 9.456,
+      "text": "PASSAGE.",
+      "words": [
         {
-          "text": "Passage.",
+          "text": "PASSAGE.",
           "start": 8.694,
           "end": 9.456
         }
@@ -187,63 +201,70 @@
     },
     {
       "start": 9.456,
-      "end": 11.867,
-      "text": "His ships, Erebus and Terror, carried food",
+      "end": 10.661,
+      "text": "HIS SHIPS, EREBUS AND",
       "words": [
         {
-          "text": "His",
+          "text": "HIS",
           "start": 9.456,
           "end": 9.646
         },
         {
-          "text": "ships,",
+          "text": "SHIPS,",
           "start": 9.646,
           "end": 10.09
         },
         {
-          "text": "Erebus",
+          "text": "EREBUS",
           "start": 10.09,
           "end": 10.471
         },
         {
-          "text": "and",
+          "text": "AND",
           "start": 10.471,
           "end": 10.661
-        },
-        {
-          "text": "Terror,",
-          "start": 10.661,
-          "end": 11.169
-        },
-        {
-          "text": "carried",
-          "start": 11.169,
-          "end": 11.613
-        },
-        {
-          "text": "food",
-          "start": 11.613,
-          "end": 11.867
         }
       ]
     },
     {
-      "start": 11.867,
-      "end": 13.009,
-      "text": "for three years.",
+      "start": 10.661,
+      "end": 12.058,
+      "text": "TERROR, CARRIED FOOD FOR",
       "words": [
         {
-          "text": "for",
-          "start": 11.867,
-          "end": 12.058
+          "text": "TERROR,",
+          "start": 10.661,
+          "end": 11.169
         },
         {
-          "text": "three",
+          "text": "CARRIED",
+          "start": 11.169,
+          "end": 11.613
+        },
+        {
+          "text": "FOOD",
+          "start": 11.613,
+          "end": 11.867
+        },
+        {
+          "text": "FOR",
+          "start": 11.867,
+          "end": 12.058
+        }
+      ]
+    },
+    {
+      "start": 12.058,
+      "end": 13.009,
+      "text": "THREE YEARS.",
+      "words": [
+        {
+          "text": "THREE",
           "start": 12.058,
           "end": 12.375
         },
         {
-          "text": "years.",
+          "text": "YEARS.",
           "start": 12.375,
           "end": 13.009
         }
@@ -251,58 +272,65 @@
     },
     {
       "start": 13.009,
-      "end": 14.786,
-      "text": "Two whalers saw them in Baffin Bay",
+      "end": 14.088,
+      "text": "TWO WHALERS SAW THEM",
       "words": [
         {
-          "text": "Two",
+          "text": "TWO",
           "start": 13.009,
           "end": 13.2
         },
         {
-          "text": "whalers",
+          "text": "WHALERS",
           "start": 13.2,
           "end": 13.644
         },
         {
-          "text": "saw",
+          "text": "SAW",
           "start": 13.644,
           "end": 13.834
         },
         {
-          "text": "them",
+          "text": "THEM",
           "start": 13.834,
           "end": 14.088
-        },
-        {
-          "text": "in",
-          "start": 14.088,
-          "end": 14.215
-        },
-        {
-          "text": "Baffin",
-          "start": 14.215,
-          "end": 14.596
-        },
-        {
-          "text": "Bay",
-          "start": 14.596,
-          "end": 14.786
         }
       ]
     },
     {
-      "start": 14.786,
-      "end": 15.484,
-      "text": "in July.",
+      "start": 14.088,
+      "end": 14.913,
+      "text": "IN BAFFIN BAY IN",
       "words": [
         {
-          "text": "in",
-          "start": 14.786,
-          "end": 14.913
+          "text": "IN",
+          "start": 14.088,
+          "end": 14.215
         },
         {
-          "text": "July.",
+          "text": "BAFFIN",
+          "start": 14.215,
+          "end": 14.596
+        },
+        {
+          "text": "BAY",
+          "start": 14.596,
+          "end": 14.786
+        },
+        {
+          "text": "IN",
+          "start": 14.786,
+          "end": 14.913
+        }
+      ]
+    },
+    {
+      "start": 14.913,
+      "end": 15.484,
+      "text": "JULY.",
+      "words": [
+        {
+          "text": "JULY.",
           "start": 14.913,
           "end": 15.484
         }
@@ -310,36 +338,43 @@
     },
     {
       "start": 15.484,
-      "end": 17.452,
-      "text": "No European ever saw them again.",
+      "end": 16.563,
+      "text": "NO EUROPEAN EVER SAW",
       "words": [
         {
-          "text": "No",
+          "text": "NO",
           "start": 15.484,
           "end": 15.611
         },
         {
-          "text": "European",
+          "text": "EUROPEAN",
           "start": 15.611,
           "end": 16.119
         },
         {
-          "text": "ever",
+          "text": "EVER",
           "start": 16.119,
           "end": 16.373
         },
         {
-          "text": "saw",
+          "text": "SAW",
           "start": 16.373,
           "end": 16.563
-        },
+        }
+      ]
+    },
+    {
+      "start": 16.563,
+      "end": 17.452,
+      "text": "THEM AGAIN.",
+      "words": [
         {
-          "text": "them",
+          "text": "THEM",
           "start": 16.563,
           "end": 16.817
         },
         {
-          "text": "again.",
+          "text": "AGAIN.",
           "start": 16.817,
           "end": 17.452
         }
@@ -347,83 +382,97 @@
     },
     {
       "start": 17.452,
-      "end": 19.609,
-      "text": "Years later, searchers found a note in",
+      "end": 19.102,
+      "text": "YEARS LATER, SEARCHERS FOUND",
       "words": [
         {
-          "text": "Years",
+          "text": "YEARS",
           "start": 17.452,
           "end": 17.769
         },
         {
-          "text": "later,",
+          "text": "LATER,",
           "start": 17.769,
           "end": 18.213
         },
         {
-          "text": "searchers",
+          "text": "SEARCHERS",
           "start": 18.213,
           "end": 18.784
         },
         {
-          "text": "found",
+          "text": "FOUND",
           "start": 18.784,
           "end": 19.102
-        },
-        {
-          "text": "a",
-          "start": 19.102,
-          "end": 19.229
-        },
-        {
-          "text": "note",
-          "start": 19.229,
-          "end": 19.482
-        },
-        {
-          "text": "in",
-          "start": 19.482,
-          "end": 19.609
         }
       ]
     },
     {
-      "start": 19.609,
-      "end": 21.894,
-      "text": "a stone cairn on King William Island.",
+      "start": 19.102,
+      "end": 19.736,
+      "text": "A NOTE IN A",
       "words": [
         {
-          "text": "a",
-          "start": 19.609,
-          "end": 19.736
+          "text": "A",
+          "start": 19.102,
+          "end": 19.229
         },
         {
-          "text": "stone",
+          "text": "NOTE",
+          "start": 19.229,
+          "end": 19.482
+        },
+        {
+          "text": "IN",
+          "start": 19.482,
+          "end": 19.609
+        },
+        {
+          "text": "A",
+          "start": 19.609,
+          "end": 19.736
+        }
+      ]
+    },
+    {
+      "start": 19.736,
+      "end": 20.752,
+      "text": "STONE CAIRN ON KING",
+      "words": [
+        {
+          "text": "STONE",
           "start": 19.736,
           "end": 20.054
         },
         {
-          "text": "cairn",
+          "text": "CAIRN",
           "start": 20.054,
           "end": 20.371
         },
         {
-          "text": "on",
+          "text": "ON",
           "start": 20.371,
           "end": 20.498
         },
         {
-          "text": "King",
+          "text": "KING",
           "start": 20.498,
           "end": 20.752
-        },
+        }
+      ]
+    },
+    {
+      "start": 20.752,
+      "end": 21.894,
+      "text": "WILLIAM ISLAND.",
+      "words": [
         {
-          "text": "William",
+          "text": "WILLIAM",
           "start": 20.752,
           "end": 21.196
         },
         {
-          "text": "Island.",
+          "text": "ISLAND.",
           "start": 21.196,
           "end": 21.894
         }
@@ -431,95 +480,102 @@
     },
     {
       "start": 21.894,
-      "end": 23.861,
-      "text": "It said Franklin had died in eighteen",
+      "end": 22.973,
+      "text": "IT SAID FRANKLIN HAD",
       "words": [
         {
-          "text": "It",
+          "text": "IT",
           "start": 21.894,
           "end": 22.021
         },
         {
-          "text": "said",
+          "text": "SAID",
           "start": 22.021,
           "end": 22.275
         },
         {
-          "text": "Franklin",
+          "text": "FRANKLIN",
           "start": 22.275,
           "end": 22.782
         },
         {
-          "text": "had",
+          "text": "HAD",
           "start": 22.782,
           "end": 22.973
-        },
+        }
+      ]
+    },
+    {
+      "start": 22.973,
+      "end": 24.623,
+      "text": "DIED IN EIGHTEEN FORTY-SEVEN,",
+      "words": [
         {
-          "text": "died",
+          "text": "DIED",
           "start": 22.973,
           "end": 23.227
         },
         {
-          "text": "in",
+          "text": "IN",
           "start": 23.227,
           "end": 23.354
         },
         {
-          "text": "eighteen",
+          "text": "EIGHTEEN",
           "start": 23.354,
           "end": 23.861
+        },
+        {
+          "text": "FORTY-SEVEN,",
+          "start": 23.861,
+          "end": 24.623
         }
       ]
     },
     {
-      "start": 23.861,
-      "end": 26.336,
-      "text": "forty-seven, and the crews had abandoned both",
+      "start": 24.623,
+      "end": 25.511,
+      "text": "AND THE CREWS HAD",
       "words": [
         {
-          "text": "forty-seven,",
-          "start": 23.861,
-          "end": 24.623
-        },
-        {
-          "text": "and",
+          "text": "AND",
           "start": 24.623,
           "end": 24.813
         },
         {
-          "text": "the",
+          "text": "THE",
           "start": 24.813,
           "end": 25.004
         },
         {
-          "text": "crews",
+          "text": "CREWS",
           "start": 25.004,
           "end": 25.321
         },
         {
-          "text": "had",
+          "text": "HAD",
           "start": 25.321,
           "end": 25.511
-        },
-        {
-          "text": "abandoned",
-          "start": 25.511,
-          "end": 26.082
-        },
-        {
-          "text": "both",
-          "start": 26.082,
-          "end": 26.336
         }
       ]
     },
     {
-      "start": 26.336,
+      "start": 25.511,
       "end": 26.971,
-      "text": "ships.",
+      "text": "ABANDONED BOTH SHIPS.",
       "words": [
         {
-          "text": "ships.",
+          "text": "ABANDONED",
+          "start": 25.511,
+          "end": 26.082
+        },
+        {
+          "text": "BOTH",
+          "start": 26.082,
+          "end": 26.336
+        },
+        {
+          "text": "SHIPS.",
           "start": 26.336,
           "end": 26.971
         }
@@ -527,63 +583,70 @@
     },
     {
       "start": 26.971,
-      "end": 29.827,
-      "text": "Inuit accounts described starving men walking south",
+      "end": 28.875,
+      "text": "INUIT ACCOUNTS DESCRIBED STARVING",
       "words": [
         {
-          "text": "Inuit",
+          "text": "INUIT",
           "start": 26.971,
           "end": 27.288
         },
         {
-          "text": "accounts",
+          "text": "ACCOUNTS",
           "start": 27.288,
           "end": 27.796
         },
         {
-          "text": "described",
+          "text": "DESCRIBED",
           "start": 27.796,
           "end": 28.367
         },
         {
-          "text": "starving",
+          "text": "STARVING",
           "start": 28.367,
           "end": 28.875
-        },
-        {
-          "text": "men",
-          "start": 28.875,
-          "end": 29.065
-        },
-        {
-          "text": "walking",
-          "start": 29.065,
-          "end": 29.509
-        },
-        {
-          "text": "south",
-          "start": 29.509,
-          "end": 29.827
         }
       ]
     },
     {
-      "start": 29.827,
-      "end": 30.905,
-      "text": "across the ice.",
+      "start": 28.875,
+      "end": 30.207,
+      "text": "MEN WALKING SOUTH ACROSS",
       "words": [
         {
-          "text": "across",
-          "start": 29.827,
-          "end": 30.207
+          "text": "MEN",
+          "start": 28.875,
+          "end": 29.065
         },
         {
-          "text": "the",
+          "text": "WALKING",
+          "start": 29.065,
+          "end": 29.509
+        },
+        {
+          "text": "SOUTH",
+          "start": 29.509,
+          "end": 29.827
+        },
+        {
+          "text": "ACROSS",
+          "start": 29.827,
+          "end": 30.207
+        }
+      ]
+    },
+    {
+      "start": 30.207,
+      "end": 30.905,
+      "text": "THE ICE.",
+      "words": [
+        {
+          "text": "THE",
           "start": 30.207,
           "end": 30.398
         },
         {
-          "text": "ice.",
+          "text": "ICE.",
           "start": 30.398,
           "end": 30.905
         }
@@ -591,100 +654,107 @@
     },
     {
       "start": 30.905,
-      "end": 33.19,
-      "text": "Divers found Erebus in twenty fourteen and",
+      "end": 32.111,
+      "text": "DIVERS FOUND EREBUS IN",
       "words": [
         {
-          "text": "Divers",
+          "text": "DIVERS",
           "start": 30.905,
           "end": 31.286
         },
         {
-          "text": "found",
+          "text": "FOUND",
           "start": 31.286,
           "end": 31.603
         },
         {
-          "text": "Erebus",
+          "text": "EREBUS",
           "start": 31.603,
           "end": 31.984
         },
         {
-          "text": "in",
+          "text": "IN",
           "start": 31.984,
           "end": 32.111
-        },
+        }
+      ]
+    },
+    {
+      "start": 32.111,
+      "end": 33.571,
+      "text": "TWENTY FOURTEEN AND TERROR",
+      "words": [
         {
-          "text": "twenty",
+          "text": "TWENTY",
           "start": 32.111,
           "end": 32.492
         },
         {
-          "text": "fourteen",
+          "text": "FOURTEEN",
           "start": 32.492,
           "end": 33.0
         },
         {
-          "text": "and",
+          "text": "AND",
           "start": 33.0,
           "end": 33.19
+        },
+        {
+          "text": "TERROR",
+          "start": 33.19,
+          "end": 33.571
         }
       ]
     },
     {
-      "start": 33.19,
-      "end": 35.602,
-      "text": "Terror in twenty sixteen, both preserved on",
+      "start": 33.571,
+      "end": 34.903,
+      "text": "IN TWENTY SIXTEEN, BOTH",
       "words": [
         {
-          "text": "Terror",
-          "start": 33.19,
-          "end": 33.571
-        },
-        {
-          "text": "in",
+          "text": "IN",
           "start": 33.571,
           "end": 33.698
         },
         {
-          "text": "twenty",
+          "text": "TWENTY",
           "start": 33.698,
           "end": 34.078
         },
         {
-          "text": "sixteen,",
+          "text": "SIXTEEN,",
           "start": 34.078,
           "end": 34.65
         },
         {
-          "text": "both",
+          "text": "BOTH",
           "start": 34.65,
           "end": 34.903
-        },
-        {
-          "text": "preserved",
-          "start": 34.903,
-          "end": 35.475
-        },
-        {
-          "text": "on",
-          "start": 35.475,
-          "end": 35.602
         }
       ]
     },
     {
-      "start": 35.602,
+      "start": 34.903,
       "end": 36.49,
-      "text": "the seabed.",
+      "text": "PRESERVED ON THE SEABED.",
       "words": [
         {
-          "text": "the",
+          "text": "PRESERVED",
+          "start": 34.903,
+          "end": 35.475
+        },
+        {
+          "text": "ON",
+          "start": 35.475,
+          "end": 35.602
+        },
+        {
+          "text": "THE",
           "start": 35.602,
           "end": 35.792
         },
         {
-          "text": "seabed.",
+          "text": "SEABED.",
           "start": 35.792,
           "end": 36.49
         }
@@ -692,78 +762,92 @@
     },
     {
       "start": 36.49,
-      "end": 38.457,
-      "text": "Why the ships were deserted, and how",
+      "end": 37.442,
+      "text": "WHY THE SHIPS WERE",
       "words": [
         {
-          "text": "Why",
+          "text": "WHY",
           "start": 36.49,
           "end": 36.68
         },
         {
-          "text": "the",
+          "text": "THE",
           "start": 36.68,
           "end": 36.871
         },
         {
-          "text": "ships",
+          "text": "SHIPS",
           "start": 36.871,
           "end": 37.188
         },
         {
-          "text": "were",
+          "text": "WERE",
           "start": 37.188,
           "end": 37.442
-        },
-        {
-          "text": "deserted,",
-          "start": 37.442,
-          "end": 38.076
-        },
-        {
-          "text": "and",
-          "start": 38.076,
-          "end": 38.267
-        },
-        {
-          "text": "how",
-          "start": 38.267,
-          "end": 38.457
         }
       ]
     },
     {
-      "start": 38.457,
-      "end": 40.488,
-      "text": "each man died, is still debated.",
+      "start": 37.442,
+      "end": 38.711,
+      "text": "DESERTED, AND HOW EACH",
       "words": [
         {
-          "text": "each",
-          "start": 38.457,
-          "end": 38.711
+          "text": "DESERTED,",
+          "start": 37.442,
+          "end": 38.076
         },
         {
-          "text": "man",
+          "text": "AND",
+          "start": 38.076,
+          "end": 38.267
+        },
+        {
+          "text": "HOW",
+          "start": 38.267,
+          "end": 38.457
+        },
+        {
+          "text": "EACH",
+          "start": 38.457,
+          "end": 38.711
+        }
+      ]
+    },
+    {
+      "start": 38.711,
+      "end": 39.726,
+      "text": "MAN DIED, IS STILL",
+      "words": [
+        {
+          "text": "MAN",
           "start": 38.711,
           "end": 38.901
         },
         {
-          "text": "died,",
+          "text": "DIED,",
           "start": 38.901,
           "end": 39.282
         },
         {
-          "text": "is",
+          "text": "IS",
           "start": 39.282,
           "end": 39.409
         },
         {
-          "text": "still",
+          "text": "STILL",
           "start": 39.409,
           "end": 39.726
-        },
+        }
+      ]
+    },
+    {
+      "start": 39.726,
+      "end": 40.488,
+      "text": "DEBATED.",
+      "words": [
         {
-          "text": "debated.",
+          "text": "DEBATED.",
           "start": 39.726,
           "end": 40.488
         }

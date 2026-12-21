@@ -53,7 +53,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": "output/documentary_franklin_expedition/Durand-brager-453.png"
     },
     {
       "scene_id": 2,
@@ -64,7 +65,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 3,
@@ -75,7 +77,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 9,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": "output/documentary_franklin_expedition/John_Franklin_1845.JPG"
     },
     {
       "scene_id": 4,
@@ -86,7 +89,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 5,
@@ -97,7 +101,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 6,
@@ -108,7 +113,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 10,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 7,
@@ -145,7 +151,8 @@
       },
       "archive_query": null,
       "duration": 10,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 8,
@@ -156,40 +163,87 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 8,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 9,
       "chapter": "WHAT HAPPENED",
       "narration": "Lady Jane Franklin, John Franklin's wife, pressed the government to keep searching, and funded some of the expeditions herself. Over the following decade, many ships and sledge parties combed the Arctic coast.",
-      "visual_type": "HISTORICAL_RECONSTRUCTION",
+      "visual_type": "TIMELINE",
       "image_prompt": "Over-the-shoulder shot of a woman in a dark Victorian dress at a window, looking out at a grey harbor, soft light",
-      "visual_spec": null,
+      "visual_spec": {
+        "events": [
+          {
+            "date": "1848",
+            "label": "Searches begin"
+          },
+          {
+            "date": "1850",
+            "label": "Beechey graves found"
+          },
+          {
+            "date": "1854",
+            "label": "Rae hears Inuit accounts"
+          },
+          {
+            "date": "1859",
+            "label": "Victory Point note found"
+          }
+        ]
+      },
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 10,
       "chapter": "WHAT HAPPENED",
       "narration": "In eighteen fifty, searchers found the expedition's first winter camp on Beechey Island. There were three graves, belonging to crewmen who had died in the winter of eighteen forty-five to eighteen forty-six.",
-      "visual_type": "EVIDENCE_CLOSEUP",
+      "visual_type": "MAP",
       "image_prompt": "Three simple wooden grave markers on a gravel shore, snow in the cracks, low grey light, wide shot",
-      "visual_spec": null,
+      "visual_spec": {
+        "highlight": [
+          "Canada: Nunavut"
+        ],
+        "markers": [
+          {
+            "label": "Beechey Island",
+            "lat": 74.72,
+            "lon": -91.85
+          }
+        ],
+        "route": null
+      },
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 11,
       "chapter": "WHAT HAPPENED",
       "narration": "In eighteen fifty-nine, a search led by Francis Leopold McClintock found a note in a stone cairn at Victory Point on King William Island. It told the expedition's story in two messages.",
-      "visual_type": "OBJECT",
+      "visual_type": "MAP",
       "image_prompt": "Close-up of a small rusted metal canister half hidden between grey stones on a frozen beach, snow dust",
-      "visual_spec": null,
+      "visual_spec": {
+        "highlight": [
+          "Canada: Nunavut"
+        ],
+        "markers": [
+          {
+            "label": "Victory Point",
+            "lat": 69.62,
+            "lon": -98.4
+          }
+        ],
+        "route": null
+      },
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 12,
@@ -223,18 +277,46 @@
       },
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 13,
       "chapter": "WHAT HAPPENED",
       "narration": "The note said the survivors planned to walk south toward the Back River. Over the following years, the ships and the men would be found only in pieces: bones, relics and Inuit accounts.",
-      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "visual_type": "MAP",
       "image_prompt": "Line of dark distant figures dragging a wooden boat across a snowfield under a heavy grey sky, wide shot",
-      "visual_spec": null,
+      "visual_spec": {
+        "highlight": [
+          "Canada: Nunavut"
+        ],
+        "markers": [
+          {
+            "label": "Victory Point",
+            "lat": 69.62,
+            "lon": -98.4
+          },
+          {
+            "label": "Back River",
+            "lat": 67.1,
+            "lon": -95.3
+          }
+        ],
+        "route": [
+          [
+            69.62,
+            -98.4
+          ],
+          [
+            67.1,
+            -95.3
+          ]
+        ]
+      },
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 14,
@@ -245,7 +327,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 15,
@@ -256,7 +339,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 9,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": "output/documentary_franklin_expedition/Erebus-Terror-ships-trapped-ice-Sir-John-Franklin-arctic-expedition.webp"
     },
     {
       "scene_id": 16,
@@ -267,7 +351,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 9,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": "output/documentary_franklin_expedition/default.jpg"
     },
     {
       "scene_id": 17,
@@ -278,7 +363,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 18,
@@ -289,7 +375,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 9,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 19,
@@ -300,7 +387,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 10,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 20,
@@ -311,7 +399,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 15,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 21,
@@ -322,7 +411,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 10,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 22,
@@ -333,7 +423,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 9,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 23,
@@ -344,7 +435,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 24,
@@ -359,20 +451,21 @@
         "markers": [
           {
             "label": "Erebus found (2014)",
-            "lat": 68.23,
-            "lon": -98.8
+            "lat": 68.25,
+            "lon": -98.88
           },
           {
             "label": "Terror found (2016)",
-            "lat": 68.1,
-            "lon": -96.9
+            "lat": 68.9,
+            "lon": -98.93
           }
         ],
         "route": null
       },
       "archive_query": null,
       "duration": 10,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 25,
@@ -383,7 +476,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 26,
@@ -394,7 +488,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 27,
@@ -405,7 +500,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 28,
@@ -416,7 +512,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 29,
@@ -427,7 +524,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 30,
@@ -438,7 +536,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 7,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": "output/documentary_franklin_expedition/_118408337_franklinexpedition3.png"
     },
     {
       "scene_id": 31,
@@ -449,7 +548,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 9,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 32,
@@ -460,7 +560,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 33,
@@ -471,7 +572,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 34,
@@ -482,7 +584,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 35,
@@ -493,7 +596,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 36,
@@ -504,7 +608,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     }
   ],
   "voiceover_generated": false,

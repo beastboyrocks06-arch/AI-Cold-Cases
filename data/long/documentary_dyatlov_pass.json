@@ -54,12 +54,25 @@
       "scene_id": 1,
       "chapter": "THE HOOK",
       "narration": "In February nineteen fifty-nine, searchers in Russia's northern Urals found a tent pitched on a snowy mountain slope. It had been slashed open from the inside. Boots, coats and supplies were still in it. Nine young hikers were missing.",
-      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "visual_type": "MAP",
       "image_prompt": "Wide shot of a grey-brown canvas expedition tent, half collapsed on a snowy slope, with a long slit along one side, on a windswept mountain slope, grey winter light, drifting snow, no people",
-      "visual_spec": null,
+      "visual_spec": {
+        "highlight": [
+          "Russia: Sverdlovsk Oblast"
+        ],
+        "markers": [
+          {
+            "label": "Kholat Syakhl",
+            "lat": 61.75,
+            "lon": 59.45
+          }
+        ],
+        "route": null
+      },
       "archive_query": null,
       "duration": 15,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 2,
@@ -70,7 +83,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": "output/documentary_dyatlov_pass/montage-labels-2000x1400.jpeg"
     },
     {
       "scene_id": 3,
@@ -81,7 +95,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 4,
@@ -109,7 +124,8 @@
       },
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 5,
@@ -120,7 +136,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 6,
@@ -131,7 +148,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 7,
@@ -142,18 +160,32 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": "output/documentary_dyatlov_pass/Screen-Shot-2020-10-19-at-08.33.08-e1603092918122.png"
     },
     {
       "scene_id": 8,
       "chapter": "WHAT HAPPENED",
       "narration": "On the first of February, the nine hikers climbed toward the slope of a mountain called Kholat Syakhl. Instead of continuing into the shelter of the forest, they set up camp on the open slope.",
-      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "visual_type": "MAP",
       "image_prompt": "Wide shot of young hikers in wool sweaters, padded jackets, felt boots and wool hats, with backpacks and wooden skis, seen only from behind or in silhouette, climbing in single file up a bare white mountain slope, low sun, long shadows, wind-blown snow",
-      "visual_spec": null,
+      "visual_spec": {
+        "highlight": [
+          "Russia: Sverdlovsk Oblast"
+        ],
+        "markers": [
+          {
+            "label": "Kholat Syakhl",
+            "lat": 61.75,
+            "lon": 59.45
+          }
+        ],
+        "route": null
+      },
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 9,
@@ -164,7 +196,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 15,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 10,
@@ -198,7 +231,8 @@
       },
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 11,
@@ -209,7 +243,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": "output/documentary_dyatlov_pass/Dyatlov_Pass-tent.jpg"
     },
     {
       "scene_id": 12,
@@ -220,7 +255,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 15,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 13,
@@ -231,7 +267,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 14,
@@ -242,18 +279,37 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 15,
       "chapter": "THE INVESTIGATION",
       "narration": "A Soviet prosecutor in Ivdel opened a criminal case. Investigators questioned the local Mansi people, who were suspected at first, but found no sign of an attack. No other footprints were found near the tent.",
-      "visual_type": "HISTORICAL_PHOTOGRAPH",
+      "visual_type": "MAP",
       "image_prompt": "Period-style reconstruction of a Soviet-era provincial office with a wooden desk and a lamp, a man in a heavy coat seen from behind, dim light",
-      "visual_spec": null,
+      "visual_spec": {
+        "highlight": [
+          "Russia: Sverdlovsk Oblast"
+        ],
+        "markers": [
+          {
+            "label": "Ivdel",
+            "lat": 60.7,
+            "lon": 60.42
+          },
+          {
+            "label": "Kholat Syakhl",
+            "lat": 61.75,
+            "lon": 59.45
+          }
+        ],
+        "route": null
+      },
       "archive_query": "Dyatlov Pass incident 1959 investigation photographs Ivdel prosecutor archive",
       "duration": 13,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 16,
@@ -264,7 +320,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 15,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 17,
@@ -275,7 +332,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 18,
@@ -286,7 +344,8 @@
       "visual_spec": null,
       "archive_query": "Dyatlov Pass case file closure 1959 Sverdlovsk prosecutor report",
       "duration": 13,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 19,
@@ -297,18 +356,39 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 20,
       "chapter": "THE INVESTIGATION",
       "narration": "In two thousand nineteen, Russian prosecutors reopened the case, and they later said that an avalanche was the most likely explanation. In two thousand twenty-one, Swiss researchers published a study that gave that explanation a physical basis.",
-      "visual_type": "CINEMATIC_RECONSTRUCTION",
+      "visual_type": "TIMELINE",
       "image_prompt": "Wide shot of a smooth white slab of snow cracking and starting to slide down a gentle mountain slope at dusk, blue light",
-      "visual_spec": null,
+      "visual_spec": {
+        "events": [
+          {
+            "date": "1959-05",
+            "label": "Case closed"
+          },
+          {
+            "date": "2019",
+            "label": "Case reopened"
+          },
+          {
+            "date": "2020",
+            "label": "Prosecutors cite avalanche"
+          },
+          {
+            "date": "2021",
+            "label": "Slab avalanche study"
+          }
+        ]
+      },
       "archive_query": null,
       "duration": 14,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 21,
@@ -319,7 +399,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 15,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 22,
@@ -330,7 +411,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 23,
@@ -341,7 +423,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 24,
@@ -352,7 +435,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 25,
@@ -363,7 +447,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 26,
@@ -374,7 +459,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 27,
@@ -385,7 +471,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 15,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 28,
@@ -396,7 +483,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 15,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 29,
@@ -407,7 +495,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 30,
@@ -418,7 +507,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 31,
@@ -429,7 +519,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 32,
@@ -440,7 +531,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 15,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 33,
@@ -451,7 +543,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 10,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": "output/documentary_dyatlov_pass/dyatlov-pass-skiers-2.jpg"
     },
     {
       "scene_id": 34,
@@ -462,7 +555,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 35,
@@ -473,7 +567,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 17,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 36,
@@ -484,7 +579,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 37,
@@ -495,7 +591,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 38,
@@ -506,7 +603,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 39,
@@ -517,7 +615,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     }
   ],
   "voiceover_generated": false,

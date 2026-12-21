@@ -46,12 +46,25 @@
       "scene_id": 1,
       "chapter": "THE HOOK",
       "narration": "In seventeen ninety-five, a sixteen-year-old boy rowed to a small wooded island off Nova Scotia and found a strange dip in the ground, beneath an oak tree. Over two centuries, people have spent fortunes digging there.",
-      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "visual_type": "MAP",
       "image_prompt": "Wide shot of a small tree-covered island in a calm bay at dawn, a lone oak above a grassy hollow",
-      "visual_spec": null,
+      "visual_spec": {
+        "highlight": [
+          "Canada: Nova Scotia"
+        ],
+        "markers": [
+          {
+            "label": "Oak Island",
+            "lat": 44.52,
+            "lon": -64.29
+          }
+        ],
+        "route": null
+      },
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 2,
@@ -62,7 +75,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 8,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 3,
@@ -73,7 +87,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 10,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 4,
@@ -96,7 +111,8 @@
       },
       "archive_query": null,
       "duration": 10,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 5,
@@ -107,7 +123,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 6,
@@ -118,7 +135,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 10,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 7,
@@ -129,7 +147,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 8,
@@ -140,29 +159,59 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 10,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 9,
       "chapter": "WHAT HAPPENED",
       "narration": "Over the following decades, treasure hunters tried again with pumps, drills and new shafts. In eighteen forty-nine, drill workers reported pulling up a few small fragments of metal from deep in the pit.",
-      "visual_type": "EVIDENCE_CLOSEUP",
+      "visual_type": "TIMELINE",
       "image_prompt": "Macro shot of a drill bit with clay and tiny fragments clinging to it, harsh light",
-      "visual_spec": null,
+      "visual_spec": {
+        "events": [
+          {
+            "date": "1795",
+            "label": "Digging begins"
+          },
+          {
+            "date": "1849",
+            "label": "Drill finds reported"
+          },
+          {
+            "date": "1850",
+            "label": "Drains reported at Smith's Cove"
+          }
+        ]
+      },
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 10,
       "chapter": "WHAT HAPPENED",
       "narration": "In the eighteen fifties, searchers found what appeared to be drains beneath a beach at Smith's Cove, which seemed to channel seawater toward the pit. Whether they were made by people or by nature is still argued.",
-      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "visual_type": "MAP",
       "image_prompt": "Wide shot of a pebbled cove with low tide and dark rocks, pale morning light",
-      "visual_spec": null,
+      "visual_spec": {
+        "highlight": [
+          "Canada: Nova Scotia"
+        ],
+        "markers": [
+          {
+            "label": "Smith's Cove",
+            "lat": 44.515,
+            "lon": -64.288
+          }
+        ],
+        "route": null
+      },
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 11,
@@ -173,7 +222,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 9,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 12,
@@ -207,7 +257,8 @@
       },
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 13,
@@ -218,7 +269,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 14,
@@ -229,7 +281,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 10,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 15,
@@ -240,7 +293,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 9,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 16,
@@ -251,7 +305,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 17,
@@ -262,7 +317,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 9,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 18,
@@ -273,7 +329,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 10,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 19,
@@ -284,7 +341,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 20,
@@ -295,18 +353,37 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 21,
       "chapter": "THE EVIDENCE",
       "narration": "The second is the pattern of flooding. Water floods the shafts after a certain depth. Treasure hunters read that as a deliberate trap. Geologists point out that the island sits in a bay with large tides and porous rock.",
-      "visual_type": "SCIENTIFIC_DIAGRAM",
+      "visual_type": "MAP",
       "image_prompt": "Wide shot of a tidal bay with pale water pooling between dark rocks at low tide, soft light",
-      "visual_spec": null,
+      "visual_spec": {
+        "highlight": [
+          "Canada: Nova Scotia"
+        ],
+        "markers": [
+          {
+            "label": "Mahone Bay",
+            "lat": 44.45,
+            "lon": -64.33
+          },
+          {
+            "label": "Oak Island",
+            "lat": 44.52,
+            "lon": -64.29
+          }
+        ],
+        "route": null
+      },
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 22,
@@ -317,7 +394,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 10,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 23,
@@ -328,7 +406,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 24,
@@ -339,7 +418,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 25,
@@ -350,7 +430,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 26,
@@ -361,7 +442,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 27,
@@ -372,7 +454,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 28,
@@ -383,7 +466,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 29,
@@ -394,7 +478,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 30,
@@ -405,7 +490,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 31,
@@ -416,7 +502,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 10,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 32,
@@ -427,7 +514,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 33,
@@ -438,7 +526,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 34,
@@ -449,7 +538,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 35,
@@ -460,7 +550,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 10,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 36,
@@ -471,7 +562,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 10,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     }
   ],
   "voiceover_generated": false,

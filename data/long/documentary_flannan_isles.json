@@ -47,12 +47,25 @@
       "scene_id": 1,
       "chapter": "THE HOOK",
       "narration": "In December nineteen hundred, a relief ship reached a lonely Scottish lighthouse and found no one there. Three keepers had vanished. The doors were closed. The lamp had been tended. And the island was silent.",
-      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "visual_type": "MAP",
       "image_prompt": "Wide shot of a stark white lighthouse tower on a grassy island plateau above steep sea cliffs, heavy grey sky, storm swell below",
-      "visual_spec": null,
+      "visual_spec": {
+        "highlight": [
+          "United Kingdom: Scotland"
+        ],
+        "markers": [
+          {
+            "label": "Flannan Isles",
+            "lat": 58.29,
+            "lon": -7.59
+          }
+        ],
+        "route": null
+      },
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 2,
@@ -63,7 +76,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": "output/documentary_flannan_isles/20161820-da3eb390-051d-496e-a3d1-2c34a22f45c5.jpg"
     },
     {
       "scene_id": 3,
@@ -74,7 +88,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 4,
@@ -102,7 +117,8 @@
       },
       "archive_query": null,
       "duration": 14,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 5,
@@ -113,7 +129,8 @@
       "visual_spec": null,
       "archive_query": "Flannan Isles lighthouse Eilean Mor early 1900s photograph Northern Lighthouse Board",
       "duration": 13,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": "output/documentary_flannan_isles/Flannan Isles LH 3917353.jpg"
     },
     {
       "scene_id": 6,
@@ -124,7 +141,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 15,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": "output/documentary_flannan_isles/three-lighthouse-keepers.jpeg"
     },
     {
       "scene_id": 7,
@@ -135,18 +153,32 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 8,
       "chapter": "WHAT HAPPENED",
       "narration": "On the fifteenth of December, the captain of a steamer called the Archtor passed the Flannans after dark and noticed that the lighthouse was not shining. When he reached port, he reported it.",
-      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "visual_type": "MAP",
       "image_prompt": "Wide shot of a dark rocky island silhouette under a stormy night sky, no light on its summit, white spray around the base",
-      "visual_spec": null,
+      "visual_spec": {
+        "highlight": [
+          "United Kingdom: Scotland"
+        ],
+        "markers": [
+          {
+            "label": "Flannan Isles",
+            "lat": 58.29,
+            "lon": -7.59
+          }
+        ],
+        "route": null
+      },
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 9,
@@ -157,7 +189,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 10,
@@ -168,18 +201,37 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 11,
       "chapter": "WHAT HAPPENED",
       "narration": "A telegram soon reached the Northern Lighthouse Board in Edinburgh: a dreadful accident had happened at the Flannans, and the three keepers had disappeared from the island entirely.",
-      "visual_type": "ENVIRONMENTAL_ESTABLISHING_SHOT",
+      "visual_type": "MAP",
       "image_prompt": "Low-angle shot of a tall wooden telegraph pole with sagging wires against a stormy sky, grey light",
-      "visual_spec": null,
+      "visual_spec": {
+        "highlight": [
+          "United Kingdom: Scotland"
+        ],
+        "markers": [
+          {
+            "label": "Flannan Isles",
+            "lat": 58.29,
+            "lon": -7.59
+          },
+          {
+            "label": "Edinburgh",
+            "lat": 55.95,
+            "lon": -3.19
+          }
+        ],
+        "route": null
+      },
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 12,
@@ -190,7 +242,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 13,
@@ -201,7 +254,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 14,
@@ -227,7 +281,8 @@
       },
       "archive_query": null,
       "duration": 11,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 15,
@@ -238,7 +293,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 15,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 16,
@@ -249,7 +305,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 17,
@@ -260,7 +317,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 16,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 18,
@@ -271,7 +329,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 19,
@@ -282,7 +341,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 20,
@@ -293,7 +353,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 21,
@@ -304,7 +365,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 22,
@@ -315,7 +377,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 23,
@@ -326,7 +389,8 @@
       "visual_spec": null,
       "archive_query": "Wilfrid Wilson Gibson Flannan Isle poem 1912",
       "duration": 14,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 24,
@@ -337,7 +401,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 25,
@@ -348,7 +413,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 26,
@@ -359,7 +425,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 27,
@@ -370,7 +437,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 15,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": "output/documentary_flannan_isles/Flannan-2.jpg"
     },
     {
       "scene_id": 28,
@@ -381,7 +449,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 29,
@@ -392,18 +461,31 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 30,
       "chapter": "THE THEORIES",
       "narration": "What the legends do show is how a gap in evidence gets filled. The Flannan story was retold, embroidered and printed, until the invented details felt older than the facts.",
-      "visual_type": "EVIDENCE_CLOSEUP",
+      "visual_type": "TIMELINE",
       "image_prompt": "Macro shot of a stack of aged unmarked paper sheets beside a single candle flame, dark room",
-      "visual_spec": null,
+      "visual_spec": {
+        "events": [
+          {
+            "date": "1900-12",
+            "label": "Keepers vanish"
+          },
+          {
+            "date": "1912",
+            "label": "Gibson's poem published"
+          }
+        ]
+      },
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 31,
@@ -414,7 +496,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 10,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 32,
@@ -425,7 +508,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 33,
@@ -436,7 +520,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 34,
@@ -447,7 +532,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 35,
@@ -458,7 +544,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 36,
@@ -469,7 +556,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     },
     {
       "scene_id": 37,
@@ -480,7 +568,8 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false
+      "image_generated": false,
+      "media_path": null
     }
   ],
   "voiceover_generated": false,
