@@ -1,0 +1,854 @@
+{
+  "video_id": "mystery_green_children_woolpit",
+  "width": 1080,
+  "height": 1920,
+  "style_name": "streamer_dynamic",
+  "font": {
+    "filename": "Bangers-Regular.ttf",
+    "path": "/home/runner/work/AI-Cold-Cases/AI-Cold-Cases/fonts/Bangers-Regular.ttf"
+  },
+  "style": {
+    "mode": "shorts",
+    "base_font_size": 210,
+    "uppercase": true,
+    "base_color": "#FFFFFF",
+    "highlight_color": "#18A0FB",
+    "outline_color": "#000000",
+    "outline_width": 10,
+    "shadow": 5,
+    "bold": true,
+    "italic": false,
+    "pop_effect": true,
+    "position": "lower_center",
+    "font_size": 210
+  },
+  "fingerprint": "3dbc6b92c4ec60af",
+  "caption_count": 35,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 1.299,
+      "text": "TWO CHILDREN APPEARED IN",
+      "words": [
+        {
+          "text": "TWO",
+          "start": 0.0,
+          "end": 0.186
+        },
+        {
+          "text": "CHILDREN",
+          "start": 0.186,
+          "end": 0.68
+        },
+        {
+          "text": "APPEARED",
+          "start": 0.68,
+          "end": 1.175
+        },
+        {
+          "text": "IN",
+          "start": 1.175,
+          "end": 1.299
+        }
+      ]
+    },
+    {
+      "start": 1.299,
+      "end": 2.597,
+      "text": "AN ENGLISH VILLAGE.",
+      "words": [
+        {
+          "text": "AN",
+          "start": 1.299,
+          "end": 1.422
+        },
+        {
+          "text": "ENGLISH",
+          "start": 1.422,
+          "end": 1.855
+        },
+        {
+          "text": "VILLAGE.",
+          "start": 1.855,
+          "end": 2.597
+        }
+      ]
+    },
+    {
+      "start": 2.597,
+      "end": 3.772,
+      "text": "THEIR SKIN WAS GREEN,",
+      "words": [
+        {
+          "text": "THEIR",
+          "start": 2.597,
+          "end": 2.906
+        },
+        {
+          "text": "SKIN",
+          "start": 2.906,
+          "end": 3.154
+        },
+        {
+          "text": "WAS",
+          "start": 3.154,
+          "end": 3.339
+        },
+        {
+          "text": "GREEN,",
+          "start": 3.339,
+          "end": 3.772
+        }
+      ]
+    },
+    {
+      "start": 3.772,
+      "end": 4.638,
+      "text": "AND THEY SPOKE NO",
+      "words": [
+        {
+          "text": "AND",
+          "start": 3.772,
+          "end": 3.958
+        },
+        {
+          "text": "THEY",
+          "start": 3.958,
+          "end": 4.205
+        },
+        {
+          "text": "SPOKE",
+          "start": 4.205,
+          "end": 4.514
+        },
+        {
+          "text": "NO",
+          "start": 4.514,
+          "end": 4.638
+        }
+      ]
+    },
+    {
+      "start": 4.638,
+      "end": 5.751,
+      "text": "KNOWN LANGUAGE.",
+      "words": [
+        {
+          "text": "KNOWN",
+          "start": 4.638,
+          "end": 4.947
+        },
+        {
+          "text": "LANGUAGE.",
+          "start": 4.947,
+          "end": 5.751
+        }
+      ]
+    },
+    {
+      "start": 5.751,
+      "end": 7.173,
+      "text": "WOOLPIT, SUFFOLK, IN THE",
+      "words": [
+        {
+          "text": "WOOLPIT,",
+          "start": 5.751,
+          "end": 6.307
+        },
+        {
+          "text": "SUFFOLK,",
+          "start": 6.307,
+          "end": 6.864
+        },
+        {
+          "text": "IN",
+          "start": 6.864,
+          "end": 6.988
+        },
+        {
+          "text": "THE",
+          "start": 6.988,
+          "end": 7.173
+        }
+      ]
+    },
+    {
+      "start": 7.173,
+      "end": 8.348,
+      "text": "TWELFTH CENTURY.",
+      "words": [
+        {
+          "text": "TWELFTH",
+          "start": 7.173,
+          "end": 7.606
+        },
+        {
+          "text": "CENTURY.",
+          "start": 7.606,
+          "end": 8.348
+        }
+      ]
+    },
+    {
+      "start": 8.348,
+      "end": 9.709,
+      "text": "VILLAGERS FOUND THEM NEAR",
+      "words": [
+        {
+          "text": "VILLAGERS",
+          "start": 8.348,
+          "end": 8.905
+        },
+        {
+          "text": "FOUND",
+          "start": 8.905,
+          "end": 9.214
+        },
+        {
+          "text": "THEM",
+          "start": 9.214,
+          "end": 9.461
+        },
+        {
+          "text": "NEAR",
+          "start": 9.461,
+          "end": 9.709
+        }
+      ]
+    },
+    {
+      "start": 9.709,
+      "end": 10.698,
+      "text": "THE PITS AT HARVEST",
+      "words": [
+        {
+          "text": "THE",
+          "start": 9.709,
+          "end": 9.894
+        },
+        {
+          "text": "PITS",
+          "start": 9.894,
+          "end": 10.141
+        },
+        {
+          "text": "AT",
+          "start": 10.141,
+          "end": 10.265
+        },
+        {
+          "text": "HARVEST",
+          "start": 10.265,
+          "end": 10.698
+        }
+      ]
+    },
+    {
+      "start": 10.698,
+      "end": 11.254,
+      "text": "TIME.",
+      "words": [
+        {
+          "text": "TIME.",
+          "start": 10.698,
+          "end": 11.254
+        }
+      ]
+    },
+    {
+      "start": 11.254,
+      "end": 12.368,
+      "text": "THEY REFUSED ALL FOOD",
+      "words": [
+        {
+          "text": "THEY",
+          "start": 11.254,
+          "end": 11.502
+        },
+        {
+          "text": "REFUSED",
+          "start": 11.502,
+          "end": 11.935
+        },
+        {
+          "text": "ALL",
+          "start": 11.935,
+          "end": 12.12
+        },
+        {
+          "text": "FOOD",
+          "start": 12.12,
+          "end": 12.368
+        }
+      ]
+    },
+    {
+      "start": 12.368,
+      "end": 13.11,
+      "text": "AT FIRST.",
+      "words": [
+        {
+          "text": "AT",
+          "start": 12.368,
+          "end": 12.491
+        },
+        {
+          "text": "FIRST.",
+          "start": 12.491,
+          "end": 13.11
+        }
+      ]
+    },
+    {
+      "start": 13.11,
+      "end": 14.037,
+      "text": "THEN THEY ATE ONLY",
+      "words": [
+        {
+          "text": "THEN",
+          "start": 13.11,
+          "end": 13.357
+        },
+        {
+          "text": "THEY",
+          "start": 13.357,
+          "end": 13.604
+        },
+        {
+          "text": "ATE",
+          "start": 13.604,
+          "end": 13.79
+        },
+        {
+          "text": "ONLY",
+          "start": 13.79,
+          "end": 14.037
+        }
+      ]
+    },
+    {
+      "start": 14.037,
+      "end": 14.841,
+      "text": "RAW BEANS.",
+      "words": [
+        {
+          "text": "RAW",
+          "start": 14.037,
+          "end": 14.223
+        },
+        {
+          "text": "BEANS.",
+          "start": 14.223,
+          "end": 14.841
+        }
+      ]
+    },
+    {
+      "start": 14.841,
+      "end": 15.707,
+      "text": "THE BOY GREW SICK",
+      "words": [
+        {
+          "text": "THE",
+          "start": 14.841,
+          "end": 15.027
+        },
+        {
+          "text": "BOY",
+          "start": 15.027,
+          "end": 15.212
+        },
+        {
+          "text": "GREW",
+          "start": 15.212,
+          "end": 15.459
+        },
+        {
+          "text": "SICK",
+          "start": 15.459,
+          "end": 15.707
+        }
+      ]
+    },
+    {
+      "start": 15.707,
+      "end": 16.449,
+      "text": "AND DIED.",
+      "words": [
+        {
+          "text": "AND",
+          "start": 15.707,
+          "end": 15.892
+        },
+        {
+          "text": "DIED.",
+          "start": 15.892,
+          "end": 16.449
+        }
+      ]
+    },
+    {
+      "start": 16.449,
+      "end": 17.686,
+      "text": "THE GIRL SURVIVED, AND",
+      "words": [
+        {
+          "text": "THE",
+          "start": 16.449,
+          "end": 16.634
+        },
+        {
+          "text": "GIRL",
+          "start": 16.634,
+          "end": 16.882
+        },
+        {
+          "text": "SURVIVED,",
+          "start": 16.882,
+          "end": 17.5
+        },
+        {
+          "text": "AND",
+          "start": 17.5,
+          "end": 17.686
+        }
+      ]
+    },
+    {
+      "start": 17.686,
+      "end": 19.232,
+      "text": "SLOWLY LEARNED ENGLISH.",
+      "words": [
+        {
+          "text": "SLOWLY",
+          "start": 17.686,
+          "end": 18.057
+        },
+        {
+          "text": "LEARNED",
+          "start": 18.057,
+          "end": 18.49
+        },
+        {
+          "text": "ENGLISH.",
+          "start": 18.49,
+          "end": 19.232
+        }
+      ]
+    },
+    {
+      "start": 19.232,
+      "end": 20.468,
+      "text": "EVENTUALLY SHE LOST HER",
+      "words": [
+        {
+          "text": "EVENTUALLY",
+          "start": 19.232,
+          "end": 19.85
+        },
+        {
+          "text": "SHE",
+          "start": 19.85,
+          "end": 20.035
+        },
+        {
+          "text": "LOST",
+          "start": 20.035,
+          "end": 20.283
+        },
+        {
+          "text": "HER",
+          "start": 20.283,
+          "end": 20.468
+        }
+      ]
+    },
+    {
+      "start": 20.468,
+      "end": 21.952,
+      "text": "GREEN TINT, AND REPORTEDLY",
+      "words": [
+        {
+          "text": "GREEN",
+          "start": 20.468,
+          "end": 20.778
+        },
+        {
+          "text": "TINT,",
+          "start": 20.778,
+          "end": 21.149
+        },
+        {
+          "text": "AND",
+          "start": 21.149,
+          "end": 21.334
+        },
+        {
+          "text": "REPORTEDLY",
+          "start": 21.334,
+          "end": 21.952
+        }
+      ]
+    },
+    {
+      "start": 21.952,
+      "end": 23.313,
+      "text": "MARRIED A LOCAL MAN.",
+      "words": [
+        {
+          "text": "MARRIED",
+          "start": 21.952,
+          "end": 22.385
+        },
+        {
+          "text": "A",
+          "start": 22.385,
+          "end": 22.509
+        },
+        {
+          "text": "LOCAL",
+          "start": 22.509,
+          "end": 22.818
+        },
+        {
+          "text": "MAN.",
+          "start": 22.818,
+          "end": 23.313
+        }
+      ]
+    },
+    {
+      "start": 23.313,
+      "end": 24.24,
+      "text": "SHE SAID THEY CAME",
+      "words": [
+        {
+          "text": "SHE",
+          "start": 23.313,
+          "end": 23.498
+        },
+        {
+          "text": "SAID",
+          "start": 23.498,
+          "end": 23.746
+        },
+        {
+          "text": "THEY",
+          "start": 23.746,
+          "end": 23.993
+        },
+        {
+          "text": "CAME",
+          "start": 23.993,
+          "end": 24.24
+        }
+      ]
+    },
+    {
+      "start": 24.24,
+      "end": 25.354,
+      "text": "FROM A TWILIGHT LAND",
+      "words": [
+        {
+          "text": "FROM",
+          "start": 24.24,
+          "end": 24.488
+        },
+        {
+          "text": "A",
+          "start": 24.488,
+          "end": 24.611
+        },
+        {
+          "text": "TWILIGHT",
+          "start": 24.611,
+          "end": 25.106
+        },
+        {
+          "text": "LAND",
+          "start": 25.106,
+          "end": 25.354
+        }
+      ]
+    },
+    {
+      "start": 25.354,
+      "end": 26.838,
+      "text": "CALLED ST MARTIN'S LAND.",
+      "words": [
+        {
+          "text": "CALLED",
+          "start": 25.354,
+          "end": 25.725
+        },
+        {
+          "text": "ST",
+          "start": 25.725,
+          "end": 25.848
+        },
+        {
+          "text": "MARTIN'S",
+          "start": 25.848,
+          "end": 26.281
+        },
+        {
+          "text": "LAND.",
+          "start": 26.281,
+          "end": 26.838
+        }
+      ]
+    },
+    {
+      "start": 26.838,
+      "end": 28.693,
+      "text": "TWO MEDIEVAL CHRONICLERS RECORDED",
+      "words": [
+        {
+          "text": "TWO",
+          "start": 26.838,
+          "end": 27.023
+        },
+        {
+          "text": "MEDIEVAL",
+          "start": 27.023,
+          "end": 27.518
+        },
+        {
+          "text": "CHRONICLERS",
+          "start": 27.518,
+          "end": 28.198
+        },
+        {
+          "text": "RECORDED",
+          "start": 28.198,
+          "end": 28.693
+        }
+      ]
+    },
+    {
+      "start": 28.693,
+      "end": 29.311,
+      "text": "THE STORY:",
+      "words": [
+        {
+          "text": "THE",
+          "start": 28.693,
+          "end": 28.878
+        },
+        {
+          "text": "STORY:",
+          "start": 28.878,
+          "end": 29.311
+        }
+      ]
+    },
+    {
+      "start": 29.311,
+      "end": 30.548,
+      "text": "RALPH OF COGGESHALL AND",
+      "words": [
+        {
+          "text": "RALPH",
+          "start": 29.311,
+          "end": 29.62
+        },
+        {
+          "text": "OF",
+          "start": 29.62,
+          "end": 29.744
+        },
+        {
+          "text": "COGGESHALL",
+          "start": 29.744,
+          "end": 30.362
+        },
+        {
+          "text": "AND",
+          "start": 30.362,
+          "end": 30.548
+        }
+      ]
+    },
+    {
+      "start": 30.548,
+      "end": 31.908,
+      "text": "WILLIAM OF NEWBURGH.",
+      "words": [
+        {
+          "text": "WILLIAM",
+          "start": 30.548,
+          "end": 30.981
+        },
+        {
+          "text": "OF",
+          "start": 30.981,
+          "end": 31.104
+        },
+        {
+          "text": "NEWBURGH.",
+          "start": 31.104,
+          "end": 31.908
+        }
+      ]
+    },
+    {
+      "start": 31.908,
+      "end": 33.825,
+      "text": "THEORIES SUGGEST MALNUTRITION, OR",
+      "words": [
+        {
+          "text": "THEORIES",
+          "start": 31.908,
+          "end": 32.403
+        },
+        {
+          "text": "SUGGEST",
+          "start": 32.403,
+          "end": 32.836
+        },
+        {
+          "text": "MALNUTRITION,",
+          "start": 32.836,
+          "end": 33.702
+        },
+        {
+          "text": "OR",
+          "start": 33.702,
+          "end": 33.825
+        }
+      ]
+    },
+    {
+      "start": 33.825,
+      "end": 35.433,
+      "text": "ORPHANS OF PERSECUTED FLEMISH",
+      "words": [
+        {
+          "text": "ORPHANS",
+          "start": 33.825,
+          "end": 34.258
+        },
+        {
+          "text": "OF",
+          "start": 34.258,
+          "end": 34.382
+        },
+        {
+          "text": "PERSECUTED",
+          "start": 34.382,
+          "end": 35.0
+        },
+        {
+          "text": "FLEMISH",
+          "start": 35.0,
+          "end": 35.433
+        }
+      ]
+    },
+    {
+      "start": 35.433,
+      "end": 36.361,
+      "text": "IMMIGRANTS.",
+      "words": [
+        {
+          "text": "IMMIGRANTS.",
+          "start": 35.433,
+          "end": 36.361
+        }
+      ]
+    },
+    {
+      "start": 36.361,
+      "end": 37.597,
+      "text": "NONE IS CONFIRMED.",
+      "words": [
+        {
+          "text": "NONE",
+          "start": 36.361,
+          "end": 36.608
+        },
+        {
+          "text": "IS",
+          "start": 36.608,
+          "end": 36.732
+        },
+        {
+          "text": "CONFIRMED.",
+          "start": 36.732,
+          "end": 37.597
+        }
+      ]
+    },
+    {
+      "start": 37.597,
+      "end": 39.267,
+      "text": "EIGHT CENTURIES LATER, NOBODY",
+      "words": [
+        {
+          "text": "EIGHT",
+          "start": 37.597,
+          "end": 37.907
+        },
+        {
+          "text": "CENTURIES",
+          "start": 37.907,
+          "end": 38.463
+        },
+        {
+          "text": "LATER,",
+          "start": 38.463,
+          "end": 38.896
+        },
+        {
+          "text": "NOBODY",
+          "start": 38.896,
+          "end": 39.267
+        }
+      ]
+    },
+    {
+      "start": 39.267,
+      "end": 40.442,
+      "text": "KNOWS WHERE ST MARTIN'S",
+      "words": [
+        {
+          "text": "KNOWS",
+          "start": 39.267,
+          "end": 39.576
+        },
+        {
+          "text": "WHERE",
+          "start": 39.576,
+          "end": 39.885
+        },
+        {
+          "text": "ST",
+          "start": 39.885,
+          "end": 40.009
+        },
+        {
+          "text": "MARTIN'S",
+          "start": 40.009,
+          "end": 40.442
+        }
+      ]
+    },
+    {
+      "start": 40.442,
+      "end": 41.184,
+      "text": "LAND WAS.",
+      "words": [
+        {
+          "text": "LAND",
+          "start": 40.442,
+          "end": 40.689
+        },
+        {
+          "text": "WAS.",
+          "start": 40.689,
+          "end": 41.184
+        }
+      ]
+    }
+  ]
+}

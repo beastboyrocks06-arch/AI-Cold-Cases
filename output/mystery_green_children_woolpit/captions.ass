@@ -1,0 +1,90 @@
+﻿[Script Info]
+Title: Cold Case Captions
+; ColdCaseCaptionFormat: steady-karaoke-v8
+; DataFingerprint: fb1f1b5e4915b3ac
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Bangers,180,&H00FFFFFF,&H00FBA018,&H000A0705,&H80000000,-1,0,0,0,100,100,0,0,1,10,5,2,110,110,360,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.41,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k20}TWO{\k0} {\k54}CHILDREN
+Dialogue: 0,0:00:00.00,0:00:01.41,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k74} {\k54}APPEARED{\k0} {\k14}IN
+Dialogue: 0,0:00:01.41,0:00:02.82,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k13}AN{\k0} {\k47}ENGLISH
+Dialogue: 0,0:00:01.41,0:00:02.82,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k60} {\k81}VILLAGE.
+Dialogue: 0,0:00:02.82,0:00:04.10,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k34}THEIR{\k0} {\k27}SKIN
+Dialogue: 0,0:00:02.82,0:00:04.10,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k60} {\k20}WAS{\k0} {\k47}GREEN,
+Dialogue: 0,0:00:04.10,0:00:05.04,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k20}AND{\k0} {\k27}THEY
+Dialogue: 0,0:00:04.10,0:00:05.04,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k47} {\k34}SPOKE{\k0} {\k13}NO
+Dialogue: 0,0:00:05.04,0:00:06.25,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k34}KNOWN
+Dialogue: 0,0:00:05.04,0:00:06.25,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k34} {\k87}LANGUAGE.
+Dialogue: 0,0:00:06.25,0:00:07.80,Caption,,110,110,0,,{\an5\pos(540,1218)}{\k0} {\k60}WOOLPIT,
+Dialogue: 0,0:00:06.25,0:00:07.80,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k60} {\k61}SUFFOLK,{\k0} {\k13}IN
+Dialogue: 0,0:00:06.25,0:00:07.80,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k134} {\k20}THE
+Dialogue: 0,0:00:07.80,0:00:09.07,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k47}TWELFTH
+Dialogue: 0,0:00:07.80,0:00:09.07,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k47} {\k81}CENTURY.
+Dialogue: 0,0:00:09.07,0:00:10.55,Caption,,110,110,0,,{\an5\pos(540,1218)}{\k0} {\k61}VILLAGERS
+Dialogue: 0,0:00:09.07,0:00:10.55,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k61} {\k34}FOUND{\k0} {\k27}THEM
+Dialogue: 0,0:00:09.07,0:00:10.55,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k121} {\k27}NEAR
+Dialogue: 0,0:00:10.55,0:00:11.63,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k20}THE{\k0} {\k27}PITS{\k0} {\k13}AT
+Dialogue: 0,0:00:10.55,0:00:11.63,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k60} {\k47}HARVEST
+Dialogue: 0,0:00:11.63,0:00:12.23,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k0} {\k61}TIME.
+Dialogue: 0,0:00:12.23,0:00:13.44,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k27}THEY{\k0} {\k47}REFUSED
+Dialogue: 0,0:00:12.23,0:00:13.44,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k74} {\k20}ALL{\k0} {\k27}FOOD
+Dialogue: 0,0:00:13.44,0:00:14.25,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k0} {\k13}AT{\k0} {\k67}FIRST.
+Dialogue: 0,0:00:14.25,0:00:15.26,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k27}THEN{\k0} {\k27}THEY{\k0} {\k20}ATE
+Dialogue: 0,0:00:14.25,0:00:15.26,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k74} {\k27}ONLY
+Dialogue: 0,0:00:15.26,0:00:16.13,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k0} {\k20}RAW{\k0} {\k67}BEANS.
+Dialogue: 0,0:00:16.13,0:00:17.07,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k20}THE{\k0} {\k20}BOY{\k0} {\k27}GREW
+Dialogue: 0,0:00:16.13,0:00:17.07,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k67} {\k27}SICK
+Dialogue: 0,0:00:17.07,0:00:17.88,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k0} {\k20}AND{\k0} {\k61}DIED.
+Dialogue: 0,0:00:17.88,0:00:19.22,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k20}THE{\k0} {\k27}GIRL
+Dialogue: 0,0:00:17.88,0:00:19.22,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k47} {\k67}SURVIVED,{\k0} {\k20}AND
+Dialogue: 0,0:00:19.22,0:00:20.90,Caption,,110,110,0,,{\an5\pos(540,1218)}{\k0} {\k40}SLOWLY
+Dialogue: 0,0:00:19.22,0:00:20.90,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k40} {\k47}LEARNED
+Dialogue: 0,0:00:19.22,0:00:20.90,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k87} {\k81}ENGLISH.
+Dialogue: 0,0:00:20.90,0:00:22.25,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k67}EVENTUALLY
+Dialogue: 0,0:00:20.90,0:00:22.25,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k67} {\k20}SHE{\k0} {\k27}LOST{\k0} {\k20}HER
+Dialogue: 0,0:00:22.25,0:00:23.86,Caption,,110,110,0,,{\an5\pos(540,1218)}{\k0} {\k34}GREEN{\k0} {\k40}TINT,
+Dialogue: 0,0:00:22.25,0:00:23.86,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k74} {\k20}AND
+Dialogue: 0,0:00:22.25,0:00:23.86,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k94} {\k67}REPORTEDLY
+Dialogue: 0,0:00:23.86,0:00:25.34,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k47}MARRIED{\k0} {\k13}A
+Dialogue: 0,0:00:23.86,0:00:25.34,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k61} {\k34}LOCAL{\k0} {\k54}MAN.
+Dialogue: 0,0:00:25.34,0:00:26.35,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k20}SHE{\k0} {\k27}SAID{\k0} {\k27}THEY
+Dialogue: 0,0:00:25.34,0:00:26.35,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k74} {\k27}CAME
+Dialogue: 0,0:00:26.35,0:00:27.56,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k27}FROM{\k0} {\k13}A
+Dialogue: 0,0:00:26.35,0:00:27.56,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k40} {\k54}TWILIGHT{\k0} {\k27}LAND
+Dialogue: 0,0:00:27.56,0:00:29.17,Caption,,110,110,0,,{\an5\pos(540,1218)}{\k0} {\k40}CALLED{\k0} {\k13}ST
+Dialogue: 0,0:00:27.56,0:00:29.17,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k54} {\k47}MARTIN'S
+Dialogue: 0,0:00:27.56,0:00:29.17,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k101} {\k61}LAND.
+Dialogue: 0,0:00:29.17,0:00:31.19,Caption,,110,110,0,,{\an5\pos(540,1218)}{\k0} {\k20}TWO{\k0} {\k54}MEDIEVAL
+Dialogue: 0,0:00:29.17,0:00:31.19,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k74} {\k74}CHRONICLERS
+Dialogue: 0,0:00:29.17,0:00:31.19,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k148} {\k54}RECORDED
+Dialogue: 0,0:00:31.19,0:00:31.86,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k0} {\k20}THE{\k0} {\k47}STORY:
+Dialogue: 0,0:00:31.86,0:00:33.20,Caption,,110,110,0,,{\an5\pos(540,1218)}{\k0} {\k34}RALPH{\k0} {\k13}OF
+Dialogue: 0,0:00:31.86,0:00:33.20,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k47} {\k67}COGGESHALL
+Dialogue: 0,0:00:31.86,0:00:33.20,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k114} {\k20}AND
+Dialogue: 0,0:00:33.20,0:00:34.68,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k47}WILLIAM{\k0} {\k13}OF
+Dialogue: 0,0:00:33.20,0:00:34.68,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k60} {\k87}NEWBURGH.
+Dialogue: 0,0:00:34.68,0:00:36.63,Caption,,110,110,0,,{\an5\pos(540,1218)}{\k0} {\k54}THEORIES
+Dialogue: 0,0:00:34.68,0:00:36.63,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k54} {\k47}SUGGEST
+Dialogue: 0,0:00:34.68,0:00:36.63,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k101} {\k94}MALNUTRITION,
+Dialogue: 0,0:00:36.63,0:00:36.77,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k0} {\k13}OR
+Dialogue: 0,0:00:36.77,0:00:38.51,Caption,,110,110,0,,{\an5\pos(540,1218)}{\k0} {\k47}ORPHANS{\k0} {\k13}OF
+Dialogue: 0,0:00:36.77,0:00:38.51,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k61} {\k67}PERSECUTED
+Dialogue: 0,0:00:36.77,0:00:38.51,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k128} {\k47}FLEMISH
+Dialogue: 0,0:00:38.51,0:00:39.52,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k0} {\k101}IMMIGRANTS.
+Dialogue: 0,0:00:39.52,0:00:40.87,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k27}NONE{\k0} {\k14}IS
+Dialogue: 0,0:00:39.52,0:00:40.87,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k40} {\k94}CONFIRMED.
+Dialogue: 0,0:00:40.87,0:00:42.68,Caption,,110,110,0,,{\an5\pos(540,1218)}{\k0} {\k34}EIGHT
+Dialogue: 0,0:00:40.87,0:00:42.68,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k34} {\k60}CENTURIES
+Dialogue: 0,0:00:40.87,0:00:42.68,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k94} {\k47}LATER,{\k0} {\k40}NOBODY
+Dialogue: 0,0:00:42.68,0:00:43.96,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k34}KNOWS{\k0} {\k34}WHERE
+Dialogue: 0,0:00:42.68,0:00:43.96,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k67} {\k13}ST{\k0} {\k47}MARTIN'S
+Dialogue: 0,0:00:43.96,0:00:44.77,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k0} {\k27}LAND{\k0} {\k54}WAS.
