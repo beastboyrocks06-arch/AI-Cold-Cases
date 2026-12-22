@@ -87,21 +87,35 @@ jobs:
         run: |
           python -u scripts/youtube_uploader.py --type long
 
-      # STEP 8: COMMIT UPDATED DATA
+    
+      # STEP 8: COMMIT AND PUSH UPDATED DATA SAFELY
       - name: Commit generated data and upload status
         if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
+          # Stage generated data and upload status
           git add -A -- data/long/
 
+          # Commit local changes if present
           if ! git diff --cached --quiet; then
             git commit -m "Generate and upload long documentary"
-
-            git fetch origin main
-            git rebase origin/main
-            git push origin HEAD:main
           else
-            echo "No generated files or upload status changes."
+            echo "No generated data changes to commit."
           fi
+
+          # Stash any remaining tracked or untracked changes
+          git stash push --include-untracked -m "temporary-workflow-changes" || true
+
+          # Synchronize with remote main
+          git fetch origin main
+
+          # Rebase local commit(s) on latest remote
+          git rebase origin/main
+
+          # Restore remaining changes
+          git stash pop || true
+
+          # Push updated branch
+          git push origin HEAD:main
