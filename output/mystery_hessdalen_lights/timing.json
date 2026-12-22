@@ -1,0 +1,542 @@
+[
+  {
+    "word": "In",
+    "start": 0,
+    "end": 0.124
+  },
+  {
+    "word": "a",
+    "start": 0.124,
+    "end": 0.248
+  },
+  {
+    "word": "quiet",
+    "start": 0.248,
+    "end": 0.558
+  },
+  {
+    "word": "Norwegian",
+    "start": 0.558,
+    "end": 1.116
+  },
+  {
+    "word": "valley,",
+    "start": 1.116,
+    "end": 1.612
+  },
+  {
+    "word": "unexplained",
+    "start": 1.612,
+    "end": 2.294
+  },
+  {
+    "word": "lights",
+    "start": 2.294,
+    "end": 2.665
+  },
+  {
+    "word": "have",
+    "start": 2.665,
+    "end": 2.913
+  },
+  {
+    "word": "been",
+    "start": 2.913,
+    "end": 3.161
+  },
+  {
+    "word": "appearing",
+    "start": 3.161,
+    "end": 3.719
+  },
+  {
+    "word": "for",
+    "start": 3.719,
+    "end": 3.905
+  },
+  {
+    "word": "decades.",
+    "start": 3.905,
+    "end": 4.649
+  },
+  {
+    "word": "Hessdalen,",
+    "start": 4.649,
+    "end": 5.331
+  },
+  {
+    "word": "central",
+    "start": 5.331,
+    "end": 5.765
+  },
+  {
+    "word": "Norway.",
+    "start": 5.765,
+    "end": 6.447
+  },
+  {
+    "word": "Reports",
+    "start": 6.447,
+    "end": 6.881
+  },
+  {
+    "word": "surged",
+    "start": 6.881,
+    "end": 7.253
+  },
+  {
+    "word": "in",
+    "start": 7.253,
+    "end": 7.377
+  },
+  {
+    "word": "the",
+    "start": 7.377,
+    "end": 7.563
+  },
+  {
+    "word": "early",
+    "start": 7.563,
+    "end": 7.872
+  },
+  {
+    "word": "nineteen",
+    "start": 7.872,
+    "end": 8.368
+  },
+  {
+    "word": "eighties,",
+    "start": 8.368,
+    "end": 8.988
+  },
+  {
+    "word": "some",
+    "start": 8.988,
+    "end": 9.236
+  },
+  {
+    "word": "weeks",
+    "start": 9.236,
+    "end": 9.546
+  },
+  {
+    "word": "bringing",
+    "start": 9.546,
+    "end": 10.042
+  },
+  {
+    "word": "about",
+    "start": 10.042,
+    "end": 10.352
+  },
+  {
+    "word": "twenty",
+    "start": 10.352,
+    "end": 10.724
+  },
+  {
+    "word": "sightings.",
+    "start": 10.724,
+    "end": 11.592
+  },
+  {
+    "word": "The",
+    "start": 11.592,
+    "end": 11.778
+  },
+  {
+    "word": "lights",
+    "start": 11.778,
+    "end": 12.15
+  },
+  {
+    "word": "were",
+    "start": 12.15,
+    "end": 12.398
+  },
+  {
+    "word": "described",
+    "start": 12.398,
+    "end": 12.955
+  },
+  {
+    "word": "as",
+    "start": 12.955,
+    "end": 13.079
+  },
+  {
+    "word": "white,",
+    "start": 13.079,
+    "end": 13.513
+  },
+  {
+    "word": "yellow",
+    "start": 13.513,
+    "end": 13.885
+  },
+  {
+    "word": "or",
+    "start": 13.885,
+    "end": 14.009
+  },
+  {
+    "word": "red,",
+    "start": 14.009,
+    "end": 14.319
+  },
+  {
+    "word": "hovering",
+    "start": 14.319,
+    "end": 14.815
+  },
+  {
+    "word": "or",
+    "start": 14.815,
+    "end": 14.939
+  },
+  {
+    "word": "racing",
+    "start": 14.939,
+    "end": 15.311
+  },
+  {
+    "word": "along",
+    "start": 15.311,
+    "end": 15.621
+  },
+  {
+    "word": "the",
+    "start": 15.621,
+    "end": 15.807
+  },
+  {
+    "word": "valley.",
+    "start": 15.807,
+    "end": 16.489
+  },
+  {
+    "word": "Some",
+    "start": 16.489,
+    "end": 16.737
+  },
+  {
+    "word": "lasted",
+    "start": 16.737,
+    "end": 17.109
+  },
+  {
+    "word": "seconds.",
+    "start": 17.109,
+    "end": 17.852
+  },
+  {
+    "word": "Others",
+    "start": 17.852,
+    "end": 18.224
+  },
+  {
+    "word": "stayed",
+    "start": 18.224,
+    "end": 18.596
+  },
+  {
+    "word": "visible",
+    "start": 18.596,
+    "end": 19.03
+  },
+  {
+    "word": "for",
+    "start": 19.03,
+    "end": 19.216
+  },
+  {
+    "word": "over",
+    "start": 19.216,
+    "end": 19.464
+  },
+  {
+    "word": "an",
+    "start": 19.464,
+    "end": 19.588
+  },
+  {
+    "word": "hour.",
+    "start": 19.588,
+    "end": 20.146
+  },
+  {
+    "word": "In",
+    "start": 20.146,
+    "end": 20.27
+  },
+  {
+    "word": "nineteen",
+    "start": 20.27,
+    "end": 20.766
+  },
+  {
+    "word": "ninety-eight,",
+    "start": 20.766,
+    "end": 21.572
+  },
+  {
+    "word": "researchers",
+    "start": 21.572,
+    "end": 22.254
+  },
+  {
+    "word": "set",
+    "start": 22.254,
+    "end": 22.44
+  },
+  {
+    "word": "up",
+    "start": 22.44,
+    "end": 22.564
+  },
+  {
+    "word": "an",
+    "start": 22.564,
+    "end": 22.688
+  },
+  {
+    "word": "automatic",
+    "start": 22.688,
+    "end": 23.245
+  },
+  {
+    "word": "station",
+    "start": 23.245,
+    "end": 23.679
+  },
+  {
+    "word": "to",
+    "start": 23.679,
+    "end": 23.803
+  },
+  {
+    "word": "record",
+    "start": 23.803,
+    "end": 24.175
+  },
+  {
+    "word": "them.",
+    "start": 24.175,
+    "end": 24.733
+  },
+  {
+    "word": "Cameras",
+    "start": 24.733,
+    "end": 25.167
+  },
+  {
+    "word": "and",
+    "start": 25.167,
+    "end": 25.353
+  },
+  {
+    "word": "instruments",
+    "start": 25.353,
+    "end": 26.035
+  },
+  {
+    "word": "have",
+    "start": 26.035,
+    "end": 26.283
+  },
+  {
+    "word": "captured",
+    "start": 26.283,
+    "end": 26.779
+  },
+  {
+    "word": "many",
+    "start": 26.779,
+    "end": 27.027
+  },
+  {
+    "word": "glowing",
+    "start": 27.027,
+    "end": 27.461
+  },
+  {
+    "word": "objects,",
+    "start": 27.461,
+    "end": 28.018
+  },
+  {
+    "word": "but",
+    "start": 28.018,
+    "end": 28.204
+  },
+  {
+    "word": "not",
+    "start": 28.204,
+    "end": 28.39
+  },
+  {
+    "word": "all",
+    "start": 28.39,
+    "end": 28.576
+  },
+  {
+    "word": "can",
+    "start": 28.576,
+    "end": 28.762
+  },
+  {
+    "word": "be",
+    "start": 28.762,
+    "end": 28.886
+  },
+  {
+    "word": "explained.",
+    "start": 28.886,
+    "end": 29.754
+  },
+  {
+    "word": "Ideas",
+    "start": 29.754,
+    "end": 30.064
+  },
+  {
+    "word": "include",
+    "start": 30.064,
+    "end": 30.498
+  },
+  {
+    "word": "burning",
+    "start": 30.498,
+    "end": 30.932
+  },
+  {
+    "word": "dust,",
+    "start": 30.932,
+    "end": 31.304
+  },
+  {
+    "word": "plasma,",
+    "start": 31.304,
+    "end": 31.8
+  },
+  {
+    "word": "or",
+    "start": 31.8,
+    "end": 31.924
+  },
+  {
+    "word": "unusual",
+    "start": 31.924,
+    "end": 32.358
+  },
+  {
+    "word": "chemistry",
+    "start": 32.358,
+    "end": 32.915
+  },
+  {
+    "word": "from",
+    "start": 32.915,
+    "end": 33.163
+  },
+  {
+    "word": "the",
+    "start": 33.163,
+    "end": 33.349
+  },
+  {
+    "word": "rock.",
+    "start": 33.349,
+    "end": 33.907
+  },
+  {
+    "word": "Skeptics",
+    "start": 33.907,
+    "end": 34.403
+  },
+  {
+    "word": "point",
+    "start": 34.403,
+    "end": 34.713
+  },
+  {
+    "word": "to",
+    "start": 34.713,
+    "end": 34.837
+  },
+  {
+    "word": "headlights",
+    "start": 34.837,
+    "end": 35.457
+  },
+  {
+    "word": "and",
+    "start": 35.457,
+    "end": 35.643
+  },
+  {
+    "word": "ordinary",
+    "start": 35.643,
+    "end": 36.139
+  },
+  {
+    "word": "light",
+    "start": 36.139,
+    "end": 36.449
+  },
+  {
+    "word": "sources.",
+    "start": 36.449,
+    "end": 37.193
+  },
+  {
+    "word": "Decades",
+    "start": 37.193,
+    "end": 37.627
+  },
+  {
+    "word": "of",
+    "start": 37.627,
+    "end": 37.751
+  },
+  {
+    "word": "study,",
+    "start": 37.751,
+    "end": 38.184
+  },
+  {
+    "word": "and",
+    "start": 38.184,
+    "end": 38.37
+  },
+  {
+    "word": "the",
+    "start": 38.37,
+    "end": 38.556
+  },
+  {
+    "word": "valley",
+    "start": 38.556,
+    "end": 38.928
+  },
+  {
+    "word": "still",
+    "start": 38.928,
+    "end": 39.238
+  },
+  {
+    "word": "keeps",
+    "start": 39.238,
+    "end": 39.548
+  },
+  {
+    "word": "its",
+    "start": 39.548,
+    "end": 39.734
+  },
+  {
+    "word": "secret.",
+    "start": 39.734,
+    "end": 40.416
+  }
+]
