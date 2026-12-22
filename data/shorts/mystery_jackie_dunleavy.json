@@ -18,7 +18,7 @@
       "image_prompt": "Wide shot of a quiet Ontario town street in late autumn, bare trees and a lone lamp post at dusk",
       "visual_spec": null,
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 2,
@@ -39,7 +39,7 @@
         "route": null
       },
       "duration": 4,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 3,
@@ -48,7 +48,7 @@
       "image_prompt": "An aged cardboard case box with a faded edge on a metal shelf, shallow depth of field, dim light",
       "visual_spec": null,
       "duration": 4,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 4,
@@ -57,7 +57,7 @@
       "image_prompt": "A small sealed evidence envelope in a clear plastic sleeve on a steel table, cold clinical light",
       "visual_spec": null,
       "duration": 4,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 5,
@@ -66,7 +66,7 @@
       "image_prompt": "Simple clean graphic of a double helix with faint branching lines connecting small circles, soft blue tones",
       "visual_spec": null,
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 6,
@@ -75,7 +75,7 @@
       "image_prompt": "Two researchers at a long table with a laptop and papers, seen from behind, warm lamp light",
       "visual_spec": null,
       "duration": 5,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 7,
@@ -84,7 +84,7 @@
       "image_prompt": "A modern forensic laboratory with benches and equipment, wide shot, cool white light",
       "visual_spec": null,
       "duration": 5,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 8,
@@ -93,7 +93,7 @@
       "image_prompt": "Close-up of a hand placing a final plain paper into a case folder, soft desk light",
       "visual_spec": null,
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 9,
@@ -102,11 +102,11 @@
       "image_prompt": "A quiet cemetery in light snow at dusk, rows of small stones, wide shot",
       "visual_spec": null,
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     }
   ],
   "voiceover_generated": false,
-  "slides_generated": false,
+  "slides_generated": true,
   "video_generated": false,
   "uploaded": false,
   "captions_generated": false,
