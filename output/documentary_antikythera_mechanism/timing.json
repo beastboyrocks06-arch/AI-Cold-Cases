@@ -1,0 +1,5837 @@
+[
+  {
+    "word": "In",
+    "start": 0,
+    "end": 0.12
+  },
+  {
+    "word": "nineteen",
+    "start": 0.12,
+    "end": 0.601
+  },
+  {
+    "word": "oh",
+    "start": 0.601,
+    "end": 0.722
+  },
+  {
+    "word": "two,",
+    "start": 0.722,
+    "end": 1.022
+  },
+  {
+    "word": "an",
+    "start": 1.022,
+    "end": 1.143
+  },
+  {
+    "word": "archaeologist",
+    "start": 1.143,
+    "end": 1.924
+  },
+  {
+    "word": "in",
+    "start": 1.924,
+    "end": 2.045
+  },
+  {
+    "word": "Athens",
+    "start": 2.045,
+    "end": 2.405
+  },
+  {
+    "word": "noticed",
+    "start": 2.405,
+    "end": 2.826
+  },
+  {
+    "word": "something",
+    "start": 2.826,
+    "end": 3.368
+  },
+  {
+    "word": "odd",
+    "start": 3.368,
+    "end": 3.548
+  },
+  {
+    "word": "in",
+    "start": 3.548,
+    "end": 3.668
+  },
+  {
+    "word": "a",
+    "start": 3.668,
+    "end": 3.789
+  },
+  {
+    "word": "lump",
+    "start": 3.789,
+    "end": 4.029
+  },
+  {
+    "word": "of",
+    "start": 4.029,
+    "end": 4.149
+  },
+  {
+    "word": "corroded",
+    "start": 4.149,
+    "end": 4.631
+  },
+  {
+    "word": "bronze:",
+    "start": 4.631,
+    "end": 5.112
+  },
+  {
+    "word": "a",
+    "start": 5.112,
+    "end": 5.232
+  },
+  {
+    "word": "wheel",
+    "start": 5.232,
+    "end": 5.533
+  },
+  {
+    "word": "with",
+    "start": 5.533,
+    "end": 5.773
+  },
+  {
+    "word": "fine,",
+    "start": 5.773,
+    "end": 6.134
+  },
+  {
+    "word": "regular",
+    "start": 6.134,
+    "end": 6.555
+  },
+  {
+    "word": "teeth.",
+    "start": 6.555,
+    "end": 7.156
+  },
+  {
+    "word": "It",
+    "start": 7.156,
+    "end": 7.277
+  },
+  {
+    "word": "had",
+    "start": 7.277,
+    "end": 7.457
+  },
+  {
+    "word": "come",
+    "start": 7.457,
+    "end": 7.698
+  },
+  {
+    "word": "from",
+    "start": 7.698,
+    "end": 7.938
+  },
+  {
+    "word": "an",
+    "start": 7.938,
+    "end": 8.058
+  },
+  {
+    "word": "ancient",
+    "start": 8.058,
+    "end": 8.479
+  },
+  {
+    "word": "shipwreck,",
+    "start": 8.479,
+    "end": 9.141
+  },
+  {
+    "word": "and",
+    "start": 9.141,
+    "end": 9.321
+  },
+  {
+    "word": "it",
+    "start": 9.321,
+    "end": 9.441
+  },
+  {
+    "word": "was",
+    "start": 9.441,
+    "end": 9.622
+  },
+  {
+    "word": "far",
+    "start": 9.622,
+    "end": 9.802
+  },
+  {
+    "word": "too",
+    "start": 9.802,
+    "end": 9.983
+  },
+  {
+    "word": "precise",
+    "start": 9.983,
+    "end": 10.404
+  },
+  {
+    "word": "to",
+    "start": 10.404,
+    "end": 10.524
+  },
+  {
+    "word": "be",
+    "start": 10.524,
+    "end": 10.644
+  },
+  {
+    "word": "ordinary.",
+    "start": 10.644,
+    "end": 11.426
+  },
+  {
+    "word": "The",
+    "start": 11.426,
+    "end": 11.606
+  },
+  {
+    "word": "object",
+    "start": 11.606,
+    "end": 11.967
+  },
+  {
+    "word": "is",
+    "start": 11.967,
+    "end": 12.087
+  },
+  {
+    "word": "now",
+    "start": 12.087,
+    "end": 12.268
+  },
+  {
+    "word": "known",
+    "start": 12.268,
+    "end": 12.569
+  },
+  {
+    "word": "as",
+    "start": 12.569,
+    "end": 12.689
+  },
+  {
+    "word": "the",
+    "start": 12.689,
+    "end": 12.869
+  },
+  {
+    "word": "Antikythera",
+    "start": 12.869,
+    "end": 13.531
+  },
+  {
+    "word": "Mechanism.",
+    "start": 13.531,
+    "end": 14.373
+  },
+  {
+    "word": "It",
+    "start": 14.373,
+    "end": 14.493
+  },
+  {
+    "word": "is",
+    "start": 14.493,
+    "end": 14.613
+  },
+  {
+    "word": "a",
+    "start": 14.613,
+    "end": 14.734
+  },
+  {
+    "word": "hand-cranked",
+    "start": 14.734,
+    "end": 15.395
+  },
+  {
+    "word": "device",
+    "start": 15.395,
+    "end": 15.756
+  },
+  {
+    "word": "that",
+    "start": 15.756,
+    "end": 15.996
+  },
+  {
+    "word": "models",
+    "start": 15.996,
+    "end": 16.357
+  },
+  {
+    "word": "the",
+    "start": 16.357,
+    "end": 16.538
+  },
+  {
+    "word": "movements",
+    "start": 16.538,
+    "end": 17.079
+  },
+  {
+    "word": "of",
+    "start": 17.079,
+    "end": 17.199
+  },
+  {
+    "word": "the",
+    "start": 17.199,
+    "end": 17.38
+  },
+  {
+    "word": "Sun",
+    "start": 17.38,
+    "end": 17.56
+  },
+  {
+    "word": "and",
+    "start": 17.56,
+    "end": 17.74
+  },
+  {
+    "word": "the",
+    "start": 17.74,
+    "end": 17.921
+  },
+  {
+    "word": "Moon,",
+    "start": 17.921,
+    "end": 18.282
+  },
+  {
+    "word": "and",
+    "start": 18.282,
+    "end": 18.462
+  },
+  {
+    "word": "it",
+    "start": 18.462,
+    "end": 18.582
+  },
+  {
+    "word": "was",
+    "start": 18.582,
+    "end": 18.763
+  },
+  {
+    "word": "built",
+    "start": 18.763,
+    "end": 19.063
+  },
+  {
+    "word": "more",
+    "start": 19.063,
+    "end": 19.304
+  },
+  {
+    "word": "than",
+    "start": 19.304,
+    "end": 19.544
+  },
+  {
+    "word": "two",
+    "start": 19.544,
+    "end": 19.725
+  },
+  {
+    "word": "thousand",
+    "start": 19.725,
+    "end": 20.206
+  },
+  {
+    "word": "years",
+    "start": 20.206,
+    "end": 20.507
+  },
+  {
+    "word": "ago.",
+    "start": 20.507,
+    "end": 20.988
+  },
+  {
+    "word": "Nothing",
+    "start": 20.988,
+    "end": 21.409
+  },
+  {
+    "word": "with",
+    "start": 21.409,
+    "end": 21.649
+  },
+  {
+    "word": "comparable",
+    "start": 21.649,
+    "end": 22.251
+  },
+  {
+    "word": "gearing",
+    "start": 22.251,
+    "end": 22.672
+  },
+  {
+    "word": "is",
+    "start": 22.672,
+    "end": 22.792
+  },
+  {
+    "word": "known",
+    "start": 22.792,
+    "end": 23.093
+  },
+  {
+    "word": "again",
+    "start": 23.093,
+    "end": 23.393
+  },
+  {
+    "word": "in",
+    "start": 23.393,
+    "end": 23.513
+  },
+  {
+    "word": "Europe",
+    "start": 23.513,
+    "end": 23.874
+  },
+  {
+    "word": "for",
+    "start": 23.874,
+    "end": 24.055
+  },
+  {
+    "word": "well",
+    "start": 24.055,
+    "end": 24.295
+  },
+  {
+    "word": "over",
+    "start": 24.295,
+    "end": 24.536
+  },
+  {
+    "word": "a",
+    "start": 24.536,
+    "end": 24.656
+  },
+  {
+    "word": "thousand",
+    "start": 24.656,
+    "end": 25.137
+  },
+  {
+    "word": "years.",
+    "start": 25.137,
+    "end": 25.739
+  },
+  {
+    "word": "Who",
+    "start": 25.739,
+    "end": 25.919
+  },
+  {
+    "word": "built",
+    "start": 25.919,
+    "end": 26.22
+  },
+  {
+    "word": "it,",
+    "start": 26.22,
+    "end": 26.46
+  },
+  {
+    "word": "and",
+    "start": 26.46,
+    "end": 26.641
+  },
+  {
+    "word": "how",
+    "start": 26.641,
+    "end": 26.821
+  },
+  {
+    "word": "many",
+    "start": 26.821,
+    "end": 27.062
+  },
+  {
+    "word": "others",
+    "start": 27.062,
+    "end": 27.422
+  },
+  {
+    "word": "were",
+    "start": 27.422,
+    "end": 27.663
+  },
+  {
+    "word": "made,",
+    "start": 27.663,
+    "end": 28.024
+  },
+  {
+    "word": "remains",
+    "start": 28.024,
+    "end": 28.445
+  },
+  {
+    "word": "unknown.",
+    "start": 28.445,
+    "end": 29.166
+  },
+  {
+    "word": "In",
+    "start": 29.166,
+    "end": 29.287
+  },
+  {
+    "word": "nineteen",
+    "start": 29.287,
+    "end": 29.768
+  },
+  {
+    "word": "hundred,",
+    "start": 29.768,
+    "end": 30.309
+  },
+  {
+    "word": "Greek",
+    "start": 30.309,
+    "end": 30.61
+  },
+  {
+    "word": "sponge",
+    "start": 30.61,
+    "end": 30.97
+  },
+  {
+    "word": "divers",
+    "start": 30.97,
+    "end": 31.331
+  },
+  {
+    "word": "sheltering",
+    "start": 31.331,
+    "end": 31.933
+  },
+  {
+    "word": "from",
+    "start": 31.933,
+    "end": 32.173
+  },
+  {
+    "word": "a",
+    "start": 32.173,
+    "end": 32.293
+  },
+  {
+    "word": "storm",
+    "start": 32.293,
+    "end": 32.594
+  },
+  {
+    "word": "discovered",
+    "start": 32.594,
+    "end": 33.196
+  },
+  {
+    "word": "an",
+    "start": 33.196,
+    "end": 33.316
+  },
+  {
+    "word": "ancient",
+    "start": 33.316,
+    "end": 33.737
+  },
+  {
+    "word": "shipwreck",
+    "start": 33.737,
+    "end": 34.278
+  },
+  {
+    "word": "off",
+    "start": 34.278,
+    "end": 34.458
+  },
+  {
+    "word": "the",
+    "start": 34.458,
+    "end": 34.639
+  },
+  {
+    "word": "island",
+    "start": 34.639,
+    "end": 35.0
+  },
+  {
+    "word": "of",
+    "start": 35.0,
+    "end": 35.12
+  },
+  {
+    "word": "Antikythera.",
+    "start": 35.12,
+    "end": 36.082
+  },
+  {
+    "word": "On",
+    "start": 36.082,
+    "end": 36.202
+  },
+  {
+    "word": "the",
+    "start": 36.202,
+    "end": 36.383
+  },
+  {
+    "word": "seabed",
+    "start": 36.383,
+    "end": 36.744
+  },
+  {
+    "word": "lay",
+    "start": 36.744,
+    "end": 36.924
+  },
+  {
+    "word": "statues,",
+    "start": 36.924,
+    "end": 37.465
+  },
+  {
+    "word": "jewelry",
+    "start": 37.465,
+    "end": 37.886
+  },
+  {
+    "word": "and",
+    "start": 37.886,
+    "end": 38.067
+  },
+  {
+    "word": "coins.",
+    "start": 38.067,
+    "end": 38.668
+  },
+  {
+    "word": "Antikythera",
+    "start": 38.668,
+    "end": 39.329
+  },
+  {
+    "word": "is",
+    "start": 39.329,
+    "end": 39.45
+  },
+  {
+    "word": "a",
+    "start": 39.45,
+    "end": 39.57
+  },
+  {
+    "word": "small",
+    "start": 39.57,
+    "end": 39.871
+  },
+  {
+    "word": "island",
+    "start": 39.871,
+    "end": 40.232
+  },
+  {
+    "word": "between",
+    "start": 40.232,
+    "end": 40.652
+  },
+  {
+    "word": "the",
+    "start": 40.652,
+    "end": 40.833
+  },
+  {
+    "word": "Peloponnese",
+    "start": 40.833,
+    "end": 41.494
+  },
+  {
+    "word": "and",
+    "start": 41.494,
+    "end": 41.675
+  },
+  {
+    "word": "Crete.",
+    "start": 41.675,
+    "end": 42.276
+  },
+  {
+    "word": "The",
+    "start": 42.276,
+    "end": 42.457
+  },
+  {
+    "word": "ship",
+    "start": 42.457,
+    "end": 42.697
+  },
+  {
+    "word": "that",
+    "start": 42.697,
+    "end": 42.938
+  },
+  {
+    "word": "sank",
+    "start": 42.938,
+    "end": 43.178
+  },
+  {
+    "word": "there",
+    "start": 43.178,
+    "end": 43.479
+  },
+  {
+    "word": "is",
+    "start": 43.479,
+    "end": 43.599
+  },
+  {
+    "word": "dated",
+    "start": 43.599,
+    "end": 43.9
+  },
+  {
+    "word": "to",
+    "start": 43.9,
+    "end": 44.02
+  },
+  {
+    "word": "about",
+    "start": 44.02,
+    "end": 44.321
+  },
+  {
+    "word": "the",
+    "start": 44.321,
+    "end": 44.501
+  },
+  {
+    "word": "first",
+    "start": 44.501,
+    "end": 44.802
+  },
+  {
+    "word": "century",
+    "start": 44.802,
+    "end": 45.223
+  },
+  {
+    "word": "BC,",
+    "start": 45.223,
+    "end": 45.463
+  },
+  {
+    "word": "and",
+    "start": 45.463,
+    "end": 45.644
+  },
+  {
+    "word": "it",
+    "start": 45.644,
+    "end": 45.764
+  },
+  {
+    "word": "was",
+    "start": 45.764,
+    "end": 45.945
+  },
+  {
+    "word": "sailing",
+    "start": 45.945,
+    "end": 46.365
+  },
+  {
+    "word": "with",
+    "start": 46.365,
+    "end": 46.606
+  },
+  {
+    "word": "a",
+    "start": 46.606,
+    "end": 46.726
+  },
+  {
+    "word": "rich",
+    "start": 46.726,
+    "end": 46.967
+  },
+  {
+    "word": "cargo.",
+    "start": 46.967,
+    "end": 47.568
+  },
+  {
+    "word": "In",
+    "start": 47.568,
+    "end": 47.688
+  },
+  {
+    "word": "nineteen",
+    "start": 47.688,
+    "end": 48.17
+  },
+  {
+    "word": "oh",
+    "start": 48.17,
+    "end": 48.29
+  },
+  {
+    "word": "two,",
+    "start": 48.29,
+    "end": 48.591
+  },
+  {
+    "word": "archaeologist",
+    "start": 48.591,
+    "end": 49.372
+  },
+  {
+    "word": "Valerios",
+    "start": 49.372,
+    "end": 49.853
+  },
+  {
+    "word": "Stais",
+    "start": 49.853,
+    "end": 50.154
+  },
+  {
+    "word": "noticed",
+    "start": 50.154,
+    "end": 50.575
+  },
+  {
+    "word": "a",
+    "start": 50.575,
+    "end": 50.695
+  },
+  {
+    "word": "gear",
+    "start": 50.695,
+    "end": 50.936
+  },
+  {
+    "word": "wheel",
+    "start": 50.936,
+    "end": 51.237
+  },
+  {
+    "word": "embedded",
+    "start": 51.237,
+    "end": 51.718
+  },
+  {
+    "word": "in",
+    "start": 51.718,
+    "end": 51.838
+  },
+  {
+    "word": "one",
+    "start": 51.838,
+    "end": 52.018
+  },
+  {
+    "word": "of",
+    "start": 52.018,
+    "end": 52.139
+  },
+  {
+    "word": "the",
+    "start": 52.139,
+    "end": 52.319
+  },
+  {
+    "word": "corroded",
+    "start": 52.319,
+    "end": 52.8
+  },
+  {
+    "word": "lumps",
+    "start": 52.8,
+    "end": 53.101
+  },
+  {
+    "word": "recovered",
+    "start": 53.101,
+    "end": 53.642
+  },
+  {
+    "word": "from",
+    "start": 53.642,
+    "end": 53.883
+  },
+  {
+    "word": "the",
+    "start": 53.883,
+    "end": 54.063
+  },
+  {
+    "word": "wreck.",
+    "start": 54.063,
+    "end": 54.664
+  },
+  {
+    "word": "That",
+    "start": 54.664,
+    "end": 54.905
+  },
+  {
+    "word": "lump",
+    "start": 54.905,
+    "end": 55.145
+  },
+  {
+    "word": "became",
+    "start": 55.145,
+    "end": 55.506
+  },
+  {
+    "word": "the",
+    "start": 55.506,
+    "end": 55.687
+  },
+  {
+    "word": "Antikythera",
+    "start": 55.687,
+    "end": 56.348
+  },
+  {
+    "word": "Mechanism.",
+    "start": 56.348,
+    "end": 57.19
+  },
+  {
+    "word": "Today",
+    "start": 57.19,
+    "end": 57.491
+  },
+  {
+    "word": "it",
+    "start": 57.491,
+    "end": 57.611
+  },
+  {
+    "word": "survives",
+    "start": 57.611,
+    "end": 58.092
+  },
+  {
+    "word": "in",
+    "start": 58.092,
+    "end": 58.212
+  },
+  {
+    "word": "about",
+    "start": 58.212,
+    "end": 58.513
+  },
+  {
+    "word": "eighty",
+    "start": 58.513,
+    "end": 58.874
+  },
+  {
+    "word": "fragments,",
+    "start": 58.874,
+    "end": 59.535
+  },
+  {
+    "word": "held",
+    "start": 59.535,
+    "end": 59.776
+  },
+  {
+    "word": "in",
+    "start": 59.776,
+    "end": 59.896
+  },
+  {
+    "word": "the",
+    "start": 59.896,
+    "end": 60.077
+  },
+  {
+    "word": "National",
+    "start": 60.077,
+    "end": 60.558
+  },
+  {
+    "word": "Archaeological",
+    "start": 60.558,
+    "end": 61.4
+  },
+  {
+    "word": "Museum",
+    "start": 61.4,
+    "end": 61.761
+  },
+  {
+    "word": "in",
+    "start": 61.761,
+    "end": 61.881
+  },
+  {
+    "word": "Athens.",
+    "start": 61.881,
+    "end": 62.542
+  },
+  {
+    "word": "Scholars",
+    "start": 62.542,
+    "end": 63.023
+  },
+  {
+    "word": "generally",
+    "start": 63.023,
+    "end": 63.565
+  },
+  {
+    "word": "date",
+    "start": 63.565,
+    "end": 63.805
+  },
+  {
+    "word": "its",
+    "start": 63.805,
+    "end": 63.986
+  },
+  {
+    "word": "construction",
+    "start": 63.986,
+    "end": 64.707
+  },
+  {
+    "word": "to",
+    "start": 64.707,
+    "end": 64.827
+  },
+  {
+    "word": "the",
+    "start": 64.827,
+    "end": 65.008
+  },
+  {
+    "word": "second",
+    "start": 65.008,
+    "end": 65.369
+  },
+  {
+    "word": "century",
+    "start": 65.369,
+    "end": 65.79
+  },
+  {
+    "word": "BC",
+    "start": 65.79,
+    "end": 65.91
+  },
+  {
+    "word": "or",
+    "start": 65.91,
+    "end": 66.03
+  },
+  {
+    "word": "the",
+    "start": 66.03,
+    "end": 66.211
+  },
+  {
+    "word": "early",
+    "start": 66.211,
+    "end": 66.511
+  },
+  {
+    "word": "first",
+    "start": 66.511,
+    "end": 66.812
+  },
+  {
+    "word": "century",
+    "start": 66.812,
+    "end": 67.233
+  },
+  {
+    "word": "BC.",
+    "start": 67.233,
+    "end": 67.654
+  },
+  {
+    "word": "The",
+    "start": 67.654,
+    "end": 67.834
+  },
+  {
+    "word": "device",
+    "start": 67.834,
+    "end": 68.195
+  },
+  {
+    "word": "was",
+    "start": 68.195,
+    "end": 68.376
+  },
+  {
+    "word": "a",
+    "start": 68.376,
+    "end": 68.496
+  },
+  {
+    "word": "hand-cranked",
+    "start": 68.496,
+    "end": 69.157
+  },
+  {
+    "word": "machine",
+    "start": 69.157,
+    "end": 69.578
+  },
+  {
+    "word": "with",
+    "start": 69.578,
+    "end": 69.819
+  },
+  {
+    "word": "about",
+    "start": 69.819,
+    "end": 70.12
+  },
+  {
+    "word": "thirty",
+    "start": 70.12,
+    "end": 70.48
+  },
+  {
+    "word": "surviving",
+    "start": 70.48,
+    "end": 71.022
+  },
+  {
+    "word": "bronze",
+    "start": 71.022,
+    "end": 71.382
+  },
+  {
+    "word": "gears.",
+    "start": 71.382,
+    "end": 71.984
+  },
+  {
+    "word": "Turning",
+    "start": 71.984,
+    "end": 72.405
+  },
+  {
+    "word": "a",
+    "start": 72.405,
+    "end": 72.525
+  },
+  {
+    "word": "crank",
+    "start": 72.525,
+    "end": 72.826
+  },
+  {
+    "word": "moved",
+    "start": 72.826,
+    "end": 73.126
+  },
+  {
+    "word": "pointers",
+    "start": 73.126,
+    "end": 73.607
+  },
+  {
+    "word": "across",
+    "start": 73.607,
+    "end": 73.968
+  },
+  {
+    "word": "dials,",
+    "start": 73.968,
+    "end": 74.389
+  },
+  {
+    "word": "showing",
+    "start": 74.389,
+    "end": 74.81
+  },
+  {
+    "word": "the",
+    "start": 74.81,
+    "end": 74.991
+  },
+  {
+    "word": "positions",
+    "start": 74.991,
+    "end": 75.532
+  },
+  {
+    "word": "of",
+    "start": 75.532,
+    "end": 75.652
+  },
+  {
+    "word": "the",
+    "start": 75.652,
+    "end": 75.833
+  },
+  {
+    "word": "Sun",
+    "start": 75.833,
+    "end": 76.013
+  },
+  {
+    "word": "and",
+    "start": 76.013,
+    "end": 76.193
+  },
+  {
+    "word": "Moon.",
+    "start": 76.193,
+    "end": 76.735
+  },
+  {
+    "word": "From",
+    "start": 76.735,
+    "end": 76.975
+  },
+  {
+    "word": "the",
+    "start": 76.975,
+    "end": 77.156
+  },
+  {
+    "word": "nineteen",
+    "start": 77.156,
+    "end": 77.637
+  },
+  {
+    "word": "fifties,",
+    "start": 77.637,
+    "end": 78.178
+  },
+  {
+    "word": "historian",
+    "start": 78.178,
+    "end": 78.719
+  },
+  {
+    "word": "Derek",
+    "start": 78.719,
+    "end": 79.02
+  },
+  {
+    "word": "de",
+    "start": 79.02,
+    "end": 79.14
+  },
+  {
+    "word": "Solla",
+    "start": 79.14,
+    "end": 79.441
+  },
+  {
+    "word": "Price",
+    "start": 79.441,
+    "end": 79.741
+  },
+  {
+    "word": "studied",
+    "start": 79.741,
+    "end": 80.162
+  },
+  {
+    "word": "the",
+    "start": 80.162,
+    "end": 80.343
+  },
+  {
+    "word": "fragments,",
+    "start": 80.343,
+    "end": 81.004
+  },
+  {
+    "word": "and",
+    "start": 81.004,
+    "end": 81.185
+  },
+  {
+    "word": "in",
+    "start": 81.185,
+    "end": 81.305
+  },
+  {
+    "word": "the",
+    "start": 81.305,
+    "end": 81.485
+  },
+  {
+    "word": "nineteen",
+    "start": 81.485,
+    "end": 81.966
+  },
+  {
+    "word": "seventies",
+    "start": 81.966,
+    "end": 82.508
+  },
+  {
+    "word": "he",
+    "start": 82.508,
+    "end": 82.628
+  },
+  {
+    "word": "used",
+    "start": 82.628,
+    "end": 82.869
+  },
+  {
+    "word": "radiography",
+    "start": 82.869,
+    "end": 83.53
+  },
+  {
+    "word": "to",
+    "start": 83.53,
+    "end": 83.65
+  },
+  {
+    "word": "look",
+    "start": 83.65,
+    "end": 83.891
+  },
+  {
+    "word": "inside",
+    "start": 83.891,
+    "end": 84.252
+  },
+  {
+    "word": "them.",
+    "start": 84.252,
+    "end": 84.793
+  },
+  {
+    "word": "He",
+    "start": 84.793,
+    "end": 84.913
+  },
+  {
+    "word": "concluded",
+    "start": 84.913,
+    "end": 85.454
+  },
+  {
+    "word": "that",
+    "start": 85.454,
+    "end": 85.695
+  },
+  {
+    "word": "the",
+    "start": 85.695,
+    "end": 85.875
+  },
+  {
+    "word": "machine",
+    "start": 85.875,
+    "end": 86.296
+  },
+  {
+    "word": "was",
+    "start": 86.296,
+    "end": 86.477
+  },
+  {
+    "word": "a",
+    "start": 86.477,
+    "end": 86.597
+  },
+  {
+    "word": "sophisticated",
+    "start": 86.597,
+    "end": 87.379
+  },
+  {
+    "word": "astronomical",
+    "start": 87.379,
+    "end": 88.1
+  },
+  {
+    "word": "calculator.",
+    "start": 88.1,
+    "end": 89.002
+  },
+  {
+    "word": "For",
+    "start": 89.002,
+    "end": 89.183
+  },
+  {
+    "word": "decades",
+    "start": 89.183,
+    "end": 89.604
+  },
+  {
+    "word": "the",
+    "start": 89.604,
+    "end": 89.784
+  },
+  {
+    "word": "inscriptions",
+    "start": 89.784,
+    "end": 90.506
+  },
+  {
+    "word": "and",
+    "start": 90.506,
+    "end": 90.686
+  },
+  {
+    "word": "the",
+    "start": 90.686,
+    "end": 90.867
+  },
+  {
+    "word": "inner",
+    "start": 90.867,
+    "end": 91.167
+  },
+  {
+    "word": "gearing",
+    "start": 91.167,
+    "end": 91.588
+  },
+  {
+    "word": "stayed",
+    "start": 91.588,
+    "end": 91.949
+  },
+  {
+    "word": "hard",
+    "start": 91.949,
+    "end": 92.19
+  },
+  {
+    "word": "to",
+    "start": 92.19,
+    "end": 92.31
+  },
+  {
+    "word": "read.",
+    "start": 92.31,
+    "end": 92.851
+  },
+  {
+    "word": "Many",
+    "start": 92.851,
+    "end": 93.092
+  },
+  {
+    "word": "of",
+    "start": 93.092,
+    "end": 93.212
+  },
+  {
+    "word": "the",
+    "start": 93.212,
+    "end": 93.392
+  },
+  {
+    "word": "fragments",
+    "start": 93.392,
+    "end": 93.934
+  },
+  {
+    "word": "were",
+    "start": 93.934,
+    "end": 94.174
+  },
+  {
+    "word": "too",
+    "start": 94.174,
+    "end": 94.355
+  },
+  {
+    "word": "fragile",
+    "start": 94.355,
+    "end": 94.776
+  },
+  {
+    "word": "to",
+    "start": 94.776,
+    "end": 94.896
+  },
+  {
+    "word": "take",
+    "start": 94.896,
+    "end": 95.136
+  },
+  {
+    "word": "apart,",
+    "start": 95.136,
+    "end": 95.557
+  },
+  {
+    "word": "and",
+    "start": 95.557,
+    "end": 95.738
+  },
+  {
+    "word": "no",
+    "start": 95.738,
+    "end": 95.858
+  },
+  {
+    "word": "one",
+    "start": 95.858,
+    "end": 96.038
+  },
+  {
+    "word": "could",
+    "start": 96.038,
+    "end": 96.339
+  },
+  {
+    "word": "see",
+    "start": 96.339,
+    "end": 96.52
+  },
+  {
+    "word": "inside",
+    "start": 96.52,
+    "end": 96.88
+  },
+  {
+    "word": "them",
+    "start": 96.88,
+    "end": 97.121
+  },
+  {
+    "word": "without",
+    "start": 97.121,
+    "end": 97.542
+  },
+  {
+    "word": "damaging",
+    "start": 97.542,
+    "end": 98.023
+  },
+  {
+    "word": "them.",
+    "start": 98.023,
+    "end": 98.564
+  },
+  {
+    "word": "In",
+    "start": 98.564,
+    "end": 98.685
+  },
+  {
+    "word": "two",
+    "start": 98.685,
+    "end": 98.865
+  },
+  {
+    "word": "thousand",
+    "start": 98.865,
+    "end": 99.346
+  },
+  {
+    "word": "five,",
+    "start": 99.346,
+    "end": 99.707
+  },
+  {
+    "word": "an",
+    "start": 99.707,
+    "end": 99.827
+  },
+  {
+    "word": "international",
+    "start": 99.827,
+    "end": 100.609
+  },
+  {
+    "word": "research",
+    "start": 100.609,
+    "end": 101.09
+  },
+  {
+    "word": "project",
+    "start": 101.09,
+    "end": 101.511
+  },
+  {
+    "word": "used",
+    "start": 101.511,
+    "end": 101.751
+  },
+  {
+    "word": "modern",
+    "start": 101.751,
+    "end": 102.112
+  },
+  {
+    "word": "X-ray",
+    "start": 102.112,
+    "end": 102.353
+  },
+  {
+    "word": "computed",
+    "start": 102.353,
+    "end": 102.834
+  },
+  {
+    "word": "tomography",
+    "start": 102.834,
+    "end": 103.435
+  },
+  {
+    "word": "to",
+    "start": 103.435,
+    "end": 103.556
+  },
+  {
+    "word": "look",
+    "start": 103.556,
+    "end": 103.796
+  },
+  {
+    "word": "inside",
+    "start": 103.796,
+    "end": 104.157
+  },
+  {
+    "word": "the",
+    "start": 104.157,
+    "end": 104.337
+  },
+  {
+    "word": "fragments",
+    "start": 104.337,
+    "end": 104.879
+  },
+  {
+    "word": "without",
+    "start": 104.879,
+    "end": 105.3
+  },
+  {
+    "word": "harming",
+    "start": 105.3,
+    "end": 105.721
+  },
+  {
+    "word": "them.",
+    "start": 105.721,
+    "end": 106.262
+  },
+  {
+    "word": "It",
+    "start": 106.262,
+    "end": 106.382
+  },
+  {
+    "word": "revealed",
+    "start": 106.382,
+    "end": 106.863
+  },
+  {
+    "word": "inscriptions",
+    "start": 106.863,
+    "end": 107.585
+  },
+  {
+    "word": "that",
+    "start": 107.585,
+    "end": 107.825
+  },
+  {
+    "word": "had",
+    "start": 107.825,
+    "end": 108.006
+  },
+  {
+    "word": "been",
+    "start": 108.006,
+    "end": 108.246
+  },
+  {
+    "word": "hidden",
+    "start": 108.246,
+    "end": 108.607
+  },
+  {
+    "word": "for",
+    "start": 108.607,
+    "end": 108.787
+  },
+  {
+    "word": "two",
+    "start": 108.787,
+    "end": 108.968
+  },
+  {
+    "word": "thousand",
+    "start": 108.968,
+    "end": 109.449
+  },
+  {
+    "word": "years.",
+    "start": 109.449,
+    "end": 110.05
+  },
+  {
+    "word": "The",
+    "start": 110.05,
+    "end": 110.231
+  },
+  {
+    "word": "results",
+    "start": 110.231,
+    "end": 110.652
+  },
+  {
+    "word": "were",
+    "start": 110.652,
+    "end": 110.892
+  },
+  {
+    "word": "published",
+    "start": 110.892,
+    "end": 111.434
+  },
+  {
+    "word": "in",
+    "start": 111.434,
+    "end": 111.554
+  },
+  {
+    "word": "the",
+    "start": 111.554,
+    "end": 111.734
+  },
+  {
+    "word": "journal",
+    "start": 111.734,
+    "end": 112.155
+  },
+  {
+    "word": "Nature",
+    "start": 112.155,
+    "end": 112.516
+  },
+  {
+    "word": "in",
+    "start": 112.516,
+    "end": 112.636
+  },
+  {
+    "word": "two",
+    "start": 112.636,
+    "end": 112.817
+  },
+  {
+    "word": "thousand",
+    "start": 112.817,
+    "end": 113.298
+  },
+  {
+    "word": "six.",
+    "start": 113.298,
+    "end": 113.779
+  },
+  {
+    "word": "They",
+    "start": 113.779,
+    "end": 114.019
+  },
+  {
+    "word": "showed",
+    "start": 114.019,
+    "end": 114.38
+  },
+  {
+    "word": "that",
+    "start": 114.38,
+    "end": 114.621
+  },
+  {
+    "word": "the",
+    "start": 114.621,
+    "end": 114.801
+  },
+  {
+    "word": "device",
+    "start": 114.801,
+    "end": 115.162
+  },
+  {
+    "word": "could",
+    "start": 115.162,
+    "end": 115.463
+  },
+  {
+    "word": "do",
+    "start": 115.463,
+    "end": 115.583
+  },
+  {
+    "word": "far",
+    "start": 115.583,
+    "end": 115.763
+  },
+  {
+    "word": "more",
+    "start": 115.763,
+    "end": 116.004
+  },
+  {
+    "word": "than",
+    "start": 116.004,
+    "end": 116.244
+  },
+  {
+    "word": "anyone",
+    "start": 116.244,
+    "end": 116.605
+  },
+  {
+    "word": "had",
+    "start": 116.605,
+    "end": 116.786
+  },
+  {
+    "word": "thought.",
+    "start": 116.786,
+    "end": 117.507
+  },
+  {
+    "word": "It",
+    "start": 117.507,
+    "end": 117.628
+  },
+  {
+    "word": "was",
+    "start": 117.628,
+    "end": 117.808
+  },
+  {
+    "word": "found",
+    "start": 117.808,
+    "end": 118.109
+  },
+  {
+    "word": "in",
+    "start": 118.109,
+    "end": 118.229
+  },
+  {
+    "word": "nineteen",
+    "start": 118.229,
+    "end": 118.71
+  },
+  {
+    "word": "hundred,",
+    "start": 118.71,
+    "end": 119.251
+  },
+  {
+    "word": "and",
+    "start": 119.251,
+    "end": 119.432
+  },
+  {
+    "word": "its",
+    "start": 119.432,
+    "end": 119.612
+  },
+  {
+    "word": "first",
+    "start": 119.612,
+    "end": 119.913
+  },
+  {
+    "word": "gear",
+    "start": 119.913,
+    "end": 120.153
+  },
+  {
+    "word": "was",
+    "start": 120.153,
+    "end": 120.334
+  },
+  {
+    "word": "spotted",
+    "start": 120.334,
+    "end": 120.755
+  },
+  {
+    "word": "in",
+    "start": 120.755,
+    "end": 120.875
+  },
+  {
+    "word": "nineteen",
+    "start": 120.875,
+    "end": 121.356
+  },
+  {
+    "word": "oh",
+    "start": 121.356,
+    "end": 121.476
+  },
+  {
+    "word": "two.",
+    "start": 121.476,
+    "end": 121.957
+  },
+  {
+    "word": "Price",
+    "start": 121.957,
+    "end": 122.258
+  },
+  {
+    "word": "published",
+    "start": 122.258,
+    "end": 122.799
+  },
+  {
+    "word": "his",
+    "start": 122.799,
+    "end": 122.98
+  },
+  {
+    "word": "major",
+    "start": 122.98,
+    "end": 123.28
+  },
+  {
+    "word": "study",
+    "start": 123.28,
+    "end": 123.581
+  },
+  {
+    "word": "in",
+    "start": 123.581,
+    "end": 123.701
+  },
+  {
+    "word": "nineteen",
+    "start": 123.701,
+    "end": 124.183
+  },
+  {
+    "word": "seventy-four.",
+    "start": 124.183,
+    "end": 125.145
+  },
+  {
+    "word": "Modern",
+    "start": 125.145,
+    "end": 125.506
+  },
+  {
+    "word": "scanning",
+    "start": 125.506,
+    "end": 125.987
+  },
+  {
+    "word": "followed",
+    "start": 125.987,
+    "end": 126.468
+  },
+  {
+    "word": "in",
+    "start": 126.468,
+    "end": 126.588
+  },
+  {
+    "word": "two",
+    "start": 126.588,
+    "end": 126.768
+  },
+  {
+    "word": "thousand",
+    "start": 126.768,
+    "end": 127.249
+  },
+  {
+    "word": "five,",
+    "start": 127.249,
+    "end": 127.61
+  },
+  {
+    "word": "and",
+    "start": 127.61,
+    "end": 127.791
+  },
+  {
+    "word": "the",
+    "start": 127.791,
+    "end": 127.971
+  },
+  {
+    "word": "results",
+    "start": 127.971,
+    "end": 128.392
+  },
+  {
+    "word": "appeared",
+    "start": 128.392,
+    "end": 128.873
+  },
+  {
+    "word": "in",
+    "start": 128.873,
+    "end": 128.993
+  },
+  {
+    "word": "two",
+    "start": 128.993,
+    "end": 129.174
+  },
+  {
+    "word": "thousand",
+    "start": 129.174,
+    "end": 129.655
+  },
+  {
+    "word": "six.",
+    "start": 129.655,
+    "end": 130.136
+  },
+  {
+    "word": "Researchers",
+    "start": 130.136,
+    "end": 130.798
+  },
+  {
+    "word": "concluded",
+    "start": 130.798,
+    "end": 131.339
+  },
+  {
+    "word": "that",
+    "start": 131.339,
+    "end": 131.579
+  },
+  {
+    "word": "the",
+    "start": 131.579,
+    "end": 131.76
+  },
+  {
+    "word": "mechanism",
+    "start": 131.76,
+    "end": 132.301
+  },
+  {
+    "word": "could",
+    "start": 132.301,
+    "end": 132.602
+  },
+  {
+    "word": "track",
+    "start": 132.602,
+    "end": 132.902
+  },
+  {
+    "word": "the",
+    "start": 132.902,
+    "end": 133.083
+  },
+  {
+    "word": "phases",
+    "start": 133.083,
+    "end": 133.444
+  },
+  {
+    "word": "of",
+    "start": 133.444,
+    "end": 133.564
+  },
+  {
+    "word": "the",
+    "start": 133.564,
+    "end": 133.744
+  },
+  {
+    "word": "Moon",
+    "start": 133.744,
+    "end": 133.985
+  },
+  {
+    "word": "and",
+    "start": 133.985,
+    "end": 134.165
+  },
+  {
+    "word": "predict",
+    "start": 134.165,
+    "end": 134.586
+  },
+  {
+    "word": "eclipses,",
+    "start": 134.586,
+    "end": 135.188
+  },
+  {
+    "word": "using",
+    "start": 135.188,
+    "end": 135.488
+  },
+  {
+    "word": "a",
+    "start": 135.488,
+    "end": 135.609
+  },
+  {
+    "word": "cycle",
+    "start": 135.609,
+    "end": 135.909
+  },
+  {
+    "word": "of",
+    "start": 135.909,
+    "end": 136.029
+  },
+  {
+    "word": "about",
+    "start": 136.029,
+    "end": 136.33
+  },
+  {
+    "word": "two",
+    "start": 136.33,
+    "end": 136.511
+  },
+  {
+    "word": "hundred",
+    "start": 136.511,
+    "end": 136.932
+  },
+  {
+    "word": "and",
+    "start": 136.932,
+    "end": 137.112
+  },
+  {
+    "word": "twenty-three",
+    "start": 137.112,
+    "end": 137.773
+  },
+  {
+    "word": "lunar",
+    "start": 137.773,
+    "end": 138.074
+  },
+  {
+    "word": "months",
+    "start": 138.074,
+    "end": 138.435
+  },
+  {
+    "word": "known",
+    "start": 138.435,
+    "end": 138.736
+  },
+  {
+    "word": "as",
+    "start": 138.736,
+    "end": 138.856
+  },
+  {
+    "word": "the",
+    "start": 138.856,
+    "end": 139.036
+  },
+  {
+    "word": "Saros",
+    "start": 139.036,
+    "end": 139.337
+  },
+  {
+    "word": "cycle.",
+    "start": 139.337,
+    "end": 139.938
+  },
+  {
+    "word": "It",
+    "start": 139.938,
+    "end": 140.059
+  },
+  {
+    "word": "also",
+    "start": 140.059,
+    "end": 140.299
+  },
+  {
+    "word": "followed",
+    "start": 140.299,
+    "end": 140.78
+  },
+  {
+    "word": "the",
+    "start": 140.78,
+    "end": 140.961
+  },
+  {
+    "word": "nineteen-year",
+    "start": 140.961,
+    "end": 141.682
+  },
+  {
+    "word": "Metonic",
+    "start": 141.682,
+    "end": 142.103
+  },
+  {
+    "word": "cycle,",
+    "start": 142.103,
+    "end": 142.524
+  },
+  {
+    "word": "which",
+    "start": 142.524,
+    "end": 142.825
+  },
+  {
+    "word": "links",
+    "start": 142.825,
+    "end": 143.126
+  },
+  {
+    "word": "lunar",
+    "start": 143.126,
+    "end": 143.426
+  },
+  {
+    "word": "months",
+    "start": 143.426,
+    "end": 143.787
+  },
+  {
+    "word": "to",
+    "start": 143.787,
+    "end": 143.907
+  },
+  {
+    "word": "the",
+    "start": 143.907,
+    "end": 144.088
+  },
+  {
+    "word": "solar",
+    "start": 144.088,
+    "end": 144.388
+  },
+  {
+    "word": "year.",
+    "start": 144.388,
+    "end": 144.93
+  },
+  {
+    "word": "That",
+    "start": 144.93,
+    "end": 145.17
+  },
+  {
+    "word": "cycle",
+    "start": 145.17,
+    "end": 145.471
+  },
+  {
+    "word": "mattered",
+    "start": 145.471,
+    "end": 145.952
+  },
+  {
+    "word": "for",
+    "start": 145.952,
+    "end": 146.132
+  },
+  {
+    "word": "calendars",
+    "start": 146.132,
+    "end": 146.674
+  },
+  {
+    "word": "in",
+    "start": 146.674,
+    "end": 146.794
+  },
+  {
+    "word": "the",
+    "start": 146.794,
+    "end": 146.974
+  },
+  {
+    "word": "ancient",
+    "start": 146.974,
+    "end": 147.395
+  },
+  {
+    "word": "Greek",
+    "start": 147.395,
+    "end": 147.696
+  },
+  {
+    "word": "world.",
+    "start": 147.696,
+    "end": 148.297
+  },
+  {
+    "word": "A",
+    "start": 148.297,
+    "end": 148.418
+  },
+  {
+    "word": "dial",
+    "start": 148.418,
+    "end": 148.658
+  },
+  {
+    "word": "for",
+    "start": 148.658,
+    "end": 148.839
+  },
+  {
+    "word": "a",
+    "start": 148.839,
+    "end": 148.959
+  },
+  {
+    "word": "four-year",
+    "start": 148.959,
+    "end": 149.44
+  },
+  {
+    "word": "cycle",
+    "start": 149.44,
+    "end": 149.741
+  },
+  {
+    "word": "tracked",
+    "start": 149.741,
+    "end": 150.162
+  },
+  {
+    "word": "the",
+    "start": 150.162,
+    "end": 150.342
+  },
+  {
+    "word": "schedule",
+    "start": 150.342,
+    "end": 150.823
+  },
+  {
+    "word": "of",
+    "start": 150.823,
+    "end": 150.943
+  },
+  {
+    "word": "the",
+    "start": 150.943,
+    "end": 151.124
+  },
+  {
+    "word": "ancient",
+    "start": 151.124,
+    "end": 151.545
+  },
+  {
+    "word": "Greek",
+    "start": 151.545,
+    "end": 151.845
+  },
+  {
+    "word": "games.",
+    "start": 151.845,
+    "end": 152.447
+  },
+  {
+    "word": "In",
+    "start": 152.447,
+    "end": 152.567
+  },
+  {
+    "word": "other",
+    "start": 152.567,
+    "end": 152.868
+  },
+  {
+    "word": "words,",
+    "start": 152.868,
+    "end": 153.289
+  },
+  {
+    "word": "the",
+    "start": 153.289,
+    "end": 153.469
+  },
+  {
+    "word": "device",
+    "start": 153.469,
+    "end": 153.83
+  },
+  {
+    "word": "was",
+    "start": 153.83,
+    "end": 154.01
+  },
+  {
+    "word": "both",
+    "start": 154.01,
+    "end": 154.251
+  },
+  {
+    "word": "an",
+    "start": 154.251,
+    "end": 154.371
+  },
+  {
+    "word": "astronomical",
+    "start": 154.371,
+    "end": 155.093
+  },
+  {
+    "word": "model",
+    "start": 155.093,
+    "end": 155.394
+  },
+  {
+    "word": "and",
+    "start": 155.394,
+    "end": 155.574
+  },
+  {
+    "word": "a",
+    "start": 155.574,
+    "end": 155.694
+  },
+  {
+    "word": "kind",
+    "start": 155.694,
+    "end": 155.935
+  },
+  {
+    "word": "of",
+    "start": 155.935,
+    "end": 156.055
+  },
+  {
+    "word": "calendar.",
+    "start": 156.055,
+    "end": 156.837
+  },
+  {
+    "word": "Most",
+    "start": 156.837,
+    "end": 157.077
+  },
+  {
+    "word": "remarkable",
+    "start": 157.077,
+    "end": 157.679
+  },
+  {
+    "word": "of",
+    "start": 157.679,
+    "end": 157.799
+  },
+  {
+    "word": "all,",
+    "start": 157.799,
+    "end": 158.1
+  },
+  {
+    "word": "the",
+    "start": 158.1,
+    "end": 158.28
+  },
+  {
+    "word": "gearing",
+    "start": 158.28,
+    "end": 158.701
+  },
+  {
+    "word": "modeled",
+    "start": 158.701,
+    "end": 159.122
+  },
+  {
+    "word": "the",
+    "start": 159.122,
+    "end": 159.302
+  },
+  {
+    "word": "Moon's",
+    "start": 159.302,
+    "end": 159.603
+  },
+  {
+    "word": "changing",
+    "start": 159.603,
+    "end": 160.084
+  },
+  {
+    "word": "speed",
+    "start": 160.084,
+    "end": 160.385
+  },
+  {
+    "word": "across",
+    "start": 160.385,
+    "end": 160.746
+  },
+  {
+    "word": "the",
+    "start": 160.746,
+    "end": 160.926
+  },
+  {
+    "word": "sky.",
+    "start": 160.926,
+    "end": 161.407
+  },
+  {
+    "word": "The",
+    "start": 161.407,
+    "end": 161.588
+  },
+  {
+    "word": "Moon",
+    "start": 161.588,
+    "end": 161.828
+  },
+  {
+    "word": "moves",
+    "start": 161.828,
+    "end": 162.129
+  },
+  {
+    "word": "faster",
+    "start": 162.129,
+    "end": 162.49
+  },
+  {
+    "word": "at",
+    "start": 162.49,
+    "end": 162.61
+  },
+  {
+    "word": "some",
+    "start": 162.61,
+    "end": 162.85
+  },
+  {
+    "word": "points",
+    "start": 162.85,
+    "end": 163.211
+  },
+  {
+    "word": "in",
+    "start": 163.211,
+    "end": 163.332
+  },
+  {
+    "word": "its",
+    "start": 163.332,
+    "end": 163.512
+  },
+  {
+    "word": "orbit",
+    "start": 163.512,
+    "end": 163.813
+  },
+  {
+    "word": "than",
+    "start": 163.813,
+    "end": 164.053
+  },
+  {
+    "word": "at",
+    "start": 164.053,
+    "end": 164.173
+  },
+  {
+    "word": "others,",
+    "start": 164.173,
+    "end": 164.655
+  },
+  {
+    "word": "and",
+    "start": 164.655,
+    "end": 164.835
+  },
+  {
+    "word": "the",
+    "start": 164.835,
+    "end": 165.015
+  },
+  {
+    "word": "mechanism",
+    "start": 165.015,
+    "end": 165.557
+  },
+  {
+    "word": "reproduced",
+    "start": 165.557,
+    "end": 166.158
+  },
+  {
+    "word": "that",
+    "start": 166.158,
+    "end": 166.399
+  },
+  {
+    "word": "variation.",
+    "start": 166.399,
+    "end": 167.24
+  },
+  {
+    "word": "To",
+    "start": 167.24,
+    "end": 167.361
+  },
+  {
+    "word": "do",
+    "start": 167.361,
+    "end": 167.481
+  },
+  {
+    "word": "this,",
+    "start": 167.481,
+    "end": 167.842
+  },
+  {
+    "word": "the",
+    "start": 167.842,
+    "end": 168.022
+  },
+  {
+    "word": "makers",
+    "start": 168.022,
+    "end": 168.383
+  },
+  {
+    "word": "cut",
+    "start": 168.383,
+    "end": 168.563
+  },
+  {
+    "word": "tiny",
+    "start": 168.563,
+    "end": 168.804
+  },
+  {
+    "word": "triangular",
+    "start": 168.804,
+    "end": 169.405
+  },
+  {
+    "word": "teeth",
+    "start": 169.405,
+    "end": 169.706
+  },
+  {
+    "word": "into",
+    "start": 169.706,
+    "end": 169.947
+  },
+  {
+    "word": "bronze",
+    "start": 169.947,
+    "end": 170.307
+  },
+  {
+    "word": "wheels",
+    "start": 170.307,
+    "end": 170.668
+  },
+  {
+    "word": "and",
+    "start": 170.668,
+    "end": 170.849
+  },
+  {
+    "word": "meshed",
+    "start": 170.849,
+    "end": 171.209
+  },
+  {
+    "word": "them",
+    "start": 171.209,
+    "end": 171.45
+  },
+  {
+    "word": "with",
+    "start": 171.45,
+    "end": 171.691
+  },
+  {
+    "word": "great",
+    "start": 171.691,
+    "end": 171.991
+  },
+  {
+    "word": "precision.",
+    "start": 171.991,
+    "end": 172.833
+  },
+  {
+    "word": "Nothing",
+    "start": 172.833,
+    "end": 173.254
+  },
+  {
+    "word": "of",
+    "start": 173.254,
+    "end": 173.374
+  },
+  {
+    "word": "this",
+    "start": 173.374,
+    "end": 173.615
+  },
+  {
+    "word": "mechanical",
+    "start": 173.615,
+    "end": 174.216
+  },
+  {
+    "word": "skill",
+    "start": 174.216,
+    "end": 174.517
+  },
+  {
+    "word": "is",
+    "start": 174.517,
+    "end": 174.637
+  },
+  {
+    "word": "known",
+    "start": 174.637,
+    "end": 174.938
+  },
+  {
+    "word": "again",
+    "start": 174.938,
+    "end": 175.239
+  },
+  {
+    "word": "in",
+    "start": 175.239,
+    "end": 175.359
+  },
+  {
+    "word": "Europe",
+    "start": 175.359,
+    "end": 175.72
+  },
+  {
+    "word": "until",
+    "start": 175.72,
+    "end": 176.02
+  },
+  {
+    "word": "medieval",
+    "start": 176.02,
+    "end": 176.502
+  },
+  {
+    "word": "astronomical",
+    "start": 176.502,
+    "end": 177.223
+  },
+  {
+    "word": "clocks,",
+    "start": 177.223,
+    "end": 177.704
+  },
+  {
+    "word": "around",
+    "start": 177.704,
+    "end": 178.065
+  },
+  {
+    "word": "the",
+    "start": 178.065,
+    "end": 178.245
+  },
+  {
+    "word": "fourteenth",
+    "start": 178.245,
+    "end": 178.847
+  },
+  {
+    "word": "century.",
+    "start": 178.847,
+    "end": 179.569
+  },
+  {
+    "word": "That",
+    "start": 179.569,
+    "end": 179.809
+  },
+  {
+    "word": "gap",
+    "start": 179.809,
+    "end": 179.989
+  },
+  {
+    "word": "is",
+    "start": 179.989,
+    "end": 180.11
+  },
+  {
+    "word": "what",
+    "start": 180.11,
+    "end": 180.35
+  },
+  {
+    "word": "makes",
+    "start": 180.35,
+    "end": 180.651
+  },
+  {
+    "word": "the",
+    "start": 180.651,
+    "end": 180.831
+  },
+  {
+    "word": "discovery",
+    "start": 180.831,
+    "end": 181.373
+  },
+  {
+    "word": "so",
+    "start": 181.373,
+    "end": 181.493
+  },
+  {
+    "word": "startling.",
+    "start": 181.493,
+    "end": 182.335
+  },
+  {
+    "word": "It",
+    "start": 182.335,
+    "end": 182.455
+  },
+  {
+    "word": "suggests",
+    "start": 182.455,
+    "end": 182.936
+  },
+  {
+    "word": "that",
+    "start": 182.936,
+    "end": 183.177
+  },
+  {
+    "word": "ancient",
+    "start": 183.177,
+    "end": 183.598
+  },
+  {
+    "word": "Greek",
+    "start": 183.598,
+    "end": 183.898
+  },
+  {
+    "word": "engineers",
+    "start": 183.898,
+    "end": 184.44
+  },
+  {
+    "word": "possessed",
+    "start": 184.44,
+    "end": 184.981
+  },
+  {
+    "word": "skills",
+    "start": 184.981,
+    "end": 185.342
+  },
+  {
+    "word": "that",
+    "start": 185.342,
+    "end": 185.582
+  },
+  {
+    "word": "were",
+    "start": 185.582,
+    "end": 185.823
+  },
+  {
+    "word": "later",
+    "start": 185.823,
+    "end": 186.123
+  },
+  {
+    "word": "lost,",
+    "start": 186.123,
+    "end": 186.484
+  },
+  {
+    "word": "or",
+    "start": 186.484,
+    "end": 186.605
+  },
+  {
+    "word": "at",
+    "start": 186.605,
+    "end": 186.725
+  },
+  {
+    "word": "least",
+    "start": 186.725,
+    "end": 187.025
+  },
+  {
+    "word": "that",
+    "start": 187.025,
+    "end": 187.266
+  },
+  {
+    "word": "other",
+    "start": 187.266,
+    "end": 187.567
+  },
+  {
+    "word": "devices",
+    "start": 187.567,
+    "end": 187.988
+  },
+  {
+    "word": "may",
+    "start": 187.988,
+    "end": 188.168
+  },
+  {
+    "word": "have",
+    "start": 188.168,
+    "end": 188.409
+  },
+  {
+    "word": "existed.",
+    "start": 188.409,
+    "end": 189.13
+  },
+  {
+    "word": "None",
+    "start": 189.13,
+    "end": 189.371
+  },
+  {
+    "word": "has",
+    "start": 189.371,
+    "end": 189.551
+  },
+  {
+    "word": "been",
+    "start": 189.551,
+    "end": 189.792
+  },
+  {
+    "word": "found.",
+    "start": 189.792,
+    "end": 190.393
+  },
+  {
+    "word": "The",
+    "start": 190.393,
+    "end": 190.574
+  },
+  {
+    "word": "first",
+    "start": 190.574,
+    "end": 190.874
+  },
+  {
+    "word": "piece",
+    "start": 190.874,
+    "end": 191.175
+  },
+  {
+    "word": "of",
+    "start": 191.175,
+    "end": 191.295
+  },
+  {
+    "word": "evidence",
+    "start": 191.295,
+    "end": 191.776
+  },
+  {
+    "word": "is",
+    "start": 191.776,
+    "end": 191.897
+  },
+  {
+    "word": "the",
+    "start": 191.897,
+    "end": 192.077
+  },
+  {
+    "word": "gears",
+    "start": 192.077,
+    "end": 192.378
+  },
+  {
+    "word": "themselves.",
+    "start": 192.378,
+    "end": 193.28
+  },
+  {
+    "word": "About",
+    "start": 193.28,
+    "end": 193.58
+  },
+  {
+    "word": "thirty",
+    "start": 193.58,
+    "end": 193.941
+  },
+  {
+    "word": "survive,",
+    "start": 193.941,
+    "end": 194.482
+  },
+  {
+    "word": "and",
+    "start": 194.482,
+    "end": 194.663
+  },
+  {
+    "word": "their",
+    "start": 194.663,
+    "end": 194.964
+  },
+  {
+    "word": "tooth",
+    "start": 194.964,
+    "end": 195.264
+  },
+  {
+    "word": "counts",
+    "start": 195.264,
+    "end": 195.625
+  },
+  {
+    "word": "fit",
+    "start": 195.625,
+    "end": 195.805
+  },
+  {
+    "word": "the",
+    "start": 195.805,
+    "end": 195.986
+  },
+  {
+    "word": "astronomical",
+    "start": 195.986,
+    "end": 196.707
+  },
+  {
+    "word": "cycles",
+    "start": 196.707,
+    "end": 197.068
+  },
+  {
+    "word": "that",
+    "start": 197.068,
+    "end": 197.309
+  },
+  {
+    "word": "the",
+    "start": 197.309,
+    "end": 197.489
+  },
+  {
+    "word": "inscriptions",
+    "start": 197.489,
+    "end": 198.211
+  },
+  {
+    "word": "describe.",
+    "start": 198.211,
+    "end": 198.993
+  },
+  {
+    "word": "That",
+    "start": 198.993,
+    "end": 199.233
+  },
+  {
+    "word": "match",
+    "start": 199.233,
+    "end": 199.534
+  },
+  {
+    "word": "shows",
+    "start": 199.534,
+    "end": 199.835
+  },
+  {
+    "word": "the",
+    "start": 199.835,
+    "end": 200.015
+  },
+  {
+    "word": "device",
+    "start": 200.015,
+    "end": 200.376
+  },
+  {
+    "word": "was",
+    "start": 200.376,
+    "end": 200.556
+  },
+  {
+    "word": "a",
+    "start": 200.556,
+    "end": 200.677
+  },
+  {
+    "word": "deliberate",
+    "start": 200.677,
+    "end": 201.278
+  },
+  {
+    "word": "astronomical",
+    "start": 201.278,
+    "end": 202.0
+  },
+  {
+    "word": "calculator.",
+    "start": 202.0,
+    "end": 202.902
+  },
+  {
+    "word": "The",
+    "start": 202.902,
+    "end": 203.082
+  },
+  {
+    "word": "second",
+    "start": 203.082,
+    "end": 203.443
+  },
+  {
+    "word": "is",
+    "start": 203.443,
+    "end": 203.563
+  },
+  {
+    "word": "the",
+    "start": 203.563,
+    "end": 203.744
+  },
+  {
+    "word": "inscriptions.",
+    "start": 203.744,
+    "end": 204.766
+  },
+  {
+    "word": "Greek",
+    "start": 204.766,
+    "end": 205.067
+  },
+  {
+    "word": "text",
+    "start": 205.067,
+    "end": 205.307
+  },
+  {
+    "word": "revealed",
+    "start": 205.307,
+    "end": 205.788
+  },
+  {
+    "word": "by",
+    "start": 205.788,
+    "end": 205.908
+  },
+  {
+    "word": "tomography",
+    "start": 205.908,
+    "end": 206.51
+  },
+  {
+    "word": "appears",
+    "start": 206.51,
+    "end": 206.931
+  },
+  {
+    "word": "to",
+    "start": 206.931,
+    "end": 207.051
+  },
+  {
+    "word": "form",
+    "start": 207.051,
+    "end": 207.292
+  },
+  {
+    "word": "a",
+    "start": 207.292,
+    "end": 207.412
+  },
+  {
+    "word": "kind",
+    "start": 207.412,
+    "end": 207.652
+  },
+  {
+    "word": "of",
+    "start": 207.652,
+    "end": 207.773
+  },
+  {
+    "word": "instruction",
+    "start": 207.773,
+    "end": 208.434
+  },
+  {
+    "word": "manual",
+    "start": 208.434,
+    "end": 208.795
+  },
+  {
+    "word": "for",
+    "start": 208.795,
+    "end": 208.975
+  },
+  {
+    "word": "the",
+    "start": 208.975,
+    "end": 209.156
+  },
+  {
+    "word": "device.",
+    "start": 209.156,
+    "end": 209.817
+  },
+  {
+    "word": "It",
+    "start": 209.817,
+    "end": 209.938
+  },
+  {
+    "word": "describes",
+    "start": 209.938,
+    "end": 210.479
+  },
+  {
+    "word": "what",
+    "start": 210.479,
+    "end": 210.719
+  },
+  {
+    "word": "the",
+    "start": 210.719,
+    "end": 210.9
+  },
+  {
+    "word": "dials",
+    "start": 210.9,
+    "end": 211.2
+  },
+  {
+    "word": "show",
+    "start": 211.2,
+    "end": 211.441
+  },
+  {
+    "word": "and",
+    "start": 211.441,
+    "end": 211.621
+  },
+  {
+    "word": "how",
+    "start": 211.621,
+    "end": 211.802
+  },
+  {
+    "word": "to",
+    "start": 211.802,
+    "end": 211.922
+  },
+  {
+    "word": "read",
+    "start": 211.922,
+    "end": 212.163
+  },
+  {
+    "word": "them.",
+    "start": 212.163,
+    "end": 212.704
+  },
+  {
+    "word": "The",
+    "start": 212.704,
+    "end": 212.884
+  },
+  {
+    "word": "third",
+    "start": 212.884,
+    "end": 213.185
+  },
+  {
+    "word": "is",
+    "start": 213.185,
+    "end": 213.305
+  },
+  {
+    "word": "the",
+    "start": 213.305,
+    "end": 213.486
+  },
+  {
+    "word": "wreck.",
+    "start": 213.486,
+    "end": 214.087
+  },
+  {
+    "word": "Coins",
+    "start": 214.087,
+    "end": 214.388
+  },
+  {
+    "word": "and",
+    "start": 214.388,
+    "end": 214.568
+  },
+  {
+    "word": "pottery",
+    "start": 214.568,
+    "end": 214.989
+  },
+  {
+    "word": "recovered",
+    "start": 214.989,
+    "end": 215.53
+  },
+  {
+    "word": "from",
+    "start": 215.53,
+    "end": 215.771
+  },
+  {
+    "word": "it",
+    "start": 215.771,
+    "end": 215.891
+  },
+  {
+    "word": "date",
+    "start": 215.891,
+    "end": 216.132
+  },
+  {
+    "word": "the",
+    "start": 216.132,
+    "end": 216.312
+  },
+  {
+    "word": "sinking",
+    "start": 216.312,
+    "end": 216.733
+  },
+  {
+    "word": "to",
+    "start": 216.733,
+    "end": 216.853
+  },
+  {
+    "word": "about",
+    "start": 216.853,
+    "end": 217.154
+  },
+  {
+    "word": "the",
+    "start": 217.154,
+    "end": 217.334
+  },
+  {
+    "word": "first",
+    "start": 217.334,
+    "end": 217.635
+  },
+  {
+    "word": "century",
+    "start": 217.635,
+    "end": 218.056
+  },
+  {
+    "word": "BC.",
+    "start": 218.056,
+    "end": 218.477
+  },
+  {
+    "word": "That",
+    "start": 218.477,
+    "end": 218.718
+  },
+  {
+    "word": "sets",
+    "start": 218.718,
+    "end": 218.958
+  },
+  {
+    "word": "a",
+    "start": 218.958,
+    "end": 219.078
+  },
+  {
+    "word": "latest",
+    "start": 219.078,
+    "end": 219.439
+  },
+  {
+    "word": "possible",
+    "start": 219.439,
+    "end": 219.92
+  },
+  {
+    "word": "date",
+    "start": 219.92,
+    "end": 220.161
+  },
+  {
+    "word": "for",
+    "start": 220.161,
+    "end": 220.341
+  },
+  {
+    "word": "the",
+    "start": 220.341,
+    "end": 220.522
+  },
+  {
+    "word": "mechanism.",
+    "start": 220.522,
+    "end": 221.364
+  },
+  {
+    "word": "The",
+    "start": 221.364,
+    "end": 221.544
+  },
+  {
+    "word": "fourth",
+    "start": 221.544,
+    "end": 221.905
+  },
+  {
+    "word": "is",
+    "start": 221.905,
+    "end": 222.025
+  },
+  {
+    "word": "the",
+    "start": 222.025,
+    "end": 222.206
+  },
+  {
+    "word": "lack",
+    "start": 222.206,
+    "end": 222.446
+  },
+  {
+    "word": "of",
+    "start": 222.446,
+    "end": 222.566
+  },
+  {
+    "word": "comparison.",
+    "start": 222.566,
+    "end": 223.468
+  },
+  {
+    "word": "No",
+    "start": 223.468,
+    "end": 223.589
+  },
+  {
+    "word": "other",
+    "start": 223.589,
+    "end": 223.889
+  },
+  {
+    "word": "object",
+    "start": 223.889,
+    "end": 224.25
+  },
+  {
+    "word": "like",
+    "start": 224.25,
+    "end": 224.491
+  },
+  {
+    "word": "this",
+    "start": 224.491,
+    "end": 224.731
+  },
+  {
+    "word": "has",
+    "start": 224.731,
+    "end": 224.912
+  },
+  {
+    "word": "ever",
+    "start": 224.912,
+    "end": 225.152
+  },
+  {
+    "word": "been",
+    "start": 225.152,
+    "end": 225.393
+  },
+  {
+    "word": "found.",
+    "start": 225.393,
+    "end": 225.994
+  },
+  {
+    "word": "We",
+    "start": 225.994,
+    "end": 226.114
+  },
+  {
+    "word": "cannot",
+    "start": 226.114,
+    "end": 226.475
+  },
+  {
+    "word": "say",
+    "start": 226.475,
+    "end": 226.656
+  },
+  {
+    "word": "whether",
+    "start": 226.656,
+    "end": 227.077
+  },
+  {
+    "word": "it",
+    "start": 227.077,
+    "end": 227.197
+  },
+  {
+    "word": "was",
+    "start": 227.197,
+    "end": 227.377
+  },
+  {
+    "word": "a",
+    "start": 227.377,
+    "end": 227.498
+  },
+  {
+    "word": "unique",
+    "start": 227.498,
+    "end": 227.858
+  },
+  {
+    "word": "masterpiece,",
+    "start": 227.858,
+    "end": 228.64
+  },
+  {
+    "word": "one",
+    "start": 228.64,
+    "end": 228.821
+  },
+  {
+    "word": "of",
+    "start": 228.821,
+    "end": 228.941
+  },
+  {
+    "word": "a",
+    "start": 228.941,
+    "end": 229.061
+  },
+  {
+    "word": "few,",
+    "start": 229.061,
+    "end": 229.362
+  },
+  {
+    "word": "or",
+    "start": 229.362,
+    "end": 229.482
+  },
+  {
+    "word": "one",
+    "start": 229.482,
+    "end": 229.662
+  },
+  {
+    "word": "of",
+    "start": 229.662,
+    "end": 229.783
+  },
+  {
+    "word": "many.",
+    "start": 229.783,
+    "end": 230.324
+  },
+  {
+    "word": "The",
+    "start": 230.324,
+    "end": 230.504
+  },
+  {
+    "word": "fifth",
+    "start": 230.504,
+    "end": 230.805
+  },
+  {
+    "word": "is",
+    "start": 230.805,
+    "end": 230.925
+  },
+  {
+    "word": "what",
+    "start": 230.925,
+    "end": 231.166
+  },
+  {
+    "word": "the",
+    "start": 231.166,
+    "end": 231.346
+  },
+  {
+    "word": "device",
+    "start": 231.346,
+    "end": 231.707
+  },
+  {
+    "word": "could",
+    "start": 231.707,
+    "end": 232.008
+  },
+  {
+    "word": "not",
+    "start": 232.008,
+    "end": 232.188
+  },
+  {
+    "word": "be",
+    "start": 232.188,
+    "end": 232.308
+  },
+  {
+    "word": "shown",
+    "start": 232.308,
+    "end": 232.609
+  },
+  {
+    "word": "to",
+    "start": 232.609,
+    "end": 232.729
+  },
+  {
+    "word": "do.",
+    "start": 232.729,
+    "end": 233.15
+  },
+  {
+    "word": "Whether",
+    "start": 233.15,
+    "end": 233.571
+  },
+  {
+    "word": "it",
+    "start": 233.571,
+    "end": 233.692
+  },
+  {
+    "word": "also",
+    "start": 233.692,
+    "end": 233.932
+  },
+  {
+    "word": "displayed",
+    "start": 233.932,
+    "end": 234.473
+  },
+  {
+    "word": "the",
+    "start": 234.473,
+    "end": 234.654
+  },
+  {
+    "word": "five",
+    "start": 234.654,
+    "end": 234.894
+  },
+  {
+    "word": "planets",
+    "start": 234.894,
+    "end": 235.315
+  },
+  {
+    "word": "known",
+    "start": 235.315,
+    "end": 235.616
+  },
+  {
+    "word": "to",
+    "start": 235.616,
+    "end": 235.736
+  },
+  {
+    "word": "the",
+    "start": 235.736,
+    "end": 235.917
+  },
+  {
+    "word": "ancient",
+    "start": 235.917,
+    "end": 236.338
+  },
+  {
+    "word": "Greeks",
+    "start": 236.338,
+    "end": 236.698
+  },
+  {
+    "word": "is",
+    "start": 236.698,
+    "end": 236.819
+  },
+  {
+    "word": "not",
+    "start": 236.819,
+    "end": 236.999
+  },
+  {
+    "word": "proven,",
+    "start": 236.999,
+    "end": 237.48
+  },
+  {
+    "word": "because",
+    "start": 237.48,
+    "end": 237.901
+  },
+  {
+    "word": "the",
+    "start": 237.901,
+    "end": 238.082
+  },
+  {
+    "word": "front",
+    "start": 238.082,
+    "end": 238.382
+  },
+  {
+    "word": "of",
+    "start": 238.382,
+    "end": 238.503
+  },
+  {
+    "word": "the",
+    "start": 238.503,
+    "end": 238.683
+  },
+  {
+    "word": "mechanism",
+    "start": 238.683,
+    "end": 239.224
+  },
+  {
+    "word": "is",
+    "start": 239.224,
+    "end": 239.344
+  },
+  {
+    "word": "badly",
+    "start": 239.344,
+    "end": 239.645
+  },
+  {
+    "word": "damaged.",
+    "start": 239.645,
+    "end": 240.367
+  },
+  {
+    "word": "In",
+    "start": 240.367,
+    "end": 240.487
+  },
+  {
+    "word": "two",
+    "start": 240.487,
+    "end": 240.668
+  },
+  {
+    "word": "thousand",
+    "start": 240.668,
+    "end": 241.149
+  },
+  {
+    "word": "twenty-one,",
+    "start": 241.149,
+    "end": 241.81
+  },
+  {
+    "word": "researchers",
+    "start": 241.81,
+    "end": 242.472
+  },
+  {
+    "word": "at",
+    "start": 242.472,
+    "end": 242.592
+  },
+  {
+    "word": "University",
+    "start": 242.592,
+    "end": 243.193
+  },
+  {
+    "word": "College",
+    "start": 243.193,
+    "end": 243.614
+  },
+  {
+    "word": "London",
+    "start": 243.614,
+    "end": 243.975
+  },
+  {
+    "word": "proposed",
+    "start": 243.975,
+    "end": 244.456
+  },
+  {
+    "word": "a",
+    "start": 244.456,
+    "end": 244.576
+  },
+  {
+    "word": "model",
+    "start": 244.576,
+    "end": 244.877
+  },
+  {
+    "word": "of",
+    "start": 244.877,
+    "end": 244.997
+  },
+  {
+    "word": "how",
+    "start": 244.997,
+    "end": 245.178
+  },
+  {
+    "word": "planetary",
+    "start": 245.178,
+    "end": 245.719
+  },
+  {
+    "word": "gearing",
+    "start": 245.719,
+    "end": 246.14
+  },
+  {
+    "word": "could",
+    "start": 246.14,
+    "end": 246.441
+  },
+  {
+    "word": "have",
+    "start": 246.441,
+    "end": 246.681
+  },
+  {
+    "word": "fit",
+    "start": 246.681,
+    "end": 246.862
+  },
+  {
+    "word": "inside.",
+    "start": 246.862,
+    "end": 247.523
+  },
+  {
+    "word": "It",
+    "start": 247.523,
+    "end": 247.643
+  },
+  {
+    "word": "is",
+    "start": 247.643,
+    "end": 247.764
+  },
+  {
+    "word": "a",
+    "start": 247.764,
+    "end": 247.884
+  },
+  {
+    "word": "reconstruction,",
+    "start": 247.884,
+    "end": 248.846
+  },
+  {
+    "word": "not",
+    "start": 248.846,
+    "end": 249.027
+  },
+  {
+    "word": "recovered",
+    "start": 249.027,
+    "end": 249.568
+  },
+  {
+    "word": "hardware.",
+    "start": 249.568,
+    "end": 250.35
+  },
+  {
+    "word": "It",
+    "start": 250.35,
+    "end": 250.47
+  },
+  {
+    "word": "shows",
+    "start": 250.47,
+    "end": 250.77
+  },
+  {
+    "word": "what",
+    "start": 250.77,
+    "end": 251.011
+  },
+  {
+    "word": "is",
+    "start": 251.011,
+    "end": 251.131
+  },
+  {
+    "word": "possible,",
+    "start": 251.131,
+    "end": 251.733
+  },
+  {
+    "word": "not",
+    "start": 251.733,
+    "end": 251.913
+  },
+  {
+    "word": "what",
+    "start": 251.913,
+    "end": 252.154
+  },
+  {
+    "word": "was",
+    "start": 252.154,
+    "end": 252.334
+  },
+  {
+    "word": "built.",
+    "start": 252.334,
+    "end": 252.935
+  },
+  {
+    "word": "The",
+    "start": 252.935,
+    "end": 253.116
+  },
+  {
+    "word": "first",
+    "start": 253.116,
+    "end": 253.417
+  },
+  {
+    "word": "question",
+    "start": 253.417,
+    "end": 253.898
+  },
+  {
+    "word": "is",
+    "start": 253.898,
+    "end": 254.018
+  },
+  {
+    "word": "who",
+    "start": 254.018,
+    "end": 254.198
+  },
+  {
+    "word": "built",
+    "start": 254.198,
+    "end": 254.499
+  },
+  {
+    "word": "it.",
+    "start": 254.499,
+    "end": 254.92
+  },
+  {
+    "word": "One",
+    "start": 254.92,
+    "end": 255.1
+  },
+  {
+    "word": "idea",
+    "start": 255.1,
+    "end": 255.341
+  },
+  {
+    "word": "links",
+    "start": 255.341,
+    "end": 255.642
+  },
+  {
+    "word": "it",
+    "start": 255.642,
+    "end": 255.762
+  },
+  {
+    "word": "to",
+    "start": 255.762,
+    "end": 255.882
+  },
+  {
+    "word": "astronomers",
+    "start": 255.882,
+    "end": 256.544
+  },
+  {
+    "word": "and",
+    "start": 256.544,
+    "end": 256.724
+  },
+  {
+    "word": "mathematicians",
+    "start": 256.724,
+    "end": 257.566
+  },
+  {
+    "word": "of",
+    "start": 257.566,
+    "end": 257.686
+  },
+  {
+    "word": "the",
+    "start": 257.686,
+    "end": 257.867
+  },
+  {
+    "word": "Greek",
+    "start": 257.867,
+    "end": 258.167
+  },
+  {
+    "word": "world,",
+    "start": 258.167,
+    "end": 258.588
+  },
+  {
+    "word": "such",
+    "start": 258.588,
+    "end": 258.829
+  },
+  {
+    "word": "as",
+    "start": 258.829,
+    "end": 258.949
+  },
+  {
+    "word": "Hipparchus,",
+    "start": 258.949,
+    "end": 259.671
+  },
+  {
+    "word": "or",
+    "start": 259.671,
+    "end": 259.791
+  },
+  {
+    "word": "to",
+    "start": 259.791,
+    "end": 259.911
+  },
+  {
+    "word": "the",
+    "start": 259.911,
+    "end": 260.092
+  },
+  {
+    "word": "island",
+    "start": 260.092,
+    "end": 260.453
+  },
+  {
+    "word": "of",
+    "start": 260.453,
+    "end": 260.573
+  },
+  {
+    "word": "Rhodes,",
+    "start": 260.573,
+    "end": 261.054
+  },
+  {
+    "word": "which",
+    "start": 261.054,
+    "end": 261.355
+  },
+  {
+    "word": "had",
+    "start": 261.355,
+    "end": 261.535
+  },
+  {
+    "word": "a",
+    "start": 261.535,
+    "end": 261.655
+  },
+  {
+    "word": "tradition",
+    "start": 261.655,
+    "end": 262.196
+  },
+  {
+    "word": "of",
+    "start": 262.196,
+    "end": 262.317
+  },
+  {
+    "word": "astronomy.",
+    "start": 262.317,
+    "end": 263.159
+  },
+  {
+    "word": "That",
+    "start": 263.159,
+    "end": 263.399
+  },
+  {
+    "word": "link",
+    "start": 263.399,
+    "end": 263.64
+  },
+  {
+    "word": "is",
+    "start": 263.64,
+    "end": 263.76
+  },
+  {
+    "word": "speculation.",
+    "start": 263.76,
+    "end": 264.722
+  },
+  {
+    "word": "The",
+    "start": 264.722,
+    "end": 264.903
+  },
+  {
+    "word": "strength",
+    "start": 264.903,
+    "end": 265.384
+  },
+  {
+    "word": "of",
+    "start": 265.384,
+    "end": 265.504
+  },
+  {
+    "word": "the",
+    "start": 265.504,
+    "end": 265.684
+  },
+  {
+    "word": "idea",
+    "start": 265.684,
+    "end": 265.925
+  },
+  {
+    "word": "is",
+    "start": 265.925,
+    "end": 266.045
+  },
+  {
+    "word": "that",
+    "start": 266.045,
+    "end": 266.286
+  },
+  {
+    "word": "the",
+    "start": 266.286,
+    "end": 266.466
+  },
+  {
+    "word": "astronomy",
+    "start": 266.466,
+    "end": 267.007
+  },
+  {
+    "word": "inside",
+    "start": 267.007,
+    "end": 267.368
+  },
+  {
+    "word": "the",
+    "start": 267.368,
+    "end": 267.549
+  },
+  {
+    "word": "device",
+    "start": 267.549,
+    "end": 267.909
+  },
+  {
+    "word": "fits",
+    "start": 267.909,
+    "end": 268.15
+  },
+  {
+    "word": "what",
+    "start": 268.15,
+    "end": 268.391
+  },
+  {
+    "word": "Greek",
+    "start": 268.391,
+    "end": 268.691
+  },
+  {
+    "word": "scholars",
+    "start": 268.691,
+    "end": 269.172
+  },
+  {
+    "word": "knew.",
+    "start": 269.172,
+    "end": 269.714
+  },
+  {
+    "word": "Its",
+    "start": 269.714,
+    "end": 269.894
+  },
+  {
+    "word": "weakness",
+    "start": 269.894,
+    "end": 270.375
+  },
+  {
+    "word": "is",
+    "start": 270.375,
+    "end": 270.495
+  },
+  {
+    "word": "that",
+    "start": 270.495,
+    "end": 270.736
+  },
+  {
+    "word": "no",
+    "start": 270.736,
+    "end": 270.856
+  },
+  {
+    "word": "inscription",
+    "start": 270.856,
+    "end": 271.518
+  },
+  {
+    "word": "names",
+    "start": 271.518,
+    "end": 271.818
+  },
+  {
+    "word": "a",
+    "start": 271.818,
+    "end": 271.939
+  },
+  {
+    "word": "maker,",
+    "start": 271.939,
+    "end": 272.36
+  },
+  {
+    "word": "and",
+    "start": 272.36,
+    "end": 272.54
+  },
+  {
+    "word": "no",
+    "start": 272.54,
+    "end": 272.66
+  },
+  {
+    "word": "workshop",
+    "start": 272.66,
+    "end": 273.141
+  },
+  {
+    "word": "has",
+    "start": 273.141,
+    "end": 273.322
+  },
+  {
+    "word": "ever",
+    "start": 273.322,
+    "end": 273.562
+  },
+  {
+    "word": "been",
+    "start": 273.562,
+    "end": 273.803
+  },
+  {
+    "word": "found.",
+    "start": 273.803,
+    "end": 274.404
+  },
+  {
+    "word": "The",
+    "start": 274.404,
+    "end": 274.585
+  },
+  {
+    "word": "second",
+    "start": 274.585,
+    "end": 274.945
+  },
+  {
+    "word": "question",
+    "start": 274.945,
+    "end": 275.427
+  },
+  {
+    "word": "is",
+    "start": 275.427,
+    "end": 275.547
+  },
+  {
+    "word": "purpose.",
+    "start": 275.547,
+    "end": 276.268
+  },
+  {
+    "word": "Researchers",
+    "start": 276.268,
+    "end": 276.93
+  },
+  {
+    "word": "have",
+    "start": 276.93,
+    "end": 277.171
+  },
+  {
+    "word": "proposed",
+    "start": 277.171,
+    "end": 277.652
+  },
+  {
+    "word": "that",
+    "start": 277.652,
+    "end": 277.892
+  },
+  {
+    "word": "the",
+    "start": 277.892,
+    "end": 278.073
+  },
+  {
+    "word": "machine",
+    "start": 278.073,
+    "end": 278.494
+  },
+  {
+    "word": "was",
+    "start": 278.494,
+    "end": 278.674
+  },
+  {
+    "word": "a",
+    "start": 278.674,
+    "end": 278.794
+  },
+  {
+    "word": "teaching",
+    "start": 278.794,
+    "end": 279.275
+  },
+  {
+    "word": "tool,",
+    "start": 279.275,
+    "end": 279.636
+  },
+  {
+    "word": "or",
+    "start": 279.636,
+    "end": 279.756
+  },
+  {
+    "word": "a",
+    "start": 279.756,
+    "end": 279.877
+  },
+  {
+    "word": "demonstration",
+    "start": 279.877,
+    "end": 280.658
+  },
+  {
+    "word": "model",
+    "start": 280.658,
+    "end": 280.959
+  },
+  {
+    "word": "for",
+    "start": 280.959,
+    "end": 281.14
+  },
+  {
+    "word": "wealthy",
+    "start": 281.14,
+    "end": 281.561
+  },
+  {
+    "word": "patrons.",
+    "start": 281.561,
+    "end": 282.282
+  },
+  {
+    "word": "Others",
+    "start": 282.282,
+    "end": 282.643
+  },
+  {
+    "word": "see",
+    "start": 282.643,
+    "end": 282.823
+  },
+  {
+    "word": "it",
+    "start": 282.823,
+    "end": 282.944
+  },
+  {
+    "word": "as",
+    "start": 282.944,
+    "end": 283.064
+  },
+  {
+    "word": "a",
+    "start": 283.064,
+    "end": 283.184
+  },
+  {
+    "word": "practical",
+    "start": 283.184,
+    "end": 283.725
+  },
+  {
+    "word": "calendar",
+    "start": 283.725,
+    "end": 284.207
+  },
+  {
+    "word": "for",
+    "start": 284.207,
+    "end": 284.387
+  },
+  {
+    "word": "religious",
+    "start": 284.387,
+    "end": 284.928
+  },
+  {
+    "word": "and",
+    "start": 284.928,
+    "end": 285.109
+  },
+  {
+    "word": "civic",
+    "start": 285.109,
+    "end": 285.409
+  },
+  {
+    "word": "life.",
+    "start": 285.409,
+    "end": 285.951
+  },
+  {
+    "word": "Neither",
+    "start": 285.951,
+    "end": 286.371
+  },
+  {
+    "word": "idea",
+    "start": 286.371,
+    "end": 286.612
+  },
+  {
+    "word": "can",
+    "start": 286.612,
+    "end": 286.792
+  },
+  {
+    "word": "be",
+    "start": 286.792,
+    "end": 286.913
+  },
+  {
+    "word": "proven.",
+    "start": 286.913,
+    "end": 287.574
+  },
+  {
+    "word": "The",
+    "start": 287.574,
+    "end": 287.755
+  },
+  {
+    "word": "device",
+    "start": 287.755,
+    "end": 288.115
+  },
+  {
+    "word": "was",
+    "start": 288.115,
+    "end": 288.296
+  },
+  {
+    "word": "found",
+    "start": 288.296,
+    "end": 288.597
+  },
+  {
+    "word": "in",
+    "start": 288.597,
+    "end": 288.717
+  },
+  {
+    "word": "a",
+    "start": 288.717,
+    "end": 288.837
+  },
+  {
+    "word": "shipwreck,",
+    "start": 288.837,
+    "end": 289.499
+  },
+  {
+    "word": "far",
+    "start": 289.499,
+    "end": 289.679
+  },
+  {
+    "word": "from",
+    "start": 289.679,
+    "end": 289.92
+  },
+  {
+    "word": "any",
+    "start": 289.92,
+    "end": 290.1
+  },
+  {
+    "word": "workshop",
+    "start": 290.1,
+    "end": 290.581
+  },
+  {
+    "word": "or",
+    "start": 290.581,
+    "end": 290.701
+  },
+  {
+    "word": "home,",
+    "start": 290.701,
+    "end": 291.062
+  },
+  {
+    "word": "and",
+    "start": 291.062,
+    "end": 291.243
+  },
+  {
+    "word": "the",
+    "start": 291.243,
+    "end": 291.423
+  },
+  {
+    "word": "context",
+    "start": 291.423,
+    "end": 291.844
+  },
+  {
+    "word": "that",
+    "start": 291.844,
+    "end": 292.084
+  },
+  {
+    "word": "would",
+    "start": 292.084,
+    "end": 292.385
+  },
+  {
+    "word": "tell",
+    "start": 292.385,
+    "end": 292.626
+  },
+  {
+    "word": "us",
+    "start": 292.626,
+    "end": 292.746
+  },
+  {
+    "word": "who",
+    "start": 292.746,
+    "end": 292.926
+  },
+  {
+    "word": "used",
+    "start": 292.926,
+    "end": 293.167
+  },
+  {
+    "word": "it",
+    "start": 293.167,
+    "end": 293.287
+  },
+  {
+    "word": "is",
+    "start": 293.287,
+    "end": 293.407
+  },
+  {
+    "word": "gone.",
+    "start": 293.407,
+    "end": 293.949
+  },
+  {
+    "word": "The",
+    "start": 293.949,
+    "end": 294.129
+  },
+  {
+    "word": "third",
+    "start": 294.129,
+    "end": 294.43
+  },
+  {
+    "word": "question",
+    "start": 294.43,
+    "end": 294.911
+  },
+  {
+    "word": "is",
+    "start": 294.911,
+    "end": 295.031
+  },
+  {
+    "word": "how",
+    "start": 295.031,
+    "end": 295.212
+  },
+  {
+    "word": "many",
+    "start": 295.212,
+    "end": 295.452
+  },
+  {
+    "word": "others",
+    "start": 295.452,
+    "end": 295.813
+  },
+  {
+    "word": "existed.",
+    "start": 295.813,
+    "end": 296.535
+  },
+  {
+    "word": "A",
+    "start": 296.535,
+    "end": 296.655
+  },
+  {
+    "word": "machine",
+    "start": 296.655,
+    "end": 297.076
+  },
+  {
+    "word": "this",
+    "start": 297.076,
+    "end": 297.316
+  },
+  {
+    "word": "refined",
+    "start": 297.316,
+    "end": 297.737
+  },
+  {
+    "word": "is",
+    "start": 297.737,
+    "end": 297.858
+  },
+  {
+    "word": "unlikely",
+    "start": 297.858,
+    "end": 298.339
+  },
+  {
+    "word": "to",
+    "start": 298.339,
+    "end": 298.459
+  },
+  {
+    "word": "have",
+    "start": 298.459,
+    "end": 298.7
+  },
+  {
+    "word": "been",
+    "start": 298.7,
+    "end": 298.94
+  },
+  {
+    "word": "the",
+    "start": 298.94,
+    "end": 299.12
+  },
+  {
+    "word": "first",
+    "start": 299.12,
+    "end": 299.421
+  },
+  {
+    "word": "and",
+    "start": 299.421,
+    "end": 299.602
+  },
+  {
+    "word": "only",
+    "start": 299.602,
+    "end": 299.842
+  },
+  {
+    "word": "one,",
+    "start": 299.842,
+    "end": 300.143
+  },
+  {
+    "word": "yet",
+    "start": 300.143,
+    "end": 300.323
+  },
+  {
+    "word": "none",
+    "start": 300.323,
+    "end": 300.564
+  },
+  {
+    "word": "has",
+    "start": 300.564,
+    "end": 300.744
+  },
+  {
+    "word": "been",
+    "start": 300.744,
+    "end": 300.985
+  },
+  {
+    "word": "found.",
+    "start": 300.985,
+    "end": 301.586
+  },
+  {
+    "word": "That",
+    "start": 301.586,
+    "end": 301.827
+  },
+  {
+    "word": "may",
+    "start": 301.827,
+    "end": 302.007
+  },
+  {
+    "word": "reflect",
+    "start": 302.007,
+    "end": 302.428
+  },
+  {
+    "word": "the",
+    "start": 302.428,
+    "end": 302.608
+  },
+  {
+    "word": "fate",
+    "start": 302.608,
+    "end": 302.849
+  },
+  {
+    "word": "of",
+    "start": 302.849,
+    "end": 302.969
+  },
+  {
+    "word": "bronze,",
+    "start": 302.969,
+    "end": 303.45
+  },
+  {
+    "word": "which",
+    "start": 303.45,
+    "end": 303.751
+  },
+  {
+    "word": "was",
+    "start": 303.751,
+    "end": 303.931
+  },
+  {
+    "word": "often",
+    "start": 303.931,
+    "end": 304.232
+  },
+  {
+    "word": "melted",
+    "start": 304.232,
+    "end": 304.593
+  },
+  {
+    "word": "down.",
+    "start": 304.593,
+    "end": 305.134
+  },
+  {
+    "word": "The",
+    "start": 305.134,
+    "end": 305.315
+  },
+  {
+    "word": "fourth",
+    "start": 305.315,
+    "end": 305.675
+  },
+  {
+    "word": "question",
+    "start": 305.675,
+    "end": 306.156
+  },
+  {
+    "word": "is",
+    "start": 306.156,
+    "end": 306.277
+  },
+  {
+    "word": "the",
+    "start": 306.277,
+    "end": 306.457
+  },
+  {
+    "word": "planetary",
+    "start": 306.457,
+    "end": 306.998
+  },
+  {
+    "word": "display.",
+    "start": 306.998,
+    "end": 307.72
+  },
+  {
+    "word": "If",
+    "start": 307.72,
+    "end": 307.84
+  },
+  {
+    "word": "it",
+    "start": 307.84,
+    "end": 307.961
+  },
+  {
+    "word": "existed,",
+    "start": 307.961,
+    "end": 308.502
+  },
+  {
+    "word": "the",
+    "start": 308.502,
+    "end": 308.682
+  },
+  {
+    "word": "mechanism",
+    "start": 308.682,
+    "end": 309.223
+  },
+  {
+    "word": "was",
+    "start": 309.223,
+    "end": 309.404
+  },
+  {
+    "word": "more",
+    "start": 309.404,
+    "end": 309.644
+  },
+  {
+    "word": "ambitious",
+    "start": 309.644,
+    "end": 310.186
+  },
+  {
+    "word": "than",
+    "start": 310.186,
+    "end": 310.426
+  },
+  {
+    "word": "anyone",
+    "start": 310.426,
+    "end": 310.787
+  },
+  {
+    "word": "thought.",
+    "start": 310.787,
+    "end": 311.509
+  },
+  {
+    "word": "If",
+    "start": 311.509,
+    "end": 311.629
+  },
+  {
+    "word": "it",
+    "start": 311.629,
+    "end": 311.749
+  },
+  {
+    "word": "did",
+    "start": 311.749,
+    "end": 311.93
+  },
+  {
+    "word": "not,",
+    "start": 311.93,
+    "end": 312.23
+  },
+  {
+    "word": "it",
+    "start": 312.23,
+    "end": 312.351
+  },
+  {
+    "word": "was",
+    "start": 312.351,
+    "end": 312.531
+  },
+  {
+    "word": "still",
+    "start": 312.531,
+    "end": 312.832
+  },
+  {
+    "word": "the",
+    "start": 312.832,
+    "end": 313.012
+  },
+  {
+    "word": "most",
+    "start": 313.012,
+    "end": 313.253
+  },
+  {
+    "word": "advanced",
+    "start": 313.253,
+    "end": 313.734
+  },
+  {
+    "word": "known",
+    "start": 313.734,
+    "end": 314.034
+  },
+  {
+    "word": "geared",
+    "start": 314.034,
+    "end": 314.395
+  },
+  {
+    "word": "device",
+    "start": 314.395,
+    "end": 314.756
+  },
+  {
+    "word": "of",
+    "start": 314.756,
+    "end": 314.876
+  },
+  {
+    "word": "its",
+    "start": 314.876,
+    "end": 315.057
+  },
+  {
+    "word": "time.",
+    "start": 315.057,
+    "end": 315.598
+  },
+  {
+    "word": "Either",
+    "start": 315.598,
+    "end": 315.959
+  },
+  {
+    "word": "way,",
+    "start": 315.959,
+    "end": 316.259
+  },
+  {
+    "word": "the",
+    "start": 316.259,
+    "end": 316.44
+  },
+  {
+    "word": "debate",
+    "start": 316.44,
+    "end": 316.801
+  },
+  {
+    "word": "continues.",
+    "start": 316.801,
+    "end": 317.643
+  },
+  {
+    "word": "What",
+    "start": 317.643,
+    "end": 317.883
+  },
+  {
+    "word": "is",
+    "start": 317.883,
+    "end": 318.003
+  },
+  {
+    "word": "settled:",
+    "start": 318.003,
+    "end": 318.545
+  },
+  {
+    "word": "the",
+    "start": 318.545,
+    "end": 318.725
+  },
+  {
+    "word": "Antikythera",
+    "start": 318.725,
+    "end": 319.387
+  },
+  {
+    "word": "Mechanism",
+    "start": 319.387,
+    "end": 319.928
+  },
+  {
+    "word": "is",
+    "start": 319.928,
+    "end": 320.048
+  },
+  {
+    "word": "a",
+    "start": 320.048,
+    "end": 320.168
+  },
+  {
+    "word": "real",
+    "start": 320.168,
+    "end": 320.409
+  },
+  {
+    "word": "ancient",
+    "start": 320.409,
+    "end": 320.83
+  },
+  {
+    "word": "device,",
+    "start": 320.83,
+    "end": 321.311
+  },
+  {
+    "word": "recovered",
+    "start": 321.311,
+    "end": 321.852
+  },
+  {
+    "word": "from",
+    "start": 321.852,
+    "end": 322.093
+  },
+  {
+    "word": "a",
+    "start": 322.093,
+    "end": 322.213
+  },
+  {
+    "word": "wreck",
+    "start": 322.213,
+    "end": 322.514
+  },
+  {
+    "word": "dated",
+    "start": 322.514,
+    "end": 322.814
+  },
+  {
+    "word": "to",
+    "start": 322.814,
+    "end": 322.935
+  },
+  {
+    "word": "about",
+    "start": 322.935,
+    "end": 323.235
+  },
+  {
+    "word": "the",
+    "start": 323.235,
+    "end": 323.416
+  },
+  {
+    "word": "first",
+    "start": 323.416,
+    "end": 323.716
+  },
+  {
+    "word": "century",
+    "start": 323.716,
+    "end": 324.137
+  },
+  {
+    "word": "BC,",
+    "start": 324.137,
+    "end": 324.378
+  },
+  {
+    "word": "with",
+    "start": 324.378,
+    "end": 324.618
+  },
+  {
+    "word": "about",
+    "start": 324.618,
+    "end": 324.919
+  },
+  {
+    "word": "thirty",
+    "start": 324.919,
+    "end": 325.28
+  },
+  {
+    "word": "surviving",
+    "start": 325.28,
+    "end": 325.821
+  },
+  {
+    "word": "gears.",
+    "start": 325.821,
+    "end": 326.423
+  },
+  {
+    "word": "It",
+    "start": 326.423,
+    "end": 326.543
+  },
+  {
+    "word": "is",
+    "start": 326.543,
+    "end": 326.663
+  },
+  {
+    "word": "held",
+    "start": 326.663,
+    "end": 326.904
+  },
+  {
+    "word": "in",
+    "start": 326.904,
+    "end": 327.024
+  },
+  {
+    "word": "the",
+    "start": 327.024,
+    "end": 327.204
+  },
+  {
+    "word": "National",
+    "start": 327.204,
+    "end": 327.685
+  },
+  {
+    "word": "Archaeological",
+    "start": 327.685,
+    "end": 328.527
+  },
+  {
+    "word": "Museum",
+    "start": 328.527,
+    "end": 328.888
+  },
+  {
+    "word": "in",
+    "start": 328.888,
+    "end": 329.008
+  },
+  {
+    "word": "Athens.",
+    "start": 329.008,
+    "end": 329.67
+  },
+  {
+    "word": "What",
+    "start": 329.67,
+    "end": 329.911
+  },
+  {
+    "word": "is",
+    "start": 329.911,
+    "end": 330.031
+  },
+  {
+    "word": "strongly",
+    "start": 330.031,
+    "end": 330.512
+  },
+  {
+    "word": "supported:",
+    "start": 330.512,
+    "end": 331.173
+  },
+  {
+    "word": "it",
+    "start": 331.173,
+    "end": 331.294
+  },
+  {
+    "word": "modeled",
+    "start": 331.294,
+    "end": 331.715
+  },
+  {
+    "word": "the",
+    "start": 331.715,
+    "end": 331.895
+  },
+  {
+    "word": "movements",
+    "start": 331.895,
+    "end": 332.436
+  },
+  {
+    "word": "of",
+    "start": 332.436,
+    "end": 332.557
+  },
+  {
+    "word": "the",
+    "start": 332.557,
+    "end": 332.737
+  },
+  {
+    "word": "Sun",
+    "start": 332.737,
+    "end": 332.917
+  },
+  {
+    "word": "and",
+    "start": 332.917,
+    "end": 333.098
+  },
+  {
+    "word": "Moon,",
+    "start": 333.098,
+    "end": 333.459
+  },
+  {
+    "word": "tracked",
+    "start": 333.459,
+    "end": 333.88
+  },
+  {
+    "word": "calendar",
+    "start": 333.88,
+    "end": 334.361
+  },
+  {
+    "word": "cycles",
+    "start": 334.361,
+    "end": 334.721
+  },
+  {
+    "word": "and",
+    "start": 334.721,
+    "end": 334.902
+  },
+  {
+    "word": "predicted",
+    "start": 334.902,
+    "end": 335.443
+  },
+  {
+    "word": "eclipses.",
+    "start": 335.443,
+    "end": 336.225
+  },
+  {
+    "word": "Nothing",
+    "start": 336.225,
+    "end": 336.646
+  },
+  {
+    "word": "with",
+    "start": 336.646,
+    "end": 336.886
+  },
+  {
+    "word": "comparable",
+    "start": 336.886,
+    "end": 337.488
+  },
+  {
+    "word": "gearing",
+    "start": 337.488,
+    "end": 337.909
+  },
+  {
+    "word": "is",
+    "start": 337.909,
+    "end": 338.029
+  },
+  {
+    "word": "known",
+    "start": 338.029,
+    "end": 338.33
+  },
+  {
+    "word": "in",
+    "start": 338.33,
+    "end": 338.45
+  },
+  {
+    "word": "Europe",
+    "start": 338.45,
+    "end": 338.811
+  },
+  {
+    "word": "until",
+    "start": 338.811,
+    "end": 339.111
+  },
+  {
+    "word": "medieval",
+    "start": 339.111,
+    "end": 339.593
+  },
+  {
+    "word": "astronomical",
+    "start": 339.593,
+    "end": 340.314
+  },
+  {
+    "word": "clocks.",
+    "start": 340.314,
+    "end": 340.976
+  },
+  {
+    "word": "What",
+    "start": 340.976,
+    "end": 341.216
+  },
+  {
+    "word": "is",
+    "start": 341.216,
+    "end": 341.337
+  },
+  {
+    "word": "unresolved:",
+    "start": 341.337,
+    "end": 342.058
+  },
+  {
+    "word": "who",
+    "start": 342.058,
+    "end": 342.239
+  },
+  {
+    "word": "built",
+    "start": 342.239,
+    "end": 342.539
+  },
+  {
+    "word": "it,",
+    "start": 342.539,
+    "end": 342.78
+  },
+  {
+    "word": "whether",
+    "start": 342.78,
+    "end": 343.201
+  },
+  {
+    "word": "it",
+    "start": 343.201,
+    "end": 343.321
+  },
+  {
+    "word": "showed",
+    "start": 343.321,
+    "end": 343.682
+  },
+  {
+    "word": "the",
+    "start": 343.682,
+    "end": 343.862
+  },
+  {
+    "word": "planets,",
+    "start": 343.862,
+    "end": 344.403
+  },
+  {
+    "word": "and",
+    "start": 344.403,
+    "end": 344.584
+  },
+  {
+    "word": "whether",
+    "start": 344.584,
+    "end": 345.005
+  },
+  {
+    "word": "other",
+    "start": 345.005,
+    "end": 345.306
+  },
+  {
+    "word": "devices",
+    "start": 345.306,
+    "end": 345.727
+  },
+  {
+    "word": "existed.",
+    "start": 345.727,
+    "end": 346.448
+  },
+  {
+    "word": "The",
+    "start": 346.448,
+    "end": 346.629
+  },
+  {
+    "word": "sea",
+    "start": 346.629,
+    "end": 346.809
+  },
+  {
+    "word": "floor",
+    "start": 346.809,
+    "end": 347.11
+  },
+  {
+    "word": "around",
+    "start": 347.11,
+    "end": 347.47
+  },
+  {
+    "word": "the",
+    "start": 347.47,
+    "end": 347.651
+  },
+  {
+    "word": "wreck",
+    "start": 347.651,
+    "end": 347.952
+  },
+  {
+    "word": "may",
+    "start": 347.952,
+    "end": 348.132
+  },
+  {
+    "word": "still",
+    "start": 348.132,
+    "end": 348.433
+  },
+  {
+    "word": "hold",
+    "start": 348.433,
+    "end": 348.673
+  },
+  {
+    "word": "more",
+    "start": 348.673,
+    "end": 348.914
+  },
+  {
+    "word": "of",
+    "start": 348.914,
+    "end": 349.034
+  },
+  {
+    "word": "the",
+    "start": 349.034,
+    "end": 349.214
+  },
+  {
+    "word": "answer.",
+    "start": 349.214,
+    "end": 349.876
+  },
+  {
+    "word": "The",
+    "start": 349.876,
+    "end": 350.056
+  },
+  {
+    "word": "Antikythera",
+    "start": 350.056,
+    "end": 350.718
+  },
+  {
+    "word": "Mechanism",
+    "start": 350.718,
+    "end": 351.259
+  },
+  {
+    "word": "was",
+    "start": 351.259,
+    "end": 351.44
+  },
+  {
+    "word": "made",
+    "start": 351.44,
+    "end": 351.68
+  },
+  {
+    "word": "by",
+    "start": 351.68,
+    "end": 351.8
+  },
+  {
+    "word": "people",
+    "start": 351.8,
+    "end": 352.161
+  },
+  {
+    "word": "who",
+    "start": 352.161,
+    "end": 352.342
+  },
+  {
+    "word": "understood",
+    "start": 352.342,
+    "end": 352.943
+  },
+  {
+    "word": "the",
+    "start": 352.943,
+    "end": 353.123
+  },
+  {
+    "word": "sky",
+    "start": 353.123,
+    "end": 353.304
+  },
+  {
+    "word": "well",
+    "start": 353.304,
+    "end": 353.544
+  },
+  {
+    "word": "enough",
+    "start": 353.544,
+    "end": 353.905
+  },
+  {
+    "word": "to",
+    "start": 353.905,
+    "end": 354.025
+  },
+  {
+    "word": "build",
+    "start": 354.025,
+    "end": 354.326
+  },
+  {
+    "word": "a",
+    "start": 354.326,
+    "end": 354.446
+  },
+  {
+    "word": "model",
+    "start": 354.446,
+    "end": 354.747
+  },
+  {
+    "word": "of",
+    "start": 354.747,
+    "end": 354.867
+  },
+  {
+    "word": "it",
+    "start": 354.867,
+    "end": 354.988
+  },
+  {
+    "word": "in",
+    "start": 354.988,
+    "end": 355.108
+  },
+  {
+    "word": "bronze.",
+    "start": 355.108,
+    "end": 355.769
+  },
+  {
+    "word": "Then",
+    "start": 355.769,
+    "end": 356.01
+  },
+  {
+    "word": "it",
+    "start": 356.01,
+    "end": 356.13
+  },
+  {
+    "word": "sank,",
+    "start": 356.13,
+    "end": 356.491
+  },
+  {
+    "word": "and",
+    "start": 356.491,
+    "end": 356.671
+  },
+  {
+    "word": "it",
+    "start": 356.671,
+    "end": 356.792
+  },
+  {
+    "word": "lay",
+    "start": 356.792,
+    "end": 356.972
+  },
+  {
+    "word": "forgotten",
+    "start": 356.972,
+    "end": 357.513
+  },
+  {
+    "word": "for",
+    "start": 357.513,
+    "end": 357.694
+  },
+  {
+    "word": "nearly",
+    "start": 357.694,
+    "end": 358.055
+  },
+  {
+    "word": "two",
+    "start": 358.055,
+    "end": 358.235
+  },
+  {
+    "word": "thousand",
+    "start": 358.235,
+    "end": 358.716
+  },
+  {
+    "word": "years.",
+    "start": 358.716,
+    "end": 359.317
+  },
+  {
+    "word": "Every",
+    "start": 359.317,
+    "end": 359.618
+  },
+  {
+    "word": "new",
+    "start": 359.618,
+    "end": 359.799
+  },
+  {
+    "word": "scan",
+    "start": 359.799,
+    "end": 360.039
+  },
+  {
+    "word": "reveals",
+    "start": 360.039,
+    "end": 360.46
+  },
+  {
+    "word": "a",
+    "start": 360.46,
+    "end": 360.58
+  },
+  {
+    "word": "little",
+    "start": 360.58,
+    "end": 360.941
+  },
+  {
+    "word": "more.",
+    "start": 360.941,
+    "end": 361.482
+  },
+  {
+    "word": "Whatever",
+    "start": 361.482,
+    "end": 361.963
+  },
+  {
+    "word": "else",
+    "start": 361.963,
+    "end": 362.204
+  },
+  {
+    "word": "is",
+    "start": 362.204,
+    "end": 362.324
+  },
+  {
+    "word": "found,",
+    "start": 362.324,
+    "end": 362.745
+  },
+  {
+    "word": "the",
+    "start": 362.745,
+    "end": 362.926
+  },
+  {
+    "word": "mechanism",
+    "start": 362.926,
+    "end": 363.467
+  },
+  {
+    "word": "has",
+    "start": 363.467,
+    "end": 363.647
+  },
+  {
+    "word": "already",
+    "start": 363.647,
+    "end": 364.068
+  },
+  {
+    "word": "changed",
+    "start": 364.068,
+    "end": 364.489
+  },
+  {
+    "word": "how",
+    "start": 364.489,
+    "end": 364.67
+  },
+  {
+    "word": "we",
+    "start": 364.67,
+    "end": 364.79
+  },
+  {
+    "word": "see",
+    "start": 364.79,
+    "end": 364.97
+  },
+  {
+    "word": "the",
+    "start": 364.97,
+    "end": 365.151
+  },
+  {
+    "word": "ancient",
+    "start": 365.151,
+    "end": 365.572
+  },
+  {
+    "word": "world:",
+    "start": 365.572,
+    "end": 365.993
+  },
+  {
+    "word": "more",
+    "start": 365.993,
+    "end": 366.233
+  },
+  {
+    "word": "precise,",
+    "start": 366.233,
+    "end": 366.774
+  },
+  {
+    "word": "and",
+    "start": 366.774,
+    "end": 366.955
+  },
+  {
+    "word": "more",
+    "start": 366.955,
+    "end": 367.195
+  },
+  {
+    "word": "ingenious,",
+    "start": 367.195,
+    "end": 367.857
+  },
+  {
+    "word": "than",
+    "start": 367.857,
+    "end": 368.097
+  },
+  {
+    "word": "we",
+    "start": 368.097,
+    "end": 368.218
+  },
+  {
+    "word": "once",
+    "start": 368.218,
+    "end": 368.458
+  },
+  {
+    "word": "believed.",
+    "start": 368.458,
+    "end": 369.24
+  }
+]
