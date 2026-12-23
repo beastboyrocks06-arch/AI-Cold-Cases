@@ -1,0 +1,87 @@
+﻿[Script Info]
+Title: Cold Case Captions
+; ColdCaseCaptionFormat: steady-karaoke-v8
+; DataFingerprint: fe5ade2899f148fa
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Bangers,180,&H00FFFFFF,&H00FBA018,&H000A0705,&H80000000,-1,0,0,0,100,100,0,0,1,10,5,2,110,110,360,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.21,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k14}IN{\k0} {\k14}A{\k0} {\k34}QUIET
+Dialogue: 0,0:00:00.00,0:00:01.21,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k61} {\k61}NORWEGIAN
+Dialogue: 0,0:00:01.21,0:00:03.17,Caption,,110,110,0,,{\an5\pos(540,1218)}{\k0} {\k54}VALLEY,
+Dialogue: 0,0:00:01.21,0:00:03.17,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k54} {\k74}UNEXPLAINED
+Dialogue: 0,0:00:01.21,0:00:03.17,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k128} {\k40}LIGHTS{\k0} {\k27}HAVE
+Dialogue: 0,0:00:03.17,0:00:05.05,Caption,,110,110,0,,{\an5\pos(540,1218)}{\k0} {\k27}BEEN
+Dialogue: 0,0:00:03.17,0:00:05.05,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k27} {\k61}APPEARING
+Dialogue: 0,0:00:03.17,0:00:05.05,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k88} {\k20}FOR{\k0} {\k81}DECADES.
+Dialogue: 0,0:00:05.05,0:00:07.01,Caption,,110,110,0,,{\an5\pos(540,1218)}{\k0} {\k74}HESSDALEN,
+Dialogue: 0,0:00:05.05,0:00:07.01,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k74} {\k47}CENTRAL
+Dialogue: 0,0:00:05.05,0:00:07.01,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k121} {\k74}NORWAY.
+Dialogue: 0,0:00:07.01,0:00:08.22,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k47}REPORTS
+Dialogue: 0,0:00:07.01,0:00:08.22,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k47} {\k41}SURGED{\k0} {\k13}IN{\k0} {\k20}THE
+Dialogue: 0,0:00:08.22,0:00:09.77,Caption,,110,110,0,,{\an5\pos(540,1218)}{\k0} {\k34}EARLY
+Dialogue: 0,0:00:08.22,0:00:09.77,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k34} {\k54}NINETEEN
+Dialogue: 0,0:00:08.22,0:00:09.77,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k88} {\k67}EIGHTIES,
+Dialogue: 0,0:00:09.77,0:00:10.04,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k0} {\k27}SOME
+Dialogue: 0,0:00:10.04,0:00:11.66,Caption,,110,110,0,,{\an5\pos(540,1218)}{\k0} {\k34}WEEKS
+Dialogue: 0,0:00:10.04,0:00:11.66,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k34} {\k54}BRINGING
+Dialogue: 0,0:00:10.04,0:00:11.66,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k88} {\k34}ABOUT{\k0} {\k40}TWENTY
+Dialogue: 0,0:00:11.66,0:00:12.60,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k0} {\k94}SIGHTINGS.
+Dialogue: 0,0:00:12.60,0:00:14.08,Caption,,110,110,0,,{\an5\pos(540,1218)}{\k0} {\k20}THE{\k0} {\k41}LIGHTS
+Dialogue: 0,0:00:12.60,0:00:14.08,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k61} {\k27}WERE
+Dialogue: 0,0:00:12.60,0:00:14.08,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k88} {\k61}DESCRIBED
+Dialogue: 0,0:00:14.08,0:00:15.23,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k13}AS{\k0} {\k47}WHITE,
+Dialogue: 0,0:00:14.08,0:00:15.23,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k61} {\k40}YELLOW{\k0} {\k13}OR
+Dialogue: 0,0:00:15.23,0:00:16.64,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k34}RED,{\k0} {\k54}HOVERING
+Dialogue: 0,0:00:15.23,0:00:16.64,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k88} {\k13}OR{\k0} {\k40}RACING
+Dialogue: 0,0:00:16.64,0:00:17.92,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k34}ALONG{\k0} {\k20}THE
+Dialogue: 0,0:00:16.64,0:00:17.92,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k54} {\k74}VALLEY.
+Dialogue: 0,0:00:17.92,0:00:19.40,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k27}SOME{\k0} {\k41}LASTED
+Dialogue: 0,0:00:17.92,0:00:19.40,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k67} {\k81}SECONDS.
+Dialogue: 0,0:00:19.40,0:00:20.89,Caption,,110,110,0,,{\an5\pos(540,1218)}{\k0} {\k41}OTHERS
+Dialogue: 0,0:00:19.40,0:00:20.89,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k41} {\k40}STAYED{\k0} {\k47}VISIBLE
+Dialogue: 0,0:00:19.40,0:00:20.89,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k128} {\k20}FOR
+Dialogue: 0,0:00:20.89,0:00:21.90,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k0} {\k27}OVER{\k0} {\k13}AN{\k0} {\k61}HOUR.
+Dialogue: 0,0:00:21.90,0:00:24.19,Caption,,110,110,0,,{\an5\pos(540,1218)}{\k0} {\k14}IN{\k0} {\k54}NINETEEN
+Dialogue: 0,0:00:21.90,0:00:24.19,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k67} {\k88}NINETY-EIGHT,
+Dialogue: 0,0:00:21.90,0:00:24.19,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k155} {\k74}RESEARCHERS
+Dialogue: 0,0:00:24.19,0:00:25.27,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k20}SET{\k0} {\k14}UP{\k0} {\k14}AN
+Dialogue: 0,0:00:24.19,0:00:25.27,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k47} {\k60}AUTOMATIC
+Dialogue: 0,0:00:25.27,0:00:26.88,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k47}STATION{\k0} {\k14}TO
+Dialogue: 0,0:00:25.27,0:00:26.88,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k61} {\k40}RECORD{\k0} {\k61}THEM.
+Dialogue: 0,0:00:26.88,0:00:28.57,Caption,,110,110,0,,{\an5\pos(540,1218)}{\k0} {\k47}CAMERAS{\k0} {\k20}AND
+Dialogue: 0,0:00:26.88,0:00:28.57,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k67} {\k74}INSTRUMENTS
+Dialogue: 0,0:00:26.88,0:00:28.57,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k141} {\k27}HAVE
+Dialogue: 0,0:00:28.57,0:00:29.85,Caption,,110,110,0,,{\an5\pos(540,1218)}{\k0} {\k54}CAPTURED
+Dialogue: 0,0:00:28.57,0:00:29.85,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k54} {\k27}MANY
+Dialogue: 0,0:00:28.57,0:00:29.85,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k81} {\k47}GLOWING
+Dialogue: 0,0:00:29.85,0:00:30.45,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k0} {\k61}OBJECTS,
+Dialogue: 0,0:00:30.45,0:00:31.26,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k20}BUT{\k0} {\k20}NOT{\k0} {\k20}ALL
+Dialogue: 0,0:00:30.45,0:00:31.26,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k61} {\k20}CAN
+Dialogue: 0,0:00:31.26,0:00:32.34,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k0} {\k13}BE{\k0} {\k94}EXPLAINED.
+Dialogue: 0,0:00:32.34,0:00:34.03,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k34}IDEAS{\k0} {\k47}INCLUDE
+Dialogue: 0,0:00:32.34,0:00:34.03,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k81} {\k47}BURNING{\k0} {\k40}DUST,
+Dialogue: 0,0:00:34.03,0:00:35.78,Caption,,110,110,0,,{\an5\pos(540,1218)}{\k0} {\k54}PLASMA,{\k0} {\k14}OR
+Dialogue: 0,0:00:34.03,0:00:35.78,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k67} {\k47}UNUSUAL
+Dialogue: 0,0:00:34.03,0:00:35.78,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k115} {\k61}CHEMISTRY
+Dialogue: 0,0:00:35.78,0:00:36.85,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k27}FROM{\k0} {\k20}THE
+Dialogue: 0,0:00:35.78,0:00:36.85,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k47} {\k61}ROCK.
+Dialogue: 0,0:00:36.85,0:00:38.54,Caption,,110,110,0,,{\an5\pos(540,1218)}{\k0} {\k54}SKEPTICS
+Dialogue: 0,0:00:36.85,0:00:38.54,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k54} {\k34}POINT{\k0} {\k13}TO
+Dialogue: 0,0:00:36.85,0:00:38.54,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k101} {\k67}HEADLIGHTS
+Dialogue: 0,0:00:38.54,0:00:40.43,Caption,,110,110,0,,{\an5\pos(540,1218)}{\k0} {\k20}AND{\k0} {\k54}ORDINARY
+Dialogue: 0,0:00:38.54,0:00:40.43,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k74} {\k34}LIGHT
+Dialogue: 0,0:00:38.54,0:00:40.43,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k108} {\k81}SOURCES.
+Dialogue: 0,0:00:40.43,0:00:41.71,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k47}DECADES{\k0} {\k13}OF
+Dialogue: 0,0:00:40.43,0:00:41.71,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k61} {\k47}STUDY,{\k0} {\k20}AND
+Dialogue: 0,0:00:41.71,0:00:42.99,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k20}THE{\k0} {\k40}VALLEY
+Dialogue: 0,0:00:41.71,0:00:42.99,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k61} {\k34}STILL{\k0} {\k34}KEEPS
+Dialogue: 0,0:00:42.99,0:00:43.93,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k0} {\k20}ITS{\k0} {\k74}SECRET.
