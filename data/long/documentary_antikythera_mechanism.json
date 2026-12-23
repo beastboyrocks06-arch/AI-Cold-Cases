@@ -525,10 +525,12 @@
   ],
   "voiceover_generated": true,
   "slides_generated": true,
-  "video_generated": false,
-  "uploaded": false,
-  "youtube_id": null,
-  "video_url": null,
-  "uploaded_at": null,
-  "captions_generated": false
+  "video_generated": true,
+  "uploaded": true,
+  "youtube_id": "Z9VDkUKJ1sg",
+  "video_url": "https://www.youtube.com/watch?v=Z9VDkUKJ1sg",
+  "uploaded_at": "2026-12-23T04:38:35.883547+00:00",
+  "captions_generated": true,
+  "thumbnail_uploaded": true,
+  "thumbnail_uploaded_at": "2026-12-23T04:39:08.551797+00:00"
 }
