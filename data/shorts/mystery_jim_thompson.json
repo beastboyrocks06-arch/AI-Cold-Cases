@@ -23,7 +23,7 @@
       "image_prompt": "Wide low-angle shot of misty tropical highland jungle with tall trees and hanging vines at midday, green light",
       "visual_spec": null,
       "duration": 7,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 2,
@@ -44,7 +44,7 @@
         "route": null
       },
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 3,
@@ -53,7 +53,7 @@
       "image_prompt": "A slim white-haired man in a light shirt walking away along a jungle path, seen from behind, wide shot, dappled light",
       "visual_spec": null,
       "duration": 7,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 4,
@@ -62,7 +62,7 @@
       "image_prompt": "A neatly laid dining table for four in a mountain cottage, one empty chair, warm lamp light, close-up",
       "visual_spec": null,
       "duration": 4,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 5,
@@ -71,7 +71,7 @@
       "image_prompt": "Aerial view of a long line of small figures moving through dense jungle undergrowth, mist between trees",
       "visual_spec": null,
       "duration": 5,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 6,
@@ -80,7 +80,7 @@
       "image_prompt": "Close-up of damp jungle leaf litter with a single faint boot-shaped hollow, shallow focus, green light",
       "visual_spec": null,
       "duration": 4,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 7,
@@ -89,7 +89,7 @@
       "image_prompt": "A faded old military cap resting on a wooden table beside a brass compass, side light, close-up",
       "visual_spec": null,
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 8,
@@ -98,7 +98,7 @@
       "image_prompt": "A small silhouetted house at night with one lit window under rain, wide shot, blue tones",
       "visual_spec": null,
       "duration": 7,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 9,
@@ -107,11 +107,11 @@
       "image_prompt": "Wide shot of a traditional Thai wooden house with a steep roof among tropical garden trees at dusk, warm lights",
       "visual_spec": null,
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     }
   ],
   "voiceover_generated": false,
-  "slides_generated": false,
+  "slides_generated": true,
   "video_generated": false,
   "uploaded": false,
   "captions_generated": false,
