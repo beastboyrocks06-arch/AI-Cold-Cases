@@ -71,7 +71,7 @@
       },
       "archive_query": null,
       "duration": 15,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -83,7 +83,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": "output/documentary_dyatlov_pass/montage-labels-2000x1400.jpeg"
     },
     {
@@ -95,7 +95,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -124,7 +124,7 @@
       },
       "archive_query": null,
       "duration": 13,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -136,7 +136,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -148,7 +148,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -160,7 +160,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": "output/documentary_dyatlov_pass/Screen-Shot-2020-10-19-at-08.33.08-e1603092918122.png"
     },
     {
@@ -184,7 +184,7 @@
       },
       "archive_query": null,
       "duration": 13,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -196,7 +196,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 15,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -231,7 +231,7 @@
       },
       "archive_query": null,
       "duration": 12,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -243,7 +243,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": "output/documentary_dyatlov_pass/Dyatlov_Pass-tent.jpg"
     },
     {
@@ -255,7 +255,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 15,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -267,7 +267,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -279,7 +279,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -308,7 +308,7 @@
       },
       "archive_query": "Dyatlov Pass incident 1959 investigation photographs Ivdel prosecutor archive",
       "duration": 13,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -320,7 +320,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 15,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -332,7 +332,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -344,7 +344,7 @@
       "visual_spec": null,
       "archive_query": "Dyatlov Pass case file closure 1959 Sverdlovsk prosecutor report",
       "duration": 13,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -356,7 +356,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -387,7 +387,7 @@
       },
       "archive_query": null,
       "duration": 14,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -399,7 +399,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 15,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -411,7 +411,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -423,7 +423,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -435,7 +435,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -447,7 +447,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -459,7 +459,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -471,7 +471,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 15,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -483,7 +483,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 15,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -495,7 +495,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -507,7 +507,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -519,7 +519,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -531,7 +531,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 15,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -543,7 +543,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 10,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": "output/documentary_dyatlov_pass/dyatlov-pass-skiers-2.jpg"
     },
     {
@@ -555,7 +555,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -567,7 +567,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 17,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -579,7 +579,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -591,7 +591,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -603,7 +603,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -615,12 +615,12 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     }
   ],
   "voiceover_generated": false,
-  "slides_generated": false,
+  "slides_generated": true,
   "video_generated": false,
   "uploaded": false,
   "youtube_id": null,
