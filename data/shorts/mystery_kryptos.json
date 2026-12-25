@@ -18,7 +18,7 @@
       "image_prompt": "Wide low-angle shot of a tall curved weathered copper screen covered in tiny cut openings, standing in a leafy courtyard, soft daylight",
       "visual_spec": null,
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 2,
@@ -39,7 +39,7 @@
         "route": null
       },
       "duration": 5,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 3,
@@ -48,7 +48,7 @@
       "image_prompt": "Close-up of an oxidised green and copper metal plate pierced with an abstract pattern of small openings, raking side light",
       "visual_spec": null,
       "duration": 4,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 4,
@@ -57,7 +57,7 @@
       "image_prompt": "Over-the-shoulder shot of a person at a desk under a green lamp, hands on blank sheets of paper, dim office, back to camera",
       "visual_spec": null,
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 5,
@@ -66,7 +66,7 @@
       "image_prompt": "Macro shot of tiny cut openings in weathered copper, moss in the corners, shallow depth of field",
       "visual_spec": null,
       "duration": 4,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 6,
@@ -75,7 +75,7 @@
       "image_prompt": "Close-up of a worn brass key lying on a dark wooden desk beside a closed leather notebook, warm lamp light",
       "visual_spec": null,
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 7,
@@ -84,7 +84,7 @@
       "image_prompt": "Overhead view of a cluttered desk covered in blank sheets of graph paper and pencils, harsh lamp light",
       "visual_spec": null,
       "duration": 4,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 8,
@@ -93,7 +93,7 @@
       "image_prompt": "Silhouette of an older man with hands clasped behind his back standing before a tall copper screen at dusk, seen from behind",
       "visual_spec": null,
       "duration": 4,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 9,
@@ -102,11 +102,11 @@
       "image_prompt": "Wide dusk view of a leafy courtyard with a tall curved copper sculpture, lit windows of a large modern building behind",
       "visual_spec": null,
       "duration": 5,
-      "image_generated": false
+      "image_generated": true
     }
   ],
   "voiceover_generated": false,
-  "slides_generated": false,
+  "slides_generated": true,
   "video_generated": false,
   "uploaded": false,
   "captions_generated": false,
