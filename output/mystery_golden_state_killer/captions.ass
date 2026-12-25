@@ -1,0 +1,101 @@
+﻿[Script Info]
+Title: Cold Case Captions
+; ColdCaseCaptionFormat: steady-karaoke-v8
+; DataFingerprint: 2b223628584b6821
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Bangers,180,&H00FFFFFF,&H00FBA018,&H000A0705,&H80000000,-1,0,0,0,100,100,0,0,1,10,5,2,110,110,360,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.87,Caption,,110,110,0,,{\an5\pos(540,1218)}{\k0} {\k13}A{\k0} {\k40}KILLER
+Dialogue: 0,0:00:00.00,0:00:01.87,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k54} {\k67}TERRORISED
+Dialogue: 0,0:00:00.00,0:00:01.87,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k120} {\k67}CALIFORNIA
+Dialogue: 0,0:00:01.87,0:00:03.01,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k20}FOR{\k0} {\k13}A{\k0} {\k53}DECADE,
+Dialogue: 0,0:00:01.87,0:00:03.01,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k87} {\k27}THEN
+Dialogue: 0,0:00:03.01,0:00:04.48,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k67}VANISHED,{\k0} {\k20}AND
+Dialogue: 0,0:00:03.01,0:00:04.48,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k87} {\k20}WAS{\k0} {\k40}CAUGHT
+Dialogue: 0,0:00:04.48,0:00:05.95,Caption,,110,110,0,,{\an5\pos(540,1218)}{\k0} {\k33}FORTY{\k0} {\k34}YEARS
+Dialogue: 0,0:00:04.48,0:00:05.95,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k67} {\k33}LATER
+Dialogue: 0,0:00:04.48,0:00:05.95,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k100} {\k47}THROUGH
+Dialogue: 0,0:00:05.95,0:00:07.22,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k13}A{\k0} {\k60}RELATIVE'S
+Dialogue: 0,0:00:05.95,0:00:07.22,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k74} {\k53}DNA.
+Dialogue: 0,0:00:07.22,0:00:08.09,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k13}HE{\k0} {\k20}WAS{\k0} {\k40}LINKED
+Dialogue: 0,0:00:07.22,0:00:08.09,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k73} {\k13}TO
+Dialogue: 0,0:00:08.09,0:00:09.69,Caption,,110,110,0,,{\an5\pos(540,1218)}{\k0} {\k13}AT{\k0} {\k34}LEAST
+Dialogue: 0,0:00:08.09,0:00:09.69,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k47} {\k53}THIRTEEN
+Dialogue: 0,0:00:08.09,0:00:09.69,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k100} {\k60}MURDERS,
+Dialogue: 0,0:00:09.69,0:00:10.76,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k33}FIFTY{\k0} {\k34}RAPES
+Dialogue: 0,0:00:09.69,0:00:10.76,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k67} {\k20}AND{\k0} {\k20}ONE
+Dialogue: 0,0:00:10.76,0:00:12.83,Caption,,110,110,0,,{\an5\pos(540,1218)}{\k0} {\k47}HUNDRED{\k0} {\k20}AND
+Dialogue: 0,0:00:10.76,0:00:12.83,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k67} {\k40}TWENTY
+Dialogue: 0,0:00:10.76,0:00:12.83,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k107} {\k100}BURGLARIES.
+Dialogue: 0,0:00:12.83,0:00:13.83,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k40}POLICE{\k0} {\k27}KNEW
+Dialogue: 0,0:00:12.83,0:00:13.83,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k67} {\k20}HIM{\k0} {\k13}AS
+Dialogue: 0,0:00:13.83,0:00:14.97,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k20}THE{\k0} {\k27}EAST{\k0} {\k27}AREA
+Dialogue: 0,0:00:13.83,0:00:14.97,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k73} {\k40}RAPIST
+Dialogue: 0,0:00:14.97,0:00:16.24,Caption,,110,110,0,,{\an5\pos(540,1218)}{\k0} {\k20}AND{\k0} {\k20}THE
+Dialogue: 0,0:00:14.97,0:00:16.24,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k40} {\k54}ORIGINAL
+Dialogue: 0,0:00:14.97,0:00:16.24,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k94} {\k33}NIGHT
+Dialogue: 0,0:00:16.24,0:00:17.04,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k0} {\k80}STALKER.
+Dialogue: 0,0:00:17.04,0:00:18.51,Caption,,110,110,0,,{\an5\pos(540,1218)}{\k0} {\k40}WRITER
+Dialogue: 0,0:00:17.04,0:00:18.51,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k40} {\k54}MICHELLE
+Dialogue: 0,0:00:17.04,0:00:18.51,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k94} {\k53}MCNAMARA
+Dialogue: 0,0:00:18.51,0:00:18.78,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k0} {\k27}GAVE
+Dialogue: 0,0:00:18.78,0:00:19.78,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k20}HIM{\k0} {\k13}A{\k0} {\k40}SINGLE
+Dialogue: 0,0:00:18.78,0:00:19.78,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k73} {\k27}NAME
+Dialogue: 0,0:00:19.78,0:00:20.98,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k13}IN{\k0} {\k40}TWENTY
+Dialogue: 0,0:00:19.78,0:00:20.98,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k54} {\k67}THIRTEEN:
+Dialogue: 0,0:00:20.98,0:00:22.65,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k20}THE{\k0} {\k40}GOLDEN
+Dialogue: 0,0:00:20.98,0:00:22.65,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k60} {\k33}STATE{\k0} {\k73}KILLER.
+Dialogue: 0,0:00:22.65,0:00:23.92,Caption,,110,110,0,,{\an5\pos(540,1218)}{\k0} {\k20}HIS{\k0} {\k27}LAST
+Dialogue: 0,0:00:22.65,0:00:23.92,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k47} {\k33}KNOWN
+Dialogue: 0,0:00:22.65,0:00:23.92,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k80} {\k47}KILLING
+Dialogue: 0,0:00:23.92,0:00:25.26,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k20}WAS{\k0} {\k47}JANELLE
+Dialogue: 0,0:00:23.92,0:00:25.26,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k67} {\k40}CRUZ,{\k0} {\k27}AGED
+Dialogue: 0,0:00:25.26,0:00:27.53,Caption,,110,110,0,,{\an5\pos(540,1218)}{\k0} {\k67}EIGHTEEN,{\k0} {\k13}IN
+Dialogue: 0,0:00:25.26,0:00:27.53,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k80} {\k54}NINETEEN
+Dialogue: 0,0:00:25.26,0:00:27.53,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k134} {\k93}EIGHTY-SIX.
+Dialogue: 0,0:00:27.53,0:00:29.13,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k87}INVESTIGATORS
+Dialogue: 0,0:00:27.53,0:00:29.13,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k87} {\k20}HAD{\k0} {\k20}HIS{\k0} {\k34}DNA,
+Dialogue: 0,0:00:29.13,0:00:29.93,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k20}BUT{\k0} {\k13}NO{\k0} {\k34}MATCH
+Dialogue: 0,0:00:29.13,0:00:29.93,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k67} {\k13}IN
+Dialogue: 0,0:00:29.93,0:00:31.54,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k20}ANY{\k0} {\k54}CRIMINAL
+Dialogue: 0,0:00:29.93,0:00:31.54,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k74} {\k87}DATABASE.
+Dialogue: 0,0:00:31.54,0:00:33.41,Caption,,110,110,0,,{\an5\pos(540,1218)}{\k0} {\k13}IN{\k0} {\k40}TWENTY
+Dialogue: 0,0:00:31.54,0:00:33.41,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k53} {\k67}EIGHTEEN,
+Dialogue: 0,0:00:31.54,0:00:33.41,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k120} {\k67}DETECTIVES
+Dialogue: 0,0:00:33.41,0:00:34.95,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k54}COMPARED{\k0} {\k13}IT
+Dialogue: 0,0:00:33.41,0:00:34.95,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k67} {\k27}WITH{\k0} {\k60}RELATIVES
+Dialogue: 0,0:00:34.95,0:00:36.95,Caption,,110,110,0,,{\an5\pos(540,1218)}{\k0} {\k13}IN{\k0} {\k40}PUBLIC
+Dialogue: 0,0:00:34.95,0:00:36.95,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k53} {\k53}ANCESTRY
+Dialogue: 0,0:00:34.95,0:00:36.95,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k107} {\k94}DATABASES.
+Dialogue: 0,0:00:36.95,0:00:38.02,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k20}THE{\k0} {\k40}FAMILY
+Dialogue: 0,0:00:36.95,0:00:38.02,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k60} {\k27}TREE{\k0} {\k20}LED
+Dialogue: 0,0:00:38.02,0:00:39.16,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k27}THEM{\k0} {\k13}TO
+Dialogue: 0,0:00:38.02,0:00:39.16,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k40} {\k40}JOSEPH{\k0} {\k33}JAMES
+Dialogue: 0,0:00:39.16,0:00:40.76,Caption,,110,110,0,,{\an5\pos(540,1218)}{\k0} {\k67}DEANGELO,{\k0} {\k13}A
+Dialogue: 0,0:00:39.16,0:00:40.76,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k80} {\k40}FORMER
+Dialogue: 0,0:00:39.16,0:00:40.76,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k120} {\k40}POLICE
+Dialogue: 0,0:00:40.76,0:00:41.56,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k0} {\k80}OFFICER.
+Dialogue: 0,0:00:41.56,0:00:42.56,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k13}HE{\k0} {\k20}WAS
+Dialogue: 0,0:00:41.56,0:00:42.56,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k33} {\k53}ARRESTED{\k0} {\k13}IN
+Dialogue: 0,0:00:42.56,0:00:44.44,Caption,,110,110,0,,{\an5\pos(540,1218)}{\k0} {\k40}TWENTY
+Dialogue: 0,0:00:42.56,0:00:44.44,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k40} {\k67}EIGHTEEN,{\k0} {\k20}AND
+Dialogue: 0,0:00:42.56,0:00:44.44,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k127} {\k60}SENTENCED
+Dialogue: 0,0:00:44.44,0:00:45.70,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k13}TO{\k0} {\k27}LIFE{\k0} {\k13}IN
+Dialogue: 0,0:00:44.44,0:00:45.70,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k53} {\k73}PRISON.
+Dialogue: 0,0:00:45.70,0:00:46.84,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k13}A{\k0} {\k40}KILLER{\k0} {\k20}WHO
+Dialogue: 0,0:00:45.70,0:00:46.84,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k74} {\k40}EVADED
+Dialogue: 0,0:00:46.84,0:00:48.18,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k0} {\k40}POLICE{\k0} {\k20}FOR
+Dialogue: 0,0:00:46.84,0:00:48.18,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k60} {\k27}FOUR{\k0} {\k47}DECADES
+Dialogue: 0,0:00:48.18,0:00:49.65,Caption,,110,110,0,,{\an5\pos(540,1218)}{\k0} {\k20}WAS{\k0} {\k34}FOUND
+Dialogue: 0,0:00:48.18,0:00:49.65,Caption,,110,110,0,,{\an5\pos(540,1389)}{\k54} {\k47}THROUGH
+Dialogue: 0,0:00:48.18,0:00:49.65,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k100} {\k47}DISTANT
+Dialogue: 0,0:00:49.65,0:00:50.58,Caption,,110,110,0,,{\an5\pos(540,1560)}{\k0} {\k94}RELATIVES.
