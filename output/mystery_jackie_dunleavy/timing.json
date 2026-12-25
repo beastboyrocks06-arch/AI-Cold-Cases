@@ -1,0 +1,582 @@
+[
+  {
+    "word": "He",
+    "start": 0,
+    "end": 0.122
+  },
+  {
+    "word": "was",
+    "start": 0.122,
+    "end": 0.304
+  },
+  {
+    "word": "named",
+    "start": 0.304,
+    "end": 0.609
+  },
+  {
+    "word": "as",
+    "start": 0.609,
+    "end": 0.73
+  },
+  {
+    "word": "a",
+    "start": 0.73,
+    "end": 0.852
+  },
+  {
+    "word": "killer",
+    "start": 0.852,
+    "end": 1.217
+  },
+  {
+    "word": "fifty-eight",
+    "start": 1.217,
+    "end": 1.826
+  },
+  {
+    "word": "years",
+    "start": 1.826,
+    "end": 2.13
+  },
+  {
+    "word": "later,",
+    "start": 2.13,
+    "end": 2.556
+  },
+  {
+    "word": "eight",
+    "start": 2.556,
+    "end": 2.861
+  },
+  {
+    "word": "years",
+    "start": 2.861,
+    "end": 3.165
+  },
+  {
+    "word": "after",
+    "start": 3.165,
+    "end": 3.469
+  },
+  {
+    "word": "his",
+    "start": 3.469,
+    "end": 3.652
+  },
+  {
+    "word": "own",
+    "start": 3.652,
+    "end": 3.834
+  },
+  {
+    "word": "death.",
+    "start": 3.834,
+    "end": 4.443
+  },
+  {
+    "word": "In",
+    "start": 4.443,
+    "end": 4.565
+  },
+  {
+    "word": "nineteen",
+    "start": 4.565,
+    "end": 5.052
+  },
+  {
+    "word": "sixty-eight,",
+    "start": 5.052,
+    "end": 5.782
+  },
+  {
+    "word": "sixteen-year-old",
+    "start": 5.782,
+    "end": 6.634
+  },
+  {
+    "word": "Jacqueline",
+    "start": 6.634,
+    "end": 7.243
+  },
+  {
+    "word": "Dunleavy",
+    "start": 7.243,
+    "end": 7.73
+  },
+  {
+    "word": "was",
+    "start": 7.73,
+    "end": 7.912
+  },
+  {
+    "word": "murdered",
+    "start": 7.912,
+    "end": 8.399
+  },
+  {
+    "word": "in",
+    "start": 8.399,
+    "end": 8.521
+  },
+  {
+    "word": "London,",
+    "start": 8.521,
+    "end": 9.008
+  },
+  {
+    "word": "Ontario.",
+    "start": 9.008,
+    "end": 9.738
+  },
+  {
+    "word": "The",
+    "start": 9.738,
+    "end": 9.921
+  },
+  {
+    "word": "case",
+    "start": 9.921,
+    "end": 10.164
+  },
+  {
+    "word": "stayed",
+    "start": 10.164,
+    "end": 10.529
+  },
+  {
+    "word": "unsolved",
+    "start": 10.529,
+    "end": 11.016
+  },
+  {
+    "word": "for",
+    "start": 11.016,
+    "end": 11.199
+  },
+  {
+    "word": "more",
+    "start": 11.199,
+    "end": 11.442
+  },
+  {
+    "word": "than",
+    "start": 11.442,
+    "end": 11.686
+  },
+  {
+    "word": "half",
+    "start": 11.686,
+    "end": 11.929
+  },
+  {
+    "word": "a",
+    "start": 11.929,
+    "end": 12.051
+  },
+  {
+    "word": "century.",
+    "start": 12.051,
+    "end": 12.781
+  },
+  {
+    "word": "But",
+    "start": 12.781,
+    "end": 12.964
+  },
+  {
+    "word": "investigators",
+    "start": 12.964,
+    "end": 13.755
+  },
+  {
+    "word": "had",
+    "start": 13.755,
+    "end": 13.938
+  },
+  {
+    "word": "preserved",
+    "start": 13.938,
+    "end": 14.485
+  },
+  {
+    "word": "biological",
+    "start": 14.485,
+    "end": 15.094
+  },
+  {
+    "word": "evidence",
+    "start": 15.094,
+    "end": 15.581
+  },
+  {
+    "word": "from",
+    "start": 15.581,
+    "end": 15.824
+  },
+  {
+    "word": "the",
+    "start": 15.824,
+    "end": 16.007
+  },
+  {
+    "word": "original",
+    "start": 16.007,
+    "end": 16.494
+  },
+  {
+    "word": "investigation.",
+    "start": 16.494,
+    "end": 17.589
+  },
+  {
+    "word": "A",
+    "start": 17.589,
+    "end": 17.711
+  },
+  {
+    "word": "genetic",
+    "start": 17.711,
+    "end": 18.137
+  },
+  {
+    "word": "testing",
+    "start": 18.137,
+    "end": 18.563
+  },
+  {
+    "word": "lab,",
+    "start": 18.563,
+    "end": 18.868
+  },
+  {
+    "word": "Othram,",
+    "start": 18.868,
+    "end": 19.354
+  },
+  {
+    "word": "found",
+    "start": 19.354,
+    "end": 19.659
+  },
+  {
+    "word": "distant",
+    "start": 19.659,
+    "end": 20.085
+  },
+  {
+    "word": "genetic",
+    "start": 20.085,
+    "end": 20.511
+  },
+  {
+    "word": "relationships",
+    "start": 20.511,
+    "end": 21.302
+  },
+  {
+    "word": "linked",
+    "start": 21.302,
+    "end": 21.667
+  },
+  {
+    "word": "to",
+    "start": 21.667,
+    "end": 21.789
+  },
+  {
+    "word": "the",
+    "start": 21.789,
+    "end": 21.972
+  },
+  {
+    "word": "unknown",
+    "start": 21.972,
+    "end": 22.398
+  },
+  {
+    "word": "DNA",
+    "start": 22.398,
+    "end": 22.58
+  },
+  {
+    "word": "profile.",
+    "start": 22.58,
+    "end": 23.311
+  },
+  {
+    "word": "Genealogy",
+    "start": 23.311,
+    "end": 23.858
+  },
+  {
+    "word": "research",
+    "start": 23.858,
+    "end": 24.345
+  },
+  {
+    "word": "supported",
+    "start": 24.345,
+    "end": 24.893
+  },
+  {
+    "word": "by",
+    "start": 24.893,
+    "end": 25.015
+  },
+  {
+    "word": "Toronto",
+    "start": 25.015,
+    "end": 25.441
+  },
+  {
+    "word": "police",
+    "start": 25.441,
+    "end": 25.806
+  },
+  {
+    "word": "narrowed",
+    "start": 25.806,
+    "end": 26.293
+  },
+  {
+    "word": "the",
+    "start": 26.293,
+    "end": 26.475
+  },
+  {
+    "word": "search",
+    "start": 26.475,
+    "end": 26.841
+  },
+  {
+    "word": "to",
+    "start": 26.841,
+    "end": 26.962
+  },
+  {
+    "word": "one",
+    "start": 26.962,
+    "end": 27.145
+  },
+  {
+    "word": "possible",
+    "start": 27.145,
+    "end": 27.632
+  },
+  {
+    "word": "suspect.",
+    "start": 27.632,
+    "end": 28.362
+  },
+  {
+    "word": "Additional",
+    "start": 28.362,
+    "end": 28.971
+  },
+  {
+    "word": "DNA",
+    "start": 28.971,
+    "end": 29.153
+  },
+  {
+    "word": "comparisons",
+    "start": 29.153,
+    "end": 29.823
+  },
+  {
+    "word": "were",
+    "start": 29.823,
+    "end": 30.066
+  },
+  {
+    "word": "carried",
+    "start": 30.066,
+    "end": 30.492
+  },
+  {
+    "word": "out",
+    "start": 30.492,
+    "end": 30.675
+  },
+  {
+    "word": "at",
+    "start": 30.675,
+    "end": 30.797
+  },
+  {
+    "word": "the",
+    "start": 30.797,
+    "end": 30.979
+  },
+  {
+    "word": "Centre",
+    "start": 30.979,
+    "end": 31.345
+  },
+  {
+    "word": "of",
+    "start": 31.345,
+    "end": 31.466
+  },
+  {
+    "word": "Forensic",
+    "start": 31.466,
+    "end": 31.953
+  },
+  {
+    "word": "Sciences.",
+    "start": 31.953,
+    "end": 32.744
+  },
+  {
+    "word": "On",
+    "start": 32.744,
+    "end": 32.866
+  },
+  {
+    "word": "the",
+    "start": 32.866,
+    "end": 33.049
+  },
+  {
+    "word": "twenty-third",
+    "start": 33.049,
+    "end": 33.718
+  },
+  {
+    "word": "of",
+    "start": 33.718,
+    "end": 33.84
+  },
+  {
+    "word": "November,",
+    "start": 33.84,
+    "end": 34.449
+  },
+  {
+    "word": "twenty",
+    "start": 34.449,
+    "end": 34.814
+  },
+  {
+    "word": "twenty-six,",
+    "start": 34.814,
+    "end": 35.483
+  },
+  {
+    "word": "police",
+    "start": 35.483,
+    "end": 35.848
+  },
+  {
+    "word": "named",
+    "start": 35.848,
+    "end": 36.153
+  },
+  {
+    "word": "Michael",
+    "start": 36.153,
+    "end": 36.579
+  },
+  {
+    "word": "Joseph",
+    "start": 36.579,
+    "end": 36.944
+  },
+  {
+    "word": "Moore",
+    "start": 36.944,
+    "end": 37.248
+  },
+  {
+    "word": "as",
+    "start": 37.248,
+    "end": 37.37
+  },
+  {
+    "word": "the",
+    "start": 37.37,
+    "end": 37.553
+  },
+  {
+    "word": "suspect.",
+    "start": 37.553,
+    "end": 38.283
+  },
+  {
+    "word": "Moore",
+    "start": 38.283,
+    "end": 38.587
+  },
+  {
+    "word": "died",
+    "start": 38.587,
+    "end": 38.831
+  },
+  {
+    "word": "in",
+    "start": 38.831,
+    "end": 38.952
+  },
+  {
+    "word": "twenty",
+    "start": 38.952,
+    "end": 39.318
+  },
+  {
+    "word": "eighteen,",
+    "start": 39.318,
+    "end": 39.926
+  },
+  {
+    "word": "so",
+    "start": 39.926,
+    "end": 40.048
+  },
+  {
+    "word": "there",
+    "start": 40.048,
+    "end": 40.352
+  },
+  {
+    "word": "will",
+    "start": 40.352,
+    "end": 40.596
+  },
+  {
+    "word": "be",
+    "start": 40.596,
+    "end": 40.717
+  },
+  {
+    "word": "no",
+    "start": 40.717,
+    "end": 40.839
+  },
+  {
+    "word": "trial.",
+    "start": 40.839,
+    "end": 41.448
+  },
+  {
+    "word": "The",
+    "start": 41.448,
+    "end": 41.63
+  },
+  {
+    "word": "evidence",
+    "start": 41.63,
+    "end": 42.117
+  },
+  {
+    "word": "outlasted",
+    "start": 42.117,
+    "end": 42.665
+  },
+  {
+    "word": "him.",
+    "start": 42.665,
+    "end": 43.152
+  }
+]
