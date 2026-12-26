@@ -53,7 +53,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": "output/documentary_franklin_expedition/Durand-brager-453.png"
     },
     {
@@ -65,7 +65,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -77,7 +77,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 9,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": "output/documentary_franklin_expedition/John_Franklin_1845.JPG"
     },
     {
@@ -89,7 +89,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -101,7 +101,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -113,7 +113,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 10,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -151,7 +151,7 @@
       },
       "archive_query": null,
       "duration": 10,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -163,7 +163,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 8,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -194,7 +194,7 @@
       },
       "archive_query": null,
       "duration": 11,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -218,7 +218,7 @@
       },
       "archive_query": null,
       "duration": 11,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -242,7 +242,7 @@
       },
       "archive_query": null,
       "duration": 11,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -277,7 +277,7 @@
       },
       "archive_query": null,
       "duration": 12,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -315,7 +315,7 @@
       },
       "archive_query": null,
       "duration": 11,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -327,7 +327,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -339,7 +339,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 9,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": "output/documentary_franklin_expedition/Erebus-Terror-ships-trapped-ice-Sir-John-Franklin-arctic-expedition.webp"
     },
     {
@@ -351,7 +351,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 9,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": "output/documentary_franklin_expedition/default.jpg"
     },
     {
@@ -363,7 +363,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -375,7 +375,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 9,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -387,7 +387,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 10,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -399,7 +399,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 15,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -411,7 +411,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 10,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -423,7 +423,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 9,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -435,7 +435,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -464,7 +464,7 @@
       },
       "archive_query": null,
       "duration": 10,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -476,7 +476,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -488,7 +488,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -500,7 +500,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -512,7 +512,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -524,7 +524,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -536,7 +536,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 7,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": "output/documentary_franklin_expedition/_118408337_franklinexpedition3.png"
     },
     {
@@ -548,7 +548,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 9,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -560,7 +560,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -572,7 +572,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -584,7 +584,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -596,7 +596,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -608,12 +608,12 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     }
   ],
   "voiceover_generated": false,
-  "slides_generated": false,
+  "slides_generated": true,
   "video_generated": false,
   "uploaded": false,
   "youtube_id": null,
