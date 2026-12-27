@@ -23,7 +23,7 @@
       "image_prompt": "Wide shot of a quiet London street of tall white townhouses at night, wet pavement, a single street lamp glowing",
       "visual_spec": null,
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 2,
@@ -44,7 +44,7 @@
         "route": null
       },
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 3,
@@ -53,7 +53,7 @@
       "image_prompt": "A woman in a coat silhouetted in the lit doorway of a pub at night, rain falling, wide shot",
       "visual_spec": null,
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 4,
@@ -62,7 +62,7 @@
       "image_prompt": "A tall man in a dark overcoat seen from behind beside a parked car under a street lamp, rain, medium shot",
       "visual_spec": null,
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 5,
@@ -71,7 +71,7 @@
       "image_prompt": "Close-up of a section of old lead pipe lying in a car boot, dim light, dark stains suggested, no people",
       "visual_spec": null,
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 6,
@@ -80,7 +80,7 @@
       "image_prompt": "A pen and a sheet of blank paper on a dark wooden desk, lamp glow, shallow depth of field",
       "visual_spec": null,
       "duration": 7,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 7,
@@ -89,7 +89,7 @@
       "image_prompt": "Interior of a hushed old court room with empty wooden benches and a high bench, wide shot, grey window light",
       "visual_spec": null,
       "duration": 4,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 8,
@@ -110,7 +110,7 @@
         "route": null
       },
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 9,
@@ -119,11 +119,11 @@
       "image_prompt": "Close-up of a plain folded sheet of paper with a red wax seal on a dark table, side light",
       "visual_spec": null,
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     }
   ],
   "voiceover_generated": false,
-  "slides_generated": false,
+  "slides_generated": true,
   "video_generated": false,
   "uploaded": false,
   "captions_generated": false,

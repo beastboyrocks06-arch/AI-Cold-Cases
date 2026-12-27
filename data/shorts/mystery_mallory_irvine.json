@@ -23,7 +23,7 @@
       "image_prompt": "Wide low-angle shot of the summit pyramid of Everest at dawn, wind-blown snow plumes from the ridge, deep blue sky",
       "visual_spec": null,
       "duration": 7,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 2,
@@ -32,7 +32,7 @@
       "image_prompt": "Two climbers in heavy 1920s wool jackets, leather boots and rope, goggles on their caps, small silhouettes on a steep snow ridge, wide shot",
       "visual_spec": null,
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 3,
@@ -41,7 +41,7 @@
       "image_prompt": "Dense white cloud swallowing a mountain ridge, one tiny dark figure fading in the mist, wide shot, cold light",
       "visual_spec": null,
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 4,
@@ -50,7 +50,7 @@
       "image_prompt": "Close-up of a worn wooden ice axe lying in snow, wind-blown powder around the shaft, harsh side light",
       "visual_spec": null,
       "duration": 4,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 5,
@@ -59,7 +59,7 @@
       "image_prompt": "Macro shot of a weathered ice axe head and wooden shaft in packed snow, shallow focus, low sun",
       "visual_spec": null,
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 6,
@@ -68,7 +68,7 @@
       "image_prompt": "Aerial view of a steep rocky mountain face with scattered snow patches and one tiny dark shape, wide shot, pale light",
       "visual_spec": null,
       "duration": 7,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 7,
@@ -77,7 +77,7 @@
       "image_prompt": "Extreme close-up of an old folding camera with a leather case lying on rock, frost on the lens, hard light",
       "visual_spec": null,
       "duration": 5,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 8,
@@ -86,7 +86,7 @@
       "image_prompt": "Close-up of a pair of gloved hands holding a small blank photograph in the snow, shallow depth of field, cold light",
       "visual_spec": null,
       "duration": 7,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 9,
@@ -95,11 +95,11 @@
       "image_prompt": "Wide shot of the Everest summit ridge at sunset, long shadows on the snow, orange and violet sky",
       "visual_spec": null,
       "duration": 7,
-      "image_generated": false
+      "image_generated": true
     }
   ],
   "voiceover_generated": false,
-  "slides_generated": false,
+  "slides_generated": true,
   "video_generated": false,
   "uploaded": false,
   "captions_generated": false,
