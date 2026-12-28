@@ -1,0 +1,5617 @@
+[
+  {
+    "word": "Saturday,",
+    "start": 0,
+    "end": 0.608
+  },
+  {
+    "word": "May",
+    "start": 0.608,
+    "end": 0.79
+  },
+  {
+    "word": "tenth,",
+    "start": 0.79,
+    "end": 1.216
+  },
+  {
+    "word": "nineteen",
+    "start": 1.216,
+    "end": 1.702
+  },
+  {
+    "word": "forty-one.",
+    "start": 1.702,
+    "end": 2.493
+  },
+  {
+    "word": "Night",
+    "start": 2.493,
+    "end": 2.797
+  },
+  {
+    "word": "falls",
+    "start": 2.797,
+    "end": 3.101
+  },
+  {
+    "word": "over",
+    "start": 3.101,
+    "end": 3.344
+  },
+  {
+    "word": "the",
+    "start": 3.344,
+    "end": 3.526
+  },
+  {
+    "word": "Scottish",
+    "start": 3.526,
+    "end": 4.013
+  },
+  {
+    "word": "lowlands.",
+    "start": 4.013,
+    "end": 4.803
+  },
+  {
+    "word": "A",
+    "start": 4.803,
+    "end": 4.925
+  },
+  {
+    "word": "ploughman",
+    "start": 4.925,
+    "end": 5.472
+  },
+  {
+    "word": "hears",
+    "start": 5.472,
+    "end": 5.776
+  },
+  {
+    "word": "an",
+    "start": 5.776,
+    "end": 5.898
+  },
+  {
+    "word": "aircraft",
+    "start": 5.898,
+    "end": 6.384
+  },
+  {
+    "word": "engine",
+    "start": 6.384,
+    "end": 6.749
+  },
+  {
+    "word": "cut",
+    "start": 6.749,
+    "end": 6.931
+  },
+  {
+    "word": "out,",
+    "start": 6.931,
+    "end": 7.235
+  },
+  {
+    "word": "and",
+    "start": 7.235,
+    "end": 7.418
+  },
+  {
+    "word": "sees",
+    "start": 7.418,
+    "end": 7.661
+  },
+  {
+    "word": "a",
+    "start": 7.661,
+    "end": 7.782
+  },
+  {
+    "word": "parachute",
+    "start": 7.782,
+    "end": 8.33
+  },
+  {
+    "word": "drifting",
+    "start": 8.33,
+    "end": 8.816
+  },
+  {
+    "word": "down",
+    "start": 8.816,
+    "end": 9.059
+  },
+  {
+    "word": "into",
+    "start": 9.059,
+    "end": 9.302
+  },
+  {
+    "word": "the",
+    "start": 9.302,
+    "end": 9.485
+  },
+  {
+    "word": "dark.",
+    "start": 9.485,
+    "end": 10.032
+  },
+  {
+    "word": "The",
+    "start": 10.032,
+    "end": 10.214
+  },
+  {
+    "word": "man",
+    "start": 10.214,
+    "end": 10.397
+  },
+  {
+    "word": "on",
+    "start": 10.397,
+    "end": 10.518
+  },
+  {
+    "word": "the",
+    "start": 10.518,
+    "end": 10.701
+  },
+  {
+    "word": "end",
+    "start": 10.701,
+    "end": 10.883
+  },
+  {
+    "word": "of",
+    "start": 10.883,
+    "end": 11.005
+  },
+  {
+    "word": "that",
+    "start": 11.005,
+    "end": 11.248
+  },
+  {
+    "word": "parachute",
+    "start": 11.248,
+    "end": 11.795
+  },
+  {
+    "word": "wears",
+    "start": 11.795,
+    "end": 12.099
+  },
+  {
+    "word": "a",
+    "start": 12.099,
+    "end": 12.221
+  },
+  {
+    "word": "Luftwaffe",
+    "start": 12.221,
+    "end": 12.768
+  },
+  {
+    "word": "uniform,",
+    "start": 12.768,
+    "end": 13.315
+  },
+  {
+    "word": "and",
+    "start": 13.315,
+    "end": 13.498
+  },
+  {
+    "word": "gives",
+    "start": 13.498,
+    "end": 13.802
+  },
+  {
+    "word": "his",
+    "start": 13.802,
+    "end": 13.984
+  },
+  {
+    "word": "name",
+    "start": 13.984,
+    "end": 14.227
+  },
+  {
+    "word": "as",
+    "start": 14.227,
+    "end": 14.349
+  },
+  {
+    "word": "Hauptmann",
+    "start": 14.349,
+    "end": 14.896
+  },
+  {
+    "word": "Alfred",
+    "start": 14.896,
+    "end": 15.261
+  },
+  {
+    "word": "Horn.",
+    "start": 15.261,
+    "end": 15.808
+  },
+  {
+    "word": "He",
+    "start": 15.808,
+    "end": 15.93
+  },
+  {
+    "word": "asks",
+    "start": 15.93,
+    "end": 16.173
+  },
+  {
+    "word": "to",
+    "start": 16.173,
+    "end": 16.294
+  },
+  {
+    "word": "be",
+    "start": 16.294,
+    "end": 16.416
+  },
+  {
+    "word": "taken",
+    "start": 16.416,
+    "end": 16.72
+  },
+  {
+    "word": "to",
+    "start": 16.72,
+    "end": 16.842
+  },
+  {
+    "word": "a",
+    "start": 16.842,
+    "end": 16.963
+  },
+  {
+    "word": "Scottish",
+    "start": 16.963,
+    "end": 17.45
+  },
+  {
+    "word": "duke.",
+    "start": 17.45,
+    "end": 17.997
+  },
+  {
+    "word": "His",
+    "start": 17.997,
+    "end": 18.179
+  },
+  {
+    "word": "real",
+    "start": 18.179,
+    "end": 18.422
+  },
+  {
+    "word": "name",
+    "start": 18.422,
+    "end": 18.666
+  },
+  {
+    "word": "is",
+    "start": 18.666,
+    "end": 18.787
+  },
+  {
+    "word": "Rudolf",
+    "start": 18.787,
+    "end": 19.152
+  },
+  {
+    "word": "Hess,",
+    "start": 19.152,
+    "end": 19.517
+  },
+  {
+    "word": "deputy",
+    "start": 19.517,
+    "end": 19.882
+  },
+  {
+    "word": "to",
+    "start": 19.882,
+    "end": 20.003
+  },
+  {
+    "word": "Adolf",
+    "start": 20.003,
+    "end": 20.307
+  },
+  {
+    "word": "Hitler.",
+    "start": 20.307,
+    "end": 20.976
+  },
+  {
+    "word": "He",
+    "start": 20.976,
+    "end": 21.098
+  },
+  {
+    "word": "has",
+    "start": 21.098,
+    "end": 21.28
+  },
+  {
+    "word": "flown",
+    "start": 21.28,
+    "end": 21.584
+  },
+  {
+    "word": "alone,",
+    "start": 21.584,
+    "end": 22.01
+  },
+  {
+    "word": "nearly",
+    "start": 22.01,
+    "end": 22.374
+  },
+  {
+    "word": "a",
+    "start": 22.374,
+    "end": 22.496
+  },
+  {
+    "word": "thousand",
+    "start": 22.496,
+    "end": 22.982
+  },
+  {
+    "word": "miles,",
+    "start": 22.982,
+    "end": 23.408
+  },
+  {
+    "word": "in",
+    "start": 23.408,
+    "end": 23.529
+  },
+  {
+    "word": "a",
+    "start": 23.529,
+    "end": 23.651
+  },
+  {
+    "word": "fighter",
+    "start": 23.651,
+    "end": 24.077
+  },
+  {
+    "word": "plane.",
+    "start": 24.077,
+    "end": 24.685
+  },
+  {
+    "word": "Why?",
+    "start": 24.685,
+    "end": 25.171
+  },
+  {
+    "word": "That",
+    "start": 25.171,
+    "end": 25.414
+  },
+  {
+    "word": "question",
+    "start": 25.414,
+    "end": 25.901
+  },
+  {
+    "word": "has",
+    "start": 25.901,
+    "end": 26.083
+  },
+  {
+    "word": "never",
+    "start": 26.083,
+    "end": 26.387
+  },
+  {
+    "word": "had",
+    "start": 26.387,
+    "end": 26.569
+  },
+  {
+    "word": "a",
+    "start": 26.569,
+    "end": 26.691
+  },
+  {
+    "word": "clean",
+    "start": 26.691,
+    "end": 26.995
+  },
+  {
+    "word": "answer,",
+    "start": 26.995,
+    "end": 27.481
+  },
+  {
+    "word": "and",
+    "start": 27.481,
+    "end": 27.664
+  },
+  {
+    "word": "it",
+    "start": 27.664,
+    "end": 27.785
+  },
+  {
+    "word": "has",
+    "start": 27.785,
+    "end": 27.968
+  },
+  {
+    "word": "fed",
+    "start": 27.968,
+    "end": 28.15
+  },
+  {
+    "word": "theories",
+    "start": 28.15,
+    "end": 28.637
+  },
+  {
+    "word": "for",
+    "start": 28.637,
+    "end": 28.819
+  },
+  {
+    "word": "decades.",
+    "start": 28.819,
+    "end": 29.549
+  },
+  {
+    "word": "This",
+    "start": 29.549,
+    "end": 29.792
+  },
+  {
+    "word": "film",
+    "start": 29.792,
+    "end": 30.035
+  },
+  {
+    "word": "separates",
+    "start": 30.035,
+    "end": 30.582
+  },
+  {
+    "word": "what",
+    "start": 30.582,
+    "end": 30.825
+  },
+  {
+    "word": "is",
+    "start": 30.825,
+    "end": 30.947
+  },
+  {
+    "word": "documented",
+    "start": 30.947,
+    "end": 31.555
+  },
+  {
+    "word": "from",
+    "start": 31.555,
+    "end": 31.798
+  },
+  {
+    "word": "what",
+    "start": 31.798,
+    "end": 32.041
+  },
+  {
+    "word": "is",
+    "start": 32.041,
+    "end": 32.163
+  },
+  {
+    "word": "rumor.",
+    "start": 32.163,
+    "end": 32.771
+  },
+  {
+    "word": "Rudolf",
+    "start": 32.771,
+    "end": 33.136
+  },
+  {
+    "word": "Hess",
+    "start": 33.136,
+    "end": 33.379
+  },
+  {
+    "word": "had",
+    "start": 33.379,
+    "end": 33.561
+  },
+  {
+    "word": "been",
+    "start": 33.561,
+    "end": 33.805
+  },
+  {
+    "word": "loyal",
+    "start": 33.805,
+    "end": 34.109
+  },
+  {
+    "word": "to",
+    "start": 34.109,
+    "end": 34.23
+  },
+  {
+    "word": "Hitler",
+    "start": 34.23,
+    "end": 34.595
+  },
+  {
+    "word": "since",
+    "start": 34.595,
+    "end": 34.899
+  },
+  {
+    "word": "the",
+    "start": 34.899,
+    "end": 35.081
+  },
+  {
+    "word": "nineteen",
+    "start": 35.081,
+    "end": 35.568
+  },
+  {
+    "word": "twenties.",
+    "start": 35.568,
+    "end": 36.358
+  },
+  {
+    "word": "He",
+    "start": 36.358,
+    "end": 36.48
+  },
+  {
+    "word": "helped",
+    "start": 36.48,
+    "end": 36.845
+  },
+  {
+    "word": "edit",
+    "start": 36.845,
+    "end": 37.088
+  },
+  {
+    "word": "Mein",
+    "start": 37.088,
+    "end": 37.331
+  },
+  {
+    "word": "Kampf",
+    "start": 37.331,
+    "end": 37.635
+  },
+  {
+    "word": "while",
+    "start": 37.635,
+    "end": 37.939
+  },
+  {
+    "word": "Hitler",
+    "start": 37.939,
+    "end": 38.304
+  },
+  {
+    "word": "was",
+    "start": 38.304,
+    "end": 38.486
+  },
+  {
+    "word": "in",
+    "start": 38.486,
+    "end": 38.608
+  },
+  {
+    "word": "prison,",
+    "start": 38.608,
+    "end": 39.094
+  },
+  {
+    "word": "and",
+    "start": 39.094,
+    "end": 39.277
+  },
+  {
+    "word": "from",
+    "start": 39.277,
+    "end": 39.52
+  },
+  {
+    "word": "nineteen",
+    "start": 39.52,
+    "end": 40.006
+  },
+  {
+    "word": "thirty-three",
+    "start": 40.006,
+    "end": 40.675
+  },
+  {
+    "word": "he",
+    "start": 40.675,
+    "end": 40.797
+  },
+  {
+    "word": "served",
+    "start": 40.797,
+    "end": 41.161
+  },
+  {
+    "word": "as",
+    "start": 41.161,
+    "end": 41.283
+  },
+  {
+    "word": "deputy",
+    "start": 41.283,
+    "end": 41.648
+  },
+  {
+    "word": "leader",
+    "start": 41.648,
+    "end": 42.013
+  },
+  {
+    "word": "of",
+    "start": 42.013,
+    "end": 42.134
+  },
+  {
+    "word": "the",
+    "start": 42.134,
+    "end": 42.317
+  },
+  {
+    "word": "Nazi",
+    "start": 42.317,
+    "end": 42.56
+  },
+  {
+    "word": "Party.",
+    "start": 42.56,
+    "end": 43.168
+  },
+  {
+    "word": "By",
+    "start": 43.168,
+    "end": 43.289
+  },
+  {
+    "word": "spring",
+    "start": 43.289,
+    "end": 43.654
+  },
+  {
+    "word": "nineteen",
+    "start": 43.654,
+    "end": 44.141
+  },
+  {
+    "word": "forty-one,",
+    "start": 44.141,
+    "end": 44.749
+  },
+  {
+    "word": "his",
+    "start": 44.749,
+    "end": 44.931
+  },
+  {
+    "word": "influence",
+    "start": 44.931,
+    "end": 45.478
+  },
+  {
+    "word": "had",
+    "start": 45.478,
+    "end": 45.661
+  },
+  {
+    "word": "faded.",
+    "start": 45.661,
+    "end": 46.269
+  },
+  {
+    "word": "Others",
+    "start": 46.269,
+    "end": 46.633
+  },
+  {
+    "word": "close",
+    "start": 46.633,
+    "end": 46.937
+  },
+  {
+    "word": "to",
+    "start": 46.937,
+    "end": 47.059
+  },
+  {
+    "word": "Hitler",
+    "start": 47.059,
+    "end": 47.424
+  },
+  {
+    "word": "held",
+    "start": 47.424,
+    "end": 47.667
+  },
+  {
+    "word": "more",
+    "start": 47.667,
+    "end": 47.91
+  },
+  {
+    "word": "power,",
+    "start": 47.91,
+    "end": 48.336
+  },
+  {
+    "word": "and",
+    "start": 48.336,
+    "end": 48.518
+  },
+  {
+    "word": "Hitler's",
+    "start": 48.518,
+    "end": 48.944
+  },
+  {
+    "word": "attention",
+    "start": 48.944,
+    "end": 49.491
+  },
+  {
+    "word": "had",
+    "start": 49.491,
+    "end": 49.673
+  },
+  {
+    "word": "turned",
+    "start": 49.673,
+    "end": 50.038
+  },
+  {
+    "word": "to",
+    "start": 50.038,
+    "end": 50.16
+  },
+  {
+    "word": "the",
+    "start": 50.16,
+    "end": 50.342
+  },
+  {
+    "word": "invasion",
+    "start": 50.342,
+    "end": 50.829
+  },
+  {
+    "word": "of",
+    "start": 50.829,
+    "end": 50.95
+  },
+  {
+    "word": "the",
+    "start": 50.95,
+    "end": 51.133
+  },
+  {
+    "word": "Soviet",
+    "start": 51.133,
+    "end": 51.497
+  },
+  {
+    "word": "Union,",
+    "start": 51.497,
+    "end": 51.923
+  },
+  {
+    "word": "planned",
+    "start": 51.923,
+    "end": 52.349
+  },
+  {
+    "word": "for",
+    "start": 52.349,
+    "end": 52.531
+  },
+  {
+    "word": "that",
+    "start": 52.531,
+    "end": 52.774
+  },
+  {
+    "word": "summer.",
+    "start": 52.774,
+    "end": 53.443
+  },
+  {
+    "word": "Hess",
+    "start": 53.443,
+    "end": 53.686
+  },
+  {
+    "word": "believed",
+    "start": 53.686,
+    "end": 54.173
+  },
+  {
+    "word": "Britain",
+    "start": 54.173,
+    "end": 54.598
+  },
+  {
+    "word": "and",
+    "start": 54.598,
+    "end": 54.781
+  },
+  {
+    "word": "Germany",
+    "start": 54.781,
+    "end": 55.206
+  },
+  {
+    "word": "should",
+    "start": 55.206,
+    "end": 55.571
+  },
+  {
+    "word": "not",
+    "start": 55.571,
+    "end": 55.753
+  },
+  {
+    "word": "be",
+    "start": 55.753,
+    "end": 55.875
+  },
+  {
+    "word": "at",
+    "start": 55.875,
+    "end": 55.997
+  },
+  {
+    "word": "war.",
+    "start": 55.997,
+    "end": 56.483
+  },
+  {
+    "word": "He",
+    "start": 56.483,
+    "end": 56.605
+  },
+  {
+    "word": "thought",
+    "start": 56.605,
+    "end": 57.03
+  },
+  {
+    "word": "a",
+    "start": 57.03,
+    "end": 57.152
+  },
+  {
+    "word": "peace",
+    "start": 57.152,
+    "end": 57.456
+  },
+  {
+    "word": "agreement",
+    "start": 57.456,
+    "end": 58.003
+  },
+  {
+    "word": "was",
+    "start": 58.003,
+    "end": 58.185
+  },
+  {
+    "word": "possible",
+    "start": 58.185,
+    "end": 58.672
+  },
+  {
+    "word": "if",
+    "start": 58.672,
+    "end": 58.793
+  },
+  {
+    "word": "the",
+    "start": 58.793,
+    "end": 58.976
+  },
+  {
+    "word": "right",
+    "start": 58.976,
+    "end": 59.28
+  },
+  {
+    "word": "people",
+    "start": 59.28,
+    "end": 59.645
+  },
+  {
+    "word": "in",
+    "start": 59.645,
+    "end": 59.766
+  },
+  {
+    "word": "Britain",
+    "start": 59.766,
+    "end": 60.192
+  },
+  {
+    "word": "could",
+    "start": 60.192,
+    "end": 60.496
+  },
+  {
+    "word": "be",
+    "start": 60.496,
+    "end": 60.617
+  },
+  {
+    "word": "reached,",
+    "start": 60.617,
+    "end": 61.165
+  },
+  {
+    "word": "and",
+    "start": 61.165,
+    "end": 61.347
+  },
+  {
+    "word": "he",
+    "start": 61.347,
+    "end": 61.469
+  },
+  {
+    "word": "thought",
+    "start": 61.469,
+    "end": 61.894
+  },
+  {
+    "word": "he",
+    "start": 61.894,
+    "end": 62.016
+  },
+  {
+    "word": "could",
+    "start": 62.016,
+    "end": 62.32
+  },
+  {
+    "word": "be",
+    "start": 62.32,
+    "end": 62.441
+  },
+  {
+    "word": "the",
+    "start": 62.441,
+    "end": 62.624
+  },
+  {
+    "word": "one",
+    "start": 62.624,
+    "end": 62.806
+  },
+  {
+    "word": "to",
+    "start": 62.806,
+    "end": 62.928
+  },
+  {
+    "word": "reach",
+    "start": 62.928,
+    "end": 63.232
+  },
+  {
+    "word": "them.",
+    "start": 63.232,
+    "end": 63.779
+  },
+  {
+    "word": "In",
+    "start": 63.779,
+    "end": 63.901
+  },
+  {
+    "word": "September",
+    "start": 63.901,
+    "end": 64.448
+  },
+  {
+    "word": "nineteen",
+    "start": 64.448,
+    "end": 64.934
+  },
+  {
+    "word": "forty,",
+    "start": 64.934,
+    "end": 65.36
+  },
+  {
+    "word": "Hess's",
+    "start": 65.36,
+    "end": 65.664
+  },
+  {
+    "word": "friend",
+    "start": 65.664,
+    "end": 66.029
+  },
+  {
+    "word": "Albrecht",
+    "start": 66.029,
+    "end": 66.515
+  },
+  {
+    "word": "Haushofer",
+    "start": 66.515,
+    "end": 67.062
+  },
+  {
+    "word": "wrote",
+    "start": 67.062,
+    "end": 67.366
+  },
+  {
+    "word": "to",
+    "start": 67.366,
+    "end": 67.488
+  },
+  {
+    "word": "the",
+    "start": 67.488,
+    "end": 67.67
+  },
+  {
+    "word": "Duke",
+    "start": 67.67,
+    "end": 67.913
+  },
+  {
+    "word": "of",
+    "start": 67.913,
+    "end": 68.035
+  },
+  {
+    "word": "Hamilton",
+    "start": 68.035,
+    "end": 68.521
+  },
+  {
+    "word": "suggesting",
+    "start": 68.521,
+    "end": 69.129
+  },
+  {
+    "word": "a",
+    "start": 69.129,
+    "end": 69.251
+  },
+  {
+    "word": "meeting",
+    "start": 69.251,
+    "end": 69.676
+  },
+  {
+    "word": "abroad.",
+    "start": 69.676,
+    "end": 70.345
+  },
+  {
+    "word": "British",
+    "start": 70.345,
+    "end": 70.771
+  },
+  {
+    "word": "censors",
+    "start": 70.771,
+    "end": 71.196
+  },
+  {
+    "word": "intercepted",
+    "start": 71.196,
+    "end": 71.865
+  },
+  {
+    "word": "the",
+    "start": 71.865,
+    "end": 72.048
+  },
+  {
+    "word": "letter.",
+    "start": 72.048,
+    "end": 72.716
+  },
+  {
+    "word": "Hamilton",
+    "start": 72.716,
+    "end": 73.203
+  },
+  {
+    "word": "was",
+    "start": 73.203,
+    "end": 73.385
+  },
+  {
+    "word": "a",
+    "start": 73.385,
+    "end": 73.507
+  },
+  {
+    "word": "Scottish",
+    "start": 73.507,
+    "end": 73.993
+  },
+  {
+    "word": "peer",
+    "start": 73.993,
+    "end": 74.236
+  },
+  {
+    "word": "and",
+    "start": 74.236,
+    "end": 74.419
+  },
+  {
+    "word": "an",
+    "start": 74.419,
+    "end": 74.54
+  },
+  {
+    "word": "RAF",
+    "start": 74.54,
+    "end": 74.723
+  },
+  {
+    "word": "officer.",
+    "start": 74.723,
+    "end": 75.452
+  },
+  {
+    "word": "Hess",
+    "start": 75.452,
+    "end": 75.696
+  },
+  {
+    "word": "prepared",
+    "start": 75.696,
+    "end": 76.182
+  },
+  {
+    "word": "in",
+    "start": 76.182,
+    "end": 76.304
+  },
+  {
+    "word": "secret.",
+    "start": 76.304,
+    "end": 76.972
+  },
+  {
+    "word": "He",
+    "start": 76.972,
+    "end": 77.094
+  },
+  {
+    "word": "practiced",
+    "start": 77.094,
+    "end": 77.641
+  },
+  {
+    "word": "flying",
+    "start": 77.641,
+    "end": 78.006
+  },
+  {
+    "word": "a",
+    "start": 78.006,
+    "end": 78.128
+  },
+  {
+    "word": "Messerschmitt",
+    "start": 78.128,
+    "end": 78.918
+  },
+  {
+    "word": "one-ten",
+    "start": 78.918,
+    "end": 79.283
+  },
+  {
+    "word": "fighter,",
+    "start": 79.283,
+    "end": 79.83
+  },
+  {
+    "word": "and",
+    "start": 79.83,
+    "end": 80.012
+  },
+  {
+    "word": "had",
+    "start": 80.012,
+    "end": 80.195
+  },
+  {
+    "word": "extra",
+    "start": 80.195,
+    "end": 80.499
+  },
+  {
+    "word": "fuel",
+    "start": 80.499,
+    "end": 80.742
+  },
+  {
+    "word": "tanks",
+    "start": 80.742,
+    "end": 81.046
+  },
+  {
+    "word": "fitted.",
+    "start": 81.046,
+    "end": 81.715
+  },
+  {
+    "word": "Earlier",
+    "start": 81.715,
+    "end": 82.14
+  },
+  {
+    "word": "attempts",
+    "start": 82.14,
+    "end": 82.627
+  },
+  {
+    "word": "that",
+    "start": 82.627,
+    "end": 82.87
+  },
+  {
+    "word": "year",
+    "start": 82.87,
+    "end": 83.113
+  },
+  {
+    "word": "had",
+    "start": 83.113,
+    "end": 83.296
+  },
+  {
+    "word": "been",
+    "start": 83.296,
+    "end": 83.539
+  },
+  {
+    "word": "abandoned.",
+    "start": 83.539,
+    "end": 84.39
+  },
+  {
+    "word": "Most",
+    "start": 84.39,
+    "end": 84.633
+  },
+  {
+    "word": "historians",
+    "start": 84.633,
+    "end": 85.241
+  },
+  {
+    "word": "believe",
+    "start": 85.241,
+    "end": 85.667
+  },
+  {
+    "word": "Hitler",
+    "start": 85.667,
+    "end": 86.032
+  },
+  {
+    "word": "knew",
+    "start": 86.032,
+    "end": 86.275
+  },
+  {
+    "word": "nothing",
+    "start": 86.275,
+    "end": 86.7
+  },
+  {
+    "word": "of",
+    "start": 86.7,
+    "end": 86.822
+  },
+  {
+    "word": "the",
+    "start": 86.822,
+    "end": 87.004
+  },
+  {
+    "word": "plan.",
+    "start": 87.004,
+    "end": 87.552
+  },
+  {
+    "word": "At",
+    "start": 87.552,
+    "end": 87.673
+  },
+  {
+    "word": "about",
+    "start": 87.673,
+    "end": 87.977
+  },
+  {
+    "word": "a",
+    "start": 87.977,
+    "end": 88.099
+  },
+  {
+    "word": "quarter",
+    "start": 88.099,
+    "end": 88.524
+  },
+  {
+    "word": "to",
+    "start": 88.524,
+    "end": 88.646
+  },
+  {
+    "word": "six",
+    "start": 88.646,
+    "end": 88.828
+  },
+  {
+    "word": "on",
+    "start": 88.828,
+    "end": 88.95
+  },
+  {
+    "word": "the",
+    "start": 88.95,
+    "end": 89.132
+  },
+  {
+    "word": "evening",
+    "start": 89.132,
+    "end": 89.558
+  },
+  {
+    "word": "of",
+    "start": 89.558,
+    "end": 89.68
+  },
+  {
+    "word": "May",
+    "start": 89.68,
+    "end": 89.862
+  },
+  {
+    "word": "tenth,",
+    "start": 89.862,
+    "end": 90.288
+  },
+  {
+    "word": "Hess",
+    "start": 90.288,
+    "end": 90.531
+  },
+  {
+    "word": "took",
+    "start": 90.531,
+    "end": 90.774
+  },
+  {
+    "word": "off",
+    "start": 90.774,
+    "end": 90.956
+  },
+  {
+    "word": "from",
+    "start": 90.956,
+    "end": 91.2
+  },
+  {
+    "word": "Augsburg,",
+    "start": 91.2,
+    "end": 91.808
+  },
+  {
+    "word": "alone,",
+    "start": 91.808,
+    "end": 92.233
+  },
+  {
+    "word": "and",
+    "start": 92.233,
+    "end": 92.416
+  },
+  {
+    "word": "flew",
+    "start": 92.416,
+    "end": 92.659
+  },
+  {
+    "word": "toward",
+    "start": 92.659,
+    "end": 93.024
+  },
+  {
+    "word": "Scotland.",
+    "start": 93.024,
+    "end": 93.814
+  },
+  {
+    "word": "He",
+    "start": 93.814,
+    "end": 93.936
+  },
+  {
+    "word": "crossed",
+    "start": 93.936,
+    "end": 94.361
+  },
+  {
+    "word": "the",
+    "start": 94.361,
+    "end": 94.544
+  },
+  {
+    "word": "North",
+    "start": 94.544,
+    "end": 94.848
+  },
+  {
+    "word": "Sea",
+    "start": 94.848,
+    "end": 95.03
+  },
+  {
+    "word": "at",
+    "start": 95.03,
+    "end": 95.152
+  },
+  {
+    "word": "dusk.",
+    "start": 95.152,
+    "end": 95.699
+  },
+  {
+    "word": "Near",
+    "start": 95.699,
+    "end": 95.942
+  },
+  {
+    "word": "Glasgow",
+    "start": 95.942,
+    "end": 96.368
+  },
+  {
+    "word": "he",
+    "start": 96.368,
+    "end": 96.489
+  },
+  {
+    "word": "was",
+    "start": 96.489,
+    "end": 96.672
+  },
+  {
+    "word": "running",
+    "start": 96.672,
+    "end": 97.097
+  },
+  {
+    "word": "low",
+    "start": 97.097,
+    "end": 97.28
+  },
+  {
+    "word": "on",
+    "start": 97.28,
+    "end": 97.401
+  },
+  {
+    "word": "fuel.",
+    "start": 97.401,
+    "end": 97.948
+  },
+  {
+    "word": "He",
+    "start": 97.948,
+    "end": 98.07
+  },
+  {
+    "word": "had",
+    "start": 98.07,
+    "end": 98.252
+  },
+  {
+    "word": "hoped",
+    "start": 98.252,
+    "end": 98.556
+  },
+  {
+    "word": "to",
+    "start": 98.556,
+    "end": 98.678
+  },
+  {
+    "word": "land",
+    "start": 98.678,
+    "end": 98.921
+  },
+  {
+    "word": "near",
+    "start": 98.921,
+    "end": 99.164
+  },
+  {
+    "word": "the",
+    "start": 99.164,
+    "end": 99.347
+  },
+  {
+    "word": "Duke",
+    "start": 99.347,
+    "end": 99.59
+  },
+  {
+    "word": "of",
+    "start": 99.59,
+    "end": 99.712
+  },
+  {
+    "word": "Hamilton's",
+    "start": 99.712,
+    "end": 100.259
+  },
+  {
+    "word": "home,",
+    "start": 100.259,
+    "end": 100.624
+  },
+  {
+    "word": "Dungavel",
+    "start": 100.624,
+    "end": 101.11
+  },
+  {
+    "word": "House.",
+    "start": 101.11,
+    "end": 101.718
+  },
+  {
+    "word": "Instead,",
+    "start": 101.718,
+    "end": 102.265
+  },
+  {
+    "word": "at",
+    "start": 102.265,
+    "end": 102.387
+  },
+  {
+    "word": "about",
+    "start": 102.387,
+    "end": 102.691
+  },
+  {
+    "word": "eleven",
+    "start": 102.691,
+    "end": 103.056
+  },
+  {
+    "word": "at",
+    "start": 103.056,
+    "end": 103.177
+  },
+  {
+    "word": "night,",
+    "start": 103.177,
+    "end": 103.603
+  },
+  {
+    "word": "he",
+    "start": 103.603,
+    "end": 103.724
+  },
+  {
+    "word": "decided",
+    "start": 103.724,
+    "end": 104.15
+  },
+  {
+    "word": "to",
+    "start": 104.15,
+    "end": 104.272
+  },
+  {
+    "word": "bail",
+    "start": 104.272,
+    "end": 104.515
+  },
+  {
+    "word": "out.",
+    "start": 104.515,
+    "end": 105.001
+  },
+  {
+    "word": "He",
+    "start": 105.001,
+    "end": 105.123
+  },
+  {
+    "word": "landed",
+    "start": 105.123,
+    "end": 105.488
+  },
+  {
+    "word": "in",
+    "start": 105.488,
+    "end": 105.609
+  },
+  {
+    "word": "a",
+    "start": 105.609,
+    "end": 105.731
+  },
+  {
+    "word": "field",
+    "start": 105.731,
+    "end": 106.035
+  },
+  {
+    "word": "near",
+    "start": 106.035,
+    "end": 106.278
+  },
+  {
+    "word": "the",
+    "start": 106.278,
+    "end": 106.46
+  },
+  {
+    "word": "village",
+    "start": 106.46,
+    "end": 106.886
+  },
+  {
+    "word": "of",
+    "start": 106.886,
+    "end": 107.008
+  },
+  {
+    "word": "Eaglesham,",
+    "start": 107.008,
+    "end": 107.676
+  },
+  {
+    "word": "with",
+    "start": 107.676,
+    "end": 107.92
+  },
+  {
+    "word": "a",
+    "start": 107.92,
+    "end": 108.041
+  },
+  {
+    "word": "sprained",
+    "start": 108.041,
+    "end": 108.528
+  },
+  {
+    "word": "ankle.",
+    "start": 108.528,
+    "end": 109.136
+  },
+  {
+    "word": "A",
+    "start": 109.136,
+    "end": 109.257
+  },
+  {
+    "word": "ploughman",
+    "start": 109.257,
+    "end": 109.804
+  },
+  {
+    "word": "named",
+    "start": 109.804,
+    "end": 110.108
+  },
+  {
+    "word": "David",
+    "start": 110.108,
+    "end": 110.412
+  },
+  {
+    "word": "McLean",
+    "start": 110.412,
+    "end": 110.777
+  },
+  {
+    "word": "found",
+    "start": 110.777,
+    "end": 111.081
+  },
+  {
+    "word": "him,",
+    "start": 111.081,
+    "end": 111.385
+  },
+  {
+    "word": "and",
+    "start": 111.385,
+    "end": 111.567
+  },
+  {
+    "word": "took",
+    "start": 111.567,
+    "end": 111.811
+  },
+  {
+    "word": "him",
+    "start": 111.811,
+    "end": 111.993
+  },
+  {
+    "word": "to",
+    "start": 111.993,
+    "end": 112.115
+  },
+  {
+    "word": "his",
+    "start": 112.115,
+    "end": 112.297
+  },
+  {
+    "word": "cottage.",
+    "start": 112.297,
+    "end": 113.027
+  },
+  {
+    "word": "His",
+    "start": 113.027,
+    "end": 113.209
+  },
+  {
+    "word": "aircraft",
+    "start": 113.209,
+    "end": 113.695
+  },
+  {
+    "word": "had",
+    "start": 113.695,
+    "end": 113.878
+  },
+  {
+    "word": "crashed",
+    "start": 113.878,
+    "end": 114.303
+  },
+  {
+    "word": "nearby.",
+    "start": 114.303,
+    "end": 114.972
+  },
+  {
+    "word": "Local",
+    "start": 114.972,
+    "end": 115.276
+  },
+  {
+    "word": "Home",
+    "start": 115.276,
+    "end": 115.519
+  },
+  {
+    "word": "Guard",
+    "start": 115.519,
+    "end": 115.823
+  },
+  {
+    "word": "took",
+    "start": 115.823,
+    "end": 116.067
+  },
+  {
+    "word": "him",
+    "start": 116.067,
+    "end": 116.249
+  },
+  {
+    "word": "into",
+    "start": 116.249,
+    "end": 116.492
+  },
+  {
+    "word": "custody.",
+    "start": 116.492,
+    "end": 117.222
+  },
+  {
+    "word": "He",
+    "start": 117.222,
+    "end": 117.343
+  },
+  {
+    "word": "insisted",
+    "start": 117.343,
+    "end": 117.83
+  },
+  {
+    "word": "he",
+    "start": 117.83,
+    "end": 117.951
+  },
+  {
+    "word": "was",
+    "start": 117.951,
+    "end": 118.134
+  },
+  {
+    "word": "Captain",
+    "start": 118.134,
+    "end": 118.559
+  },
+  {
+    "word": "Horn,",
+    "start": 118.559,
+    "end": 118.924
+  },
+  {
+    "word": "with",
+    "start": 118.924,
+    "end": 119.167
+  },
+  {
+    "word": "an",
+    "start": 119.167,
+    "end": 119.289
+  },
+  {
+    "word": "urgent",
+    "start": 119.289,
+    "end": 119.654
+  },
+  {
+    "word": "message",
+    "start": 119.654,
+    "end": 120.079
+  },
+  {
+    "word": "for",
+    "start": 120.079,
+    "end": 120.262
+  },
+  {
+    "word": "the",
+    "start": 120.262,
+    "end": 120.444
+  },
+  {
+    "word": "Duke",
+    "start": 120.444,
+    "end": 120.687
+  },
+  {
+    "word": "of",
+    "start": 120.687,
+    "end": 120.809
+  },
+  {
+    "word": "Hamilton.",
+    "start": 120.809,
+    "end": 121.599
+  },
+  {
+    "word": "When",
+    "start": 121.599,
+    "end": 121.843
+  },
+  {
+    "word": "Hamilton",
+    "start": 121.843,
+    "end": 122.329
+  },
+  {
+    "word": "interviewed",
+    "start": 122.329,
+    "end": 122.998
+  },
+  {
+    "word": "him,",
+    "start": 122.998,
+    "end": 123.302
+  },
+  {
+    "word": "Hess",
+    "start": 123.302,
+    "end": 123.545
+  },
+  {
+    "word": "gave",
+    "start": 123.545,
+    "end": 123.788
+  },
+  {
+    "word": "his",
+    "start": 123.788,
+    "end": 123.971
+  },
+  {
+    "word": "real",
+    "start": 123.971,
+    "end": 124.214
+  },
+  {
+    "word": "name.",
+    "start": 124.214,
+    "end": 124.761
+  },
+  {
+    "word": "Hess",
+    "start": 124.761,
+    "end": 125.004
+  },
+  {
+    "word": "said",
+    "start": 125.004,
+    "end": 125.247
+  },
+  {
+    "word": "he",
+    "start": 125.247,
+    "end": 125.369
+  },
+  {
+    "word": "had",
+    "start": 125.369,
+    "end": 125.551
+  },
+  {
+    "word": "come",
+    "start": 125.551,
+    "end": 125.795
+  },
+  {
+    "word": "on",
+    "start": 125.795,
+    "end": 125.916
+  },
+  {
+    "word": "a",
+    "start": 125.916,
+    "end": 126.038
+  },
+  {
+    "word": "mission",
+    "start": 126.038,
+    "end": 126.463
+  },
+  {
+    "word": "of",
+    "start": 126.463,
+    "end": 126.585
+  },
+  {
+    "word": "humanity.",
+    "start": 126.585,
+    "end": 127.375
+  },
+  {
+    "word": "He",
+    "start": 127.375,
+    "end": 127.497
+  },
+  {
+    "word": "proposed",
+    "start": 127.497,
+    "end": 127.983
+  },
+  {
+    "word": "peace",
+    "start": 127.983,
+    "end": 128.287
+  },
+  {
+    "word": "talks,",
+    "start": 128.287,
+    "end": 128.713
+  },
+  {
+    "word": "and",
+    "start": 128.713,
+    "end": 128.895
+  },
+  {
+    "word": "claimed",
+    "start": 128.895,
+    "end": 129.321
+  },
+  {
+    "word": "Hitler",
+    "start": 129.321,
+    "end": 129.686
+  },
+  {
+    "word": "did",
+    "start": 129.686,
+    "end": 129.868
+  },
+  {
+    "word": "not",
+    "start": 129.868,
+    "end": 130.051
+  },
+  {
+    "word": "know",
+    "start": 130.051,
+    "end": 130.294
+  },
+  {
+    "word": "about",
+    "start": 130.294,
+    "end": 130.598
+  },
+  {
+    "word": "the",
+    "start": 130.598,
+    "end": 130.78
+  },
+  {
+    "word": "flight.",
+    "start": 130.78,
+    "end": 131.449
+  },
+  {
+    "word": "According",
+    "start": 131.449,
+    "end": 131.996
+  },
+  {
+    "word": "to",
+    "start": 131.996,
+    "end": 132.118
+  },
+  {
+    "word": "reports",
+    "start": 132.118,
+    "end": 132.543
+  },
+  {
+    "word": "of",
+    "start": 132.543,
+    "end": 132.665
+  },
+  {
+    "word": "the",
+    "start": 132.665,
+    "end": 132.847
+  },
+  {
+    "word": "meeting,",
+    "start": 132.847,
+    "end": 133.395
+  },
+  {
+    "word": "his",
+    "start": 133.395,
+    "end": 133.577
+  },
+  {
+    "word": "terms",
+    "start": 133.577,
+    "end": 133.881
+  },
+  {
+    "word": "included",
+    "start": 133.881,
+    "end": 134.367
+  },
+  {
+    "word": "a",
+    "start": 134.367,
+    "end": 134.489
+  },
+  {
+    "word": "free",
+    "start": 134.489,
+    "end": 134.732
+  },
+  {
+    "word": "hand",
+    "start": 134.732,
+    "end": 134.975
+  },
+  {
+    "word": "for",
+    "start": 134.975,
+    "end": 135.158
+  },
+  {
+    "word": "Germany",
+    "start": 135.158,
+    "end": 135.583
+  },
+  {
+    "word": "in",
+    "start": 135.583,
+    "end": 135.705
+  },
+  {
+    "word": "Europe.",
+    "start": 135.705,
+    "end": 136.374
+  },
+  {
+    "word": "In",
+    "start": 136.374,
+    "end": 136.495
+  },
+  {
+    "word": "Berlin,",
+    "start": 136.495,
+    "end": 136.982
+  },
+  {
+    "word": "Hitler",
+    "start": 136.982,
+    "end": 137.347
+  },
+  {
+    "word": "was",
+    "start": 137.347,
+    "end": 137.529
+  },
+  {
+    "word": "told",
+    "start": 137.529,
+    "end": 137.772
+  },
+  {
+    "word": "of",
+    "start": 137.772,
+    "end": 137.894
+  },
+  {
+    "word": "the",
+    "start": 137.894,
+    "end": 138.076
+  },
+  {
+    "word": "flight",
+    "start": 138.076,
+    "end": 138.441
+  },
+  {
+    "word": "by",
+    "start": 138.441,
+    "end": 138.563
+  },
+  {
+    "word": "Hess's",
+    "start": 138.563,
+    "end": 138.867
+  },
+  {
+    "word": "adjutant.",
+    "start": 138.867,
+    "end": 139.657
+  },
+  {
+    "word": "German",
+    "start": 139.657,
+    "end": 140.022
+  },
+  {
+    "word": "radio",
+    "start": 140.022,
+    "end": 140.326
+  },
+  {
+    "word": "announced",
+    "start": 140.326,
+    "end": 140.873
+  },
+  {
+    "word": "that",
+    "start": 140.873,
+    "end": 141.116
+  },
+  {
+    "word": "Hess",
+    "start": 141.116,
+    "end": 141.359
+  },
+  {
+    "word": "had",
+    "start": 141.359,
+    "end": 141.542
+  },
+  {
+    "word": "acted",
+    "start": 141.542,
+    "end": 141.846
+  },
+  {
+    "word": "under",
+    "start": 141.846,
+    "end": 142.15
+  },
+  {
+    "word": "hallucinations,",
+    "start": 142.15,
+    "end": 143.123
+  },
+  {
+    "word": "and",
+    "start": 143.123,
+    "end": 143.305
+  },
+  {
+    "word": "had",
+    "start": 143.305,
+    "end": 143.487
+  },
+  {
+    "word": "flown",
+    "start": 143.487,
+    "end": 143.791
+  },
+  {
+    "word": "without",
+    "start": 143.791,
+    "end": 144.217
+  },
+  {
+    "word": "permission.",
+    "start": 144.217,
+    "end": 145.129
+  },
+  {
+    "word": "His",
+    "start": 145.129,
+    "end": 145.311
+  },
+  {
+    "word": "staff",
+    "start": 145.311,
+    "end": 145.615
+  },
+  {
+    "word": "were",
+    "start": 145.615,
+    "end": 145.859
+  },
+  {
+    "word": "arrested.",
+    "start": 145.859,
+    "end": 146.649
+  },
+  {
+    "word": "Britain",
+    "start": 146.649,
+    "end": 147.075
+  },
+  {
+    "word": "did",
+    "start": 147.075,
+    "end": 147.257
+  },
+  {
+    "word": "not",
+    "start": 147.257,
+    "end": 147.439
+  },
+  {
+    "word": "negotiate.",
+    "start": 147.439,
+    "end": 148.291
+  },
+  {
+    "word": "Churchill",
+    "start": 148.291,
+    "end": 148.838
+  },
+  {
+    "word": "had",
+    "start": 148.838,
+    "end": 149.02
+  },
+  {
+    "word": "Hess",
+    "start": 149.02,
+    "end": 149.263
+  },
+  {
+    "word": "held",
+    "start": 149.263,
+    "end": 149.507
+  },
+  {
+    "word": "as",
+    "start": 149.507,
+    "end": 149.628
+  },
+  {
+    "word": "a",
+    "start": 149.628,
+    "end": 149.75
+  },
+  {
+    "word": "prisoner",
+    "start": 149.75,
+    "end": 150.236
+  },
+  {
+    "word": "of",
+    "start": 150.236,
+    "end": 150.358
+  },
+  {
+    "word": "war,",
+    "start": 150.358,
+    "end": 150.662
+  },
+  {
+    "word": "and",
+    "start": 150.662,
+    "end": 150.844
+  },
+  {
+    "word": "he",
+    "start": 150.844,
+    "end": 150.966
+  },
+  {
+    "word": "stayed",
+    "start": 150.966,
+    "end": 151.331
+  },
+  {
+    "word": "in",
+    "start": 151.331,
+    "end": 151.452
+  },
+  {
+    "word": "British",
+    "start": 151.452,
+    "end": 151.878
+  },
+  {
+    "word": "custody",
+    "start": 151.878,
+    "end": 152.303
+  },
+  {
+    "word": "for",
+    "start": 152.303,
+    "end": 152.486
+  },
+  {
+    "word": "the",
+    "start": 152.486,
+    "end": 152.668
+  },
+  {
+    "word": "rest",
+    "start": 152.668,
+    "end": 152.911
+  },
+  {
+    "word": "of",
+    "start": 152.911,
+    "end": 153.033
+  },
+  {
+    "word": "the",
+    "start": 153.033,
+    "end": 153.215
+  },
+  {
+    "word": "war.",
+    "start": 153.215,
+    "end": 153.702
+  },
+  {
+    "word": "British",
+    "start": 153.702,
+    "end": 154.127
+  },
+  {
+    "word": "doctors",
+    "start": 154.127,
+    "end": 154.553
+  },
+  {
+    "word": "who",
+    "start": 154.553,
+    "end": 154.735
+  },
+  {
+    "word": "examined",
+    "start": 154.735,
+    "end": 155.222
+  },
+  {
+    "word": "him",
+    "start": 155.222,
+    "end": 155.404
+  },
+  {
+    "word": "described",
+    "start": 155.404,
+    "end": 155.951
+  },
+  {
+    "word": "a",
+    "start": 155.951,
+    "end": 156.073
+  },
+  {
+    "word": "troubled",
+    "start": 156.073,
+    "end": 156.559
+  },
+  {
+    "word": "man,",
+    "start": 156.559,
+    "end": 156.863
+  },
+  {
+    "word": "and",
+    "start": 156.863,
+    "end": 157.046
+  },
+  {
+    "word": "judged",
+    "start": 157.046,
+    "end": 157.41
+  },
+  {
+    "word": "him",
+    "start": 157.41,
+    "end": 157.593
+  },
+  {
+    "word": "fit",
+    "start": 157.593,
+    "end": 157.775
+  },
+  {
+    "word": "to",
+    "start": 157.775,
+    "end": 157.897
+  },
+  {
+    "word": "be",
+    "start": 157.897,
+    "end": 158.018
+  },
+  {
+    "word": "held",
+    "start": 158.018,
+    "end": 158.262
+  },
+  {
+    "word": "as",
+    "start": 158.262,
+    "end": 158.383
+  },
+  {
+    "word": "a",
+    "start": 158.383,
+    "end": 158.505
+  },
+  {
+    "word": "prisoner",
+    "start": 158.505,
+    "end": 158.991
+  },
+  {
+    "word": "of",
+    "start": 158.991,
+    "end": 159.113
+  },
+  {
+    "word": "war.",
+    "start": 159.113,
+    "end": 159.599
+  },
+  {
+    "word": "Intelligence",
+    "start": 159.599,
+    "end": 160.329
+  },
+  {
+    "word": "officers",
+    "start": 160.329,
+    "end": 160.815
+  },
+  {
+    "word": "questioned",
+    "start": 160.815,
+    "end": 161.423
+  },
+  {
+    "word": "him",
+    "start": 161.423,
+    "end": 161.606
+  },
+  {
+    "word": "for",
+    "start": 161.606,
+    "end": 161.788
+  },
+  {
+    "word": "weeks,",
+    "start": 161.788,
+    "end": 162.214
+  },
+  {
+    "word": "but",
+    "start": 162.214,
+    "end": 162.396
+  },
+  {
+    "word": "his",
+    "start": 162.396,
+    "end": 162.578
+  },
+  {
+    "word": "offer",
+    "start": 162.578,
+    "end": 162.882
+  },
+  {
+    "word": "was",
+    "start": 162.882,
+    "end": 163.065
+  },
+  {
+    "word": "never",
+    "start": 163.065,
+    "end": 163.369
+  },
+  {
+    "word": "taken",
+    "start": 163.369,
+    "end": 163.673
+  },
+  {
+    "word": "up.",
+    "start": 163.673,
+    "end": 164.098
+  },
+  {
+    "word": "At",
+    "start": 164.098,
+    "end": 164.22
+  },
+  {
+    "word": "Nuremberg",
+    "start": 164.22,
+    "end": 164.767
+  },
+  {
+    "word": "in",
+    "start": 164.767,
+    "end": 164.889
+  },
+  {
+    "word": "nineteen",
+    "start": 164.889,
+    "end": 165.375
+  },
+  {
+    "word": "forty-five",
+    "start": 165.375,
+    "end": 165.922
+  },
+  {
+    "word": "and",
+    "start": 165.922,
+    "end": 166.105
+  },
+  {
+    "word": "forty-six,",
+    "start": 166.105,
+    "end": 166.713
+  },
+  {
+    "word": "Hess",
+    "start": 166.713,
+    "end": 166.956
+  },
+  {
+    "word": "was",
+    "start": 166.956,
+    "end": 167.138
+  },
+  {
+    "word": "tried",
+    "start": 167.138,
+    "end": 167.442
+  },
+  {
+    "word": "as",
+    "start": 167.442,
+    "end": 167.564
+  },
+  {
+    "word": "a",
+    "start": 167.564,
+    "end": 167.686
+  },
+  {
+    "word": "major",
+    "start": 167.686,
+    "end": 167.99
+  },
+  {
+    "word": "war",
+    "start": 167.99,
+    "end": 168.172
+  },
+  {
+    "word": "criminal.",
+    "start": 168.172,
+    "end": 168.962
+  },
+  {
+    "word": "He",
+    "start": 168.962,
+    "end": 169.084
+  },
+  {
+    "word": "had",
+    "start": 169.084,
+    "end": 169.266
+  },
+  {
+    "word": "claimed",
+    "start": 169.266,
+    "end": 169.692
+  },
+  {
+    "word": "memory",
+    "start": 169.692,
+    "end": 170.057
+  },
+  {
+    "word": "loss,",
+    "start": 170.057,
+    "end": 170.422
+  },
+  {
+    "word": "then",
+    "start": 170.422,
+    "end": 170.665
+  },
+  {
+    "word": "admitted",
+    "start": 170.665,
+    "end": 171.151
+  },
+  {
+    "word": "it",
+    "start": 171.151,
+    "end": 171.273
+  },
+  {
+    "word": "was",
+    "start": 171.273,
+    "end": 171.455
+  },
+  {
+    "word": "a",
+    "start": 171.455,
+    "end": 171.577
+  },
+  {
+    "word": "tactic.",
+    "start": 171.577,
+    "end": 172.246
+  },
+  {
+    "word": "In",
+    "start": 172.246,
+    "end": 172.367
+  },
+  {
+    "word": "nineteen",
+    "start": 172.367,
+    "end": 172.854
+  },
+  {
+    "word": "forty-six,",
+    "start": 172.854,
+    "end": 173.462
+  },
+  {
+    "word": "he",
+    "start": 173.462,
+    "end": 173.583
+  },
+  {
+    "word": "was",
+    "start": 173.583,
+    "end": 173.766
+  },
+  {
+    "word": "sentenced",
+    "start": 173.766,
+    "end": 174.313
+  },
+  {
+    "word": "to",
+    "start": 174.313,
+    "end": 174.434
+  },
+  {
+    "word": "life.",
+    "start": 174.434,
+    "end": 174.982
+  },
+  {
+    "word": "He",
+    "start": 174.982,
+    "end": 175.103
+  },
+  {
+    "word": "served",
+    "start": 175.103,
+    "end": 175.468
+  },
+  {
+    "word": "his",
+    "start": 175.468,
+    "end": 175.65
+  },
+  {
+    "word": "sentence",
+    "start": 175.65,
+    "end": 176.137
+  },
+  {
+    "word": "in",
+    "start": 176.137,
+    "end": 176.258
+  },
+  {
+    "word": "Spandau",
+    "start": 176.258,
+    "end": 176.684
+  },
+  {
+    "word": "Prison",
+    "start": 176.684,
+    "end": 177.049
+  },
+  {
+    "word": "in",
+    "start": 177.049,
+    "end": 177.17
+  },
+  {
+    "word": "Berlin,",
+    "start": 177.17,
+    "end": 177.657
+  },
+  {
+    "word": "with",
+    "start": 177.657,
+    "end": 177.9
+  },
+  {
+    "word": "six",
+    "start": 177.9,
+    "end": 178.082
+  },
+  {
+    "word": "others.",
+    "start": 178.082,
+    "end": 178.751
+  },
+  {
+    "word": "One",
+    "start": 178.751,
+    "end": 178.934
+  },
+  {
+    "word": "by",
+    "start": 178.934,
+    "end": 179.055
+  },
+  {
+    "word": "one",
+    "start": 179.055,
+    "end": 179.238
+  },
+  {
+    "word": "they",
+    "start": 179.238,
+    "end": 179.481
+  },
+  {
+    "word": "were",
+    "start": 179.481,
+    "end": 179.724
+  },
+  {
+    "word": "released.",
+    "start": 179.724,
+    "end": 180.514
+  },
+  {
+    "word": "From",
+    "start": 180.514,
+    "end": 180.758
+  },
+  {
+    "word": "nineteen",
+    "start": 180.758,
+    "end": 181.244
+  },
+  {
+    "word": "sixty-six,",
+    "start": 181.244,
+    "end": 181.852
+  },
+  {
+    "word": "Hess",
+    "start": 181.852,
+    "end": 182.095
+  },
+  {
+    "word": "was",
+    "start": 182.095,
+    "end": 182.278
+  },
+  {
+    "word": "the",
+    "start": 182.278,
+    "end": 182.46
+  },
+  {
+    "word": "only",
+    "start": 182.46,
+    "end": 182.703
+  },
+  {
+    "word": "prisoner,",
+    "start": 182.703,
+    "end": 183.311
+  },
+  {
+    "word": "in",
+    "start": 183.311,
+    "end": 183.433
+  },
+  {
+    "word": "a",
+    "start": 183.433,
+    "end": 183.554
+  },
+  {
+    "word": "prison",
+    "start": 183.554,
+    "end": 183.919
+  },
+  {
+    "word": "built",
+    "start": 183.919,
+    "end": 184.223
+  },
+  {
+    "word": "for",
+    "start": 184.223,
+    "end": 184.406
+  },
+  {
+    "word": "six",
+    "start": 184.406,
+    "end": 184.588
+  },
+  {
+    "word": "hundred,",
+    "start": 184.588,
+    "end": 185.135
+  },
+  {
+    "word": "guarded",
+    "start": 185.135,
+    "end": 185.561
+  },
+  {
+    "word": "in",
+    "start": 185.561,
+    "end": 185.682
+  },
+  {
+    "word": "rotation",
+    "start": 185.682,
+    "end": 186.169
+  },
+  {
+    "word": "by",
+    "start": 186.169,
+    "end": 186.29
+  },
+  {
+    "word": "four",
+    "start": 186.29,
+    "end": 186.534
+  },
+  {
+    "word": "powers.",
+    "start": 186.534,
+    "end": 187.202
+  },
+  {
+    "word": "On",
+    "start": 187.202,
+    "end": 187.324
+  },
+  {
+    "word": "August",
+    "start": 187.324,
+    "end": 187.689
+  },
+  {
+    "word": "seventeenth,",
+    "start": 187.689,
+    "end": 188.479
+  },
+  {
+    "word": "nineteen",
+    "start": 188.479,
+    "end": 188.966
+  },
+  {
+    "word": "eighty-seven,",
+    "start": 188.966,
+    "end": 189.756
+  },
+  {
+    "word": "Hess,",
+    "start": 189.756,
+    "end": 190.121
+  },
+  {
+    "word": "aged",
+    "start": 190.121,
+    "end": 190.364
+  },
+  {
+    "word": "ninety-three,",
+    "start": 190.364,
+    "end": 191.154
+  },
+  {
+    "word": "was",
+    "start": 191.154,
+    "end": 191.337
+  },
+  {
+    "word": "found",
+    "start": 191.337,
+    "end": 191.641
+  },
+  {
+    "word": "dead",
+    "start": 191.641,
+    "end": 191.884
+  },
+  {
+    "word": "in",
+    "start": 191.884,
+    "end": 192.006
+  },
+  {
+    "word": "a",
+    "start": 192.006,
+    "end": 192.127
+  },
+  {
+    "word": "garden",
+    "start": 192.127,
+    "end": 192.492
+  },
+  {
+    "word": "summerhouse",
+    "start": 192.492,
+    "end": 193.161
+  },
+  {
+    "word": "in",
+    "start": 193.161,
+    "end": 193.282
+  },
+  {
+    "word": "the",
+    "start": 193.282,
+    "end": 193.465
+  },
+  {
+    "word": "prison",
+    "start": 193.465,
+    "end": 193.83
+  },
+  {
+    "word": "grounds.",
+    "start": 193.83,
+    "end": 194.559
+  },
+  {
+    "word": "Officials",
+    "start": 194.559,
+    "end": 195.106
+  },
+  {
+    "word": "ruled",
+    "start": 195.106,
+    "end": 195.41
+  },
+  {
+    "word": "it",
+    "start": 195.41,
+    "end": 195.532
+  },
+  {
+    "word": "a",
+    "start": 195.532,
+    "end": 195.654
+  },
+  {
+    "word": "suicide.",
+    "start": 195.654,
+    "end": 196.383
+  },
+  {
+    "word": "Spandau",
+    "start": 196.383,
+    "end": 196.809
+  },
+  {
+    "word": "was",
+    "start": 196.809,
+    "end": 196.991
+  },
+  {
+    "word": "demolished",
+    "start": 196.991,
+    "end": 197.599
+  },
+  {
+    "word": "soon",
+    "start": 197.599,
+    "end": 197.842
+  },
+  {
+    "word": "afterward.",
+    "start": 197.842,
+    "end": 198.694
+  },
+  {
+    "word": "Between",
+    "start": 198.694,
+    "end": 199.119
+  },
+  {
+    "word": "the",
+    "start": 199.119,
+    "end": 199.302
+  },
+  {
+    "word": "flight",
+    "start": 199.302,
+    "end": 199.666
+  },
+  {
+    "word": "and",
+    "start": 199.666,
+    "end": 199.849
+  },
+  {
+    "word": "his",
+    "start": 199.849,
+    "end": 200.031
+  },
+  {
+    "word": "death",
+    "start": 200.031,
+    "end": 200.335
+  },
+  {
+    "word": "lay",
+    "start": 200.335,
+    "end": 200.517
+  },
+  {
+    "word": "forty-six",
+    "start": 200.517,
+    "end": 201.004
+  },
+  {
+    "word": "years",
+    "start": 201.004,
+    "end": 201.308
+  },
+  {
+    "word": "in",
+    "start": 201.308,
+    "end": 201.429
+  },
+  {
+    "word": "custody.",
+    "start": 201.429,
+    "end": 202.159
+  },
+  {
+    "word": "The",
+    "start": 202.159,
+    "end": 202.341
+  },
+  {
+    "word": "facts",
+    "start": 202.341,
+    "end": 202.645
+  },
+  {
+    "word": "of",
+    "start": 202.645,
+    "end": 202.767
+  },
+  {
+    "word": "those",
+    "start": 202.767,
+    "end": 203.071
+  },
+  {
+    "word": "years",
+    "start": 203.071,
+    "end": 203.375
+  },
+  {
+    "word": "are",
+    "start": 203.375,
+    "end": 203.557
+  },
+  {
+    "word": "few,",
+    "start": 203.557,
+    "end": 203.861
+  },
+  {
+    "word": "and",
+    "start": 203.861,
+    "end": 204.044
+  },
+  {
+    "word": "the",
+    "start": 204.044,
+    "end": 204.226
+  },
+  {
+    "word": "gaps",
+    "start": 204.226,
+    "end": 204.469
+  },
+  {
+    "word": "between",
+    "start": 204.469,
+    "end": 204.895
+  },
+  {
+    "word": "them",
+    "start": 204.895,
+    "end": 205.138
+  },
+  {
+    "word": "are",
+    "start": 205.138,
+    "end": 205.321
+  },
+  {
+    "word": "where",
+    "start": 205.321,
+    "end": 205.625
+  },
+  {
+    "word": "the",
+    "start": 205.625,
+    "end": 205.807
+  },
+  {
+    "word": "theories",
+    "start": 205.807,
+    "end": 206.293
+  },
+  {
+    "word": "grew.",
+    "start": 206.293,
+    "end": 206.841
+  },
+  {
+    "word": "The",
+    "start": 206.841,
+    "end": 207.023
+  },
+  {
+    "word": "first",
+    "start": 207.023,
+    "end": 207.327
+  },
+  {
+    "word": "evidence",
+    "start": 207.327,
+    "end": 207.813
+  },
+  {
+    "word": "is",
+    "start": 207.813,
+    "end": 207.935
+  },
+  {
+    "word": "the",
+    "start": 207.935,
+    "end": 208.117
+  },
+  {
+    "word": "Haushofer",
+    "start": 208.117,
+    "end": 208.665
+  },
+  {
+    "word": "letter.",
+    "start": 208.665,
+    "end": 209.333
+  },
+  {
+    "word": "It",
+    "start": 209.333,
+    "end": 209.455
+  },
+  {
+    "word": "shows",
+    "start": 209.455,
+    "end": 209.759
+  },
+  {
+    "word": "the",
+    "start": 209.759,
+    "end": 209.941
+  },
+  {
+    "word": "British",
+    "start": 209.941,
+    "end": 210.367
+  },
+  {
+    "word": "had",
+    "start": 210.367,
+    "end": 210.549
+  },
+  {
+    "word": "a",
+    "start": 210.549,
+    "end": 210.671
+  },
+  {
+    "word": "channel",
+    "start": 210.671,
+    "end": 211.097
+  },
+  {
+    "word": "into",
+    "start": 211.097,
+    "end": 211.34
+  },
+  {
+    "word": "Hess's",
+    "start": 211.34,
+    "end": 211.644
+  },
+  {
+    "word": "circle,",
+    "start": 211.644,
+    "end": 212.13
+  },
+  {
+    "word": "and",
+    "start": 212.13,
+    "end": 212.313
+  },
+  {
+    "word": "knew",
+    "start": 212.313,
+    "end": 212.556
+  },
+  {
+    "word": "his",
+    "start": 212.556,
+    "end": 212.738
+  },
+  {
+    "word": "friends",
+    "start": 212.738,
+    "end": 213.164
+  },
+  {
+    "word": "hoped",
+    "start": 213.164,
+    "end": 213.468
+  },
+  {
+    "word": "for",
+    "start": 213.468,
+    "end": 213.65
+  },
+  {
+    "word": "contact",
+    "start": 213.65,
+    "end": 214.076
+  },
+  {
+    "word": "with",
+    "start": 214.076,
+    "end": 214.319
+  },
+  {
+    "word": "Hamilton.",
+    "start": 214.319,
+    "end": 215.109
+  },
+  {
+    "word": "It",
+    "start": 215.109,
+    "end": 215.231
+  },
+  {
+    "word": "does",
+    "start": 215.231,
+    "end": 215.474
+  },
+  {
+    "word": "not",
+    "start": 215.474,
+    "end": 215.657
+  },
+  {
+    "word": "show",
+    "start": 215.657,
+    "end": 215.9
+  },
+  {
+    "word": "that",
+    "start": 215.9,
+    "end": 216.143
+  },
+  {
+    "word": "British",
+    "start": 216.143,
+    "end": 216.569
+  },
+  {
+    "word": "intelligence",
+    "start": 216.569,
+    "end": 217.298
+  },
+  {
+    "word": "invited",
+    "start": 217.298,
+    "end": 217.724
+  },
+  {
+    "word": "Hess",
+    "start": 217.724,
+    "end": 217.967
+  },
+  {
+    "word": "to",
+    "start": 217.967,
+    "end": 218.089
+  },
+  {
+    "word": "fly.",
+    "start": 218.089,
+    "end": 218.575
+  },
+  {
+    "word": "The",
+    "start": 218.575,
+    "end": 218.757
+  },
+  {
+    "word": "second",
+    "start": 218.757,
+    "end": 219.122
+  },
+  {
+    "word": "evidence",
+    "start": 219.122,
+    "end": 219.609
+  },
+  {
+    "word": "is",
+    "start": 219.609,
+    "end": 219.73
+  },
+  {
+    "word": "the",
+    "start": 219.73,
+    "end": 219.913
+  },
+  {
+    "word": "letter",
+    "start": 219.913,
+    "end": 220.277
+  },
+  {
+    "word": "Hess",
+    "start": 220.277,
+    "end": 220.521
+  },
+  {
+    "word": "left",
+    "start": 220.521,
+    "end": 220.764
+  },
+  {
+    "word": "for",
+    "start": 220.764,
+    "end": 220.946
+  },
+  {
+    "word": "Hitler,",
+    "start": 220.946,
+    "end": 221.433
+  },
+  {
+    "word": "and",
+    "start": 221.433,
+    "end": 221.615
+  },
+  {
+    "word": "the",
+    "start": 221.615,
+    "end": 221.797
+  },
+  {
+    "word": "reaction",
+    "start": 221.797,
+    "end": 222.284
+  },
+  {
+    "word": "in",
+    "start": 222.284,
+    "end": 222.405
+  },
+  {
+    "word": "Berlin.",
+    "start": 222.405,
+    "end": 223.074
+  },
+  {
+    "word": "German",
+    "start": 223.074,
+    "end": 223.439
+  },
+  {
+    "word": "records",
+    "start": 223.439,
+    "end": 223.865
+  },
+  {
+    "word": "show",
+    "start": 223.865,
+    "end": 224.108
+  },
+  {
+    "word": "Hitler",
+    "start": 224.108,
+    "end": 224.473
+  },
+  {
+    "word": "moved",
+    "start": 224.473,
+    "end": 224.777
+  },
+  {
+    "word": "against",
+    "start": 224.777,
+    "end": 225.202
+  },
+  {
+    "word": "Hess's",
+    "start": 225.202,
+    "end": 225.506
+  },
+  {
+    "word": "staff.",
+    "start": 225.506,
+    "end": 226.114
+  },
+  {
+    "word": "They",
+    "start": 226.114,
+    "end": 226.357
+  },
+  {
+    "word": "strongly",
+    "start": 226.357,
+    "end": 226.844
+  },
+  {
+    "word": "support",
+    "start": 226.844,
+    "end": 227.269
+  },
+  {
+    "word": "the",
+    "start": 227.269,
+    "end": 227.452
+  },
+  {
+    "word": "view",
+    "start": 227.452,
+    "end": 227.695
+  },
+  {
+    "word": "that",
+    "start": 227.695,
+    "end": 227.938
+  },
+  {
+    "word": "Hitler",
+    "start": 227.938,
+    "end": 228.303
+  },
+  {
+    "word": "did",
+    "start": 228.303,
+    "end": 228.485
+  },
+  {
+    "word": "not",
+    "start": 228.485,
+    "end": 228.668
+  },
+  {
+    "word": "sanction",
+    "start": 228.668,
+    "end": 229.154
+  },
+  {
+    "word": "the",
+    "start": 229.154,
+    "end": 229.337
+  },
+  {
+    "word": "flight.",
+    "start": 229.337,
+    "end": 230.005
+  },
+  {
+    "word": "The",
+    "start": 230.005,
+    "end": 230.188
+  },
+  {
+    "word": "third",
+    "start": 230.188,
+    "end": 230.492
+  },
+  {
+    "word": "is",
+    "start": 230.492,
+    "end": 230.613
+  },
+  {
+    "word": "Hamilton's",
+    "start": 230.613,
+    "end": 231.161
+  },
+  {
+    "word": "own",
+    "start": 231.161,
+    "end": 231.343
+  },
+  {
+    "word": "account",
+    "start": 231.343,
+    "end": 231.769
+  },
+  {
+    "word": "of",
+    "start": 231.769,
+    "end": 231.89
+  },
+  {
+    "word": "the",
+    "start": 231.89,
+    "end": 232.073
+  },
+  {
+    "word": "interview.",
+    "start": 232.073,
+    "end": 232.924
+  },
+  {
+    "word": "It",
+    "start": 232.924,
+    "end": 233.045
+  },
+  {
+    "word": "describes",
+    "start": 233.045,
+    "end": 233.593
+  },
+  {
+    "word": "Hess's",
+    "start": 233.593,
+    "end": 233.897
+  },
+  {
+    "word": "proposal",
+    "start": 233.897,
+    "end": 234.383
+  },
+  {
+    "word": "and",
+    "start": 234.383,
+    "end": 234.565
+  },
+  {
+    "word": "his",
+    "start": 234.565,
+    "end": 234.748
+  },
+  {
+    "word": "belief",
+    "start": 234.748,
+    "end": 235.113
+  },
+  {
+    "word": "in",
+    "start": 235.113,
+    "end": 235.234
+  },
+  {
+    "word": "a",
+    "start": 235.234,
+    "end": 235.356
+  },
+  {
+    "word": "peace",
+    "start": 235.356,
+    "end": 235.66
+  },
+  {
+    "word": "party",
+    "start": 235.66,
+    "end": 235.964
+  },
+  {
+    "word": "in",
+    "start": 235.964,
+    "end": 236.085
+  },
+  {
+    "word": "Britain.",
+    "start": 236.085,
+    "end": 236.815
+  },
+  {
+    "word": "It",
+    "start": 236.815,
+    "end": 236.937
+  },
+  {
+    "word": "cannot",
+    "start": 236.937,
+    "end": 237.301
+  },
+  {
+    "word": "tell",
+    "start": 237.301,
+    "end": 237.545
+  },
+  {
+    "word": "us",
+    "start": 237.545,
+    "end": 237.666
+  },
+  {
+    "word": "what",
+    "start": 237.666,
+    "end": 237.909
+  },
+  {
+    "word": "Hess",
+    "start": 237.909,
+    "end": 238.153
+  },
+  {
+    "word": "expected",
+    "start": 238.153,
+    "end": 238.639
+  },
+  {
+    "word": "to",
+    "start": 238.639,
+    "end": 238.761
+  },
+  {
+    "word": "achieve",
+    "start": 238.761,
+    "end": 239.186
+  },
+  {
+    "word": "beyond",
+    "start": 239.186,
+    "end": 239.551
+  },
+  {
+    "word": "that.",
+    "start": 239.551,
+    "end": 240.098
+  },
+  {
+    "word": "The",
+    "start": 240.098,
+    "end": 240.281
+  },
+  {
+    "word": "fourth",
+    "start": 240.281,
+    "end": 240.645
+  },
+  {
+    "word": "is",
+    "start": 240.645,
+    "end": 240.767
+  },
+  {
+    "word": "Hess's",
+    "start": 240.767,
+    "end": 241.071
+  },
+  {
+    "word": "conduct",
+    "start": 241.071,
+    "end": 241.497
+  },
+  {
+    "word": "at",
+    "start": 241.497,
+    "end": 241.618
+  },
+  {
+    "word": "Nuremberg.",
+    "start": 241.618,
+    "end": 242.469
+  },
+  {
+    "word": "He",
+    "start": 242.469,
+    "end": 242.591
+  },
+  {
+    "word": "admitted",
+    "start": 242.591,
+    "end": 243.077
+  },
+  {
+    "word": "faking",
+    "start": 243.077,
+    "end": 243.442
+  },
+  {
+    "word": "memory",
+    "start": 243.442,
+    "end": 243.807
+  },
+  {
+    "word": "loss,",
+    "start": 243.807,
+    "end": 244.172
+  },
+  {
+    "word": "and",
+    "start": 244.172,
+    "end": 244.354
+  },
+  {
+    "word": "in",
+    "start": 244.354,
+    "end": 244.476
+  },
+  {
+    "word": "his",
+    "start": 244.476,
+    "end": 244.658
+  },
+  {
+    "word": "last",
+    "start": 244.658,
+    "end": 244.901
+  },
+  {
+    "word": "statement",
+    "start": 244.901,
+    "end": 245.448
+  },
+  {
+    "word": "said",
+    "start": 245.448,
+    "end": 245.692
+  },
+  {
+    "word": "he",
+    "start": 245.692,
+    "end": 245.813
+  },
+  {
+    "word": "regretted",
+    "start": 245.813,
+    "end": 246.36
+  },
+  {
+    "word": "nothing.",
+    "start": 246.36,
+    "end": 247.09
+  },
+  {
+    "word": "That",
+    "start": 247.09,
+    "end": 247.333
+  },
+  {
+    "word": "shows",
+    "start": 247.333,
+    "end": 247.637
+  },
+  {
+    "word": "he",
+    "start": 247.637,
+    "end": 247.759
+  },
+  {
+    "word": "stood",
+    "start": 247.759,
+    "end": 248.063
+  },
+  {
+    "word": "by",
+    "start": 248.063,
+    "end": 248.184
+  },
+  {
+    "word": "the",
+    "start": 248.184,
+    "end": 248.367
+  },
+  {
+    "word": "flight.",
+    "start": 248.367,
+    "end": 249.036
+  },
+  {
+    "word": "It",
+    "start": 249.036,
+    "end": 249.157
+  },
+  {
+    "word": "does",
+    "start": 249.157,
+    "end": 249.4
+  },
+  {
+    "word": "not",
+    "start": 249.4,
+    "end": 249.583
+  },
+  {
+    "word": "explain",
+    "start": 249.583,
+    "end": 250.008
+  },
+  {
+    "word": "his",
+    "start": 250.008,
+    "end": 250.191
+  },
+  {
+    "word": "motives.",
+    "start": 250.191,
+    "end": 250.92
+  },
+  {
+    "word": "The",
+    "start": 250.92,
+    "end": 251.103
+  },
+  {
+    "word": "last",
+    "start": 251.103,
+    "end": 251.346
+  },
+  {
+    "word": "concerns",
+    "start": 251.346,
+    "end": 251.832
+  },
+  {
+    "word": "the",
+    "start": 251.832,
+    "end": 252.015
+  },
+  {
+    "word": "body.",
+    "start": 252.015,
+    "end": 252.562
+  },
+  {
+    "word": "A",
+    "start": 252.562,
+    "end": 252.684
+  },
+  {
+    "word": "blood",
+    "start": 252.684,
+    "end": 252.988
+  },
+  {
+    "word": "sample",
+    "start": 252.988,
+    "end": 253.352
+  },
+  {
+    "word": "taken",
+    "start": 253.352,
+    "end": 253.656
+  },
+  {
+    "word": "in",
+    "start": 253.656,
+    "end": 253.778
+  },
+  {
+    "word": "the",
+    "start": 253.778,
+    "end": 253.96
+  },
+  {
+    "word": "nineteen",
+    "start": 253.96,
+    "end": 254.447
+  },
+  {
+    "word": "forties",
+    "start": 254.447,
+    "end": 254.872
+  },
+  {
+    "word": "was",
+    "start": 254.872,
+    "end": 255.055
+  },
+  {
+    "word": "compared",
+    "start": 255.055,
+    "end": 255.541
+  },
+  {
+    "word": "with",
+    "start": 255.541,
+    "end": 255.784
+  },
+  {
+    "word": "a",
+    "start": 255.784,
+    "end": 255.906
+  },
+  {
+    "word": "living",
+    "start": 255.906,
+    "end": 256.271
+  },
+  {
+    "word": "relative",
+    "start": 256.271,
+    "end": 256.757
+  },
+  {
+    "word": "in",
+    "start": 256.757,
+    "end": 256.879
+  },
+  {
+    "word": "a",
+    "start": 256.879,
+    "end": 257.0
+  },
+  {
+    "word": "2019",
+    "start": 257.0,
+    "end": 257.244
+  },
+  {
+    "word": "study,",
+    "start": 257.244,
+    "end": 257.669
+  },
+  {
+    "word": "reportedly",
+    "start": 257.669,
+    "end": 258.277
+  },
+  {
+    "word": "finding",
+    "start": 258.277,
+    "end": 258.703
+  },
+  {
+    "word": "a",
+    "start": 258.703,
+    "end": 258.824
+  },
+  {
+    "word": "match",
+    "start": 258.824,
+    "end": 259.128
+  },
+  {
+    "word": "with",
+    "start": 259.128,
+    "end": 259.372
+  },
+  {
+    "word": "the",
+    "start": 259.372,
+    "end": 259.554
+  },
+  {
+    "word": "Spandau",
+    "start": 259.554,
+    "end": 259.98
+  },
+  {
+    "word": "prisoner.",
+    "start": 259.98,
+    "end": 260.77
+  },
+  {
+    "word": "It",
+    "start": 260.77,
+    "end": 260.892
+  },
+  {
+    "word": "tests",
+    "start": 260.892,
+    "end": 261.196
+  },
+  {
+    "word": "identity.",
+    "start": 261.196,
+    "end": 261.986
+  },
+  {
+    "word": "It",
+    "start": 261.986,
+    "end": 262.108
+  },
+  {
+    "word": "does",
+    "start": 262.108,
+    "end": 262.351
+  },
+  {
+    "word": "not",
+    "start": 262.351,
+    "end": 262.533
+  },
+  {
+    "word": "address",
+    "start": 262.533,
+    "end": 262.959
+  },
+  {
+    "word": "how",
+    "start": 262.959,
+    "end": 263.141
+  },
+  {
+    "word": "he",
+    "start": 263.141,
+    "end": 263.263
+  },
+  {
+    "word": "died.",
+    "start": 263.263,
+    "end": 263.81
+  },
+  {
+    "word": "The",
+    "start": 263.81,
+    "end": 263.992
+  },
+  {
+    "word": "mainstream",
+    "start": 263.992,
+    "end": 264.6
+  },
+  {
+    "word": "view",
+    "start": 264.6,
+    "end": 264.844
+  },
+  {
+    "word": "is",
+    "start": 264.844,
+    "end": 264.965
+  },
+  {
+    "word": "that",
+    "start": 264.965,
+    "end": 265.208
+  },
+  {
+    "word": "Hess",
+    "start": 265.208,
+    "end": 265.452
+  },
+  {
+    "word": "acted",
+    "start": 265.452,
+    "end": 265.756
+  },
+  {
+    "word": "alone,",
+    "start": 265.756,
+    "end": 266.181
+  },
+  {
+    "word": "convinced",
+    "start": 266.181,
+    "end": 266.728
+  },
+  {
+    "word": "he",
+    "start": 266.728,
+    "end": 266.85
+  },
+  {
+    "word": "could",
+    "start": 266.85,
+    "end": 267.154
+  },
+  {
+    "word": "broker",
+    "start": 267.154,
+    "end": 267.519
+  },
+  {
+    "word": "peace.",
+    "start": 267.519,
+    "end": 268.127
+  },
+  {
+    "word": "Support:",
+    "start": 268.127,
+    "end": 268.674
+  },
+  {
+    "word": "Hitler's",
+    "start": 268.674,
+    "end": 269.1
+  },
+  {
+    "word": "furious",
+    "start": 269.1,
+    "end": 269.525
+  },
+  {
+    "word": "reaction,",
+    "start": 269.525,
+    "end": 270.133
+  },
+  {
+    "word": "the",
+    "start": 270.133,
+    "end": 270.316
+  },
+  {
+    "word": "arrests",
+    "start": 270.316,
+    "end": 270.741
+  },
+  {
+    "word": "of",
+    "start": 270.741,
+    "end": 270.863
+  },
+  {
+    "word": "Hess's",
+    "start": 270.863,
+    "end": 271.167
+  },
+  {
+    "word": "staff,",
+    "start": 271.167,
+    "end": 271.592
+  },
+  {
+    "word": "and",
+    "start": 271.592,
+    "end": 271.775
+  },
+  {
+    "word": "Hess's",
+    "start": 271.775,
+    "end": 272.079
+  },
+  {
+    "word": "own",
+    "start": 272.079,
+    "end": 272.261
+  },
+  {
+    "word": "statements.",
+    "start": 272.261,
+    "end": 273.173
+  },
+  {
+    "word": "Weakness:",
+    "start": 273.173,
+    "end": 273.781
+  },
+  {
+    "word": "it",
+    "start": 273.781,
+    "end": 273.903
+  },
+  {
+    "word": "leaves",
+    "start": 273.903,
+    "end": 274.268
+  },
+  {
+    "word": "open",
+    "start": 274.268,
+    "end": 274.511
+  },
+  {
+    "word": "how",
+    "start": 274.511,
+    "end": 274.693
+  },
+  {
+    "word": "he",
+    "start": 274.693,
+    "end": 274.815
+  },
+  {
+    "word": "obtained",
+    "start": 274.815,
+    "end": 275.301
+  },
+  {
+    "word": "the",
+    "start": 275.301,
+    "end": 275.484
+  },
+  {
+    "word": "aircraft",
+    "start": 275.484,
+    "end": 275.97
+  },
+  {
+    "word": "and",
+    "start": 275.97,
+    "end": 276.152
+  },
+  {
+    "word": "fuel",
+    "start": 276.152,
+    "end": 276.396
+  },
+  {
+    "word": "unchallenged.",
+    "start": 276.396,
+    "end": 277.429
+  },
+  {
+    "word": "A",
+    "start": 277.429,
+    "end": 277.551
+  },
+  {
+    "word": "second",
+    "start": 277.551,
+    "end": 277.916
+  },
+  {
+    "word": "view",
+    "start": 277.916,
+    "end": 278.159
+  },
+  {
+    "word": "says",
+    "start": 278.159,
+    "end": 278.402
+  },
+  {
+    "word": "British",
+    "start": 278.402,
+    "end": 278.828
+  },
+  {
+    "word": "intelligence",
+    "start": 278.828,
+    "end": 279.557
+  },
+  {
+    "word": "lured",
+    "start": 279.557,
+    "end": 279.861
+  },
+  {
+    "word": "him.",
+    "start": 279.861,
+    "end": 280.348
+  },
+  {
+    "word": "Support:",
+    "start": 280.348,
+    "end": 280.895
+  },
+  {
+    "word": "the",
+    "start": 280.895,
+    "end": 281.077
+  },
+  {
+    "word": "intercepted",
+    "start": 281.077,
+    "end": 281.746
+  },
+  {
+    "word": "letter",
+    "start": 281.746,
+    "end": 282.111
+  },
+  {
+    "word": "and",
+    "start": 282.111,
+    "end": 282.293
+  },
+  {
+    "word": "the",
+    "start": 282.293,
+    "end": 282.476
+  },
+  {
+    "word": "long",
+    "start": 282.476,
+    "end": 282.719
+  },
+  {
+    "word": "secrecy",
+    "start": 282.719,
+    "end": 283.144
+  },
+  {
+    "word": "of",
+    "start": 283.144,
+    "end": 283.266
+  },
+  {
+    "word": "the",
+    "start": 283.266,
+    "end": 283.448
+  },
+  {
+    "word": "files.",
+    "start": 283.448,
+    "end": 284.056
+  },
+  {
+    "word": "Weakness:",
+    "start": 284.056,
+    "end": 284.664
+  },
+  {
+    "word": "no",
+    "start": 284.664,
+    "end": 284.786
+  },
+  {
+    "word": "clear",
+    "start": 284.786,
+    "end": 285.09
+  },
+  {
+    "word": "document",
+    "start": 285.09,
+    "end": 285.576
+  },
+  {
+    "word": "has",
+    "start": 285.576,
+    "end": 285.759
+  },
+  {
+    "word": "been",
+    "start": 285.759,
+    "end": 286.002
+  },
+  {
+    "word": "produced",
+    "start": 286.002,
+    "end": 286.488
+  },
+  {
+    "word": "showing",
+    "start": 286.488,
+    "end": 286.914
+  },
+  {
+    "word": "a",
+    "start": 286.914,
+    "end": 287.036
+  },
+  {
+    "word": "British",
+    "start": 287.036,
+    "end": 287.461
+  },
+  {
+    "word": "plan,",
+    "start": 287.461,
+    "end": 287.826
+  },
+  {
+    "word": "and",
+    "start": 287.826,
+    "end": 288.008
+  },
+  {
+    "word": "secrecy",
+    "start": 288.008,
+    "end": 288.434
+  },
+  {
+    "word": "may",
+    "start": 288.434,
+    "end": 288.616
+  },
+  {
+    "word": "reflect",
+    "start": 288.616,
+    "end": 289.042
+  },
+  {
+    "word": "embarrassment",
+    "start": 289.042,
+    "end": 289.832
+  },
+  {
+    "word": "instead.",
+    "start": 289.832,
+    "end": 290.562
+  },
+  {
+    "word": "A",
+    "start": 290.562,
+    "end": 290.683
+  },
+  {
+    "word": "third",
+    "start": 290.683,
+    "end": 290.987
+  },
+  {
+    "word": "claimed",
+    "start": 290.987,
+    "end": 291.413
+  },
+  {
+    "word": "that",
+    "start": 291.413,
+    "end": 291.656
+  },
+  {
+    "word": "the",
+    "start": 291.656,
+    "end": 291.839
+  },
+  {
+    "word": "prisoner",
+    "start": 291.839,
+    "end": 292.325
+  },
+  {
+    "word": "in",
+    "start": 292.325,
+    "end": 292.447
+  },
+  {
+    "word": "Spandau",
+    "start": 292.447,
+    "end": 292.872
+  },
+  {
+    "word": "was",
+    "start": 292.872,
+    "end": 293.055
+  },
+  {
+    "word": "a",
+    "start": 293.055,
+    "end": 293.176
+  },
+  {
+    "word": "double.",
+    "start": 293.176,
+    "end": 293.845
+  },
+  {
+    "word": "A",
+    "start": 293.845,
+    "end": 293.967
+  },
+  {
+    "word": "British",
+    "start": 293.967,
+    "end": 294.392
+  },
+  {
+    "word": "surgeon,",
+    "start": 294.392,
+    "end": 294.939
+  },
+  {
+    "word": "Hugh",
+    "start": 294.939,
+    "end": 295.183
+  },
+  {
+    "word": "Thomas,",
+    "start": 295.183,
+    "end": 295.669
+  },
+  {
+    "word": "pushed",
+    "start": 295.669,
+    "end": 296.034
+  },
+  {
+    "word": "the",
+    "start": 296.034,
+    "end": 296.216
+  },
+  {
+    "word": "idea",
+    "start": 296.216,
+    "end": 296.459
+  },
+  {
+    "word": "in",
+    "start": 296.459,
+    "end": 296.581
+  },
+  {
+    "word": "a",
+    "start": 296.581,
+    "end": 296.703
+  },
+  {
+    "word": "nineteen",
+    "start": 296.703,
+    "end": 297.189
+  },
+  {
+    "word": "seventy-nine",
+    "start": 297.189,
+    "end": 297.858
+  },
+  {
+    "word": "book.",
+    "start": 297.858,
+    "end": 298.405
+  },
+  {
+    "word": "Later",
+    "start": 298.405,
+    "end": 298.709
+  },
+  {
+    "word": "identity",
+    "start": 298.709,
+    "end": 299.195
+  },
+  {
+    "word": "tests,",
+    "start": 299.195,
+    "end": 299.621
+  },
+  {
+    "word": "including",
+    "start": 299.621,
+    "end": 300.168
+  },
+  {
+    "word": "the",
+    "start": 300.168,
+    "end": 300.351
+  },
+  {
+    "word": "2019",
+    "start": 300.351,
+    "end": 300.594
+  },
+  {
+    "word": "DNA",
+    "start": 300.594,
+    "end": 300.776
+  },
+  {
+    "word": "study,",
+    "start": 300.776,
+    "end": 301.202
+  },
+  {
+    "word": "found",
+    "start": 301.202,
+    "end": 301.506
+  },
+  {
+    "word": "no",
+    "start": 301.506,
+    "end": 301.627
+  },
+  {
+    "word": "support",
+    "start": 301.627,
+    "end": 302.053
+  },
+  {
+    "word": "for",
+    "start": 302.053,
+    "end": 302.235
+  },
+  {
+    "word": "it.",
+    "start": 302.235,
+    "end": 302.661
+  },
+  {
+    "word": "A",
+    "start": 302.661,
+    "end": 302.783
+  },
+  {
+    "word": "fourth,",
+    "start": 302.783,
+    "end": 303.269
+  },
+  {
+    "word": "held",
+    "start": 303.269,
+    "end": 303.512
+  },
+  {
+    "word": "by",
+    "start": 303.512,
+    "end": 303.634
+  },
+  {
+    "word": "Hess's",
+    "start": 303.634,
+    "end": 303.938
+  },
+  {
+    "word": "family,",
+    "start": 303.938,
+    "end": 304.424
+  },
+  {
+    "word": "is",
+    "start": 304.424,
+    "end": 304.546
+  },
+  {
+    "word": "that",
+    "start": 304.546,
+    "end": 304.789
+  },
+  {
+    "word": "he",
+    "start": 304.789,
+    "end": 304.911
+  },
+  {
+    "word": "was",
+    "start": 304.911,
+    "end": 305.093
+  },
+  {
+    "word": "murdered",
+    "start": 305.093,
+    "end": 305.579
+  },
+  {
+    "word": "in",
+    "start": 305.579,
+    "end": 305.701
+  },
+  {
+    "word": "nineteen",
+    "start": 305.701,
+    "end": 306.187
+  },
+  {
+    "word": "eighty-seven",
+    "start": 306.187,
+    "end": 306.856
+  },
+  {
+    "word": "to",
+    "start": 306.856,
+    "end": 306.978
+  },
+  {
+    "word": "stop",
+    "start": 306.978,
+    "end": 307.221
+  },
+  {
+    "word": "him",
+    "start": 307.221,
+    "end": 307.403
+  },
+  {
+    "word": "speaking.",
+    "start": 307.403,
+    "end": 308.194
+  },
+  {
+    "word": "Official",
+    "start": 308.194,
+    "end": 308.68
+  },
+  {
+    "word": "findings",
+    "start": 308.68,
+    "end": 309.167
+  },
+  {
+    "word": "said",
+    "start": 309.167,
+    "end": 309.41
+  },
+  {
+    "word": "suicide.",
+    "start": 309.41,
+    "end": 310.139
+  },
+  {
+    "word": "No",
+    "start": 310.139,
+    "end": 310.261
+  },
+  {
+    "word": "court",
+    "start": 310.261,
+    "end": 310.565
+  },
+  {
+    "word": "has",
+    "start": 310.565,
+    "end": 310.747
+  },
+  {
+    "word": "found",
+    "start": 310.747,
+    "end": 311.051
+  },
+  {
+    "word": "otherwise,",
+    "start": 311.051,
+    "end": 311.72
+  },
+  {
+    "word": "but",
+    "start": 311.72,
+    "end": 311.903
+  },
+  {
+    "word": "the",
+    "start": 311.903,
+    "end": 312.085
+  },
+  {
+    "word": "long",
+    "start": 312.085,
+    "end": 312.328
+  },
+  {
+    "word": "secrecy",
+    "start": 312.328,
+    "end": 312.754
+  },
+  {
+    "word": "around",
+    "start": 312.754,
+    "end": 313.119
+  },
+  {
+    "word": "Hess's",
+    "start": 313.119,
+    "end": 313.423
+  },
+  {
+    "word": "file",
+    "start": 313.423,
+    "end": 313.666
+  },
+  {
+    "word": "kept",
+    "start": 313.666,
+    "end": 313.909
+  },
+  {
+    "word": "the",
+    "start": 313.909,
+    "end": 314.091
+  },
+  {
+    "word": "suspicion",
+    "start": 314.091,
+    "end": 314.639
+  },
+  {
+    "word": "alive.",
+    "start": 314.639,
+    "end": 315.247
+  },
+  {
+    "word": "What",
+    "start": 315.247,
+    "end": 315.49
+  },
+  {
+    "word": "is",
+    "start": 315.49,
+    "end": 315.611
+  },
+  {
+    "word": "settled:",
+    "start": 315.611,
+    "end": 316.159
+  },
+  {
+    "word": "Hess",
+    "start": 316.159,
+    "end": 316.402
+  },
+  {
+    "word": "flew",
+    "start": 316.402,
+    "end": 316.645
+  },
+  {
+    "word": "alone",
+    "start": 316.645,
+    "end": 316.949
+  },
+  {
+    "word": "to",
+    "start": 316.949,
+    "end": 317.071
+  },
+  {
+    "word": "Scotland",
+    "start": 317.071,
+    "end": 317.557
+  },
+  {
+    "word": "on",
+    "start": 317.557,
+    "end": 317.679
+  },
+  {
+    "word": "May",
+    "start": 317.679,
+    "end": 317.861
+  },
+  {
+    "word": "tenth,",
+    "start": 317.861,
+    "end": 318.287
+  },
+  {
+    "word": "nineteen",
+    "start": 318.287,
+    "end": 318.773
+  },
+  {
+    "word": "forty-one,",
+    "start": 318.773,
+    "end": 319.381
+  },
+  {
+    "word": "was",
+    "start": 319.381,
+    "end": 319.563
+  },
+  {
+    "word": "held",
+    "start": 319.563,
+    "end": 319.807
+  },
+  {
+    "word": "for",
+    "start": 319.807,
+    "end": 319.989
+  },
+  {
+    "word": "the",
+    "start": 319.989,
+    "end": 320.171
+  },
+  {
+    "word": "rest",
+    "start": 320.171,
+    "end": 320.415
+  },
+  {
+    "word": "of",
+    "start": 320.415,
+    "end": 320.536
+  },
+  {
+    "word": "his",
+    "start": 320.536,
+    "end": 320.719
+  },
+  {
+    "word": "life,",
+    "start": 320.719,
+    "end": 321.083
+  },
+  {
+    "word": "and",
+    "start": 321.083,
+    "end": 321.266
+  },
+  {
+    "word": "died",
+    "start": 321.266,
+    "end": 321.509
+  },
+  {
+    "word": "in",
+    "start": 321.509,
+    "end": 321.631
+  },
+  {
+    "word": "Spandau",
+    "start": 321.631,
+    "end": 322.056
+  },
+  {
+    "word": "in",
+    "start": 322.056,
+    "end": 322.178
+  },
+  {
+    "word": "nineteen",
+    "start": 322.178,
+    "end": 322.664
+  },
+  {
+    "word": "eighty-seven,",
+    "start": 322.664,
+    "end": 323.455
+  },
+  {
+    "word": "officially",
+    "start": 323.455,
+    "end": 324.063
+  },
+  {
+    "word": "a",
+    "start": 324.063,
+    "end": 324.184
+  },
+  {
+    "word": "suicide.",
+    "start": 324.184,
+    "end": 324.914
+  },
+  {
+    "word": "What",
+    "start": 324.914,
+    "end": 325.157
+  },
+  {
+    "word": "is",
+    "start": 325.157,
+    "end": 325.279
+  },
+  {
+    "word": "not",
+    "start": 325.279,
+    "end": 325.461
+  },
+  {
+    "word": "settled",
+    "start": 325.461,
+    "end": 325.887
+  },
+  {
+    "word": "is",
+    "start": 325.887,
+    "end": 326.008
+  },
+  {
+    "word": "what",
+    "start": 326.008,
+    "end": 326.251
+  },
+  {
+    "word": "Hess",
+    "start": 326.251,
+    "end": 326.495
+  },
+  {
+    "word": "expected",
+    "start": 326.495,
+    "end": 326.981
+  },
+  {
+    "word": "from",
+    "start": 326.981,
+    "end": 327.224
+  },
+  {
+    "word": "his",
+    "start": 327.224,
+    "end": 327.407
+  },
+  {
+    "word": "flight,",
+    "start": 327.407,
+    "end": 327.893
+  },
+  {
+    "word": "and",
+    "start": 327.893,
+    "end": 328.075
+  },
+  {
+    "word": "how",
+    "start": 328.075,
+    "end": 328.258
+  },
+  {
+    "word": "much",
+    "start": 328.258,
+    "end": 328.501
+  },
+  {
+    "word": "he",
+    "start": 328.501,
+    "end": 328.623
+  },
+  {
+    "word": "understood",
+    "start": 328.623,
+    "end": 329.231
+  },
+  {
+    "word": "of",
+    "start": 329.231,
+    "end": 329.352
+  },
+  {
+    "word": "Hitler's",
+    "start": 329.352,
+    "end": 329.778
+  },
+  {
+    "word": "plans.",
+    "start": 329.778,
+    "end": 330.386
+  },
+  {
+    "word": "The",
+    "start": 330.386,
+    "end": 330.568
+  },
+  {
+    "word": "surviving",
+    "start": 330.568,
+    "end": 331.115
+  },
+  {
+    "word": "files",
+    "start": 331.115,
+    "end": 331.419
+  },
+  {
+    "word": "tell",
+    "start": 331.419,
+    "end": 331.663
+  },
+  {
+    "word": "only",
+    "start": 331.663,
+    "end": 331.906
+  },
+  {
+    "word": "part",
+    "start": 331.906,
+    "end": 332.149
+  },
+  {
+    "word": "of",
+    "start": 332.149,
+    "end": 332.271
+  },
+  {
+    "word": "the",
+    "start": 332.271,
+    "end": 332.453
+  },
+  {
+    "word": "story,",
+    "start": 332.453,
+    "end": 332.879
+  },
+  {
+    "word": "and",
+    "start": 332.879,
+    "end": 333.061
+  },
+  {
+    "word": "some",
+    "start": 333.061,
+    "end": 333.304
+  },
+  {
+    "word": "stayed",
+    "start": 333.304,
+    "end": 333.669
+  },
+  {
+    "word": "closed",
+    "start": 333.669,
+    "end": 334.034
+  },
+  {
+    "word": "for",
+    "start": 334.034,
+    "end": 334.216
+  },
+  {
+    "word": "decades.",
+    "start": 334.216,
+    "end": 334.946
+  },
+  {
+    "word": "The",
+    "start": 334.946,
+    "end": 335.128
+  },
+  {
+    "word": "man",
+    "start": 335.128,
+    "end": 335.31
+  },
+  {
+    "word": "who",
+    "start": 335.31,
+    "end": 335.493
+  },
+  {
+    "word": "dreamed",
+    "start": 335.493,
+    "end": 335.918
+  },
+  {
+    "word": "of",
+    "start": 335.918,
+    "end": 336.04
+  },
+  {
+    "word": "peace",
+    "start": 336.04,
+    "end": 336.344
+  },
+  {
+    "word": "had",
+    "start": 336.344,
+    "end": 336.526
+  },
+  {
+    "word": "stood",
+    "start": 336.526,
+    "end": 336.83
+  },
+  {
+    "word": "beside",
+    "start": 336.83,
+    "end": 337.195
+  },
+  {
+    "word": "a",
+    "start": 337.195,
+    "end": 337.317
+  },
+  {
+    "word": "regime",
+    "start": 337.317,
+    "end": 337.682
+  },
+  {
+    "word": "that",
+    "start": 337.682,
+    "end": 337.925
+  },
+  {
+    "word": "made",
+    "start": 337.925,
+    "end": 338.168
+  },
+  {
+    "word": "war",
+    "start": 338.168,
+    "end": 338.35
+  },
+  {
+    "word": "and",
+    "start": 338.35,
+    "end": 338.533
+  },
+  {
+    "word": "genocide.",
+    "start": 338.533,
+    "end": 339.323
+  },
+  {
+    "word": "That",
+    "start": 339.323,
+    "end": 339.566
+  },
+  {
+    "word": "is",
+    "start": 339.566,
+    "end": 339.688
+  },
+  {
+    "word": "not",
+    "start": 339.688,
+    "end": 339.87
+  },
+  {
+    "word": "in",
+    "start": 339.87,
+    "end": 339.992
+  },
+  {
+    "word": "dispute,",
+    "start": 339.992,
+    "end": 340.539
+  },
+  {
+    "word": "and",
+    "start": 340.539,
+    "end": 340.722
+  },
+  {
+    "word": "the",
+    "start": 340.722,
+    "end": 340.904
+  },
+  {
+    "word": "story",
+    "start": 340.904,
+    "end": 341.208
+  },
+  {
+    "word": "of",
+    "start": 341.208,
+    "end": 341.33
+  },
+  {
+    "word": "his",
+    "start": 341.33,
+    "end": 341.512
+  },
+  {
+    "word": "flight",
+    "start": 341.512,
+    "end": 341.877
+  },
+  {
+    "word": "does",
+    "start": 341.877,
+    "end": 342.12
+  },
+  {
+    "word": "not",
+    "start": 342.12,
+    "end": 342.302
+  },
+  {
+    "word": "change",
+    "start": 342.302,
+    "end": 342.667
+  },
+  {
+    "word": "it.",
+    "start": 342.667,
+    "end": 343.093
+  },
+  {
+    "word": "A",
+    "start": 343.093,
+    "end": 343.214
+  },
+  {
+    "word": "man",
+    "start": 343.214,
+    "end": 343.397
+  },
+  {
+    "word": "took",
+    "start": 343.397,
+    "end": 343.64
+  },
+  {
+    "word": "off",
+    "start": 343.64,
+    "end": 343.822
+  },
+  {
+    "word": "alone",
+    "start": 343.822,
+    "end": 344.126
+  },
+  {
+    "word": "from",
+    "start": 344.126,
+    "end": 344.37
+  },
+  {
+    "word": "Germany",
+    "start": 344.37,
+    "end": 344.795
+  },
+  {
+    "word": "with",
+    "start": 344.795,
+    "end": 345.038
+  },
+  {
+    "word": "a",
+    "start": 345.038,
+    "end": 345.16
+  },
+  {
+    "word": "plan",
+    "start": 345.16,
+    "end": 345.403
+  },
+  {
+    "word": "he",
+    "start": 345.403,
+    "end": 345.525
+  },
+  {
+    "word": "never",
+    "start": 345.525,
+    "end": 345.829
+  },
+  {
+    "word": "fully",
+    "start": 345.829,
+    "end": 346.133
+  },
+  {
+    "word": "explained,",
+    "start": 346.133,
+    "end": 346.802
+  },
+  {
+    "word": "and",
+    "start": 346.802,
+    "end": 346.984
+  },
+  {
+    "word": "spent",
+    "start": 346.984,
+    "end": 347.288
+  },
+  {
+    "word": "forty-six",
+    "start": 347.288,
+    "end": 347.774
+  },
+  {
+    "word": "years",
+    "start": 347.774,
+    "end": 348.078
+  },
+  {
+    "word": "in",
+    "start": 348.078,
+    "end": 348.2
+  },
+  {
+    "word": "custody",
+    "start": 348.2,
+    "end": 348.626
+  },
+  {
+    "word": "without",
+    "start": 348.626,
+    "end": 349.051
+  },
+  {
+    "word": "ever",
+    "start": 349.051,
+    "end": 349.294
+  },
+  {
+    "word": "explaining",
+    "start": 349.294,
+    "end": 349.902
+  },
+  {
+    "word": "it.",
+    "start": 349.902,
+    "end": 350.328
+  },
+  {
+    "word": "The",
+    "start": 350.328,
+    "end": 350.51
+  },
+  {
+    "word": "facts",
+    "start": 350.51,
+    "end": 350.814
+  },
+  {
+    "word": "of",
+    "start": 350.814,
+    "end": 350.936
+  },
+  {
+    "word": "the",
+    "start": 350.936,
+    "end": 351.118
+  },
+  {
+    "word": "flight",
+    "start": 351.118,
+    "end": 351.483
+  },
+  {
+    "word": "are",
+    "start": 351.483,
+    "end": 351.666
+  },
+  {
+    "word": "few",
+    "start": 351.666,
+    "end": 351.848
+  },
+  {
+    "word": "and",
+    "start": 351.848,
+    "end": 352.03
+  },
+  {
+    "word": "firm.",
+    "start": 352.03,
+    "end": 352.578
+  },
+  {
+    "word": "The",
+    "start": 352.578,
+    "end": 352.76
+  },
+  {
+    "word": "rest",
+    "start": 352.76,
+    "end": 353.003
+  },
+  {
+    "word": "is",
+    "start": 353.003,
+    "end": 353.125
+  },
+  {
+    "word": "theory,",
+    "start": 353.125,
+    "end": 353.611
+  },
+  {
+    "word": "and",
+    "start": 353.611,
+    "end": 353.794
+  },
+  {
+    "word": "it",
+    "start": 353.794,
+    "end": 353.915
+  },
+  {
+    "word": "deserves",
+    "start": 353.915,
+    "end": 354.402
+  },
+  {
+    "word": "to",
+    "start": 354.402,
+    "end": 354.523
+  },
+  {
+    "word": "be",
+    "start": 354.523,
+    "end": 354.645
+  },
+  {
+    "word": "labeled",
+    "start": 354.645,
+    "end": 355.07
+  },
+  {
+    "word": "that",
+    "start": 355.07,
+    "end": 355.314
+  },
+  {
+    "word": "way.",
+    "start": 355.314,
+    "end": 355.8
+  }
+]

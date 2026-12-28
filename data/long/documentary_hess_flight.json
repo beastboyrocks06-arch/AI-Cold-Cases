@@ -590,7 +590,7 @@
       "media_path": "output/documentary_hess_flight/1705.jpg"
     }
   ],
-  "voiceover_generated": false,
+  "voiceover_generated": true,
   "slides_generated": true,
   "video_generated": false,
   "uploaded": false,

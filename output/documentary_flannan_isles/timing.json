@@ -1,0 +1,6127 @@
+[
+  {
+    "word": "In",
+    "start": 0,
+    "end": 0.12
+  },
+  {
+    "word": "December",
+    "start": 0.12,
+    "end": 0.6
+  },
+  {
+    "word": "nineteen",
+    "start": 0.6,
+    "end": 1.08
+  },
+  {
+    "word": "hundred,",
+    "start": 1.08,
+    "end": 1.619
+  },
+  {
+    "word": "a",
+    "start": 1.619,
+    "end": 1.739
+  },
+  {
+    "word": "relief",
+    "start": 1.739,
+    "end": 2.099
+  },
+  {
+    "word": "ship",
+    "start": 2.099,
+    "end": 2.339
+  },
+  {
+    "word": "reached",
+    "start": 2.339,
+    "end": 2.759
+  },
+  {
+    "word": "a",
+    "start": 2.759,
+    "end": 2.879
+  },
+  {
+    "word": "lonely",
+    "start": 2.879,
+    "end": 3.239
+  },
+  {
+    "word": "Scottish",
+    "start": 3.239,
+    "end": 3.719
+  },
+  {
+    "word": "lighthouse",
+    "start": 3.719,
+    "end": 4.318
+  },
+  {
+    "word": "and",
+    "start": 4.318,
+    "end": 4.498
+  },
+  {
+    "word": "found",
+    "start": 4.498,
+    "end": 4.798
+  },
+  {
+    "word": "no",
+    "start": 4.798,
+    "end": 4.918
+  },
+  {
+    "word": "one",
+    "start": 4.918,
+    "end": 5.098
+  },
+  {
+    "word": "there.",
+    "start": 5.098,
+    "end": 5.698
+  },
+  {
+    "word": "Three",
+    "start": 5.698,
+    "end": 5.998
+  },
+  {
+    "word": "keepers",
+    "start": 5.998,
+    "end": 6.418
+  },
+  {
+    "word": "had",
+    "start": 6.418,
+    "end": 6.597
+  },
+  {
+    "word": "vanished.",
+    "start": 6.597,
+    "end": 7.377
+  },
+  {
+    "word": "The",
+    "start": 7.377,
+    "end": 7.557
+  },
+  {
+    "word": "doors",
+    "start": 7.557,
+    "end": 7.857
+  },
+  {
+    "word": "were",
+    "start": 7.857,
+    "end": 8.097
+  },
+  {
+    "word": "closed.",
+    "start": 8.097,
+    "end": 8.757
+  },
+  {
+    "word": "The",
+    "start": 8.757,
+    "end": 8.937
+  },
+  {
+    "word": "lamp",
+    "start": 8.937,
+    "end": 9.177
+  },
+  {
+    "word": "had",
+    "start": 9.177,
+    "end": 9.356
+  },
+  {
+    "word": "been",
+    "start": 9.356,
+    "end": 9.596
+  },
+  {
+    "word": "tended.",
+    "start": 9.596,
+    "end": 10.256
+  },
+  {
+    "word": "And",
+    "start": 10.256,
+    "end": 10.436
+  },
+  {
+    "word": "the",
+    "start": 10.436,
+    "end": 10.616
+  },
+  {
+    "word": "island",
+    "start": 10.616,
+    "end": 10.976
+  },
+  {
+    "word": "was",
+    "start": 10.976,
+    "end": 11.156
+  },
+  {
+    "word": "silent.",
+    "start": 11.156,
+    "end": 11.816
+  },
+  {
+    "word": "Over",
+    "start": 11.816,
+    "end": 12.055
+  },
+  {
+    "word": "time,",
+    "start": 12.055,
+    "end": 12.415
+  },
+  {
+    "word": "the",
+    "start": 12.415,
+    "end": 12.595
+  },
+  {
+    "word": "story",
+    "start": 12.595,
+    "end": 12.895
+  },
+  {
+    "word": "grew.",
+    "start": 12.895,
+    "end": 13.435
+  },
+  {
+    "word": "A",
+    "start": 13.435,
+    "end": 13.555
+  },
+  {
+    "word": "half-eaten",
+    "start": 13.555,
+    "end": 14.095
+  },
+  {
+    "word": "meal,",
+    "start": 14.095,
+    "end": 14.455
+  },
+  {
+    "word": "an",
+    "start": 14.455,
+    "end": 14.574
+  },
+  {
+    "word": "overturned",
+    "start": 14.574,
+    "end": 15.174
+  },
+  {
+    "word": "chair,",
+    "start": 15.174,
+    "end": 15.594
+  },
+  {
+    "word": "a",
+    "start": 15.594,
+    "end": 15.714
+  },
+  {
+    "word": "clock",
+    "start": 15.714,
+    "end": 16.014
+  },
+  {
+    "word": "that",
+    "start": 16.014,
+    "end": 16.254
+  },
+  {
+    "word": "had",
+    "start": 16.254,
+    "end": 16.434
+  },
+  {
+    "word": "stopped.",
+    "start": 16.434,
+    "end": 17.153
+  },
+  {
+    "word": "People",
+    "start": 17.153,
+    "end": 17.513
+  },
+  {
+    "word": "still",
+    "start": 17.513,
+    "end": 17.813
+  },
+  {
+    "word": "repeat",
+    "start": 17.813,
+    "end": 18.173
+  },
+  {
+    "word": "those",
+    "start": 18.173,
+    "end": 18.473
+  },
+  {
+    "word": "details",
+    "start": 18.473,
+    "end": 18.893
+  },
+  {
+    "word": "today.",
+    "start": 18.893,
+    "end": 19.493
+  },
+  {
+    "word": "But",
+    "start": 19.493,
+    "end": 19.673
+  },
+  {
+    "word": "in",
+    "start": 19.673,
+    "end": 19.792
+  },
+  {
+    "word": "the",
+    "start": 19.792,
+    "end": 19.972
+  },
+  {
+    "word": "official",
+    "start": 19.972,
+    "end": 20.452
+  },
+  {
+    "word": "reports,",
+    "start": 20.452,
+    "end": 20.992
+  },
+  {
+    "word": "most",
+    "start": 20.992,
+    "end": 21.232
+  },
+  {
+    "word": "of",
+    "start": 21.232,
+    "end": 21.352
+  },
+  {
+    "word": "them",
+    "start": 21.352,
+    "end": 21.592
+  },
+  {
+    "word": "are",
+    "start": 21.592,
+    "end": 21.772
+  },
+  {
+    "word": "missing.",
+    "start": 21.772,
+    "end": 22.491
+  },
+  {
+    "word": "This",
+    "start": 22.491,
+    "end": 22.731
+  },
+  {
+    "word": "film",
+    "start": 22.731,
+    "end": 22.971
+  },
+  {
+    "word": "follows",
+    "start": 22.971,
+    "end": 23.391
+  },
+  {
+    "word": "the",
+    "start": 23.391,
+    "end": 23.571
+  },
+  {
+    "word": "records:",
+    "start": 23.571,
+    "end": 24.111
+  },
+  {
+    "word": "what",
+    "start": 24.111,
+    "end": 24.351
+  },
+  {
+    "word": "the",
+    "start": 24.351,
+    "end": 24.531
+  },
+  {
+    "word": "Northern",
+    "start": 24.531,
+    "end": 25.011
+  },
+  {
+    "word": "Lighthouse",
+    "start": 25.011,
+    "end": 25.61
+  },
+  {
+    "word": "Board's",
+    "start": 25.61,
+    "end": 25.97
+  },
+  {
+    "word": "superintendent",
+    "start": 25.97,
+    "end": 26.81
+  },
+  {
+    "word": "actually",
+    "start": 26.81,
+    "end": 27.29
+  },
+  {
+    "word": "found,",
+    "start": 27.29,
+    "end": 27.709
+  },
+  {
+    "word": "and",
+    "start": 27.709,
+    "end": 27.889
+  },
+  {
+    "word": "what",
+    "start": 27.889,
+    "end": 28.129
+  },
+  {
+    "word": "the",
+    "start": 28.129,
+    "end": 28.309
+  },
+  {
+    "word": "evidence",
+    "start": 28.309,
+    "end": 28.789
+  },
+  {
+    "word": "says",
+    "start": 28.789,
+    "end": 29.029
+  },
+  {
+    "word": "happened",
+    "start": 29.029,
+    "end": 29.509
+  },
+  {
+    "word": "to",
+    "start": 29.509,
+    "end": 29.629
+  },
+  {
+    "word": "keepers",
+    "start": 29.629,
+    "end": 30.049
+  },
+  {
+    "word": "James",
+    "start": 30.049,
+    "end": 30.348
+  },
+  {
+    "word": "Ducat,",
+    "start": 30.348,
+    "end": 30.768
+  },
+  {
+    "word": "Thomas",
+    "start": 30.768,
+    "end": 31.128
+  },
+  {
+    "word": "Marshall",
+    "start": 31.128,
+    "end": 31.608
+  },
+  {
+    "word": "and",
+    "start": 31.608,
+    "end": 31.788
+  },
+  {
+    "word": "Donald",
+    "start": 31.788,
+    "end": 32.148
+  },
+  {
+    "word": "MacArthur.",
+    "start": 32.148,
+    "end": 32.987
+  },
+  {
+    "word": "The",
+    "start": 32.987,
+    "end": 33.167
+  },
+  {
+    "word": "Flannan",
+    "start": 33.167,
+    "end": 33.587
+  },
+  {
+    "word": "Isles",
+    "start": 33.587,
+    "end": 33.887
+  },
+  {
+    "word": "are",
+    "start": 33.887,
+    "end": 34.067
+  },
+  {
+    "word": "a",
+    "start": 34.067,
+    "end": 34.187
+  },
+  {
+    "word": "small",
+    "start": 34.187,
+    "end": 34.487
+  },
+  {
+    "word": "group",
+    "start": 34.487,
+    "end": 34.787
+  },
+  {
+    "word": "of",
+    "start": 34.787,
+    "end": 34.907
+  },
+  {
+    "word": "rocky",
+    "start": 34.907,
+    "end": 35.207
+  },
+  {
+    "word": "islands",
+    "start": 35.207,
+    "end": 35.626
+  },
+  {
+    "word": "about",
+    "start": 35.626,
+    "end": 35.926
+  },
+  {
+    "word": "twenty",
+    "start": 35.926,
+    "end": 36.286
+  },
+  {
+    "word": "miles",
+    "start": 36.286,
+    "end": 36.586
+  },
+  {
+    "word": "west",
+    "start": 36.586,
+    "end": 36.826
+  },
+  {
+    "word": "of",
+    "start": 36.826,
+    "end": 36.946
+  },
+  {
+    "word": "the",
+    "start": 36.946,
+    "end": 37.126
+  },
+  {
+    "word": "Isle",
+    "start": 37.126,
+    "end": 37.366
+  },
+  {
+    "word": "of",
+    "start": 37.366,
+    "end": 37.486
+  },
+  {
+    "word": "Lewis,",
+    "start": 37.486,
+    "end": 37.906
+  },
+  {
+    "word": "in",
+    "start": 37.906,
+    "end": 38.026
+  },
+  {
+    "word": "Scotland's",
+    "start": 38.026,
+    "end": 38.565
+  },
+  {
+    "word": "Outer",
+    "start": 38.565,
+    "end": 38.865
+  },
+  {
+    "word": "Hebrides.",
+    "start": 38.865,
+    "end": 39.645
+  },
+  {
+    "word": "The",
+    "start": 39.645,
+    "end": 39.825
+  },
+  {
+    "word": "largest,",
+    "start": 39.825,
+    "end": 40.365
+  },
+  {
+    "word": "Eilean",
+    "start": 40.365,
+    "end": 40.725
+  },
+  {
+    "word": "Mor,",
+    "start": 40.725,
+    "end": 41.024
+  },
+  {
+    "word": "is",
+    "start": 41.024,
+    "end": 41.144
+  },
+  {
+    "word": "a",
+    "start": 41.144,
+    "end": 41.264
+  },
+  {
+    "word": "few",
+    "start": 41.264,
+    "end": 41.444
+  },
+  {
+    "word": "acres",
+    "start": 41.444,
+    "end": 41.744
+  },
+  {
+    "word": "of",
+    "start": 41.744,
+    "end": 41.864
+  },
+  {
+    "word": "grass",
+    "start": 41.864,
+    "end": 42.164
+  },
+  {
+    "word": "above",
+    "start": 42.164,
+    "end": 42.464
+  },
+  {
+    "word": "steep",
+    "start": 42.464,
+    "end": 42.764
+  },
+  {
+    "word": "cliffs.",
+    "start": 42.764,
+    "end": 43.424
+  },
+  {
+    "word": "The",
+    "start": 43.424,
+    "end": 43.603
+  },
+  {
+    "word": "lighthouse",
+    "start": 43.603,
+    "end": 44.203
+  },
+  {
+    "word": "there",
+    "start": 44.203,
+    "end": 44.503
+  },
+  {
+    "word": "was",
+    "start": 44.503,
+    "end": 44.683
+  },
+  {
+    "word": "lit",
+    "start": 44.683,
+    "end": 44.863
+  },
+  {
+    "word": "for",
+    "start": 44.863,
+    "end": 45.043
+  },
+  {
+    "word": "the",
+    "start": 45.043,
+    "end": 45.223
+  },
+  {
+    "word": "first",
+    "start": 45.223,
+    "end": 45.523
+  },
+  {
+    "word": "time",
+    "start": 45.523,
+    "end": 45.763
+  },
+  {
+    "word": "in",
+    "start": 45.763,
+    "end": 45.883
+  },
+  {
+    "word": "December",
+    "start": 45.883,
+    "end": 46.362
+  },
+  {
+    "word": "eighteen",
+    "start": 46.362,
+    "end": 46.842
+  },
+  {
+    "word": "ninety-nine,",
+    "start": 46.842,
+    "end": 47.562
+  },
+  {
+    "word": "to",
+    "start": 47.562,
+    "end": 47.682
+  },
+  {
+    "word": "guide",
+    "start": 47.682,
+    "end": 47.982
+  },
+  {
+    "word": "ships",
+    "start": 47.982,
+    "end": 48.282
+  },
+  {
+    "word": "around",
+    "start": 48.282,
+    "end": 48.642
+  },
+  {
+    "word": "some",
+    "start": 48.642,
+    "end": 48.881
+  },
+  {
+    "word": "of",
+    "start": 48.881,
+    "end": 49.001
+  },
+  {
+    "word": "the",
+    "start": 49.001,
+    "end": 49.181
+  },
+  {
+    "word": "most",
+    "start": 49.181,
+    "end": 49.421
+  },
+  {
+    "word": "exposed",
+    "start": 49.421,
+    "end": 49.841
+  },
+  {
+    "word": "waters",
+    "start": 49.841,
+    "end": 50.201
+  },
+  {
+    "word": "in",
+    "start": 50.201,
+    "end": 50.321
+  },
+  {
+    "word": "Britain.",
+    "start": 50.321,
+    "end": 51.041
+  },
+  {
+    "word": "It",
+    "start": 51.041,
+    "end": 51.161
+  },
+  {
+    "word": "was",
+    "start": 51.161,
+    "end": 51.341
+  },
+  {
+    "word": "built",
+    "start": 51.341,
+    "end": 51.64
+  },
+  {
+    "word": "and",
+    "start": 51.64,
+    "end": 51.82
+  },
+  {
+    "word": "run",
+    "start": 51.82,
+    "end": 52.0
+  },
+  {
+    "word": "by",
+    "start": 52.0,
+    "end": 52.12
+  },
+  {
+    "word": "the",
+    "start": 52.12,
+    "end": 52.3
+  },
+  {
+    "word": "Northern",
+    "start": 52.3,
+    "end": 52.78
+  },
+  {
+    "word": "Lighthouse",
+    "start": 52.78,
+    "end": 53.38
+  },
+  {
+    "word": "Board.",
+    "start": 53.38,
+    "end": 53.98
+  },
+  {
+    "word": "Four",
+    "start": 53.98,
+    "end": 54.219
+  },
+  {
+    "word": "men",
+    "start": 54.219,
+    "end": 54.399
+  },
+  {
+    "word": "were",
+    "start": 54.399,
+    "end": 54.639
+  },
+  {
+    "word": "assigned",
+    "start": 54.639,
+    "end": 55.119
+  },
+  {
+    "word": "to",
+    "start": 55.119,
+    "end": 55.239
+  },
+  {
+    "word": "the",
+    "start": 55.239,
+    "end": 55.419
+  },
+  {
+    "word": "station,",
+    "start": 55.419,
+    "end": 55.959
+  },
+  {
+    "word": "but",
+    "start": 55.959,
+    "end": 56.139
+  },
+  {
+    "word": "only",
+    "start": 56.139,
+    "end": 56.379
+  },
+  {
+    "word": "three",
+    "start": 56.379,
+    "end": 56.678
+  },
+  {
+    "word": "were",
+    "start": 56.678,
+    "end": 56.918
+  },
+  {
+    "word": "on",
+    "start": 56.918,
+    "end": 57.038
+  },
+  {
+    "word": "the",
+    "start": 57.038,
+    "end": 57.218
+  },
+  {
+    "word": "island",
+    "start": 57.218,
+    "end": 57.578
+  },
+  {
+    "word": "at",
+    "start": 57.578,
+    "end": 57.698
+  },
+  {
+    "word": "a",
+    "start": 57.698,
+    "end": 57.818
+  },
+  {
+    "word": "time",
+    "start": 57.818,
+    "end": 58.058
+  },
+  {
+    "word": "while",
+    "start": 58.058,
+    "end": 58.358
+  },
+  {
+    "word": "the",
+    "start": 58.358,
+    "end": 58.538
+  },
+  {
+    "word": "fourth",
+    "start": 58.538,
+    "end": 58.898
+  },
+  {
+    "word": "rested",
+    "start": 58.898,
+    "end": 59.257
+  },
+  {
+    "word": "ashore.",
+    "start": 59.257,
+    "end": 59.917
+  },
+  {
+    "word": "In",
+    "start": 59.917,
+    "end": 60.037
+  },
+  {
+    "word": "December",
+    "start": 60.037,
+    "end": 60.517
+  },
+  {
+    "word": "nineteen",
+    "start": 60.517,
+    "end": 60.997
+  },
+  {
+    "word": "hundred,",
+    "start": 60.997,
+    "end": 61.537
+  },
+  {
+    "word": "the",
+    "start": 61.537,
+    "end": 61.717
+  },
+  {
+    "word": "men",
+    "start": 61.717,
+    "end": 61.896
+  },
+  {
+    "word": "on",
+    "start": 61.896,
+    "end": 62.016
+  },
+  {
+    "word": "duty",
+    "start": 62.016,
+    "end": 62.256
+  },
+  {
+    "word": "were",
+    "start": 62.256,
+    "end": 62.496
+  },
+  {
+    "word": "James",
+    "start": 62.496,
+    "end": 62.796
+  },
+  {
+    "word": "Ducat,",
+    "start": 62.796,
+    "end": 63.216
+  },
+  {
+    "word": "Thomas",
+    "start": 63.216,
+    "end": 63.576
+  },
+  {
+    "word": "Marshall",
+    "start": 63.576,
+    "end": 64.056
+  },
+  {
+    "word": "and",
+    "start": 64.056,
+    "end": 64.236
+  },
+  {
+    "word": "Donald",
+    "start": 64.236,
+    "end": 64.595
+  },
+  {
+    "word": "MacArthur.",
+    "start": 64.595,
+    "end": 65.435
+  },
+  {
+    "word": "Their",
+    "start": 65.435,
+    "end": 65.735
+  },
+  {
+    "word": "days",
+    "start": 65.735,
+    "end": 65.975
+  },
+  {
+    "word": "followed",
+    "start": 65.975,
+    "end": 66.455
+  },
+  {
+    "word": "a",
+    "start": 66.455,
+    "end": 66.575
+  },
+  {
+    "word": "routine",
+    "start": 66.575,
+    "end": 66.995
+  },
+  {
+    "word": "of",
+    "start": 66.995,
+    "end": 67.115
+  },
+  {
+    "word": "trimming",
+    "start": 67.115,
+    "end": 67.594
+  },
+  {
+    "word": "the",
+    "start": 67.594,
+    "end": 67.774
+  },
+  {
+    "word": "lamp,",
+    "start": 67.774,
+    "end": 68.134
+  },
+  {
+    "word": "watching",
+    "start": 68.134,
+    "end": 68.614
+  },
+  {
+    "word": "the",
+    "start": 68.614,
+    "end": 68.794
+  },
+  {
+    "word": "sea,",
+    "start": 68.794,
+    "end": 69.094
+  },
+  {
+    "word": "and",
+    "start": 69.094,
+    "end": 69.274
+  },
+  {
+    "word": "recording",
+    "start": 69.274,
+    "end": 69.813
+  },
+  {
+    "word": "each",
+    "start": 69.813,
+    "end": 70.053
+  },
+  {
+    "word": "day",
+    "start": 70.053,
+    "end": 70.233
+  },
+  {
+    "word": "in",
+    "start": 70.233,
+    "end": 70.353
+  },
+  {
+    "word": "a",
+    "start": 70.353,
+    "end": 70.473
+  },
+  {
+    "word": "station",
+    "start": 70.473,
+    "end": 70.893
+  },
+  {
+    "word": "log.",
+    "start": 70.893,
+    "end": 71.373
+  },
+  {
+    "word": "The",
+    "start": 71.373,
+    "end": 71.553
+  },
+  {
+    "word": "last",
+    "start": 71.553,
+    "end": 71.793
+  },
+  {
+    "word": "entries",
+    "start": 71.793,
+    "end": 72.213
+  },
+  {
+    "word": "in",
+    "start": 72.213,
+    "end": 72.333
+  },
+  {
+    "word": "that",
+    "start": 72.333,
+    "end": 72.572
+  },
+  {
+    "word": "log",
+    "start": 72.572,
+    "end": 72.752
+  },
+  {
+    "word": "are",
+    "start": 72.752,
+    "end": 72.932
+  },
+  {
+    "word": "among",
+    "start": 72.932,
+    "end": 73.232
+  },
+  {
+    "word": "the",
+    "start": 73.232,
+    "end": 73.412
+  },
+  {
+    "word": "final",
+    "start": 73.412,
+    "end": 73.712
+  },
+  {
+    "word": "traces",
+    "start": 73.712,
+    "end": 74.072
+  },
+  {
+    "word": "the",
+    "start": 74.072,
+    "end": 74.252
+  },
+  {
+    "word": "three",
+    "start": 74.252,
+    "end": 74.552
+  },
+  {
+    "word": "men",
+    "start": 74.552,
+    "end": 74.732
+  },
+  {
+    "word": "left.",
+    "start": 74.732,
+    "end": 75.271
+  },
+  {
+    "word": "On",
+    "start": 75.271,
+    "end": 75.391
+  },
+  {
+    "word": "the",
+    "start": 75.391,
+    "end": 75.571
+  },
+  {
+    "word": "fifteenth",
+    "start": 75.571,
+    "end": 76.111
+  },
+  {
+    "word": "of",
+    "start": 76.111,
+    "end": 76.231
+  },
+  {
+    "word": "December,",
+    "start": 76.231,
+    "end": 76.831
+  },
+  {
+    "word": "the",
+    "start": 76.831,
+    "end": 77.011
+  },
+  {
+    "word": "captain",
+    "start": 77.011,
+    "end": 77.431
+  },
+  {
+    "word": "of",
+    "start": 77.431,
+    "end": 77.551
+  },
+  {
+    "word": "a",
+    "start": 77.551,
+    "end": 77.671
+  },
+  {
+    "word": "steamer",
+    "start": 77.671,
+    "end": 78.09
+  },
+  {
+    "word": "called",
+    "start": 78.09,
+    "end": 78.45
+  },
+  {
+    "word": "the",
+    "start": 78.45,
+    "end": 78.63
+  },
+  {
+    "word": "Archtor",
+    "start": 78.63,
+    "end": 79.05
+  },
+  {
+    "word": "passed",
+    "start": 79.05,
+    "end": 79.41
+  },
+  {
+    "word": "the",
+    "start": 79.41,
+    "end": 79.59
+  },
+  {
+    "word": "Flannans",
+    "start": 79.59,
+    "end": 80.07
+  },
+  {
+    "word": "after",
+    "start": 80.07,
+    "end": 80.369
+  },
+  {
+    "word": "dark",
+    "start": 80.369,
+    "end": 80.609
+  },
+  {
+    "word": "and",
+    "start": 80.609,
+    "end": 80.789
+  },
+  {
+    "word": "noticed",
+    "start": 80.789,
+    "end": 81.209
+  },
+  {
+    "word": "that",
+    "start": 81.209,
+    "end": 81.449
+  },
+  {
+    "word": "the",
+    "start": 81.449,
+    "end": 81.629
+  },
+  {
+    "word": "lighthouse",
+    "start": 81.629,
+    "end": 82.229
+  },
+  {
+    "word": "was",
+    "start": 82.229,
+    "end": 82.409
+  },
+  {
+    "word": "not",
+    "start": 82.409,
+    "end": 82.589
+  },
+  {
+    "word": "shining.",
+    "start": 82.589,
+    "end": 83.308
+  },
+  {
+    "word": "When",
+    "start": 83.308,
+    "end": 83.548
+  },
+  {
+    "word": "he",
+    "start": 83.548,
+    "end": 83.668
+  },
+  {
+    "word": "reached",
+    "start": 83.668,
+    "end": 84.088
+  },
+  {
+    "word": "port,",
+    "start": 84.088,
+    "end": 84.448
+  },
+  {
+    "word": "he",
+    "start": 84.448,
+    "end": 84.568
+  },
+  {
+    "word": "reported",
+    "start": 84.568,
+    "end": 85.048
+  },
+  {
+    "word": "it.",
+    "start": 85.048,
+    "end": 85.468
+  },
+  {
+    "word": "The",
+    "start": 85.468,
+    "end": 85.647
+  },
+  {
+    "word": "relief",
+    "start": 85.647,
+    "end": 86.007
+  },
+  {
+    "word": "ship",
+    "start": 86.007,
+    "end": 86.247
+  },
+  {
+    "word": "Hesperus",
+    "start": 86.247,
+    "end": 86.727
+  },
+  {
+    "word": "was",
+    "start": 86.727,
+    "end": 86.907
+  },
+  {
+    "word": "due,",
+    "start": 86.907,
+    "end": 87.207
+  },
+  {
+    "word": "but",
+    "start": 87.207,
+    "end": 87.387
+  },
+  {
+    "word": "heavy",
+    "start": 87.387,
+    "end": 87.687
+  },
+  {
+    "word": "weather",
+    "start": 87.687,
+    "end": 88.107
+  },
+  {
+    "word": "delayed",
+    "start": 88.107,
+    "end": 88.526
+  },
+  {
+    "word": "it.",
+    "start": 88.526,
+    "end": 88.946
+  },
+  {
+    "word": "It",
+    "start": 88.946,
+    "end": 89.066
+  },
+  {
+    "word": "did",
+    "start": 89.066,
+    "end": 89.246
+  },
+  {
+    "word": "not",
+    "start": 89.246,
+    "end": 89.426
+  },
+  {
+    "word": "reach",
+    "start": 89.426,
+    "end": 89.726
+  },
+  {
+    "word": "the",
+    "start": 89.726,
+    "end": 89.906
+  },
+  {
+    "word": "island",
+    "start": 89.906,
+    "end": 90.266
+  },
+  {
+    "word": "until",
+    "start": 90.266,
+    "end": 90.566
+  },
+  {
+    "word": "the",
+    "start": 90.566,
+    "end": 90.746
+  },
+  {
+    "word": "twenty-sixth,",
+    "start": 90.746,
+    "end": 91.525
+  },
+  {
+    "word": "eleven",
+    "start": 91.525,
+    "end": 91.885
+  },
+  {
+    "word": "days",
+    "start": 91.885,
+    "end": 92.125
+  },
+  {
+    "word": "later,",
+    "start": 92.125,
+    "end": 92.545
+  },
+  {
+    "word": "with",
+    "start": 92.545,
+    "end": 92.785
+  },
+  {
+    "word": "the",
+    "start": 92.785,
+    "end": 92.965
+  },
+  {
+    "word": "relief",
+    "start": 92.965,
+    "end": 93.325
+  },
+  {
+    "word": "keeper,",
+    "start": 93.325,
+    "end": 93.804
+  },
+  {
+    "word": "Joseph",
+    "start": 93.804,
+    "end": 94.164
+  },
+  {
+    "word": "Moore,",
+    "start": 94.164,
+    "end": 94.584
+  },
+  {
+    "word": "aboard.",
+    "start": 94.584,
+    "end": 95.244
+  },
+  {
+    "word": "No",
+    "start": 95.244,
+    "end": 95.364
+  },
+  {
+    "word": "one",
+    "start": 95.364,
+    "end": 95.544
+  },
+  {
+    "word": "came",
+    "start": 95.544,
+    "end": 95.784
+  },
+  {
+    "word": "to",
+    "start": 95.784,
+    "end": 95.904
+  },
+  {
+    "word": "meet",
+    "start": 95.904,
+    "end": 96.143
+  },
+  {
+    "word": "the",
+    "start": 96.143,
+    "end": 96.323
+  },
+  {
+    "word": "boat.",
+    "start": 96.323,
+    "end": 96.863
+  },
+  {
+    "word": "Moore",
+    "start": 96.863,
+    "end": 97.163
+  },
+  {
+    "word": "climbed",
+    "start": 97.163,
+    "end": 97.583
+  },
+  {
+    "word": "to",
+    "start": 97.583,
+    "end": 97.703
+  },
+  {
+    "word": "the",
+    "start": 97.703,
+    "end": 97.883
+  },
+  {
+    "word": "station",
+    "start": 97.883,
+    "end": 98.303
+  },
+  {
+    "word": "alone.",
+    "start": 98.303,
+    "end": 98.902
+  },
+  {
+    "word": "The",
+    "start": 98.902,
+    "end": 99.082
+  },
+  {
+    "word": "gate",
+    "start": 99.082,
+    "end": 99.322
+  },
+  {
+    "word": "and",
+    "start": 99.322,
+    "end": 99.502
+  },
+  {
+    "word": "the",
+    "start": 99.502,
+    "end": 99.682
+  },
+  {
+    "word": "main",
+    "start": 99.682,
+    "end": 99.922
+  },
+  {
+    "word": "door",
+    "start": 99.922,
+    "end": 100.162
+  },
+  {
+    "word": "were",
+    "start": 100.162,
+    "end": 100.402
+  },
+  {
+    "word": "closed,",
+    "start": 100.402,
+    "end": 100.882
+  },
+  {
+    "word": "the",
+    "start": 100.882,
+    "end": 101.062
+  },
+  {
+    "word": "beds",
+    "start": 101.062,
+    "end": 101.302
+  },
+  {
+    "word": "were",
+    "start": 101.302,
+    "end": 101.541
+  },
+  {
+    "word": "unmade,",
+    "start": 101.541,
+    "end": 102.021
+  },
+  {
+    "word": "and",
+    "start": 102.021,
+    "end": 102.201
+  },
+  {
+    "word": "there",
+    "start": 102.201,
+    "end": 102.501
+  },
+  {
+    "word": "was",
+    "start": 102.501,
+    "end": 102.681
+  },
+  {
+    "word": "no",
+    "start": 102.681,
+    "end": 102.801
+  },
+  {
+    "word": "sign",
+    "start": 102.801,
+    "end": 103.041
+  },
+  {
+    "word": "of",
+    "start": 103.041,
+    "end": 103.161
+  },
+  {
+    "word": "the",
+    "start": 103.161,
+    "end": 103.341
+  },
+  {
+    "word": "keepers.",
+    "start": 103.341,
+    "end": 104.06
+  },
+  {
+    "word": "A",
+    "start": 104.06,
+    "end": 104.18
+  },
+  {
+    "word": "telegram",
+    "start": 104.18,
+    "end": 104.66
+  },
+  {
+    "word": "soon",
+    "start": 104.66,
+    "end": 104.9
+  },
+  {
+    "word": "reached",
+    "start": 104.9,
+    "end": 105.32
+  },
+  {
+    "word": "the",
+    "start": 105.32,
+    "end": 105.5
+  },
+  {
+    "word": "Northern",
+    "start": 105.5,
+    "end": 105.98
+  },
+  {
+    "word": "Lighthouse",
+    "start": 105.98,
+    "end": 106.58
+  },
+  {
+    "word": "Board",
+    "start": 106.58,
+    "end": 106.879
+  },
+  {
+    "word": "in",
+    "start": 106.879,
+    "end": 106.999
+  },
+  {
+    "word": "Edinburgh:",
+    "start": 106.999,
+    "end": 107.659
+  },
+  {
+    "word": "a",
+    "start": 107.659,
+    "end": 107.779
+  },
+  {
+    "word": "dreadful",
+    "start": 107.779,
+    "end": 108.259
+  },
+  {
+    "word": "accident",
+    "start": 108.259,
+    "end": 108.739
+  },
+  {
+    "word": "had",
+    "start": 108.739,
+    "end": 108.919
+  },
+  {
+    "word": "happened",
+    "start": 108.919,
+    "end": 109.398
+  },
+  {
+    "word": "at",
+    "start": 109.398,
+    "end": 109.518
+  },
+  {
+    "word": "the",
+    "start": 109.518,
+    "end": 109.698
+  },
+  {
+    "word": "Flannans,",
+    "start": 109.698,
+    "end": 110.298
+  },
+  {
+    "word": "and",
+    "start": 110.298,
+    "end": 110.478
+  },
+  {
+    "word": "the",
+    "start": 110.478,
+    "end": 110.658
+  },
+  {
+    "word": "three",
+    "start": 110.658,
+    "end": 110.958
+  },
+  {
+    "word": "keepers",
+    "start": 110.958,
+    "end": 111.378
+  },
+  {
+    "word": "had",
+    "start": 111.378,
+    "end": 111.558
+  },
+  {
+    "word": "disappeared",
+    "start": 111.558,
+    "end": 112.217
+  },
+  {
+    "word": "from",
+    "start": 112.217,
+    "end": 112.457
+  },
+  {
+    "word": "the",
+    "start": 112.457,
+    "end": 112.637
+  },
+  {
+    "word": "island",
+    "start": 112.637,
+    "end": 112.997
+  },
+  {
+    "word": "entirely.",
+    "start": 112.997,
+    "end": 113.777
+  },
+  {
+    "word": "Robert",
+    "start": 113.777,
+    "end": 114.137
+  },
+  {
+    "word": "Muirhead,",
+    "start": 114.137,
+    "end": 114.736
+  },
+  {
+    "word": "a",
+    "start": 114.736,
+    "end": 114.856
+  },
+  {
+    "word": "superintendent",
+    "start": 114.856,
+    "end": 115.696
+  },
+  {
+    "word": "of",
+    "start": 115.696,
+    "end": 115.816
+  },
+  {
+    "word": "the",
+    "start": 115.816,
+    "end": 115.996
+  },
+  {
+    "word": "Board,",
+    "start": 115.996,
+    "end": 116.416
+  },
+  {
+    "word": "arrived",
+    "start": 116.416,
+    "end": 116.836
+  },
+  {
+    "word": "days",
+    "start": 116.836,
+    "end": 117.076
+  },
+  {
+    "word": "later",
+    "start": 117.076,
+    "end": 117.375
+  },
+  {
+    "word": "to",
+    "start": 117.375,
+    "end": 117.495
+  },
+  {
+    "word": "examine",
+    "start": 117.495,
+    "end": 117.915
+  },
+  {
+    "word": "the",
+    "start": 117.915,
+    "end": 118.095
+  },
+  {
+    "word": "station.",
+    "start": 118.095,
+    "end": 118.815
+  },
+  {
+    "word": "He",
+    "start": 118.815,
+    "end": 118.935
+  },
+  {
+    "word": "reportedly",
+    "start": 118.935,
+    "end": 119.535
+  },
+  {
+    "word": "found",
+    "start": 119.535,
+    "end": 119.834
+  },
+  {
+    "word": "that",
+    "start": 119.834,
+    "end": 120.074
+  },
+  {
+    "word": "the",
+    "start": 120.074,
+    "end": 120.254
+  },
+  {
+    "word": "lamp",
+    "start": 120.254,
+    "end": 120.494
+  },
+  {
+    "word": "had",
+    "start": 120.494,
+    "end": 120.674
+  },
+  {
+    "word": "been",
+    "start": 120.674,
+    "end": 120.914
+  },
+  {
+    "word": "cleaned",
+    "start": 120.914,
+    "end": 121.334
+  },
+  {
+    "word": "and",
+    "start": 121.334,
+    "end": 121.514
+  },
+  {
+    "word": "filled,",
+    "start": 121.514,
+    "end": 121.994
+  },
+  {
+    "word": "and",
+    "start": 121.994,
+    "end": 122.174
+  },
+  {
+    "word": "that",
+    "start": 122.174,
+    "end": 122.414
+  },
+  {
+    "word": "the",
+    "start": 122.414,
+    "end": 122.593
+  },
+  {
+    "word": "kitchen",
+    "start": 122.593,
+    "end": 123.013
+  },
+  {
+    "word": "utensils",
+    "start": 123.013,
+    "end": 123.493
+  },
+  {
+    "word": "were",
+    "start": 123.493,
+    "end": 123.733
+  },
+  {
+    "word": "clean.",
+    "start": 123.733,
+    "end": 124.333
+  },
+  {
+    "word": "Of",
+    "start": 124.333,
+    "end": 124.453
+  },
+  {
+    "word": "the",
+    "start": 124.453,
+    "end": 124.633
+  },
+  {
+    "word": "three",
+    "start": 124.633,
+    "end": 124.933
+  },
+  {
+    "word": "men's",
+    "start": 124.933,
+    "end": 125.172
+  },
+  {
+    "word": "oilskin",
+    "start": 125.172,
+    "end": 125.592
+  },
+  {
+    "word": "coats,",
+    "start": 125.592,
+    "end": 126.012
+  },
+  {
+    "word": "two",
+    "start": 126.012,
+    "end": 126.192
+  },
+  {
+    "word": "were",
+    "start": 126.192,
+    "end": 126.432
+  },
+  {
+    "word": "missing,",
+    "start": 126.432,
+    "end": 126.972
+  },
+  {
+    "word": "and",
+    "start": 126.972,
+    "end": 127.152
+  },
+  {
+    "word": "one",
+    "start": 127.152,
+    "end": 127.332
+  },
+  {
+    "word": "remained",
+    "start": 127.332,
+    "end": 127.811
+  },
+  {
+    "word": "on",
+    "start": 127.811,
+    "end": 127.931
+  },
+  {
+    "word": "its",
+    "start": 127.931,
+    "end": 128.111
+  },
+  {
+    "word": "hook.",
+    "start": 128.111,
+    "end": 128.651
+  },
+  {
+    "word": "That",
+    "start": 128.651,
+    "end": 128.891
+  },
+  {
+    "word": "suggested",
+    "start": 128.891,
+    "end": 129.431
+  },
+  {
+    "word": "two",
+    "start": 129.431,
+    "end": 129.611
+  },
+  {
+    "word": "keepers",
+    "start": 129.611,
+    "end": 130.031
+  },
+  {
+    "word": "had",
+    "start": 130.031,
+    "end": 130.211
+  },
+  {
+    "word": "gone",
+    "start": 130.211,
+    "end": 130.45
+  },
+  {
+    "word": "out",
+    "start": 130.45,
+    "end": 130.63
+  },
+  {
+    "word": "in",
+    "start": 130.63,
+    "end": 130.75
+  },
+  {
+    "word": "foul",
+    "start": 130.75,
+    "end": 130.99
+  },
+  {
+    "word": "weather,",
+    "start": 130.99,
+    "end": 131.53
+  },
+  {
+    "word": "and",
+    "start": 131.53,
+    "end": 131.71
+  },
+  {
+    "word": "one",
+    "start": 131.71,
+    "end": 131.89
+  },
+  {
+    "word": "had",
+    "start": 131.89,
+    "end": 132.07
+  },
+  {
+    "word": "gone",
+    "start": 132.07,
+    "end": 132.31
+  },
+  {
+    "word": "out",
+    "start": 132.31,
+    "end": 132.49
+  },
+  {
+    "word": "without",
+    "start": 132.49,
+    "end": 132.91
+  },
+  {
+    "word": "his",
+    "start": 132.91,
+    "end": 133.089
+  },
+  {
+    "word": "coat.",
+    "start": 133.089,
+    "end": 133.629
+  },
+  {
+    "word": "The",
+    "start": 133.629,
+    "end": 133.809
+  },
+  {
+    "word": "last",
+    "start": 133.809,
+    "end": 134.049
+  },
+  {
+    "word": "written",
+    "start": 134.049,
+    "end": 134.469
+  },
+  {
+    "word": "records",
+    "start": 134.469,
+    "end": 134.889
+  },
+  {
+    "word": "are",
+    "start": 134.889,
+    "end": 135.069
+  },
+  {
+    "word": "dated",
+    "start": 135.069,
+    "end": 135.369
+  },
+  {
+    "word": "mid-December,",
+    "start": 135.369,
+    "end": 136.148
+  },
+  {
+    "word": "showing",
+    "start": 136.148,
+    "end": 136.568
+  },
+  {
+    "word": "the",
+    "start": 136.568,
+    "end": 136.748
+  },
+  {
+    "word": "routine",
+    "start": 136.748,
+    "end": 137.168
+  },
+  {
+    "word": "of",
+    "start": 137.168,
+    "end": 137.288
+  },
+  {
+    "word": "any",
+    "start": 137.288,
+    "end": 137.468
+  },
+  {
+    "word": "other",
+    "start": 137.468,
+    "end": 137.768
+  },
+  {
+    "word": "day.",
+    "start": 137.768,
+    "end": 138.247
+  },
+  {
+    "word": "After",
+    "start": 138.247,
+    "end": 138.547
+  },
+  {
+    "word": "those",
+    "start": 138.547,
+    "end": 138.847
+  },
+  {
+    "word": "entries,",
+    "start": 138.847,
+    "end": 139.387
+  },
+  {
+    "word": "the",
+    "start": 139.387,
+    "end": 139.567
+  },
+  {
+    "word": "station",
+    "start": 139.567,
+    "end": 139.987
+  },
+  {
+    "word": "falls",
+    "start": 139.987,
+    "end": 140.287
+  },
+  {
+    "word": "silent,",
+    "start": 140.287,
+    "end": 140.767
+  },
+  {
+    "word": "and",
+    "start": 140.767,
+    "end": 140.946
+  },
+  {
+    "word": "the",
+    "start": 140.946,
+    "end": 141.126
+  },
+  {
+    "word": "keepers",
+    "start": 141.126,
+    "end": 141.546
+  },
+  {
+    "word": "are",
+    "start": 141.546,
+    "end": 141.726
+  },
+  {
+    "word": "never",
+    "start": 141.726,
+    "end": 142.026
+  },
+  {
+    "word": "seen",
+    "start": 142.026,
+    "end": 142.266
+  },
+  {
+    "word": "again.",
+    "start": 142.266,
+    "end": 142.866
+  },
+  {
+    "word": "Muirhead",
+    "start": 142.866,
+    "end": 143.346
+  },
+  {
+    "word": "walked",
+    "start": 143.346,
+    "end": 143.705
+  },
+  {
+    "word": "the",
+    "start": 143.705,
+    "end": 143.885
+  },
+  {
+    "word": "island.",
+    "start": 143.885,
+    "end": 144.545
+  },
+  {
+    "word": "At",
+    "start": 144.545,
+    "end": 144.665
+  },
+  {
+    "word": "the",
+    "start": 144.665,
+    "end": 144.845
+  },
+  {
+    "word": "west",
+    "start": 144.845,
+    "end": 145.085
+  },
+  {
+    "word": "landing,",
+    "start": 145.085,
+    "end": 145.625
+  },
+  {
+    "word": "a",
+    "start": 145.625,
+    "end": 145.745
+  },
+  {
+    "word": "steep",
+    "start": 145.745,
+    "end": 146.045
+  },
+  {
+    "word": "ledge",
+    "start": 146.045,
+    "end": 146.344
+  },
+  {
+    "word": "where",
+    "start": 146.344,
+    "end": 146.644
+  },
+  {
+    "word": "supplies",
+    "start": 146.644,
+    "end": 147.124
+  },
+  {
+    "word": "were",
+    "start": 147.124,
+    "end": 147.364
+  },
+  {
+    "word": "hauled",
+    "start": 147.364,
+    "end": 147.724
+  },
+  {
+    "word": "up",
+    "start": 147.724,
+    "end": 147.844
+  },
+  {
+    "word": "from",
+    "start": 147.844,
+    "end": 148.084
+  },
+  {
+    "word": "boats,",
+    "start": 148.084,
+    "end": 148.504
+  },
+  {
+    "word": "he",
+    "start": 148.504,
+    "end": 148.624
+  },
+  {
+    "word": "found",
+    "start": 148.624,
+    "end": 148.923
+  },
+  {
+    "word": "damage",
+    "start": 148.923,
+    "end": 149.283
+  },
+  {
+    "word": "that",
+    "start": 149.283,
+    "end": 149.523
+  },
+  {
+    "word": "could",
+    "start": 149.523,
+    "end": 149.823
+  },
+  {
+    "word": "not",
+    "start": 149.823,
+    "end": 150.003
+  },
+  {
+    "word": "be",
+    "start": 150.003,
+    "end": 150.123
+  },
+  {
+    "word": "missed:",
+    "start": 150.123,
+    "end": 150.603
+  },
+  {
+    "word": "ropes",
+    "start": 150.603,
+    "end": 150.903
+  },
+  {
+    "word": "scattered",
+    "start": 150.903,
+    "end": 151.442
+  },
+  {
+    "word": "across",
+    "start": 151.442,
+    "end": 151.802
+  },
+  {
+    "word": "the",
+    "start": 151.802,
+    "end": 151.982
+  },
+  {
+    "word": "rocks,",
+    "start": 151.982,
+    "end": 152.402
+  },
+  {
+    "word": "a",
+    "start": 152.402,
+    "end": 152.522
+  },
+  {
+    "word": "storage",
+    "start": 152.522,
+    "end": 152.942
+  },
+  {
+    "word": "box",
+    "start": 152.942,
+    "end": 153.122
+  },
+  {
+    "word": "broken",
+    "start": 153.122,
+    "end": 153.482
+  },
+  {
+    "word": "open,",
+    "start": 153.482,
+    "end": 153.842
+  },
+  {
+    "word": "and",
+    "start": 153.842,
+    "end": 154.022
+  },
+  {
+    "word": "iron",
+    "start": 154.022,
+    "end": 154.261
+  },
+  {
+    "word": "railings",
+    "start": 154.261,
+    "end": 154.741
+  },
+  {
+    "word": "bent.",
+    "start": 154.741,
+    "end": 155.281
+  },
+  {
+    "word": "Some",
+    "start": 155.281,
+    "end": 155.521
+  },
+  {
+    "word": "of",
+    "start": 155.521,
+    "end": 155.641
+  },
+  {
+    "word": "the",
+    "start": 155.641,
+    "end": 155.821
+  },
+  {
+    "word": "damage",
+    "start": 155.821,
+    "end": 156.181
+  },
+  {
+    "word": "lay",
+    "start": 156.181,
+    "end": 156.361
+  },
+  {
+    "word": "well",
+    "start": 156.361,
+    "end": 156.601
+  },
+  {
+    "word": "over",
+    "start": 156.601,
+    "end": 156.84
+  },
+  {
+    "word": "one",
+    "start": 156.84,
+    "end": 157.02
+  },
+  {
+    "word": "hundred",
+    "start": 157.02,
+    "end": 157.44
+  },
+  {
+    "word": "feet",
+    "start": 157.44,
+    "end": 157.68
+  },
+  {
+    "word": "above",
+    "start": 157.68,
+    "end": 157.98
+  },
+  {
+    "word": "the",
+    "start": 157.98,
+    "end": 158.16
+  },
+  {
+    "word": "sea.",
+    "start": 158.16,
+    "end": 158.64
+  },
+  {
+    "word": "A",
+    "start": 158.64,
+    "end": 158.76
+  },
+  {
+    "word": "heavy",
+    "start": 158.76,
+    "end": 159.06
+  },
+  {
+    "word": "rock",
+    "start": 159.06,
+    "end": 159.3
+  },
+  {
+    "word": "had",
+    "start": 159.3,
+    "end": 159.479
+  },
+  {
+    "word": "been",
+    "start": 159.479,
+    "end": 159.719
+  },
+  {
+    "word": "shifted.",
+    "start": 159.719,
+    "end": 160.439
+  },
+  {
+    "word": "Something",
+    "start": 160.439,
+    "end": 160.979
+  },
+  {
+    "word": "very",
+    "start": 160.979,
+    "end": 161.219
+  },
+  {
+    "word": "large",
+    "start": 161.219,
+    "end": 161.519
+  },
+  {
+    "word": "and",
+    "start": 161.519,
+    "end": 161.699
+  },
+  {
+    "word": "very",
+    "start": 161.699,
+    "end": 161.939
+  },
+  {
+    "word": "powerful",
+    "start": 161.939,
+    "end": 162.418
+  },
+  {
+    "word": "had",
+    "start": 162.418,
+    "end": 162.598
+  },
+  {
+    "word": "struck",
+    "start": 162.598,
+    "end": 162.958
+  },
+  {
+    "word": "that",
+    "start": 162.958,
+    "end": 163.198
+  },
+  {
+    "word": "side",
+    "start": 163.198,
+    "end": 163.438
+  },
+  {
+    "word": "of",
+    "start": 163.438,
+    "end": 163.558
+  },
+  {
+    "word": "the",
+    "start": 163.558,
+    "end": 163.738
+  },
+  {
+    "word": "island.",
+    "start": 163.738,
+    "end": 164.398
+  },
+  {
+    "word": "From",
+    "start": 164.398,
+    "end": 164.637
+  },
+  {
+    "word": "that",
+    "start": 164.637,
+    "end": 164.877
+  },
+  {
+    "word": "evidence,",
+    "start": 164.877,
+    "end": 165.477
+  },
+  {
+    "word": "Muirhead",
+    "start": 165.477,
+    "end": 165.957
+  },
+  {
+    "word": "reached",
+    "start": 165.957,
+    "end": 166.377
+  },
+  {
+    "word": "a",
+    "start": 166.377,
+    "end": 166.497
+  },
+  {
+    "word": "conclusion.",
+    "start": 166.497,
+    "end": 167.396
+  },
+  {
+    "word": "On",
+    "start": 167.396,
+    "end": 167.516
+  },
+  {
+    "word": "the",
+    "start": 167.516,
+    "end": 167.696
+  },
+  {
+    "word": "afternoon",
+    "start": 167.696,
+    "end": 168.236
+  },
+  {
+    "word": "of",
+    "start": 168.236,
+    "end": 168.356
+  },
+  {
+    "word": "the",
+    "start": 168.356,
+    "end": 168.536
+  },
+  {
+    "word": "fifteenth,",
+    "start": 168.536,
+    "end": 169.196
+  },
+  {
+    "word": "he",
+    "start": 169.196,
+    "end": 169.316
+  },
+  {
+    "word": "believed,",
+    "start": 169.316,
+    "end": 169.915
+  },
+  {
+    "word": "two",
+    "start": 169.915,
+    "end": 170.095
+  },
+  {
+    "word": "keepers",
+    "start": 170.095,
+    "end": 170.515
+  },
+  {
+    "word": "went",
+    "start": 170.515,
+    "end": 170.755
+  },
+  {
+    "word": "down",
+    "start": 170.755,
+    "end": 170.995
+  },
+  {
+    "word": "to",
+    "start": 170.995,
+    "end": 171.115
+  },
+  {
+    "word": "secure",
+    "start": 171.115,
+    "end": 171.475
+  },
+  {
+    "word": "equipment",
+    "start": 171.475,
+    "end": 172.015
+  },
+  {
+    "word": "at",
+    "start": 172.015,
+    "end": 172.135
+  },
+  {
+    "word": "the",
+    "start": 172.135,
+    "end": 172.315
+  },
+  {
+    "word": "west",
+    "start": 172.315,
+    "end": 172.554
+  },
+  {
+    "word": "landing,",
+    "start": 172.554,
+    "end": 173.094
+  },
+  {
+    "word": "and",
+    "start": 173.094,
+    "end": 173.274
+  },
+  {
+    "word": "a",
+    "start": 173.274,
+    "end": 173.394
+  },
+  {
+    "word": "huge",
+    "start": 173.394,
+    "end": 173.634
+  },
+  {
+    "word": "wave",
+    "start": 173.634,
+    "end": 173.874
+  },
+  {
+    "word": "swept",
+    "start": 173.874,
+    "end": 174.174
+  },
+  {
+    "word": "them",
+    "start": 174.174,
+    "end": 174.414
+  },
+  {
+    "word": "away.",
+    "start": 174.414,
+    "end": 174.954
+  },
+  {
+    "word": "The",
+    "start": 174.954,
+    "end": 175.133
+  },
+  {
+    "word": "third",
+    "start": 175.133,
+    "end": 175.433
+  },
+  {
+    "word": "followed",
+    "start": 175.433,
+    "end": 175.913
+  },
+  {
+    "word": "to",
+    "start": 175.913,
+    "end": 176.033
+  },
+  {
+    "word": "help,",
+    "start": 176.033,
+    "end": 176.393
+  },
+  {
+    "word": "and",
+    "start": 176.393,
+    "end": 176.573
+  },
+  {
+    "word": "was",
+    "start": 176.573,
+    "end": 176.753
+  },
+  {
+    "word": "lost",
+    "start": 176.753,
+    "end": 176.993
+  },
+  {
+    "word": "too.",
+    "start": 176.993,
+    "end": 177.473
+  },
+  {
+    "word": "The",
+    "start": 177.473,
+    "end": 177.653
+  },
+  {
+    "word": "Board",
+    "start": 177.653,
+    "end": 177.952
+  },
+  {
+    "word": "accepted",
+    "start": 177.952,
+    "end": 178.432
+  },
+  {
+    "word": "this",
+    "start": 178.432,
+    "end": 178.672
+  },
+  {
+    "word": "account.",
+    "start": 178.672,
+    "end": 179.392
+  },
+  {
+    "word": "It",
+    "start": 179.392,
+    "end": 179.512
+  },
+  {
+    "word": "was",
+    "start": 179.512,
+    "end": 179.692
+  },
+  {
+    "word": "an",
+    "start": 179.692,
+    "end": 179.812
+  },
+  {
+    "word": "informed",
+    "start": 179.812,
+    "end": 180.292
+  },
+  {
+    "word": "judgment",
+    "start": 180.292,
+    "end": 180.771
+  },
+  {
+    "word": "from",
+    "start": 180.771,
+    "end": 181.011
+  },
+  {
+    "word": "a",
+    "start": 181.011,
+    "end": 181.131
+  },
+  {
+    "word": "man",
+    "start": 181.131,
+    "end": 181.311
+  },
+  {
+    "word": "who",
+    "start": 181.311,
+    "end": 181.491
+  },
+  {
+    "word": "had",
+    "start": 181.491,
+    "end": 181.671
+  },
+  {
+    "word": "seen",
+    "start": 181.671,
+    "end": 181.911
+  },
+  {
+    "word": "the",
+    "start": 181.911,
+    "end": 182.091
+  },
+  {
+    "word": "island,",
+    "start": 182.091,
+    "end": 182.571
+  },
+  {
+    "word": "not",
+    "start": 182.571,
+    "end": 182.751
+  },
+  {
+    "word": "a",
+    "start": 182.751,
+    "end": 182.871
+  },
+  {
+    "word": "proof,",
+    "start": 182.871,
+    "end": 183.29
+  },
+  {
+    "word": "and",
+    "start": 183.29,
+    "end": 183.47
+  },
+  {
+    "word": "it",
+    "start": 183.47,
+    "end": 183.59
+  },
+  {
+    "word": "rested",
+    "start": 183.59,
+    "end": 183.95
+  },
+  {
+    "word": "on",
+    "start": 183.95,
+    "end": 184.07
+  },
+  {
+    "word": "physical",
+    "start": 184.07,
+    "end": 184.55
+  },
+  {
+    "word": "evidence",
+    "start": 184.55,
+    "end": 185.03
+  },
+  {
+    "word": "rather",
+    "start": 185.03,
+    "end": 185.39
+  },
+  {
+    "word": "than",
+    "start": 185.39,
+    "end": 185.63
+  },
+  {
+    "word": "eyewitnesses.",
+    "start": 185.63,
+    "end": 186.649
+  },
+  {
+    "word": "No",
+    "start": 186.649,
+    "end": 186.769
+  },
+  {
+    "word": "one",
+    "start": 186.769,
+    "end": 186.949
+  },
+  {
+    "word": "saw",
+    "start": 186.949,
+    "end": 187.129
+  },
+  {
+    "word": "what",
+    "start": 187.129,
+    "end": 187.369
+  },
+  {
+    "word": "happened.",
+    "start": 187.369,
+    "end": 188.149
+  },
+  {
+    "word": "New",
+    "start": 188.149,
+    "end": 188.328
+  },
+  {
+    "word": "keepers",
+    "start": 188.328,
+    "end": 188.748
+  },
+  {
+    "word": "were",
+    "start": 188.748,
+    "end": 188.988
+  },
+  {
+    "word": "sent,",
+    "start": 188.988,
+    "end": 189.348
+  },
+  {
+    "word": "and",
+    "start": 189.348,
+    "end": 189.528
+  },
+  {
+    "word": "the",
+    "start": 189.528,
+    "end": 189.708
+  },
+  {
+    "word": "light",
+    "start": 189.708,
+    "end": 190.008
+  },
+  {
+    "word": "was",
+    "start": 190.008,
+    "end": 190.188
+  },
+  {
+    "word": "relit",
+    "start": 190.188,
+    "end": 190.488
+  },
+  {
+    "word": "within",
+    "start": 190.488,
+    "end": 190.848
+  },
+  {
+    "word": "days.",
+    "start": 190.848,
+    "end": 191.387
+  },
+  {
+    "word": "But",
+    "start": 191.387,
+    "end": 191.567
+  },
+  {
+    "word": "in",
+    "start": 191.567,
+    "end": 191.687
+  },
+  {
+    "word": "the",
+    "start": 191.687,
+    "end": 191.867
+  },
+  {
+    "word": "years",
+    "start": 191.867,
+    "end": 192.167
+  },
+  {
+    "word": "that",
+    "start": 192.167,
+    "end": 192.407
+  },
+  {
+    "word": "followed,",
+    "start": 192.407,
+    "end": 193.007
+  },
+  {
+    "word": "the",
+    "start": 193.007,
+    "end": 193.187
+  },
+  {
+    "word": "Flannan",
+    "start": 193.187,
+    "end": 193.606
+  },
+  {
+    "word": "Isles",
+    "start": 193.606,
+    "end": 193.906
+  },
+  {
+    "word": "became",
+    "start": 193.906,
+    "end": 194.266
+  },
+  {
+    "word": "a",
+    "start": 194.266,
+    "end": 194.386
+  },
+  {
+    "word": "place",
+    "start": 194.386,
+    "end": 194.686
+  },
+  {
+    "word": "of",
+    "start": 194.686,
+    "end": 194.806
+  },
+  {
+    "word": "rumor,",
+    "start": 194.806,
+    "end": 195.226
+  },
+  {
+    "word": "and",
+    "start": 195.226,
+    "end": 195.406
+  },
+  {
+    "word": "the",
+    "start": 195.406,
+    "end": 195.586
+  },
+  {
+    "word": "rumors",
+    "start": 195.586,
+    "end": 195.946
+  },
+  {
+    "word": "grew",
+    "start": 195.946,
+    "end": 196.185
+  },
+  {
+    "word": "far",
+    "start": 196.185,
+    "end": 196.365
+  },
+  {
+    "word": "beyond",
+    "start": 196.365,
+    "end": 196.725
+  },
+  {
+    "word": "the",
+    "start": 196.725,
+    "end": 196.905
+  },
+  {
+    "word": "records.",
+    "start": 196.905,
+    "end": 197.625
+  },
+  {
+    "word": "The",
+    "start": 197.625,
+    "end": 197.805
+  },
+  {
+    "word": "first",
+    "start": 197.805,
+    "end": 198.105
+  },
+  {
+    "word": "evidence",
+    "start": 198.105,
+    "end": 198.585
+  },
+  {
+    "word": "is",
+    "start": 198.585,
+    "end": 198.705
+  },
+  {
+    "word": "the",
+    "start": 198.705,
+    "end": 198.884
+  },
+  {
+    "word": "physical",
+    "start": 198.884,
+    "end": 199.364
+  },
+  {
+    "word": "damage.",
+    "start": 199.364,
+    "end": 200.024
+  },
+  {
+    "word": "Bent",
+    "start": 200.024,
+    "end": 200.264
+  },
+  {
+    "word": "railings,",
+    "start": 200.264,
+    "end": 200.864
+  },
+  {
+    "word": "a",
+    "start": 200.864,
+    "end": 200.984
+  },
+  {
+    "word": "broken",
+    "start": 200.984,
+    "end": 201.344
+  },
+  {
+    "word": "box",
+    "start": 201.344,
+    "end": 201.523
+  },
+  {
+    "word": "and",
+    "start": 201.523,
+    "end": 201.703
+  },
+  {
+    "word": "a",
+    "start": 201.703,
+    "end": 201.823
+  },
+  {
+    "word": "moved",
+    "start": 201.823,
+    "end": 202.123
+  },
+  {
+    "word": "rock",
+    "start": 202.123,
+    "end": 202.363
+  },
+  {
+    "word": "at",
+    "start": 202.363,
+    "end": 202.483
+  },
+  {
+    "word": "the",
+    "start": 202.483,
+    "end": 202.663
+  },
+  {
+    "word": "west",
+    "start": 202.663,
+    "end": 202.903
+  },
+  {
+    "word": "landing",
+    "start": 202.903,
+    "end": 203.323
+  },
+  {
+    "word": "show",
+    "start": 203.323,
+    "end": 203.563
+  },
+  {
+    "word": "that",
+    "start": 203.563,
+    "end": 203.803
+  },
+  {
+    "word": "a",
+    "start": 203.803,
+    "end": 203.923
+  },
+  {
+    "word": "powerful",
+    "start": 203.923,
+    "end": 204.402
+  },
+  {
+    "word": "wave",
+    "start": 204.402,
+    "end": 204.642
+  },
+  {
+    "word": "struck",
+    "start": 204.642,
+    "end": 205.002
+  },
+  {
+    "word": "there,",
+    "start": 205.002,
+    "end": 205.422
+  },
+  {
+    "word": "but",
+    "start": 205.422,
+    "end": 205.602
+  },
+  {
+    "word": "they",
+    "start": 205.602,
+    "end": 205.842
+  },
+  {
+    "word": "cannot",
+    "start": 205.842,
+    "end": 206.202
+  },
+  {
+    "word": "prove",
+    "start": 206.202,
+    "end": 206.502
+  },
+  {
+    "word": "that",
+    "start": 206.502,
+    "end": 206.741
+  },
+  {
+    "word": "it",
+    "start": 206.741,
+    "end": 206.861
+  },
+  {
+    "word": "took",
+    "start": 206.861,
+    "end": 207.101
+  },
+  {
+    "word": "the",
+    "start": 207.101,
+    "end": 207.281
+  },
+  {
+    "word": "men.",
+    "start": 207.281,
+    "end": 207.761
+  },
+  {
+    "word": "The",
+    "start": 207.761,
+    "end": 207.941
+  },
+  {
+    "word": "second",
+    "start": 207.941,
+    "end": 208.301
+  },
+  {
+    "word": "is",
+    "start": 208.301,
+    "end": 208.421
+  },
+  {
+    "word": "the",
+    "start": 208.421,
+    "end": 208.601
+  },
+  {
+    "word": "oilskins.",
+    "start": 208.601,
+    "end": 209.38
+  },
+  {
+    "word": "Two",
+    "start": 209.38,
+    "end": 209.56
+  },
+  {
+    "word": "coats",
+    "start": 209.56,
+    "end": 209.86
+  },
+  {
+    "word": "were",
+    "start": 209.86,
+    "end": 210.1
+  },
+  {
+    "word": "missing,",
+    "start": 210.1,
+    "end": 210.64
+  },
+  {
+    "word": "and",
+    "start": 210.64,
+    "end": 210.82
+  },
+  {
+    "word": "one",
+    "start": 210.82,
+    "end": 211.0
+  },
+  {
+    "word": "remained.",
+    "start": 211.0,
+    "end": 211.78
+  },
+  {
+    "word": "That",
+    "start": 211.78,
+    "end": 212.019
+  },
+  {
+    "word": "fits",
+    "start": 212.019,
+    "end": 212.259
+  },
+  {
+    "word": "men",
+    "start": 212.259,
+    "end": 212.439
+  },
+  {
+    "word": "leaving",
+    "start": 212.439,
+    "end": 212.859
+  },
+  {
+    "word": "in",
+    "start": 212.859,
+    "end": 212.979
+  },
+  {
+    "word": "rough",
+    "start": 212.979,
+    "end": 213.279
+  },
+  {
+    "word": "weather,",
+    "start": 213.279,
+    "end": 213.819
+  },
+  {
+    "word": "one",
+    "start": 213.819,
+    "end": 213.999
+  },
+  {
+    "word": "of",
+    "start": 213.999,
+    "end": 214.119
+  },
+  {
+    "word": "them",
+    "start": 214.119,
+    "end": 214.359
+  },
+  {
+    "word": "in",
+    "start": 214.359,
+    "end": 214.479
+  },
+  {
+    "word": "haste.",
+    "start": 214.479,
+    "end": 215.078
+  },
+  {
+    "word": "It",
+    "start": 215.078,
+    "end": 215.198
+  },
+  {
+    "word": "does",
+    "start": 215.198,
+    "end": 215.438
+  },
+  {
+    "word": "not",
+    "start": 215.438,
+    "end": 215.618
+  },
+  {
+    "word": "show",
+    "start": 215.618,
+    "end": 215.858
+  },
+  {
+    "word": "why",
+    "start": 215.858,
+    "end": 216.038
+  },
+  {
+    "word": "they",
+    "start": 216.038,
+    "end": 216.278
+  },
+  {
+    "word": "went",
+    "start": 216.278,
+    "end": 216.518
+  },
+  {
+    "word": "out.",
+    "start": 216.518,
+    "end": 216.998
+  },
+  {
+    "word": "Third,",
+    "start": 216.998,
+    "end": 217.417
+  },
+  {
+    "word": "the",
+    "start": 217.417,
+    "end": 217.597
+  },
+  {
+    "word": "station",
+    "start": 217.597,
+    "end": 218.017
+  },
+  {
+    "word": "itself.",
+    "start": 218.017,
+    "end": 218.677
+  },
+  {
+    "word": "The",
+    "start": 218.677,
+    "end": 218.857
+  },
+  {
+    "word": "lamp",
+    "start": 218.857,
+    "end": 219.097
+  },
+  {
+    "word": "was",
+    "start": 219.097,
+    "end": 219.277
+  },
+  {
+    "word": "ready,",
+    "start": 219.277,
+    "end": 219.697
+  },
+  {
+    "word": "the",
+    "start": 219.697,
+    "end": 219.876
+  },
+  {
+    "word": "kitchen",
+    "start": 219.876,
+    "end": 220.296
+  },
+  {
+    "word": "was",
+    "start": 220.296,
+    "end": 220.476
+  },
+  {
+    "word": "in",
+    "start": 220.476,
+    "end": 220.596
+  },
+  {
+    "word": "order,",
+    "start": 220.596,
+    "end": 221.016
+  },
+  {
+    "word": "and",
+    "start": 221.016,
+    "end": 221.196
+  },
+  {
+    "word": "the",
+    "start": 221.196,
+    "end": 221.376
+  },
+  {
+    "word": "door",
+    "start": 221.376,
+    "end": 221.616
+  },
+  {
+    "word": "was",
+    "start": 221.616,
+    "end": 221.796
+  },
+  {
+    "word": "shut.",
+    "start": 221.796,
+    "end": 222.336
+  },
+  {
+    "word": "There",
+    "start": 222.336,
+    "end": 222.635
+  },
+  {
+    "word": "was",
+    "start": 222.635,
+    "end": 222.815
+  },
+  {
+    "word": "no",
+    "start": 222.815,
+    "end": 222.935
+  },
+  {
+    "word": "sign",
+    "start": 222.935,
+    "end": 223.175
+  },
+  {
+    "word": "of",
+    "start": 223.175,
+    "end": 223.295
+  },
+  {
+    "word": "a",
+    "start": 223.295,
+    "end": 223.415
+  },
+  {
+    "word": "fight,",
+    "start": 223.415,
+    "end": 223.835
+  },
+  {
+    "word": "a",
+    "start": 223.835,
+    "end": 223.955
+  },
+  {
+    "word": "fire",
+    "start": 223.955,
+    "end": 224.195
+  },
+  {
+    "word": "or",
+    "start": 224.195,
+    "end": 224.315
+  },
+  {
+    "word": "a",
+    "start": 224.315,
+    "end": 224.435
+  },
+  {
+    "word": "struggle.",
+    "start": 224.435,
+    "end": 225.214
+  },
+  {
+    "word": "Fourth,",
+    "start": 225.214,
+    "end": 225.694
+  },
+  {
+    "word": "what",
+    "start": 225.694,
+    "end": 225.934
+  },
+  {
+    "word": "the",
+    "start": 225.934,
+    "end": 226.114
+  },
+  {
+    "word": "reports",
+    "start": 226.114,
+    "end": 226.534
+  },
+  {
+    "word": "leave",
+    "start": 226.534,
+    "end": 226.834
+  },
+  {
+    "word": "out.",
+    "start": 226.834,
+    "end": 227.314
+  },
+  {
+    "word": "They",
+    "start": 227.314,
+    "end": 227.554
+  },
+  {
+    "word": "do",
+    "start": 227.554,
+    "end": 227.674
+  },
+  {
+    "word": "not",
+    "start": 227.674,
+    "end": 227.853
+  },
+  {
+    "word": "mention",
+    "start": 227.853,
+    "end": 228.273
+  },
+  {
+    "word": "a",
+    "start": 228.273,
+    "end": 228.393
+  },
+  {
+    "word": "half-eaten",
+    "start": 228.393,
+    "end": 228.933
+  },
+  {
+    "word": "meal,",
+    "start": 228.933,
+    "end": 229.293
+  },
+  {
+    "word": "an",
+    "start": 229.293,
+    "end": 229.413
+  },
+  {
+    "word": "overturned",
+    "start": 229.413,
+    "end": 230.013
+  },
+  {
+    "word": "chair",
+    "start": 230.013,
+    "end": 230.313
+  },
+  {
+    "word": "or",
+    "start": 230.313,
+    "end": 230.432
+  },
+  {
+    "word": "a",
+    "start": 230.432,
+    "end": 230.552
+  },
+  {
+    "word": "stopped",
+    "start": 230.552,
+    "end": 230.972
+  },
+  {
+    "word": "clock.",
+    "start": 230.972,
+    "end": 231.572
+  },
+  {
+    "word": "Those",
+    "start": 231.572,
+    "end": 231.872
+  },
+  {
+    "word": "details,",
+    "start": 231.872,
+    "end": 232.412
+  },
+  {
+    "word": "now",
+    "start": 232.412,
+    "end": 232.592
+  },
+  {
+    "word": "repeated",
+    "start": 232.592,
+    "end": 233.071
+  },
+  {
+    "word": "everywhere,",
+    "start": 233.071,
+    "end": 233.791
+  },
+  {
+    "word": "appear",
+    "start": 233.791,
+    "end": 234.151
+  },
+  {
+    "word": "in",
+    "start": 234.151,
+    "end": 234.271
+  },
+  {
+    "word": "later",
+    "start": 234.271,
+    "end": 234.571
+  },
+  {
+    "word": "retellings,",
+    "start": 234.571,
+    "end": 235.291
+  },
+  {
+    "word": "including",
+    "start": 235.291,
+    "end": 235.83
+  },
+  {
+    "word": "a",
+    "start": 235.83,
+    "end": 235.95
+  },
+  {
+    "word": "famous",
+    "start": 235.95,
+    "end": 236.31
+  },
+  {
+    "word": "poem",
+    "start": 236.31,
+    "end": 236.55
+  },
+  {
+    "word": "from",
+    "start": 236.55,
+    "end": 236.79
+  },
+  {
+    "word": "nineteen",
+    "start": 236.79,
+    "end": 237.27
+  },
+  {
+    "word": "twelve.",
+    "start": 237.27,
+    "end": 237.93
+  },
+  {
+    "word": "Fifth,",
+    "start": 237.93,
+    "end": 238.349
+  },
+  {
+    "word": "the",
+    "start": 238.349,
+    "end": 238.529
+  },
+  {
+    "word": "weather.",
+    "start": 238.529,
+    "end": 239.249
+  },
+  {
+    "word": "Reports",
+    "start": 239.249,
+    "end": 239.669
+  },
+  {
+    "word": "from",
+    "start": 239.669,
+    "end": 239.909
+  },
+  {
+    "word": "the",
+    "start": 239.909,
+    "end": 240.089
+  },
+  {
+    "word": "region",
+    "start": 240.089,
+    "end": 240.449
+  },
+  {
+    "word": "describe",
+    "start": 240.449,
+    "end": 240.929
+  },
+  {
+    "word": "heavy",
+    "start": 240.929,
+    "end": 241.228
+  },
+  {
+    "word": "storms",
+    "start": 241.228,
+    "end": 241.588
+  },
+  {
+    "word": "around",
+    "start": 241.588,
+    "end": 241.948
+  },
+  {
+    "word": "that",
+    "start": 241.948,
+    "end": 242.188
+  },
+  {
+    "word": "time.",
+    "start": 242.188,
+    "end": 242.728
+  },
+  {
+    "word": "That",
+    "start": 242.728,
+    "end": 242.968
+  },
+  {
+    "word": "makes",
+    "start": 242.968,
+    "end": 243.268
+  },
+  {
+    "word": "a",
+    "start": 243.268,
+    "end": 243.388
+  },
+  {
+    "word": "sudden,",
+    "start": 243.388,
+    "end": 243.867
+  },
+  {
+    "word": "massive",
+    "start": 243.867,
+    "end": 244.287
+  },
+  {
+    "word": "wave",
+    "start": 244.287,
+    "end": 244.527
+  },
+  {
+    "word": "a",
+    "start": 244.527,
+    "end": 244.647
+  },
+  {
+    "word": "realistic",
+    "start": 244.647,
+    "end": 245.187
+  },
+  {
+    "word": "danger,",
+    "start": 245.187,
+    "end": 245.667
+  },
+  {
+    "word": "although",
+    "start": 245.667,
+    "end": 246.147
+  },
+  {
+    "word": "the",
+    "start": 246.147,
+    "end": 246.326
+  },
+  {
+    "word": "exact",
+    "start": 246.326,
+    "end": 246.626
+  },
+  {
+    "word": "hour",
+    "start": 246.626,
+    "end": 246.866
+  },
+  {
+    "word": "cannot",
+    "start": 246.866,
+    "end": 247.226
+  },
+  {
+    "word": "be",
+    "start": 247.226,
+    "end": 247.346
+  },
+  {
+    "word": "pinned",
+    "start": 247.346,
+    "end": 247.706
+  },
+  {
+    "word": "down.",
+    "start": 247.706,
+    "end": 248.246
+  },
+  {
+    "word": "Finally,",
+    "start": 248.246,
+    "end": 248.786
+  },
+  {
+    "word": "the",
+    "start": 248.786,
+    "end": 248.965
+  },
+  {
+    "word": "absence",
+    "start": 248.965,
+    "end": 249.385
+  },
+  {
+    "word": "of",
+    "start": 249.385,
+    "end": 249.505
+  },
+  {
+    "word": "any",
+    "start": 249.505,
+    "end": 249.685
+  },
+  {
+    "word": "witness.",
+    "start": 249.685,
+    "end": 250.405
+  },
+  {
+    "word": "No",
+    "start": 250.405,
+    "end": 250.525
+  },
+  {
+    "word": "keeper's",
+    "start": 250.525,
+    "end": 250.945
+  },
+  {
+    "word": "body",
+    "start": 250.945,
+    "end": 251.185
+  },
+  {
+    "word": "was",
+    "start": 251.185,
+    "end": 251.365
+  },
+  {
+    "word": "ever",
+    "start": 251.365,
+    "end": 251.604
+  },
+  {
+    "word": "found,",
+    "start": 251.604,
+    "end": 252.024
+  },
+  {
+    "word": "and",
+    "start": 252.024,
+    "end": 252.204
+  },
+  {
+    "word": "there",
+    "start": 252.204,
+    "end": 252.504
+  },
+  {
+    "word": "was",
+    "start": 252.504,
+    "end": 252.684
+  },
+  {
+    "word": "no",
+    "start": 252.684,
+    "end": 252.804
+  },
+  {
+    "word": "note",
+    "start": 252.804,
+    "end": 253.044
+  },
+  {
+    "word": "and",
+    "start": 253.044,
+    "end": 253.224
+  },
+  {
+    "word": "no",
+    "start": 253.224,
+    "end": 253.344
+  },
+  {
+    "word": "wreckage.",
+    "start": 253.344,
+    "end": 254.123
+  },
+  {
+    "word": "That",
+    "start": 254.123,
+    "end": 254.363
+  },
+  {
+    "word": "is",
+    "start": 254.363,
+    "end": 254.483
+  },
+  {
+    "word": "why",
+    "start": 254.483,
+    "end": 254.663
+  },
+  {
+    "word": "the",
+    "start": 254.663,
+    "end": 254.843
+  },
+  {
+    "word": "explanation",
+    "start": 254.843,
+    "end": 255.503
+  },
+  {
+    "word": "stays",
+    "start": 255.503,
+    "end": 255.803
+  },
+  {
+    "word": "a",
+    "start": 255.803,
+    "end": 255.923
+  },
+  {
+    "word": "reasoned",
+    "start": 255.923,
+    "end": 256.403
+  },
+  {
+    "word": "inference,",
+    "start": 256.403,
+    "end": 257.062
+  },
+  {
+    "word": "not",
+    "start": 257.062,
+    "end": 257.242
+  },
+  {
+    "word": "a",
+    "start": 257.242,
+    "end": 257.362
+  },
+  {
+    "word": "certainty.",
+    "start": 257.362,
+    "end": 258.202
+  },
+  {
+    "word": "The",
+    "start": 258.202,
+    "end": 258.382
+  },
+  {
+    "word": "best-supported",
+    "start": 258.382,
+    "end": 259.162
+  },
+  {
+    "word": "theory",
+    "start": 259.162,
+    "end": 259.521
+  },
+  {
+    "word": "is",
+    "start": 259.521,
+    "end": 259.641
+  },
+  {
+    "word": "the",
+    "start": 259.641,
+    "end": 259.821
+  },
+  {
+    "word": "one",
+    "start": 259.821,
+    "end": 260.001
+  },
+  {
+    "word": "Muirhead",
+    "start": 260.001,
+    "end": 260.481
+  },
+  {
+    "word": "reached:",
+    "start": 260.481,
+    "end": 261.021
+  },
+  {
+    "word": "a",
+    "start": 261.021,
+    "end": 261.141
+  },
+  {
+    "word": "freak",
+    "start": 261.141,
+    "end": 261.441
+  },
+  {
+    "word": "wave.",
+    "start": 261.441,
+    "end": 261.981
+  },
+  {
+    "word": "Atlantic",
+    "start": 261.981,
+    "end": 262.46
+  },
+  {
+    "word": "storms",
+    "start": 262.46,
+    "end": 262.82
+  },
+  {
+    "word": "can",
+    "start": 262.82,
+    "end": 263.0
+  },
+  {
+    "word": "produce",
+    "start": 263.0,
+    "end": 263.42
+  },
+  {
+    "word": "waves",
+    "start": 263.42,
+    "end": 263.72
+  },
+  {
+    "word": "far",
+    "start": 263.72,
+    "end": 263.9
+  },
+  {
+    "word": "larger",
+    "start": 263.9,
+    "end": 264.26
+  },
+  {
+    "word": "than",
+    "start": 264.26,
+    "end": 264.5
+  },
+  {
+    "word": "average,",
+    "start": 264.5,
+    "end": 265.039
+  },
+  {
+    "word": "and",
+    "start": 265.039,
+    "end": 265.219
+  },
+  {
+    "word": "the",
+    "start": 265.219,
+    "end": 265.399
+  },
+  {
+    "word": "west",
+    "start": 265.399,
+    "end": 265.639
+  },
+  {
+    "word": "landing",
+    "start": 265.639,
+    "end": 266.059
+  },
+  {
+    "word": "faced",
+    "start": 266.059,
+    "end": 266.359
+  },
+  {
+    "word": "the",
+    "start": 266.359,
+    "end": 266.539
+  },
+  {
+    "word": "open",
+    "start": 266.539,
+    "end": 266.779
+  },
+  {
+    "word": "ocean.",
+    "start": 266.779,
+    "end": 267.378
+  },
+  {
+    "word": "Most",
+    "start": 267.378,
+    "end": 267.618
+  },
+  {
+    "word": "researchers",
+    "start": 267.618,
+    "end": 268.278
+  },
+  {
+    "word": "consider",
+    "start": 268.278,
+    "end": 268.758
+  },
+  {
+    "word": "it",
+    "start": 268.758,
+    "end": 268.878
+  },
+  {
+    "word": "the",
+    "start": 268.878,
+    "end": 269.058
+  },
+  {
+    "word": "most",
+    "start": 269.058,
+    "end": 269.298
+  },
+  {
+    "word": "likely.",
+    "start": 269.298,
+    "end": 269.957
+  },
+  {
+    "word": "Some",
+    "start": 269.957,
+    "end": 270.197
+  },
+  {
+    "word": "have",
+    "start": 270.197,
+    "end": 270.437
+  },
+  {
+    "word": "suggested",
+    "start": 270.437,
+    "end": 270.977
+  },
+  {
+    "word": "a",
+    "start": 270.977,
+    "end": 271.097
+  },
+  {
+    "word": "variation,",
+    "start": 271.097,
+    "end": 271.757
+  },
+  {
+    "word": "in",
+    "start": 271.757,
+    "end": 271.877
+  },
+  {
+    "word": "which",
+    "start": 271.877,
+    "end": 272.177
+  },
+  {
+    "word": "the",
+    "start": 272.177,
+    "end": 272.357
+  },
+  {
+    "word": "men",
+    "start": 272.357,
+    "end": 272.536
+  },
+  {
+    "word": "were",
+    "start": 272.536,
+    "end": 272.776
+  },
+  {
+    "word": "not",
+    "start": 272.776,
+    "end": 272.956
+  },
+  {
+    "word": "hurrying",
+    "start": 272.956,
+    "end": 273.436
+  },
+  {
+    "word": "to",
+    "start": 273.436,
+    "end": 273.556
+  },
+  {
+    "word": "a",
+    "start": 273.556,
+    "end": 273.676
+  },
+  {
+    "word": "task",
+    "start": 273.676,
+    "end": 273.916
+  },
+  {
+    "word": "but",
+    "start": 273.916,
+    "end": 274.096
+  },
+  {
+    "word": "sheltering",
+    "start": 274.096,
+    "end": 274.696
+  },
+  {
+    "word": "near",
+    "start": 274.696,
+    "end": 274.936
+  },
+  {
+    "word": "the",
+    "start": 274.936,
+    "end": 275.116
+  },
+  {
+    "word": "landing",
+    "start": 275.116,
+    "end": 275.535
+  },
+  {
+    "word": "when",
+    "start": 275.535,
+    "end": 275.775
+  },
+  {
+    "word": "the",
+    "start": 275.775,
+    "end": 275.955
+  },
+  {
+    "word": "sea",
+    "start": 275.955,
+    "end": 276.135
+  },
+  {
+    "word": "rose.",
+    "start": 276.135,
+    "end": 276.675
+  },
+  {
+    "word": "In",
+    "start": 276.675,
+    "end": 276.795
+  },
+  {
+    "word": "both",
+    "start": 276.795,
+    "end": 277.035
+  },
+  {
+    "word": "versions,",
+    "start": 277.035,
+    "end": 277.635
+  },
+  {
+    "word": "the",
+    "start": 277.635,
+    "end": 277.814
+  },
+  {
+    "word": "sea",
+    "start": 277.814,
+    "end": 277.994
+  },
+  {
+    "word": "is",
+    "start": 277.994,
+    "end": 278.114
+  },
+  {
+    "word": "the",
+    "start": 278.114,
+    "end": 278.294
+  },
+  {
+    "word": "cause.",
+    "start": 278.294,
+    "end": 278.894
+  },
+  {
+    "word": "What",
+    "start": 278.894,
+    "end": 279.134
+  },
+  {
+    "word": "differs",
+    "start": 279.134,
+    "end": 279.554
+  },
+  {
+    "word": "is",
+    "start": 279.554,
+    "end": 279.674
+  },
+  {
+    "word": "why",
+    "start": 279.674,
+    "end": 279.854
+  },
+  {
+    "word": "they",
+    "start": 279.854,
+    "end": 280.094
+  },
+  {
+    "word": "were",
+    "start": 280.094,
+    "end": 280.334
+  },
+  {
+    "word": "there.",
+    "start": 280.334,
+    "end": 280.933
+  },
+  {
+    "word": "Others",
+    "start": 280.933,
+    "end": 281.293
+  },
+  {
+    "word": "proposed",
+    "start": 281.293,
+    "end": 281.773
+  },
+  {
+    "word": "that",
+    "start": 281.773,
+    "end": 282.013
+  },
+  {
+    "word": "a",
+    "start": 282.013,
+    "end": 282.133
+  },
+  {
+    "word": "keeper",
+    "start": 282.133,
+    "end": 282.493
+  },
+  {
+    "word": "lost",
+    "start": 282.493,
+    "end": 282.733
+  },
+  {
+    "word": "his",
+    "start": 282.733,
+    "end": 282.913
+  },
+  {
+    "word": "reason",
+    "start": 282.913,
+    "end": 283.272
+  },
+  {
+    "word": "and",
+    "start": 283.272,
+    "end": 283.452
+  },
+  {
+    "word": "attacked",
+    "start": 283.452,
+    "end": 283.932
+  },
+  {
+    "word": "the",
+    "start": 283.932,
+    "end": 284.112
+  },
+  {
+    "word": "others",
+    "start": 284.112,
+    "end": 284.472
+  },
+  {
+    "word": "before",
+    "start": 284.472,
+    "end": 284.832
+  },
+  {
+    "word": "leaving",
+    "start": 284.832,
+    "end": 285.252
+  },
+  {
+    "word": "the",
+    "start": 285.252,
+    "end": 285.432
+  },
+  {
+    "word": "island.",
+    "start": 285.432,
+    "end": 286.091
+  },
+  {
+    "word": "The",
+    "start": 286.091,
+    "end": 286.271
+  },
+  {
+    "word": "Board's",
+    "start": 286.271,
+    "end": 286.631
+  },
+  {
+    "word": "investigation",
+    "start": 286.631,
+    "end": 287.411
+  },
+  {
+    "word": "found",
+    "start": 287.411,
+    "end": 287.711
+  },
+  {
+    "word": "no",
+    "start": 287.711,
+    "end": 287.831
+  },
+  {
+    "word": "sign",
+    "start": 287.831,
+    "end": 288.071
+  },
+  {
+    "word": "of",
+    "start": 288.071,
+    "end": 288.191
+  },
+  {
+    "word": "a",
+    "start": 288.191,
+    "end": 288.311
+  },
+  {
+    "word": "struggle,",
+    "start": 288.311,
+    "end": 288.91
+  },
+  {
+    "word": "and",
+    "start": 288.91,
+    "end": 289.09
+  },
+  {
+    "word": "there",
+    "start": 289.09,
+    "end": 289.39
+  },
+  {
+    "word": "is",
+    "start": 289.39,
+    "end": 289.51
+  },
+  {
+    "word": "no",
+    "start": 289.51,
+    "end": 289.63
+  },
+  {
+    "word": "evidence",
+    "start": 289.63,
+    "end": 290.11
+  },
+  {
+    "word": "of",
+    "start": 290.11,
+    "end": 290.23
+  },
+  {
+    "word": "violence",
+    "start": 290.23,
+    "end": 290.71
+  },
+  {
+    "word": "at",
+    "start": 290.71,
+    "end": 290.83
+  },
+  {
+    "word": "the",
+    "start": 290.83,
+    "end": 291.009
+  },
+  {
+    "word": "station.",
+    "start": 291.009,
+    "end": 291.729
+  },
+  {
+    "word": "The",
+    "start": 291.729,
+    "end": 291.909
+  },
+  {
+    "word": "wilder",
+    "start": 291.909,
+    "end": 292.269
+  },
+  {
+    "word": "claims",
+    "start": 292.269,
+    "end": 292.629
+  },
+  {
+    "word": "came",
+    "start": 292.629,
+    "end": 292.869
+  },
+  {
+    "word": "later:",
+    "start": 292.869,
+    "end": 293.289
+  },
+  {
+    "word": "a",
+    "start": 293.289,
+    "end": 293.409
+  },
+  {
+    "word": "phantom",
+    "start": 293.409,
+    "end": 293.828
+  },
+  {
+    "word": "ship,",
+    "start": 293.828,
+    "end": 294.188
+  },
+  {
+    "word": "a",
+    "start": 294.188,
+    "end": 294.308
+  },
+  {
+    "word": "sea",
+    "start": 294.308,
+    "end": 294.488
+  },
+  {
+    "word": "monster,",
+    "start": 294.488,
+    "end": 295.028
+  },
+  {
+    "word": "a",
+    "start": 295.028,
+    "end": 295.148
+  },
+  {
+    "word": "foreign",
+    "start": 295.148,
+    "end": 295.568
+  },
+  {
+    "word": "raiding",
+    "start": 295.568,
+    "end": 295.988
+  },
+  {
+    "word": "vessel.",
+    "start": 295.988,
+    "end": 296.647
+  },
+  {
+    "word": "These",
+    "start": 296.647,
+    "end": 296.947
+  },
+  {
+    "word": "stories",
+    "start": 296.947,
+    "end": 297.367
+  },
+  {
+    "word": "appear",
+    "start": 297.367,
+    "end": 297.727
+  },
+  {
+    "word": "in",
+    "start": 297.727,
+    "end": 297.847
+  },
+  {
+    "word": "books",
+    "start": 297.847,
+    "end": 298.147
+  },
+  {
+    "word": "and",
+    "start": 298.147,
+    "end": 298.327
+  },
+  {
+    "word": "on",
+    "start": 298.327,
+    "end": 298.447
+  },
+  {
+    "word": "the",
+    "start": 298.447,
+    "end": 298.627
+  },
+  {
+    "word": "internet,",
+    "start": 298.627,
+    "end": 299.226
+  },
+  {
+    "word": "but",
+    "start": 299.226,
+    "end": 299.406
+  },
+  {
+    "word": "they",
+    "start": 299.406,
+    "end": 299.646
+  },
+  {
+    "word": "have",
+    "start": 299.646,
+    "end": 299.886
+  },
+  {
+    "word": "no",
+    "start": 299.886,
+    "end": 300.006
+  },
+  {
+    "word": "support",
+    "start": 300.006,
+    "end": 300.426
+  },
+  {
+    "word": "in",
+    "start": 300.426,
+    "end": 300.546
+  },
+  {
+    "word": "the",
+    "start": 300.546,
+    "end": 300.726
+  },
+  {
+    "word": "official",
+    "start": 300.726,
+    "end": 301.206
+  },
+  {
+    "word": "reports.",
+    "start": 301.206,
+    "end": 301.925
+  },
+  {
+    "word": "What",
+    "start": 301.925,
+    "end": 302.165
+  },
+  {
+    "word": "the",
+    "start": 302.165,
+    "end": 302.345
+  },
+  {
+    "word": "legends",
+    "start": 302.345,
+    "end": 302.765
+  },
+  {
+    "word": "do",
+    "start": 302.765,
+    "end": 302.885
+  },
+  {
+    "word": "show",
+    "start": 302.885,
+    "end": 303.125
+  },
+  {
+    "word": "is",
+    "start": 303.125,
+    "end": 303.245
+  },
+  {
+    "word": "how",
+    "start": 303.245,
+    "end": 303.425
+  },
+  {
+    "word": "a",
+    "start": 303.425,
+    "end": 303.545
+  },
+  {
+    "word": "gap",
+    "start": 303.545,
+    "end": 303.725
+  },
+  {
+    "word": "in",
+    "start": 303.725,
+    "end": 303.845
+  },
+  {
+    "word": "evidence",
+    "start": 303.845,
+    "end": 304.324
+  },
+  {
+    "word": "gets",
+    "start": 304.324,
+    "end": 304.564
+  },
+  {
+    "word": "filled.",
+    "start": 304.564,
+    "end": 305.224
+  },
+  {
+    "word": "The",
+    "start": 305.224,
+    "end": 305.404
+  },
+  {
+    "word": "Flannan",
+    "start": 305.404,
+    "end": 305.824
+  },
+  {
+    "word": "story",
+    "start": 305.824,
+    "end": 306.124
+  },
+  {
+    "word": "was",
+    "start": 306.124,
+    "end": 306.304
+  },
+  {
+    "word": "retold,",
+    "start": 306.304,
+    "end": 306.783
+  },
+  {
+    "word": "embroidered",
+    "start": 306.783,
+    "end": 307.443
+  },
+  {
+    "word": "and",
+    "start": 307.443,
+    "end": 307.623
+  },
+  {
+    "word": "printed,",
+    "start": 307.623,
+    "end": 308.163
+  },
+  {
+    "word": "until",
+    "start": 308.163,
+    "end": 308.463
+  },
+  {
+    "word": "the",
+    "start": 308.463,
+    "end": 308.643
+  },
+  {
+    "word": "invented",
+    "start": 308.643,
+    "end": 309.123
+  },
+  {
+    "word": "details",
+    "start": 309.123,
+    "end": 309.542
+  },
+  {
+    "word": "felt",
+    "start": 309.542,
+    "end": 309.782
+  },
+  {
+    "word": "older",
+    "start": 309.782,
+    "end": 310.082
+  },
+  {
+    "word": "than",
+    "start": 310.082,
+    "end": 310.322
+  },
+  {
+    "word": "the",
+    "start": 310.322,
+    "end": 310.502
+  },
+  {
+    "word": "facts.",
+    "start": 310.502,
+    "end": 311.102
+  },
+  {
+    "word": "Modern",
+    "start": 311.102,
+    "end": 311.462
+  },
+  {
+    "word": "oceanographers",
+    "start": 311.462,
+    "end": 312.301
+  },
+  {
+    "word": "record",
+    "start": 312.301,
+    "end": 312.661
+  },
+  {
+    "word": "rogue",
+    "start": 312.661,
+    "end": 312.961
+  },
+  {
+    "word": "waves",
+    "start": 312.961,
+    "end": 313.261
+  },
+  {
+    "word": "in",
+    "start": 313.261,
+    "end": 313.381
+  },
+  {
+    "word": "the",
+    "start": 313.381,
+    "end": 313.561
+  },
+  {
+    "word": "Atlantic,",
+    "start": 313.561,
+    "end": 314.161
+  },
+  {
+    "word": "and",
+    "start": 314.161,
+    "end": 314.341
+  },
+  {
+    "word": "waves",
+    "start": 314.341,
+    "end": 314.641
+  },
+  {
+    "word": "have",
+    "start": 314.641,
+    "end": 314.88
+  },
+  {
+    "word": "damaged",
+    "start": 314.88,
+    "end": 315.3
+  },
+  {
+    "word": "lighthouses",
+    "start": 315.3,
+    "end": 315.96
+  },
+  {
+    "word": "at",
+    "start": 315.96,
+    "end": 316.08
+  },
+  {
+    "word": "great",
+    "start": 316.08,
+    "end": 316.38
+  },
+  {
+    "word": "heights",
+    "start": 316.38,
+    "end": 316.8
+  },
+  {
+    "word": "around",
+    "start": 316.8,
+    "end": 317.16
+  },
+  {
+    "word": "Britain",
+    "start": 317.16,
+    "end": 317.579
+  },
+  {
+    "word": "and",
+    "start": 317.579,
+    "end": 317.759
+  },
+  {
+    "word": "Ireland.",
+    "start": 317.759,
+    "end": 318.479
+  },
+  {
+    "word": "That",
+    "start": 318.479,
+    "end": 318.719
+  },
+  {
+    "word": "gives",
+    "start": 318.719,
+    "end": 319.019
+  },
+  {
+    "word": "the",
+    "start": 319.019,
+    "end": 319.199
+  },
+  {
+    "word": "official",
+    "start": 319.199,
+    "end": 319.679
+  },
+  {
+    "word": "explanation",
+    "start": 319.679,
+    "end": 320.338
+  },
+  {
+    "word": "real-world",
+    "start": 320.338,
+    "end": 320.878
+  },
+  {
+    "word": "support.",
+    "start": 320.878,
+    "end": 321.598
+  },
+  {
+    "word": "What",
+    "start": 321.598,
+    "end": 321.838
+  },
+  {
+    "word": "is",
+    "start": 321.838,
+    "end": 321.958
+  },
+  {
+    "word": "settled:",
+    "start": 321.958,
+    "end": 322.498
+  },
+  {
+    "word": "three",
+    "start": 322.498,
+    "end": 322.797
+  },
+  {
+    "word": "keepers,",
+    "start": 322.797,
+    "end": 323.337
+  },
+  {
+    "word": "James",
+    "start": 323.337,
+    "end": 323.637
+  },
+  {
+    "word": "Ducat,",
+    "start": 323.637,
+    "end": 324.057
+  },
+  {
+    "word": "Thomas",
+    "start": 324.057,
+    "end": 324.417
+  },
+  {
+    "word": "Marshall",
+    "start": 324.417,
+    "end": 324.897
+  },
+  {
+    "word": "and",
+    "start": 324.897,
+    "end": 325.077
+  },
+  {
+    "word": "Donald",
+    "start": 325.077,
+    "end": 325.436
+  },
+  {
+    "word": "MacArthur,",
+    "start": 325.436,
+    "end": 326.096
+  },
+  {
+    "word": "vanished",
+    "start": 326.096,
+    "end": 326.576
+  },
+  {
+    "word": "from",
+    "start": 326.576,
+    "end": 326.816
+  },
+  {
+    "word": "the",
+    "start": 326.816,
+    "end": 326.996
+  },
+  {
+    "word": "Flannan",
+    "start": 326.996,
+    "end": 327.416
+  },
+  {
+    "word": "Isles",
+    "start": 327.416,
+    "end": 327.716
+  },
+  {
+    "word": "lighthouse",
+    "start": 327.716,
+    "end": 328.315
+  },
+  {
+    "word": "in",
+    "start": 328.315,
+    "end": 328.435
+  },
+  {
+    "word": "mid-December",
+    "start": 328.435,
+    "end": 329.095
+  },
+  {
+    "word": "nineteen",
+    "start": 329.095,
+    "end": 329.575
+  },
+  {
+    "word": "hundred.",
+    "start": 329.575,
+    "end": 330.295
+  },
+  {
+    "word": "The",
+    "start": 330.295,
+    "end": 330.474
+  },
+  {
+    "word": "station",
+    "start": 330.474,
+    "end": 330.894
+  },
+  {
+    "word": "was",
+    "start": 330.894,
+    "end": 331.074
+  },
+  {
+    "word": "found",
+    "start": 331.074,
+    "end": 331.374
+  },
+  {
+    "word": "in",
+    "start": 331.374,
+    "end": 331.494
+  },
+  {
+    "word": "order,",
+    "start": 331.494,
+    "end": 331.914
+  },
+  {
+    "word": "with",
+    "start": 331.914,
+    "end": 332.154
+  },
+  {
+    "word": "the",
+    "start": 332.154,
+    "end": 332.334
+  },
+  {
+    "word": "light",
+    "start": 332.334,
+    "end": 332.634
+  },
+  {
+    "word": "out.",
+    "start": 332.634,
+    "end": 333.113
+  },
+  {
+    "word": "What",
+    "start": 333.113,
+    "end": 333.353
+  },
+  {
+    "word": "is",
+    "start": 333.353,
+    "end": 333.473
+  },
+  {
+    "word": "strongly",
+    "start": 333.473,
+    "end": 333.953
+  },
+  {
+    "word": "supported:",
+    "start": 333.953,
+    "end": 334.613
+  },
+  {
+    "word": "a",
+    "start": 334.613,
+    "end": 334.733
+  },
+  {
+    "word": "wave",
+    "start": 334.733,
+    "end": 334.973
+  },
+  {
+    "word": "struck",
+    "start": 334.973,
+    "end": 335.333
+  },
+  {
+    "word": "the",
+    "start": 335.333,
+    "end": 335.513
+  },
+  {
+    "word": "west",
+    "start": 335.513,
+    "end": 335.752
+  },
+  {
+    "word": "landing",
+    "start": 335.752,
+    "end": 336.172
+  },
+  {
+    "word": "with",
+    "start": 336.172,
+    "end": 336.412
+  },
+  {
+    "word": "great",
+    "start": 336.412,
+    "end": 336.712
+  },
+  {
+    "word": "force.",
+    "start": 336.712,
+    "end": 337.312
+  },
+  {
+    "word": "The",
+    "start": 337.312,
+    "end": 337.492
+  },
+  {
+    "word": "physical",
+    "start": 337.492,
+    "end": 337.972
+  },
+  {
+    "word": "damage",
+    "start": 337.972,
+    "end": 338.332
+  },
+  {
+    "word": "and",
+    "start": 338.332,
+    "end": 338.511
+  },
+  {
+    "word": "the",
+    "start": 338.511,
+    "end": 338.691
+  },
+  {
+    "word": "missing",
+    "start": 338.691,
+    "end": 339.111
+  },
+  {
+    "word": "coats",
+    "start": 339.111,
+    "end": 339.411
+  },
+  {
+    "word": "fit",
+    "start": 339.411,
+    "end": 339.591
+  },
+  {
+    "word": "that",
+    "start": 339.591,
+    "end": 339.831
+  },
+  {
+    "word": "story",
+    "start": 339.831,
+    "end": 340.131
+  },
+  {
+    "word": "better",
+    "start": 340.131,
+    "end": 340.491
+  },
+  {
+    "word": "than",
+    "start": 340.491,
+    "end": 340.731
+  },
+  {
+    "word": "any",
+    "start": 340.731,
+    "end": 340.911
+  },
+  {
+    "word": "other,",
+    "start": 340.911,
+    "end": 341.33
+  },
+  {
+    "word": "and",
+    "start": 341.33,
+    "end": 341.51
+  },
+  {
+    "word": "no",
+    "start": 341.51,
+    "end": 341.63
+  },
+  {
+    "word": "rival",
+    "start": 341.63,
+    "end": 341.93
+  },
+  {
+    "word": "explanation",
+    "start": 341.93,
+    "end": 342.59
+  },
+  {
+    "word": "has",
+    "start": 342.59,
+    "end": 342.77
+  },
+  {
+    "word": "matching",
+    "start": 342.77,
+    "end": 343.25
+  },
+  {
+    "word": "evidence.",
+    "start": 343.25,
+    "end": 344.029
+  },
+  {
+    "word": "What",
+    "start": 344.029,
+    "end": 344.269
+  },
+  {
+    "word": "is",
+    "start": 344.269,
+    "end": 344.389
+  },
+  {
+    "word": "unresolved",
+    "start": 344.389,
+    "end": 344.989
+  },
+  {
+    "word": "is",
+    "start": 344.989,
+    "end": 345.109
+  },
+  {
+    "word": "small",
+    "start": 345.109,
+    "end": 345.409
+  },
+  {
+    "word": "and",
+    "start": 345.409,
+    "end": 345.589
+  },
+  {
+    "word": "human:",
+    "start": 345.589,
+    "end": 346.009
+  },
+  {
+    "word": "exactly",
+    "start": 346.009,
+    "end": 346.428
+  },
+  {
+    "word": "when",
+    "start": 346.428,
+    "end": 346.668
+  },
+  {
+    "word": "it",
+    "start": 346.668,
+    "end": 346.788
+  },
+  {
+    "word": "happened,",
+    "start": 346.788,
+    "end": 347.388
+  },
+  {
+    "word": "who",
+    "start": 347.388,
+    "end": 347.568
+  },
+  {
+    "word": "went",
+    "start": 347.568,
+    "end": 347.808
+  },
+  {
+    "word": "out",
+    "start": 347.808,
+    "end": 347.988
+  },
+  {
+    "word": "first,",
+    "start": 347.988,
+    "end": 348.408
+  },
+  {
+    "word": "and",
+    "start": 348.408,
+    "end": 348.588
+  },
+  {
+    "word": "what",
+    "start": 348.588,
+    "end": 348.828
+  },
+  {
+    "word": "each",
+    "start": 348.828,
+    "end": 349.067
+  },
+  {
+    "word": "man",
+    "start": 349.067,
+    "end": 349.247
+  },
+  {
+    "word": "did",
+    "start": 349.247,
+    "end": 349.427
+  },
+  {
+    "word": "in",
+    "start": 349.427,
+    "end": 349.547
+  },
+  {
+    "word": "his",
+    "start": 349.547,
+    "end": 349.727
+  },
+  {
+    "word": "last",
+    "start": 349.727,
+    "end": 349.967
+  },
+  {
+    "word": "minutes.",
+    "start": 349.967,
+    "end": 350.687
+  },
+  {
+    "word": "Nobody",
+    "start": 350.687,
+    "end": 351.047
+  },
+  {
+    "word": "saw",
+    "start": 351.047,
+    "end": 351.227
+  },
+  {
+    "word": "it,",
+    "start": 351.227,
+    "end": 351.467
+  },
+  {
+    "word": "so",
+    "start": 351.467,
+    "end": 351.586
+  },
+  {
+    "word": "nobody",
+    "start": 351.586,
+    "end": 351.946
+  },
+  {
+    "word": "can",
+    "start": 351.946,
+    "end": 352.126
+  },
+  {
+    "word": "say.",
+    "start": 352.126,
+    "end": 352.606
+  },
+  {
+    "word": "The",
+    "start": 352.606,
+    "end": 352.786
+  },
+  {
+    "word": "Flannan",
+    "start": 352.786,
+    "end": 353.206
+  },
+  {
+    "word": "Isles",
+    "start": 353.206,
+    "end": 353.506
+  },
+  {
+    "word": "story",
+    "start": 353.506,
+    "end": 353.806
+  },
+  {
+    "word": "is",
+    "start": 353.806,
+    "end": 353.926
+  },
+  {
+    "word": "often",
+    "start": 353.926,
+    "end": 354.225
+  },
+  {
+    "word": "retold",
+    "start": 354.225,
+    "end": 354.585
+  },
+  {
+    "word": "as",
+    "start": 354.585,
+    "end": 354.705
+  },
+  {
+    "word": "a",
+    "start": 354.705,
+    "end": 354.825
+  },
+  {
+    "word": "puzzle",
+    "start": 354.825,
+    "end": 355.185
+  },
+  {
+    "word": "with",
+    "start": 355.185,
+    "end": 355.425
+  },
+  {
+    "word": "a",
+    "start": 355.425,
+    "end": 355.545
+  },
+  {
+    "word": "supernatural",
+    "start": 355.545,
+    "end": 356.265
+  },
+  {
+    "word": "answer.",
+    "start": 356.265,
+    "end": 356.924
+  },
+  {
+    "word": "The",
+    "start": 356.924,
+    "end": 357.104
+  },
+  {
+    "word": "records",
+    "start": 357.104,
+    "end": 357.524
+  },
+  {
+    "word": "tell",
+    "start": 357.524,
+    "end": 357.764
+  },
+  {
+    "word": "it",
+    "start": 357.764,
+    "end": 357.884
+  },
+  {
+    "word": "as",
+    "start": 357.884,
+    "end": 358.004
+  },
+  {
+    "word": "an",
+    "start": 358.004,
+    "end": 358.124
+  },
+  {
+    "word": "accident",
+    "start": 358.124,
+    "end": 358.604
+  },
+  {
+    "word": "on",
+    "start": 358.604,
+    "end": 358.724
+  },
+  {
+    "word": "an",
+    "start": 358.724,
+    "end": 358.844
+  },
+  {
+    "word": "exposed",
+    "start": 358.844,
+    "end": 359.264
+  },
+  {
+    "word": "rock,",
+    "start": 359.264,
+    "end": 359.623
+  },
+  {
+    "word": "in",
+    "start": 359.623,
+    "end": 359.743
+  },
+  {
+    "word": "a",
+    "start": 359.743,
+    "end": 359.863
+  },
+  {
+    "word": "place",
+    "start": 359.863,
+    "end": 360.163
+  },
+  {
+    "word": "where",
+    "start": 360.163,
+    "end": 360.463
+  },
+  {
+    "word": "the",
+    "start": 360.463,
+    "end": 360.643
+  },
+  {
+    "word": "sea",
+    "start": 360.643,
+    "end": 360.823
+  },
+  {
+    "word": "could",
+    "start": 360.823,
+    "end": 361.123
+  },
+  {
+    "word": "reach",
+    "start": 361.123,
+    "end": 361.423
+  },
+  {
+    "word": "very",
+    "start": 361.423,
+    "end": 361.663
+  },
+  {
+    "word": "high.",
+    "start": 361.663,
+    "end": 362.202
+  },
+  {
+    "word": "The",
+    "start": 362.202,
+    "end": 362.382
+  },
+  {
+    "word": "half-eaten",
+    "start": 362.382,
+    "end": 362.922
+  },
+  {
+    "word": "meal",
+    "start": 362.922,
+    "end": 363.162
+  },
+  {
+    "word": "belongs",
+    "start": 363.162,
+    "end": 363.582
+  },
+  {
+    "word": "to",
+    "start": 363.582,
+    "end": 363.702
+  },
+  {
+    "word": "legend.",
+    "start": 363.702,
+    "end": 364.362
+  },
+  {
+    "word": "The",
+    "start": 364.362,
+    "end": 364.542
+  },
+  {
+    "word": "truth",
+    "start": 364.542,
+    "end": 364.841
+  },
+  {
+    "word": "was",
+    "start": 364.841,
+    "end": 365.021
+  },
+  {
+    "word": "quieter:",
+    "start": 365.021,
+    "end": 365.561
+  },
+  {
+    "word": "a",
+    "start": 365.561,
+    "end": 365.681
+  },
+  {
+    "word": "tidy",
+    "start": 365.681,
+    "end": 365.921
+  },
+  {
+    "word": "station,",
+    "start": 365.921,
+    "end": 366.461
+  },
+  {
+    "word": "an",
+    "start": 366.461,
+    "end": 366.581
+  },
+  {
+    "word": "empty",
+    "start": 366.581,
+    "end": 366.881
+  },
+  {
+    "word": "island,",
+    "start": 366.881,
+    "end": 367.36
+  },
+  {
+    "word": "a",
+    "start": 367.36,
+    "end": 367.48
+  },
+  {
+    "word": "lamp",
+    "start": 367.48,
+    "end": 367.72
+  },
+  {
+    "word": "ready",
+    "start": 367.72,
+    "end": 368.02
+  },
+  {
+    "word": "to",
+    "start": 368.02,
+    "end": 368.14
+  },
+  {
+    "word": "be",
+    "start": 368.14,
+    "end": 368.26
+  },
+  {
+    "word": "lit,",
+    "start": 368.26,
+    "end": 368.56
+  },
+  {
+    "word": "and",
+    "start": 368.56,
+    "end": 368.74
+  },
+  {
+    "word": "three",
+    "start": 368.74,
+    "end": 369.04
+  },
+  {
+    "word": "men",
+    "start": 369.04,
+    "end": 369.22
+  },
+  {
+    "word": "the",
+    "start": 369.22,
+    "end": 369.4
+  },
+  {
+    "word": "sea",
+    "start": 369.4,
+    "end": 369.58
+  },
+  {
+    "word": "took",
+    "start": 369.58,
+    "end": 369.82
+  },
+  {
+    "word": "without",
+    "start": 369.82,
+    "end": 370.239
+  },
+  {
+    "word": "witnesses.",
+    "start": 370.239,
+    "end": 371.079
+  },
+  {
+    "word": "That",
+    "start": 371.079,
+    "end": 371.319
+  },
+  {
+    "word": "is",
+    "start": 371.319,
+    "end": 371.439
+  },
+  {
+    "word": "harder",
+    "start": 371.439,
+    "end": 371.799
+  },
+  {
+    "word": "to",
+    "start": 371.799,
+    "end": 371.919
+  },
+  {
+    "word": "tell",
+    "start": 371.919,
+    "end": 372.159
+  },
+  {
+    "word": "as",
+    "start": 372.159,
+    "end": 372.279
+  },
+  {
+    "word": "a",
+    "start": 372.279,
+    "end": 372.399
+  },
+  {
+    "word": "ghost",
+    "start": 372.399,
+    "end": 372.698
+  },
+  {
+    "word": "story.",
+    "start": 372.698,
+    "end": 373.298
+  },
+  {
+    "word": "But",
+    "start": 373.298,
+    "end": 373.478
+  },
+  {
+    "word": "it",
+    "start": 373.478,
+    "end": 373.598
+  },
+  {
+    "word": "is",
+    "start": 373.598,
+    "end": 373.718
+  },
+  {
+    "word": "the",
+    "start": 373.718,
+    "end": 373.898
+  },
+  {
+    "word": "one",
+    "start": 373.898,
+    "end": 374.078
+  },
+  {
+    "word": "the",
+    "start": 374.078,
+    "end": 374.258
+  },
+  {
+    "word": "evidence",
+    "start": 374.258,
+    "end": 374.738
+  },
+  {
+    "word": "supports,",
+    "start": 374.738,
+    "end": 375.337
+  },
+  {
+    "word": "and",
+    "start": 375.337,
+    "end": 375.517
+  },
+  {
+    "word": "it",
+    "start": 375.517,
+    "end": 375.637
+  },
+  {
+    "word": "keeps",
+    "start": 375.637,
+    "end": 375.937
+  },
+  {
+    "word": "the",
+    "start": 375.937,
+    "end": 376.117
+  },
+  {
+    "word": "keepers'",
+    "start": 376.117,
+    "end": 376.537
+  },
+  {
+    "word": "names",
+    "start": 376.537,
+    "end": 376.837
+  },
+  {
+    "word": "attached",
+    "start": 376.837,
+    "end": 377.317
+  },
+  {
+    "word": "to",
+    "start": 377.317,
+    "end": 377.437
+  },
+  {
+    "word": "what",
+    "start": 377.437,
+    "end": 377.677
+  },
+  {
+    "word": "really",
+    "start": 377.677,
+    "end": 378.036
+  },
+  {
+    "word": "happened",
+    "start": 378.036,
+    "end": 378.516
+  },
+  {
+    "word": "to",
+    "start": 378.516,
+    "end": 378.636
+  },
+  {
+    "word": "them.",
+    "start": 378.636,
+    "end": 379.176
+  }
+]
