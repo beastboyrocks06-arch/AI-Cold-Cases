@@ -23,7 +23,7 @@
       "image_prompt": "Wide low-angle shot of the Chicago skyline at night, a tall dark skyscraper with a lit antenna crowning it, light rain, deep blue tones",
       "visual_spec": null,
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 2,
@@ -44,7 +44,7 @@
         "route": null
       },
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 3,
@@ -53,7 +53,7 @@
       "image_prompt": "Close-up of an old curved television screen filled with grey static, dark room, flickering glow on the wall",
       "visual_spec": null,
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 4,
@@ -62,7 +62,7 @@
       "image_prompt": "The figure in a glossy plastic human-head mask with dark sunglasses and slicked hair, silhouetted against a swirling metallic backdrop, medium shot, harsh light",
       "visual_spec": null,
       "duration": 7,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 5,
@@ -71,7 +71,7 @@
       "image_prompt": "Dim empty television studio control room with banks of dark monitors, wide shot from the doorway, cold blue light",
       "visual_spec": null,
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 6,
@@ -80,7 +80,7 @@
       "image_prompt": "Extreme close-up of a yellow plastic fly swatter held in a gloved hand against a dark metallic backdrop, hard light",
       "visual_spec": null,
       "duration": 7,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 7,
@@ -89,7 +89,7 @@
       "image_prompt": "A tall rooftop broadcast antenna tower at dusk with faint radio waves suggested by a soft glow, low angle, hazy sky",
       "visual_spec": null,
       "duration": 6,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 8,
@@ -98,7 +98,7 @@
       "image_prompt": "Close-up of a dusty metal reel of old tape on a investigator's desk beside a plain folder, lamp light, shallow depth of field",
       "visual_spec": null,
       "duration": 4,
-      "image_generated": false
+      "image_generated": true
     },
     {
       "scene_id": 9,
@@ -107,11 +107,11 @@
       "image_prompt": "A silhouetted figure in a glossy plastic head mask standing alone in a dark room lit by a single flickering screen, wide shot",
       "visual_spec": null,
       "duration": 5,
-      "image_generated": false
+      "image_generated": true
     }
   ],
   "voiceover_generated": false,
-  "slides_generated": false,
+  "slides_generated": true,
   "video_generated": false,
   "uploaded": false,
   "captions_generated": false,
