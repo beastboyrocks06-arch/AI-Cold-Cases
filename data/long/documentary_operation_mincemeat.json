@@ -74,7 +74,7 @@
       },
       "archive_query": null,
       "duration": 15,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -86,7 +86,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": "output/documentary_operation_mincemeat/Major_Martin.jpg"
     },
     {
@@ -98,7 +98,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 16,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -125,7 +125,7 @@
       },
       "archive_query": null,
       "duration": 14,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -154,7 +154,7 @@
       },
       "archive_query": null,
       "duration": 13,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -166,7 +166,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 15,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": "output/documentary_operation_mincemeat/charlescholmondeley_ewenmontague.jpg"
     },
     {
@@ -178,7 +178,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -205,7 +205,7 @@
       },
       "archive_query": null,
       "duration": 16,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -217,7 +217,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 15,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -229,7 +229,7 @@
       "visual_spec": null,
       "archive_query": "Operation Mincemeat Nye letter Alexander National Archives",
       "duration": 14,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -279,7 +279,7 @@
       },
       "archive_query": null,
       "duration": 11,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -291,7 +291,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 15,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -303,7 +303,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 15,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -315,7 +315,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 16,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -327,7 +327,7 @@
       "visual_spec": null,
       "archive_query": "Bletchley Park wartime huts photograph",
       "duration": 12,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -339,7 +339,7 @@
       "visual_spec": null,
       "archive_query": "Mincemeat swallowed whole Churchill signal Bletchley Park 1943",
       "duration": 12,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -375,7 +375,7 @@
       },
       "archive_query": null,
       "duration": 14,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -387,7 +387,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -399,7 +399,7 @@
       "visual_spec": null,
       "archive_query": "Ewen Montagu The Man Who Never Was 1953 photograph",
       "duration": 14,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -428,7 +428,7 @@
       },
       "archive_query": null,
       "duration": 15,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -440,7 +440,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 15,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -452,7 +452,7 @@
       "visual_spec": null,
       "archive_query": "Donitz war diary Hitler Sardinia Peloponnese May 1943",
       "duration": 15,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -479,7 +479,7 @@
       },
       "archive_query": null,
       "duration": 14,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -491,7 +491,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 16,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -503,7 +503,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 15,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": "output/documentary_operation_mincemeat/Glyndwr_Michael.jpg"
     },
     {
@@ -515,7 +515,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 15,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -527,7 +527,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -539,7 +539,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -551,7 +551,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 15,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -586,7 +586,7 @@
       },
       "archive_query": null,
       "duration": 14,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -598,7 +598,7 @@
       "visual_spec": null,
       "archive_query": "Glyndwr Michael grave Huelva cemetery William Martin",
       "duration": 14,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -610,7 +610,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -622,7 +622,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -634,12 +634,12 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 9,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     }
   ],
   "voiceover_generated": false,
-  "slides_generated": false,
+  "slides_generated": true,
   "video_generated": false,
   "uploaded": false,
   "youtube_id": null,

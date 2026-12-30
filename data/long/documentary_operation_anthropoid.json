@@ -78,7 +78,7 @@
       },
       "archive_query": null,
       "duration": 15,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -90,7 +90,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -102,7 +102,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 16,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -132,7 +132,7 @@
       },
       "archive_query": null,
       "duration": 14,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -144,7 +144,7 @@
       "visual_spec": null,
       "archive_query": "Reinhard Heydrich Prague Castle 1941 photograph",
       "duration": 15,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -175,7 +175,7 @@
       },
       "archive_query": null,
       "duration": 14,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -187,7 +187,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -263,7 +263,7 @@
       },
       "archive_query": null,
       "duration": 16,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -275,7 +275,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -287,7 +287,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -299,7 +299,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -311,7 +311,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -323,7 +323,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -335,7 +335,7 @@
       "visual_spec": null,
       "archive_query": "Heydrich funeral Berlin June 1942 photograph",
       "duration": 11,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -364,7 +364,7 @@
       },
       "archive_query": null,
       "duration": 17,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -376,7 +376,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -388,7 +388,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -423,7 +423,7 @@
       },
       "archive_query": null,
       "duration": 15,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -447,7 +447,7 @@
       },
       "archive_query": null,
       "duration": 15,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -459,7 +459,7 @@
       "visual_spec": null,
       "archive_query": "Heydrich medical report June 1942 Bulovka hospital",
       "duration": 14,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -471,7 +471,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -483,7 +483,7 @@
       "visual_spec": null,
       "archive_query": "Church of Saints Cyril and Methodius Prague crypt memorial",
       "duration": 15,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -495,7 +495,7 @@
       "visual_spec": null,
       "archive_query": "Benes Czechoslovak resistance message London Prague 1942 Heydrich assassination",
       "duration": 16,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -507,7 +507,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 17,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -519,7 +519,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 15,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -531,7 +531,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -543,7 +543,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -570,7 +570,7 @@
       },
       "archive_query": null,
       "duration": 17,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -582,7 +582,7 @@
       "visual_spec": null,
       "archive_query": "Church of Saints Cyril and Methodius Resslova Street Prague memorial paratroopers",
       "duration": 14,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -594,7 +594,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -606,7 +606,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -618,7 +618,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 10,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     }
   ],
