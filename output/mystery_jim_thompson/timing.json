@@ -1,0 +1,652 @@
+[
+  {
+    "word": "A",
+    "start": 0,
+    "end": 0.121
+  },
+  {
+    "word": "silk",
+    "start": 0.121,
+    "end": 0.364
+  },
+  {
+    "word": "millionaire",
+    "start": 0.364,
+    "end": 1.032
+  },
+  {
+    "word": "went",
+    "start": 1.032,
+    "end": 1.275
+  },
+  {
+    "word": "for",
+    "start": 1.275,
+    "end": 1.457
+  },
+  {
+    "word": "a",
+    "start": 1.457,
+    "end": 1.579
+  },
+  {
+    "word": "walk",
+    "start": 1.579,
+    "end": 1.822
+  },
+  {
+    "word": "in",
+    "start": 1.822,
+    "end": 1.943
+  },
+  {
+    "word": "the",
+    "start": 1.943,
+    "end": 2.125
+  },
+  {
+    "word": "Malaysian",
+    "start": 2.125,
+    "end": 2.672
+  },
+  {
+    "word": "jungle,",
+    "start": 2.672,
+    "end": 3.157
+  },
+  {
+    "word": "and",
+    "start": 3.157,
+    "end": 3.34
+  },
+  {
+    "word": "nobody",
+    "start": 3.34,
+    "end": 3.704
+  },
+  {
+    "word": "ever",
+    "start": 3.704,
+    "end": 3.947
+  },
+  {
+    "word": "saw",
+    "start": 3.947,
+    "end": 4.129
+  },
+  {
+    "word": "him",
+    "start": 4.129,
+    "end": 4.311
+  },
+  {
+    "word": "again.",
+    "start": 4.311,
+    "end": 4.918
+  },
+  {
+    "word": "Jim",
+    "start": 4.918,
+    "end": 5.1
+  },
+  {
+    "word": "Thompson",
+    "start": 5.1,
+    "end": 5.586
+  },
+  {
+    "word": "revived",
+    "start": 5.586,
+    "end": 6.011
+  },
+  {
+    "word": "the",
+    "start": 6.011,
+    "end": 6.193
+  },
+  {
+    "word": "Thai",
+    "start": 6.193,
+    "end": 6.436
+  },
+  {
+    "word": "silk",
+    "start": 6.436,
+    "end": 6.679
+  },
+  {
+    "word": "industry.",
+    "start": 6.679,
+    "end": 7.468
+  },
+  {
+    "word": "In",
+    "start": 7.468,
+    "end": 7.59
+  },
+  {
+    "word": "nineteen",
+    "start": 7.59,
+    "end": 8.076
+  },
+  {
+    "word": "sixty-seven,",
+    "start": 8.076,
+    "end": 8.804
+  },
+  {
+    "word": "he",
+    "start": 8.804,
+    "end": 8.926
+  },
+  {
+    "word": "was",
+    "start": 8.926,
+    "end": 9.108
+  },
+  {
+    "word": "on",
+    "start": 9.108,
+    "end": 9.229
+  },
+  {
+    "word": "holiday",
+    "start": 9.229,
+    "end": 9.654
+  },
+  {
+    "word": "in",
+    "start": 9.654,
+    "end": 9.776
+  },
+  {
+    "word": "Malaysia.",
+    "start": 9.776,
+    "end": 10.565
+  },
+  {
+    "word": "On",
+    "start": 10.565,
+    "end": 10.686
+  },
+  {
+    "word": "Easter",
+    "start": 10.686,
+    "end": 11.051
+  },
+  {
+    "word": "Sunday,",
+    "start": 11.051,
+    "end": 11.536
+  },
+  {
+    "word": "the",
+    "start": 11.536,
+    "end": 11.719
+  },
+  {
+    "word": "twenty-sixth",
+    "start": 11.719,
+    "end": 12.387
+  },
+  {
+    "word": "of",
+    "start": 12.387,
+    "end": 12.508
+  },
+  {
+    "word": "March,",
+    "start": 12.508,
+    "end": 12.933
+  },
+  {
+    "word": "he",
+    "start": 12.933,
+    "end": 13.054
+  },
+  {
+    "word": "left",
+    "start": 13.054,
+    "end": 13.297
+  },
+  {
+    "word": "a",
+    "start": 13.297,
+    "end": 13.419
+  },
+  {
+    "word": "friend's",
+    "start": 13.419,
+    "end": 13.844
+  },
+  {
+    "word": "cottage",
+    "start": 13.844,
+    "end": 14.269
+  },
+  {
+    "word": "after",
+    "start": 14.269,
+    "end": 14.572
+  },
+  {
+    "word": "lunch",
+    "start": 14.572,
+    "end": 14.876
+  },
+  {
+    "word": "to",
+    "start": 14.876,
+    "end": 14.997
+  },
+  {
+    "word": "take",
+    "start": 14.997,
+    "end": 15.24
+  },
+  {
+    "word": "a",
+    "start": 15.24,
+    "end": 15.362
+  },
+  {
+    "word": "walk.",
+    "start": 15.362,
+    "end": 15.908
+  },
+  {
+    "word": "He",
+    "start": 15.908,
+    "end": 16.03
+  },
+  {
+    "word": "did",
+    "start": 16.03,
+    "end": 16.212
+  },
+  {
+    "word": "not",
+    "start": 16.212,
+    "end": 16.394
+  },
+  {
+    "word": "return",
+    "start": 16.394,
+    "end": 16.758
+  },
+  {
+    "word": "for",
+    "start": 16.758,
+    "end": 16.94
+  },
+  {
+    "word": "dinner,",
+    "start": 16.94,
+    "end": 17.426
+  },
+  {
+    "word": "and",
+    "start": 17.426,
+    "end": 17.608
+  },
+  {
+    "word": "a",
+    "start": 17.608,
+    "end": 17.73
+  },
+  {
+    "word": "search",
+    "start": 17.73,
+    "end": 18.094
+  },
+  {
+    "word": "began.",
+    "start": 18.094,
+    "end": 18.701
+  },
+  {
+    "word": "Hundreds",
+    "start": 18.701,
+    "end": 19.187
+  },
+  {
+    "word": "of",
+    "start": 19.187,
+    "end": 19.308
+  },
+  {
+    "word": "police,",
+    "start": 19.308,
+    "end": 19.794
+  },
+  {
+    "word": "soldiers",
+    "start": 19.794,
+    "end": 20.28
+  },
+  {
+    "word": "and",
+    "start": 20.28,
+    "end": 20.462
+  },
+  {
+    "word": "local",
+    "start": 20.462,
+    "end": 20.766
+  },
+  {
+    "word": "trackers",
+    "start": 20.766,
+    "end": 21.251
+  },
+  {
+    "word": "searched",
+    "start": 21.251,
+    "end": 21.737
+  },
+  {
+    "word": "the",
+    "start": 21.737,
+    "end": 21.919
+  },
+  {
+    "word": "jungle",
+    "start": 21.919,
+    "end": 22.284
+  },
+  {
+    "word": "for",
+    "start": 22.284,
+    "end": 22.466
+  },
+  {
+    "word": "weeks.",
+    "start": 22.466,
+    "end": 23.073
+  },
+  {
+    "word": "They",
+    "start": 23.073,
+    "end": 23.316
+  },
+  {
+    "word": "found",
+    "start": 23.316,
+    "end": 23.619
+  },
+  {
+    "word": "no",
+    "start": 23.619,
+    "end": 23.741
+  },
+  {
+    "word": "clothing,",
+    "start": 23.741,
+    "end": 24.348
+  },
+  {
+    "word": "no",
+    "start": 24.348,
+    "end": 24.469
+  },
+  {
+    "word": "footprints,",
+    "start": 24.469,
+    "end": 25.198
+  },
+  {
+    "word": "and",
+    "start": 25.198,
+    "end": 25.38
+  },
+  {
+    "word": "no",
+    "start": 25.38,
+    "end": 25.502
+  },
+  {
+    "word": "body.",
+    "start": 25.502,
+    "end": 26.048
+  },
+  {
+    "word": "Thompson",
+    "start": 26.048,
+    "end": 26.534
+  },
+  {
+    "word": "had",
+    "start": 26.534,
+    "end": 26.716
+  },
+  {
+    "word": "worked",
+    "start": 26.716,
+    "end": 27.08
+  },
+  {
+    "word": "for",
+    "start": 27.08,
+    "end": 27.262
+  },
+  {
+    "word": "American",
+    "start": 27.262,
+    "end": 27.748
+  },
+  {
+    "word": "wartime",
+    "start": 27.748,
+    "end": 28.173
+  },
+  {
+    "word": "intelligence,",
+    "start": 28.173,
+    "end": 29.023
+  },
+  {
+    "word": "which",
+    "start": 29.023,
+    "end": 29.327
+  },
+  {
+    "word": "fuelled",
+    "start": 29.327,
+    "end": 29.752
+  },
+  {
+    "word": "theories",
+    "start": 29.752,
+    "end": 30.238
+  },
+  {
+    "word": "of",
+    "start": 30.238,
+    "end": 30.359
+  },
+  {
+    "word": "a",
+    "start": 30.359,
+    "end": 30.481
+  },
+  {
+    "word": "political",
+    "start": 30.481,
+    "end": 31.027
+  },
+  {
+    "word": "kidnapping.",
+    "start": 31.027,
+    "end": 31.938
+  },
+  {
+    "word": "In",
+    "start": 31.938,
+    "end": 32.059
+  },
+  {
+    "word": "August",
+    "start": 32.059,
+    "end": 32.424
+  },
+  {
+    "word": "that",
+    "start": 32.424,
+    "end": 32.666
+  },
+  {
+    "word": "year,",
+    "start": 32.666,
+    "end": 33.031
+  },
+  {
+    "word": "his",
+    "start": 33.031,
+    "end": 33.213
+  },
+  {
+    "word": "sister",
+    "start": 33.213,
+    "end": 33.577
+  },
+  {
+    "word": "was",
+    "start": 33.577,
+    "end": 33.759
+  },
+  {
+    "word": "murdered",
+    "start": 33.759,
+    "end": 34.245
+  },
+  {
+    "word": "in",
+    "start": 34.245,
+    "end": 34.367
+  },
+  {
+    "word": "the",
+    "start": 34.367,
+    "end": 34.549
+  },
+  {
+    "word": "United",
+    "start": 34.549,
+    "end": 34.913
+  },
+  {
+    "word": "States.",
+    "start": 34.913,
+    "end": 35.581
+  },
+  {
+    "word": "No",
+    "start": 35.581,
+    "end": 35.702
+  },
+  {
+    "word": "link",
+    "start": 35.702,
+    "end": 35.945
+  },
+  {
+    "word": "has",
+    "start": 35.945,
+    "end": 36.127
+  },
+  {
+    "word": "ever",
+    "start": 36.127,
+    "end": 36.37
+  },
+  {
+    "word": "been",
+    "start": 36.37,
+    "end": 36.613
+  },
+  {
+    "word": "proved.",
+    "start": 36.613,
+    "end": 37.281
+  },
+  {
+    "word": "His",
+    "start": 37.281,
+    "end": 37.463
+  },
+  {
+    "word": "Bangkok",
+    "start": 37.463,
+    "end": 37.888
+  },
+  {
+    "word": "house",
+    "start": 37.888,
+    "end": 38.192
+  },
+  {
+    "word": "is",
+    "start": 38.192,
+    "end": 38.313
+  },
+  {
+    "word": "now",
+    "start": 38.313,
+    "end": 38.495
+  },
+  {
+    "word": "a",
+    "start": 38.495,
+    "end": 38.617
+  },
+  {
+    "word": "museum.",
+    "start": 38.617,
+    "end": 39.285
+  },
+  {
+    "word": "The",
+    "start": 39.285,
+    "end": 39.467
+  },
+  {
+    "word": "man",
+    "start": 39.467,
+    "end": 39.649
+  },
+  {
+    "word": "who",
+    "start": 39.649,
+    "end": 39.831
+  },
+  {
+    "word": "built",
+    "start": 39.831,
+    "end": 40.135
+  },
+  {
+    "word": "it",
+    "start": 40.135,
+    "end": 40.256
+  },
+  {
+    "word": "has",
+    "start": 40.256,
+    "end": 40.438
+  },
+  {
+    "word": "never",
+    "start": 40.438,
+    "end": 40.742
+  },
+  {
+    "word": "been",
+    "start": 40.742,
+    "end": 40.985
+  },
+  {
+    "word": "found.",
+    "start": 40.985,
+    "end": 41.592
+  }
+]
