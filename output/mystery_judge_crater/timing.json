@@ -1,0 +1,512 @@
+[
+  {
+    "word": "A",
+    "start": 0,
+    "end": 0.124
+  },
+  {
+    "word": "New",
+    "start": 0.124,
+    "end": 0.31
+  },
+  {
+    "word": "York",
+    "start": 0.31,
+    "end": 0.557
+  },
+  {
+    "word": "judge",
+    "start": 0.557,
+    "end": 0.867
+  },
+  {
+    "word": "stepped",
+    "start": 0.867,
+    "end": 1.3
+  },
+  {
+    "word": "into",
+    "start": 1.3,
+    "end": 1.548
+  },
+  {
+    "word": "a",
+    "start": 1.548,
+    "end": 1.672
+  },
+  {
+    "word": "taxi",
+    "start": 1.672,
+    "end": 1.919
+  },
+  {
+    "word": "and",
+    "start": 1.919,
+    "end": 2.105
+  },
+  {
+    "word": "was",
+    "start": 2.105,
+    "end": 2.291
+  },
+  {
+    "word": "never",
+    "start": 2.291,
+    "end": 2.6
+  },
+  {
+    "word": "seen",
+    "start": 2.6,
+    "end": 2.848
+  },
+  {
+    "word": "again.",
+    "start": 2.848,
+    "end": 3.467
+  },
+  {
+    "word": "August",
+    "start": 3.467,
+    "end": 3.839
+  },
+  {
+    "word": "sixth,",
+    "start": 3.839,
+    "end": 4.272
+  },
+  {
+    "word": "nineteen",
+    "start": 4.272,
+    "end": 4.767
+  },
+  {
+    "word": "thirty.",
+    "start": 4.767,
+    "end": 5.449
+  },
+  {
+    "word": "Justice",
+    "start": 5.449,
+    "end": 5.882
+  },
+  {
+    "word": "Joseph",
+    "start": 5.882,
+    "end": 6.253
+  },
+  {
+    "word": "Crater",
+    "start": 6.253,
+    "end": 6.625
+  },
+  {
+    "word": "finished",
+    "start": 6.625,
+    "end": 7.12
+  },
+  {
+    "word": "dinner",
+    "start": 7.12,
+    "end": 7.492
+  },
+  {
+    "word": "on",
+    "start": 7.492,
+    "end": 7.616
+  },
+  {
+    "word": "West",
+    "start": 7.616,
+    "end": 7.863
+  },
+  {
+    "word": "Forty-Fifth",
+    "start": 7.863,
+    "end": 8.482
+  },
+  {
+    "word": "Street.",
+    "start": 8.482,
+    "end": 9.163
+  },
+  {
+    "word": "He",
+    "start": 9.163,
+    "end": 9.287
+  },
+  {
+    "word": "had",
+    "start": 9.287,
+    "end": 9.473
+  },
+  {
+    "word": "bought",
+    "start": 9.473,
+    "end": 9.844
+  },
+  {
+    "word": "a",
+    "start": 9.844,
+    "end": 9.968
+  },
+  {
+    "word": "ticket",
+    "start": 9.968,
+    "end": 10.34
+  },
+  {
+    "word": "to",
+    "start": 10.34,
+    "end": 10.464
+  },
+  {
+    "word": "a",
+    "start": 10.464,
+    "end": 10.587
+  },
+  {
+    "word": "Broadway",
+    "start": 10.587,
+    "end": 11.083
+  },
+  {
+    "word": "show.",
+    "start": 11.083,
+    "end": 11.64
+  },
+  {
+    "word": "He",
+    "start": 11.64,
+    "end": 11.764
+  },
+  {
+    "word": "climbed",
+    "start": 11.764,
+    "end": 12.197
+  },
+  {
+    "word": "into",
+    "start": 12.197,
+    "end": 12.445
+  },
+  {
+    "word": "a",
+    "start": 12.445,
+    "end": 12.569
+  },
+  {
+    "word": "taxi,",
+    "start": 12.569,
+    "end": 12.94
+  },
+  {
+    "word": "and",
+    "start": 12.94,
+    "end": 13.126
+  },
+  {
+    "word": "nothing",
+    "start": 13.126,
+    "end": 13.559
+  },
+  {
+    "word": "more",
+    "start": 13.559,
+    "end": 13.807
+  },
+  {
+    "word": "is",
+    "start": 13.807,
+    "end": 13.931
+  },
+  {
+    "word": "known.",
+    "start": 13.931,
+    "end": 14.55
+  },
+  {
+    "word": "Police",
+    "start": 14.55,
+    "end": 14.921
+  },
+  {
+    "word": "were",
+    "start": 14.921,
+    "end": 15.169
+  },
+  {
+    "word": "not",
+    "start": 15.169,
+    "end": 15.355
+  },
+  {
+    "word": "notified",
+    "start": 15.355,
+    "end": 15.85
+  },
+  {
+    "word": "for",
+    "start": 15.85,
+    "end": 16.036
+  },
+  {
+    "word": "weeks,",
+    "start": 16.036,
+    "end": 16.469
+  },
+  {
+    "word": "and",
+    "start": 16.469,
+    "end": 16.655
+  },
+  {
+    "word": "the",
+    "start": 16.655,
+    "end": 16.841
+  },
+  {
+    "word": "trail",
+    "start": 16.841,
+    "end": 17.15
+  },
+  {
+    "word": "went",
+    "start": 17.15,
+    "end": 17.398
+  },
+  {
+    "word": "cold.",
+    "start": 17.398,
+    "end": 17.955
+  },
+  {
+    "word": "Days",
+    "start": 17.955,
+    "end": 18.203
+  },
+  {
+    "word": "earlier,",
+    "start": 18.203,
+    "end": 18.76
+  },
+  {
+    "word": "he",
+    "start": 18.76,
+    "end": 18.884
+  },
+  {
+    "word": "had",
+    "start": 18.884,
+    "end": 19.07
+  },
+  {
+    "word": "reportedly",
+    "start": 19.07,
+    "end": 19.689
+  },
+  {
+    "word": "withdrawn",
+    "start": 19.689,
+    "end": 20.246
+  },
+  {
+    "word": "thousands",
+    "start": 20.246,
+    "end": 20.803
+  },
+  {
+    "word": "of",
+    "start": 20.803,
+    "end": 20.927
+  },
+  {
+    "word": "dollars",
+    "start": 20.927,
+    "end": 21.361
+  },
+  {
+    "word": "and",
+    "start": 21.361,
+    "end": 21.546
+  },
+  {
+    "word": "cleared",
+    "start": 21.546,
+    "end": 21.98
+  },
+  {
+    "word": "files",
+    "start": 21.98,
+    "end": 22.289
+  },
+  {
+    "word": "from",
+    "start": 22.289,
+    "end": 22.537
+  },
+  {
+    "word": "his",
+    "start": 22.537,
+    "end": 22.723
+  },
+  {
+    "word": "office.",
+    "start": 22.723,
+    "end": 23.404
+  },
+  {
+    "word": "A",
+    "start": 23.404,
+    "end": 23.528
+  },
+  {
+    "word": "grand",
+    "start": 23.528,
+    "end": 23.837
+  },
+  {
+    "word": "jury",
+    "start": 23.837,
+    "end": 24.085
+  },
+  {
+    "word": "heard",
+    "start": 24.085,
+    "end": 24.394
+  },
+  {
+    "word": "many",
+    "start": 24.394,
+    "end": 24.642
+  },
+  {
+    "word": "witnesses.",
+    "start": 24.642,
+    "end": 25.509
+  },
+  {
+    "word": "Theories",
+    "start": 25.509,
+    "end": 26.004
+  },
+  {
+    "word": "included",
+    "start": 26.004,
+    "end": 26.5
+  },
+  {
+    "word": "corruption",
+    "start": 26.5,
+    "end": 27.119
+  },
+  {
+    "word": "and",
+    "start": 27.119,
+    "end": 27.304
+  },
+  {
+    "word": "a",
+    "start": 27.304,
+    "end": 27.428
+  },
+  {
+    "word": "secret",
+    "start": 27.428,
+    "end": 27.8
+  },
+  {
+    "word": "life.",
+    "start": 27.8,
+    "end": 28.357
+  },
+  {
+    "word": "He",
+    "start": 28.357,
+    "end": 28.481
+  },
+  {
+    "word": "was",
+    "start": 28.481,
+    "end": 28.667
+  },
+  {
+    "word": "declared",
+    "start": 28.667,
+    "end": 29.162
+  },
+  {
+    "word": "legally",
+    "start": 29.162,
+    "end": 29.595
+  },
+  {
+    "word": "dead",
+    "start": 29.595,
+    "end": 29.843
+  },
+  {
+    "word": "in",
+    "start": 29.843,
+    "end": 29.967
+  },
+  {
+    "word": "nineteen",
+    "start": 29.967,
+    "end": 30.462
+  },
+  {
+    "word": "thirty-nine.",
+    "start": 30.462,
+    "end": 31.391
+  },
+  {
+    "word": "No",
+    "start": 31.391,
+    "end": 31.515
+  },
+  {
+    "word": "body",
+    "start": 31.515,
+    "end": 31.762
+  },
+  {
+    "word": "has",
+    "start": 31.762,
+    "end": 31.948
+  },
+  {
+    "word": "ever",
+    "start": 31.948,
+    "end": 32.196
+  },
+  {
+    "word": "been",
+    "start": 32.196,
+    "end": 32.443
+  },
+  {
+    "word": "found.",
+    "start": 32.443,
+    "end": 33.063
+  },
+  {
+    "word": "No",
+    "start": 33.063,
+    "end": 33.186
+  },
+  {
+    "word": "confession.",
+    "start": 33.186,
+    "end": 34.115
+  },
+  {
+    "word": "No",
+    "start": 34.115,
+    "end": 34.239
+  },
+  {
+    "word": "answer.",
+    "start": 34.239,
+    "end": 34.92
+  }
+]
