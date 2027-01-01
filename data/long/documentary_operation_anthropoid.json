@@ -216,7 +216,7 @@
       },
       "archive_query": null,
       "duration": 16,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -623,7 +623,7 @@
     }
   ],
   "voiceover_generated": false,
-  "slides_generated": false,
+  "slides_generated": true,
   "video_generated": false,
   "uploaded": false,
   "youtube_id": null,

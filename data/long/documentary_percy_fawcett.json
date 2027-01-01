@@ -64,7 +64,7 @@
       },
       "archive_query": null,
       "duration": 13,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -76,7 +76,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 8,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": "output/documentary_percy_fawcett/PercyFawcett.jpg"
     },
     {
@@ -88,7 +88,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -100,7 +100,7 @@
       "visual_spec": null,
       "archive_query": "Percy Fawcett explorer photograph Royal Geographical Society",
       "duration": 10,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": "output/documentary_percy_fawcett/images (2).jpg"
     },
     {
@@ -112,7 +112,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 9,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -124,7 +124,7 @@
       "visual_spec": null,
       "archive_query": "Manuscript 512 Biblioteca Nacional Brasil documento 1753 ruinas",
       "duration": 10,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": "output/documentary_percy_fawcett/images (3).jpg"
     },
     {
@@ -162,7 +162,7 @@
       },
       "archive_query": null,
       "duration": 10,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -186,7 +186,7 @@
       },
       "archive_query": null,
       "duration": 9,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -224,7 +224,7 @@
       },
       "archive_query": null,
       "duration": 11,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -236,7 +236,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 8,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -263,7 +263,7 @@
       },
       "archive_query": null,
       "duration": 8,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -298,7 +298,7 @@
       },
       "archive_query": null,
       "duration": 9,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -310,7 +310,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 9,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": "output/documentary_percy_fawcett/percyfawcett-xlarge_trans_NvBQzQNjv4BqRp36Ti1MFCYr8PMuS2fHb17hoDUspm84EYl8tHPMRlk.webp"
     },
     {
@@ -322,7 +322,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 10,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -334,7 +334,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -346,7 +346,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 8,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -358,7 +358,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 9,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -370,7 +370,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -382,7 +382,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 9,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": "output/documentary_percy_fawcett/8ee7347e0f9c1dad107cd834c49330351324e0a5-700x459.jpg"
     },
     {
@@ -394,7 +394,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -406,7 +406,7 @@
       "visual_spec": null,
       "archive_query": "Manuscript 512 Biblioteca Nacional Brasil documento 1753 ruinas",
       "duration": 9,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -418,7 +418,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 9,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -430,7 +430,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 10,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -454,7 +454,7 @@
       },
       "archive_query": null,
       "duration": 13,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -466,7 +466,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -478,7 +478,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -490,7 +490,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -502,7 +502,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 8,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -514,7 +514,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -526,7 +526,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -538,7 +538,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -550,7 +550,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -562,7 +562,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 10,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -574,7 +574,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -586,7 +586,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -598,12 +598,12 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 9,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     }
   ],
   "voiceover_generated": false,
-  "slides_generated": false,
+  "slides_generated": true,
   "video_generated": false,
   "uploaded": false,
   "youtube_id": null,
