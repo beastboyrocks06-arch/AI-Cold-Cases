@@ -73,7 +73,7 @@
       },
       "archive_query": null,
       "duration": 14,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -85,7 +85,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": "output/documentary_sarajevo_1914/assassination-archduke-franz-ferdinand-princip.webp"
     },
     {
@@ -97,7 +97,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -127,7 +127,7 @@
       },
       "archive_query": null,
       "duration": 14,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -139,7 +139,7 @@
       "visual_spec": null,
       "archive_query": "Archduke Franz Ferdinand Sophie Sarajevo June 1914 photograph",
       "duration": 14,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -170,7 +170,7 @@
       },
       "archive_query": null,
       "duration": 14,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -182,7 +182,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -239,7 +239,7 @@
       },
       "archive_query": null,
       "duration": 15,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -251,7 +251,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 15,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": "output/documentary_sarajevo_1914/eyJidWNrZXQiOiJjb250ZW50Lmhzd3N0YXRpYy5jb20iLCJrZXkiOiJnaWZcL3NodXR0ZXJzdG9jay0yNDU5NjY0NzMuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoiMTIwMCJ9fX0=.webp"
     },
     {
@@ -263,7 +263,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 17,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -275,7 +275,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -299,7 +299,7 @@
       },
       "archive_query": null,
       "duration": 15,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -311,7 +311,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -323,7 +323,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -335,7 +335,7 @@
       "visual_spec": null,
       "archive_query": "Sarajevo trial October 1914 Princip court photograph",
       "duration": 14,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -347,7 +347,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -359,7 +359,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 15,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -394,7 +394,7 @@
       },
       "archive_query": null,
       "duration": 15,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -433,7 +433,7 @@
       },
       "archive_query": null,
       "duration": 14,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -445,7 +445,7 @@
       "visual_spec": null,
       "archive_query": "Sarajevo trial 1914 newspaper accused Princip Cabrinovic",
       "duration": 15,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -457,7 +457,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -469,7 +469,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": "output/documentary_sarajevo_1914/images (2).jpg"
     },
     {
@@ -481,7 +481,7 @@
       "visual_spec": null,
       "archive_query": "Dragutin Dimitrijevic Apis Salonika trial 1917 documents",
       "duration": 14,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -493,7 +493,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -505,7 +505,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -532,7 +532,7 @@
       },
       "archive_query": null,
       "duration": 15,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -544,7 +544,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 16,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -579,7 +579,7 @@
       },
       "archive_query": null,
       "duration": 14,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -591,7 +591,7 @@
       "visual_spec": null,
       "archive_query": "Theresienstadt Small Fortress Princip cell photograph",
       "duration": 16,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -603,7 +603,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -615,7 +615,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -627,7 +627,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -639,12 +639,12 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     }
   ],
   "voiceover_generated": false,
-  "slides_generated": false,
+  "slides_generated": true,
   "video_generated": false,
   "uploaded": false,
   "youtube_id": null,

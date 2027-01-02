@@ -64,7 +64,7 @@
       },
       "archive_query": null,
       "duration": 10,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -76,7 +76,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 9,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": "output/documentary_roopkund_lake/original.jpg"
     },
     {
@@ -88,7 +88,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 10,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": "output/documentary_roopkund_lake/Human_Skeletons_in_Roopkund_Lake.jpg"
     },
     {
@@ -112,7 +112,7 @@
       },
       "archive_query": null,
       "duration": 11,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -124,7 +124,7 @@
       "visual_spec": null,
       "archive_query": "Roopkund skeleton lake 1942 discovery photograph",
       "duration": 11,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -136,7 +136,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 9,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -148,7 +148,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 9,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": "output/documentary_roopkund_lake/Roopkund_Lake.jpg"
     },
     {
@@ -160,7 +160,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -172,7 +172,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 7,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -184,7 +184,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 8,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -196,7 +196,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 10,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": "output/documentary_roopkund_lake/p09n5pnl.jpg.webp"
     },
     {
@@ -223,7 +223,7 @@
       },
       "archive_query": null,
       "duration": 8,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -235,7 +235,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 12,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -247,7 +247,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -304,7 +304,7 @@
       },
       "archive_query": null,
       "duration": 11,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -327,7 +327,7 @@
       },
       "archive_query": null,
       "duration": 11,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -339,7 +339,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 9,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -351,7 +351,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 8,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -363,7 +363,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -375,7 +375,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -387,7 +387,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -443,7 +443,7 @@
       },
       "archive_query": null,
       "duration": 12,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -455,7 +455,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -467,7 +467,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -479,7 +479,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 14,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -491,7 +491,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 13,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -503,7 +503,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 9,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -515,7 +515,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 8,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -527,7 +527,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -550,7 +550,7 @@
       },
       "archive_query": null,
       "duration": 8,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -562,7 +562,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 10,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -574,7 +574,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 9,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -586,7 +586,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 10,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -598,7 +598,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 9,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": null
     },
     {
@@ -610,7 +610,7 @@
       "visual_spec": null,
       "archive_query": null,
       "duration": 11,
-      "image_generated": false,
+      "image_generated": true,
       "media_path": "output/documentary_roopkund_lake/roopkund-7539616.webp"
     }
   ],
